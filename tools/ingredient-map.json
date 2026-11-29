@@ -3326,6 +3326,29 @@
   "secondary": null,
   "source": null
  },
+ "local:6A4D9B83-2E57-4C10-9F6B-3D8A1E5C7B24": {
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "brand": "Haagen-Dazs",
+  "foodID": "local:6A4D9B83-2E57-4C10-9F6B-3D8A1E5C7B24",
+  "name": "Salted Caramel Ice Cream (Haagen-Dazs)",
+  "per100": {
+   "calories": 261.0,
+   "carbs": 28.1,
+   "cholesterol": 76.0,
+   "fat": 14.7,
+   "fatMonounsaturated": 3.9,
+   "fatPolyunsaturated": 0.6,
+   "fatSaturated": 9.8,
+   "fatTrans": 0.3,
+   "fiber": 0.3,
+   "protein": 4.0,
+   "sodium": 237.0,
+   "sugars": 25.3
+  },
+  "secondary": "label",
+  "source": "label"
+ },
  "local:6B2D9E14-8C05-42A7-B3F1-7E8A0D9C4B62": {
   "baseAmount": 100.0,
   "baseUnit": "gram",
