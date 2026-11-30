@@ -3895,6 +3895,34 @@
   "secondary": "label",
   "source": "label"
  },
+ "local:7D3A5C91-4E68-42B0-A17C-9B5F2D6E8A43": {
+  "barcode": "6901009000289",
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "brand": "Narcissus",
+  "foodID": "local:7D3A5C91-4E68-42B0-A17C-9B5F2D6E8A43",
+  "name": "Whole Mushrooms, canned, drained (Narcissus)",
+  "per100": {
+   "calcium": 11.0,
+   "calories": 40.0,
+   "carbs": 7.0,
+   "cholesterol": 0.0,
+   "copper": 0.235,
+   "fat": 0.0,
+   "fiber": 2.4,
+   "iron": 0.79,
+   "magnesium": 15.0,
+   "manganese": 0.086,
+   "phosphorus": 66.0,
+   "potassium": 129.0,
+   "protein": 3.0,
+   "selenium": 4.1,
+   "sodium": 425.0,
+   "zinc": 0.72
+  },
+  "secondary": "label-macros+usda-169254-micros",
+  "source": "label"
+ },
  "local:7E2C5A94-6B18-4D37-A05C-91F4B8E62D73": {
   "barcode": "8881300341206",
   "baseAmount": 100.0,
