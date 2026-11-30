@@ -529,6 +529,7 @@ Replaces the UK's Buy Whole Foods Online / M&S / Ocado stack. `BWFO_GRAPHQL.md` 
 | **Sheng Siong** | Fresh produce, Asian staples | Usually cheaper than FairPrice on produce |
 | **Wet market** | Fresh aromatics, greens, tofu, tamarind pulp | Where the lemongrass/galangal/makrut economics change completely vs the UK |
 | **Mustafa / Tekka (Little India)** | Whole and ground spices, pulses, tamarind, Indian and Middle Eastern items | Bulk spice pricing far below UK supermarket |
+| **Avo & Co.** ([avoandco.com](https://www.avoandco.com)) — ⭐ **Holger’s main vegetable source** | Produce delivery, and the Western/Mexican items the wet market does not carry | Order before 17:00 for next-day delivery, free within a chosen slot; weekly / fortnightly / 4-weekly standing orders, no tie-in. ⚠ **Priced well above the wet market** — worked example, **tomatillos 500 g at S$13.50** (regular S$14.50), origin Mexico / US / Spain; jalapeños 300 g S$9.90; avocado 2 pcs S$5.60. Prices read from the site 2026-11-30 and **in SGD, not the file’s usual GBP**, because the purchase is local. |
 | **Zenxin** | Organic vegetables, bulk | Compared against Nature's Glory earlier — different catalogues; Zenxin is produce-led, Nature's Glory dry-goods-led |
 
 **What got cheaper:** aromatics, Asian greens, tofu, coconut milk, rice, spices, sesame oil, Japanese imports.
