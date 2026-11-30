@@ -118,7 +118,7 @@ pot and subtracting its tare.
 | Chickpeas, pressure-cooked from dry | **2.07×** | measured 2026-09; confirmed 2026-09-24, 250 g → 518 g (503 g weighed plus 15 g eaten) |
 | **Kidney beans, soaked ~5 h then 8 min HP, natural release, pulled for chew** | **2.31×** | 305 g → 706 g (2026-10-15). ⚠ **A for-chew figure, like the black-eyed peas.** |
 | **Millet, GLUTINOUS (waxy) ⚠⚠, open-simmered at 2.1 : 1** | **2.69×** | 400 g → 1075 g (2026-11-19; 2070 g gross in the IKEA 3 L pot, tare 995 g). ⚠⚠ **Do NOT read this as a millet figure.** The grain was a **waxy variety**, essentially pure amylopectin with no amylose, which absorbs and holds water differently from ordinary foxtail or proso millet. It also lost **165 g, 13.3%, to evaporation** — the pot was not sealed, so the grain received about **1.69 : 1**, not the 2.1 : 1 put in. **Two reasons this row cannot forecast a normal millet cook.** |
-| **Buckwheat (kasha), pressure-cooked by absorption, 0 min low pressure + 10-min defined release** | **2.53×** | 250 g → 633 g (2026-10-20; 1500 g gross in the Instant Pot inner pot, tare 867 g). ⚠ **Water-limited, not doneness-limited — see the note below.** |
+| **Buckwheat (kasha), pressure-cooked by absorption, 0 min low pressure + 10-min defined release** | **2.36–2.53×** | **2.53×** — 250 g → 633 g (2026-10-20; 1500 g gross in the Instant Pot inner pot, tare 867 g). **2.36×** — 300 g → 707 g (2026-11-30; 1574 g gross, same pot and tare). ⚠⚠ **Water-limited, not doneness-limited, and NEITHER cook recorded the water — see the note below.** |
 
 ⚠ **A yield ratio is a hydration figure, so cooking for bite lowers it — a lot.** The
 black-eyed peas above were deliberately pulled while the centre still resisted, and came out
@@ -151,6 +151,30 @@ a water-generous or drained stovetop pan. ⚠ The 1.75 : 1 is **assumed, not rec
 the ratio recommended for this cook, and the recipe's own "water used: TBD" is still open
 (`recipes/salads/cold-buckwheat-asparagus-blackeyed-salad.md`). If a different amount went in,
 the 92% retention figure and the ceiling both move.
+
+⚠⚠ **Second point, 2026-11-30: 300 g → 707 g, 2.36× — and it does not confirm the first,
+because the water was not recorded on this cook either.** On a row whose value is *set* by
+the water put in, an unrecorded water volume leaves the measurement uninterpretable. **The
+arithmetic shows why it matters.** If 1.75 : 1 was used again, 525 ml went in, total input
+was 825 g and **118 g was lost — 14.3% vented, against October's 8%**, which is a great deal
+for a sealed pot. Solving instead for October's venting behaviour gives **about 466 ml, a
+ratio nearer 1.55 : 1**. So either **less water went in** or **this cook vented much harder**,
+and those two have opposite meanings for the curve: the first says the method is reproducible
+and the ratio simply tracked the water, the second says the method is less repeatable than
+the single October point suggested. **One number — the water — separates them.**
+
+⚠ **A prediction made before this cook was wrong, and the reason is worth keeping.** A larger
+batch was expected to come out *softer and higher*, on the argument that at a 0-minute hold
+the come-up and the release **are** the cook, so more thermal mass means more total heating.
+The ratio went **down** instead, from 2.53× to 2.36×. ⚠ That is **not a clean refutation**,
+since the water confound above could account for the whole movement on its own — but the
+prediction pointed the wrong way and is recorded as such rather than quietly dropped. The
+come-up argument remains untested until a batch is scaled with the water held at a known
+ratio.
+
+✅ **The cheap fix, for the next pot: write down the millilitres.** Two cooks of this method
+now exist and neither can be used to forecast the third, which is the entire purpose of the
+row.
 
 ⚠ **Nutrition is computed from the dry weight, never the cooked weight** — the
 water taken up adds no nutrition. The ratio is for predicting **yield** and for
