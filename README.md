@@ -4,16 +4,16 @@
 
 *The 10 most recently created dishes (recipes + Anja's cooks), newest first. Kept current on every new dish (see `CLAUDE.md`).*
 
-1. **[Vegetable Lasagna (Anja)](anjas-cooking/vegetable-lasagna.md)** — 2026-11-23
-2. **[Buckwheat & Mushroom Patties](recipes/stovetop-mains/buckwheat-mushroom-patties.md)** — 2026-11-22
-3. **[Chickpea & Apricot Tagine, with Millet (Anja)](anjas-cooking/chickpea-apricot-tagine.md)** — 2026-11-19
-4. **[Beetroot & Coconut Soup with Roasted Purple Sweet Potato](recipes/soups/beetroot-coconut-soup-purple-sweet-potato.md)** — 2026-11-17
-5. **[Masala-Zwiebelkuchen — v2](recipes/oven-mains/masala-zwiebelkuchen.md)** — 2026-11-14
-6. **[Quinoa Bake (Anja)](anjas-cooking/quinoa-bake.md)** — 2026-11-13
-7. **[Vegetable & Potato Soup (Anja) — v2](anjas-cooking/vegetable-potato-soup.md)** — 2026-11-12
-8. **[Cheesy Roasted Cauliflower Soup](recipes/soups/cheesy-roasted-cauliflower-soup.md)** — 2026-11-11
-9. **[Purple Sweet Potato & Mushroom Bowls](recipes/stovetop-mains/purple-sweet-potato-mushroom-bowls.md)** — 2026-11-10
-10. **[Cantonese Corn Soup with Torn Seitan](recipes/soups/cantonese-corn-soup-torn-seitan.md)** — 2026-11-09
+1. **[Cauliflower Sauce (Anja)](anjas-cooking/cauliflower-sauce.md)** — 2026-12-01
+2. **[Vegetable Lasagna (Anja)](anjas-cooking/vegetable-lasagna.md)** — 2026-11-23
+3. **[Buckwheat & Mushroom Patties](recipes/stovetop-mains/buckwheat-mushroom-patties.md)** — 2026-11-22
+4. **[Chickpea & Apricot Tagine, with Millet (Anja)](anjas-cooking/chickpea-apricot-tagine.md)** — 2026-11-19
+5. **[Beetroot & Coconut Soup with Roasted Purple Sweet Potato](recipes/soups/beetroot-coconut-soup-purple-sweet-potato.md)** — 2026-11-17
+6. **[Masala-Zwiebelkuchen — v2](recipes/oven-mains/masala-zwiebelkuchen.md)** — 2026-11-14
+7. **[Quinoa Bake (Anja)](anjas-cooking/quinoa-bake.md)** — 2026-11-13
+8. **[Vegetable & Potato Soup (Anja) — v2](anjas-cooking/vegetable-potato-soup.md)** — 2026-11-12
+9. **[Cheesy Roasted Cauliflower Soup](recipes/soups/cheesy-roasted-cauliflower-soup.md)** — 2026-11-11
+10. **[Purple Sweet Potato & Mushroom Bowls](recipes/stovetop-mains/purple-sweet-potato-mushroom-bowls.md)** — 2026-11-10
 
 ---
 
