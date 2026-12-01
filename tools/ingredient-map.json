@@ -2031,6 +2031,27 @@
   "secondary": "label-30g-scaled",
   "source": "label"
  },
+ "local:2A7F4C86-5D19-4E63-B0A8-6C3E9D157B42": {
+  "barcode": "8888380710045",
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "foodID": "local:2A7F4C86-5D19-4E63-B0A8-6C3E9D157B42",
+  "name": "Hot Broad Bean Paste 辣豆瓣醬, soybean-based (Taiwan)",
+  "per100": {
+   "calories": 170.0,
+   "carbs": 20.0,
+   "cholesterol": 0.0,
+   "fat": 10.0,
+   "fatSaturated": 0.0,
+   "fiber": 0.0,
+   "protein": 0.0,
+   "sodium": 3820.0,
+   "sugars": 10.0,
+   "vitaminA": 270.0
+  },
+  "secondary": "label-10g-serve",
+  "source": "label"
+ },
  "local:2B7D4F16-9C58-4A03-8E72-1F6A3D9B5C84": {
   "barcode": "1220000340329",
   "baseAmount": 100.0,
