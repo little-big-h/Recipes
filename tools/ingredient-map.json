@@ -4566,6 +4566,38 @@
   "secondary": "label",
   "source": "label"
  },
+ "local:9E6B3D52-8A14-4F70-B2C5-1D7A4E9C6B38": {
+  "barcode": "8908012945413",
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "brand": "Pink Harvest Farms",
+  "foodID": "local:9E6B3D52-8A14-4F70-B2C5-1D7A4E9C6B38",
+  "name": "Chickpea Fusilli, dry (Pink Harvest Farms)",
+  "per100": {
+   "calcium": 45.0,
+   "calories": 353.0,
+   "carbs": 69.0,
+   "cholesterol": 0.0,
+   "copper": 0.912,
+   "fat": 1.0,
+   "fatSaturated": 0.1,
+   "fatTrans": 0.0,
+   "fiber": 10.0,
+   "folate": 437.0,
+   "iron": 4.86,
+   "magnesium": 166.0,
+   "manganese": 1.6,
+   "phosphorus": 318.0,
+   "potassium": 846.0,
+   "protein": 22.0,
+   "selenium": 8.3,
+   "sodium": 0.0,
+   "sugars": 3.0,
+   "zinc": 2.81
+  },
+  "secondary": "label+fibre-folded-into-carbs+usda-174288-micros",
+  "source": "label"
+ },
  "local:9E6D3B71-4A28-4C50-BF19-2D7A5E8C0364": {
   "baseAmount": 100.0,
   "baseUnit": "gram",
