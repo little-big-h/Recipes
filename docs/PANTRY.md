@@ -426,6 +426,9 @@ The UK list carried lemongrass paste, galangal paste and dried ginger *because t
 
 - 🛒→✅ **Fresh lemongrass, galangal, turmeric, ginger, makrut lime leaves, pandan** are wet-market/supermarket staples here, cheap and fresh.
 - **Design consequence:** stop reaching for pastes by default. Where an old recipe says "lemongrass paste" or "galangal paste," a fresh substitute is now the better call, not the aspirational one. Conversion needs establishing per aromatic — treat the first few as calibration cooks and record the ratio in `TECHNIQUES.md`.
+- 🛒 **Sing Long galangal paste ran out 2026-12-02**, mid-cook on the beetroot soup v3. Per the design consequence above, **replace it with fresh rather than another jar** — galangal is a wet-market staple here and the paste was a UK-era workaround.
+  - ⚠⚠ **Do not substitute ginger for galangal.** It is the obvious move and the wrong one. Galangal's character is **1,8-cineole** — sharp, piney, faintly medicinal — while ginger's is **gingerol**, warm pungency with no cineole in it. More ginger gives more of what a dish already has and none of what the galangal provided.
+  - ✅ **At the doses this kitchen uses, roughly 20 g in a 5 kg soup, omitting it is better than substituting badly** — especially where lemongrass is already present and covering the same aromatic register. Where the pine note will genuinely be missed, the nearest options are **makrut lime leaf** (different compound, citronellal, but the same role in the dish) or **one or two bruised green cardamom pods** (closest on the actual molecule, but it brings a floral sweetness that does not suit every dish). Both come out before serving.
 - ❓ **Dried ginger powder** is still worth stocking for the shakshuka line (the fresh-equivalent conversion is in `TECHNIQUES.md`) — it's a different ingredient, not a compromise.
 
 ### Pulses and grains
