@@ -503,7 +503,12 @@ The UK list carried lemongrass paste, galangal paste and dried ginger *because t
 
 ### Dairy / milks
 
-- 🛒 **Milk default needs re-setting.** The old default was UK semi-skimmed at milk.co.uk values (47 kcal, 3.6 g protein, 1.8 g fat, 124 mg calcium per 100 ml). That resolution is dead — most fresh milk here is imported (Australia/Malaysia) and the panels differ. **Until a local carton is recorded, don't silently resolve a bare "milk" — ask.**
+- ✅✅ **Milk default RESET 2026-12-03, closing the open item.** **F&N Farmhouse Low Fat Milk** (UHT, min 1 litre, 4 servings of 250 ml, F&N Foods Pte Ltd Singapore, halal). **Ingredients: low fat milk, 100% Australian** — one ingredient. Per 100 ml: **46 kcal (193 kJ), 3.4 g protein, 1.4 g fat (1.0 saturated, 0.3 mono, 0.1 poly, 0.1 trans), 5.0 g carbohydrate all of it lactose, 0 g fibre, sodium 44 mg, calcium 120 mg, cholesterol 7 mg.** ⚠ Needs no refrigeration until opened, then refrigerate.
+  - ✅ **The panel reconciles exactly**: 3.4×4 + 1.4×9 + 5.0×4 = **46.2 kcal** against a declared 46, and 193 kJ ÷ 4.184 = 46.1.
+  - ✅✅ **The four dishes carrying the retired reference were not materially wrong.** Against the old milk.co.uk figures — 47 kcal, 3.6 g protein, 1.8 g fat, 124 mg calcium — the real carton is **46 / 3.4 / 1.4 / 120**. Energy within 2%, protein within 6%, calcium within 3%. **Only the fat is meaningfully off, 22% lower**, which at the doses involved is about **2 g of fat and 19 kcal across the whole lasagna** and less in the others. **Per the no-retroactive-batch-update decision those four are left as built** — Kaiserschmarren 08-11, quinoa bake 13-11, lasagna 23-11, cauliflower sauce 01-12 — each to be corrected when the dish is next cooked.
+  - ⚠⚠ **"Low fat" here is NOT semi-skimmed.** At **1.4 g/100 ml** it sits below UK semi-skimmed's 1.7–1.8 and above skimmed. **Recipes should stop calling this semi-skimmed**, since the substitution is not like-for-like in either direction.
+  - ⚠ The declared **0.1 g of trans fat per 100 ml is dairy-derived**, ruminant rather than hydrogenated — the same situation as the Häagen-Dazs tub, not a processing artefact.
+  - ⚠ The old map entry is kept but **renamed to mark it retired**, so nothing resolves to it by accident. File: `examples/food-definitions/Low Fat Milk (F&N Farmhouse).foodnoms`, map key `local:4D8A6E35-…`.
 - ✅ **Fortified soya drink: solved** — F&N NutriSoy, recorded above. Better on calcium and protein than the M&S carton it replaces, worse on B12 (it has none). The warning that prompted the search still holds for *other* brands: most Asian-market soya milk is unfortified and sweetened, so read the panel rather than assuming.
 
 ### Vegetables — **the substitution that matters**

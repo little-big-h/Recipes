@@ -1964,7 +1964,7 @@
   "baseUnit": "milliliter",
   "brand": null,
   "foodID": "local:24C74E7A-6DD7-4CB8-821D-DB3BDCF9CB0D",
-  "name": "Milk (Semi-Skimmed)",
+  "name": "Milk (Semi-Skimmed) - RETIRED UK reference, use Low Fat Milk (F&N Farmhouse)",
   "per100": {
    "calcium": 124.0,
    "calories": 47.0,
@@ -2868,6 +2868,30 @@
    "sugars": 38.8
   },
   "secondary": null,
+  "source": "label"
+ },
+ "local:4D8A6E35-2C97-41B0-85F3-9A7E2D4C6B18": {
+  "baseAmount": 100.0,
+  "baseUnit": "milliliter",
+  "brand": "F&N Farmhouse",
+  "foodID": "local:4D8A6E35-2C97-41B0-85F3-9A7E2D4C6B18",
+  "name": "Low Fat Milk (F&N Farmhouse)",
+  "per100": {
+   "calcium": 120.0,
+   "calories": 46.0,
+   "carbs": 5.0,
+   "cholesterol": 7.0,
+   "fat": 1.4,
+   "fatMonounsaturated": 0.3,
+   "fatPolyunsaturated": 0.1,
+   "fatSaturated": 1.0,
+   "fatTrans": 0.1,
+   "fiber": 0.0,
+   "protein": 3.4,
+   "sodium": 44.0,
+   "sugars": 4.6
+  },
+  "secondary": "label",
   "source": "label"
  },
  "local:4E8B2C57-9D13-4A60-BF28-5C7E1A4D6B90": {
