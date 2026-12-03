@@ -1,0 +1,28 @@
+{
+  "name": "Penne all'Arrabbiata, 304.3g (The Spread) (meal log)",
+  "ingredients": [
+    {
+      "name": "Penne all'Arrabbiata (The Spread)",
+      "grams": 304.3,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 121,
+        "protein": 3.3,
+        "carbs": 16.8,
+        "sugars": 1.6,
+        "fat": 4.7,
+        "fiber": 1.6,
+        "sodium": 160,
+        "potassium": 95,
+        "calcium": 7,
+        "iron": 0.8,
+        "magnesium": 14,
+        "zinc": 0.3,
+        "folate": 16,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": {"collectionType": 2}
+}
