@@ -1,0 +1,50 @@
+{
+  "name": "The Spread - Penne all'Arrabbiata & Buttermilk Pancakes, no butter (meal log)",
+  "ingredients": [
+    {
+      "name": "Penne all'Arrabbiata (The Spread)",
+      "grams": 280,
+      "uncertainty": 30,
+      "nutrients": {
+        "calories": 121,
+        "protein": 3.3,
+        "carbs": 16.8,
+        "sugars": 1.6,
+        "fat": 4.7,
+        "fiber": 1.6,
+        "sodium": 160,
+        "potassium": 95,
+        "calcium": 7,
+        "iron": 0.8,
+        "magnesium": 14,
+        "zinc": 0.3,
+        "folate": 16,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "name": "Buttermilk Pancakes with Maple Syrup, no butter (The Spread)",
+      "grams": 180,
+      "uncertainty": 30,
+      "nutrients": {
+        "calories": 232,
+        "protein": 5.0,
+        "carbs": 34.4,
+        "sugars": 14.4,
+        "fat": 6.7,
+        "fiber": 1.3,
+        "sodium": 192,
+        "potassium": 129,
+        "calcium": 122,
+        "iron": 1.0,
+        "magnesium": 13,
+        "zinc": 0.42,
+        "folate": 21,
+        "vitaminD": 0.17,
+        "vitaminB12": 0.11
+      }
+    }
+  ],
+  "foodnoms": {"collectionType": 2}
+}
