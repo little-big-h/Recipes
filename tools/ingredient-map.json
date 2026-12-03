@@ -2500,6 +2500,27 @@
   "secondary": "label",
   "source": "label"
  },
+ "local:3B9D7F26-4A58-4E13-B7C0-5D2A8E6F1C94": {
+  "barcode": "8885004910843",
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "brand": "Killiney",
+  "foodID": "local:3B9D7F26-4A58-4E13-B7C0-5D2A8E6F1C94",
+  "name": "Kaya, Singapore Hainanese style (Killiney)",
+  "per100": {
+   "calories": 287.0,
+   "carbs": 52.7,
+   "cholesterol": 101.0,
+   "fat": 6.7,
+   "fatSaturated": 4.7,
+   "fiber": 0.7,
+   "protein": 4.0,
+   "sodium": 48.0,
+   "sugars": 50.7
+  },
+  "secondary": "label",
+  "source": "label"
+ },
  "local:3C7E1A58-9D42-4B06-8F31-5A2E7C4D0B69": {
   "barcode": null,
   "baseAmount": 100.0,
@@ -3136,6 +3157,26 @@
    "sugars": 0.0
   },
   "secondary": null,
+  "source": "label"
+ },
+ "local:5C1E8B47-9D36-4F20-A8B5-3E7C2D9A6F15": {
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "brand": null,
+  "foodID": "local:5C1E8B47-9D36-4F20-A8B5-3E7C2D9A6F15",
+  "name": "Kaya, generic bakery, unlabelled",
+  "per100": {
+   "calories": 287.0,
+   "carbs": 52.7,
+   "cholesterol": 101.0,
+   "fat": 6.7,
+   "fatSaturated": 4.7,
+   "fiber": 0.7,
+   "protein": 4.0,
+   "sodium": 48.0,
+   "sugars": 50.7
+  },
+  "secondary": "proxy-killiney-8885004910843",
   "source": "label"
  },
  "local:5C8A2E64-3F17-4B90-A6D2-8E4B1C7F5A39": {
