@@ -12,7 +12,8 @@ Recorded so a finished dish can be **weighed in its pot** and the yield read off
 
 | Vessel | Tare | Recorded |
 |:--|--:|:--|
-| Instant Pot inner pot | **867 g** | 2026-08-27 |
+| Instant Pot inner pot — **the 831 g one** ⚠⚠ | **831 g** | 2026-12-04 |
+| Instant Pot inner pot — **the other one** ⚠⚠ | **867 g**, unconfirmed | 2026-08-27 |
 | IKEA 5 L | **1208 g** | 2026-09-20 |
 | IKEA 2 L (Ø 19 cm, art. 20535) | **743 g** | 2026-09-24 |
 | IKEA 3 L | **995 g** | 2026-10-11 |
@@ -26,6 +27,18 @@ Recorded so a finished dish can be **weighed in its pot** and the yield read off
 ⚠ **The two ceramic trays are 70 g apart, so the scale identifies them and no marking is strictly needed** — but they are assigned anyway: **A (654 g) for 🎃 squash, B (584 g) for 🍠 sweet potato**. The point of a standing assignment is that **each tray can be weighed before and after roasting and give its own loss figure**, without decanting and without two vegetables sharing one number. For a durable physical mark, a notch filed in the underside of the rim or a porcelain marker baked at ~160 °C both survive; nail polish does not survive 220 °C.
 
 ⚠⚠ **There is no BARE sheet-pan tare, and the 1141 g figure cannot be adjusted into one** because the mat was never weighed separately. With the mat as the standing default (2026-11-26) that is consistent and nothing is wrong — but **mushrooms are the documented bare-metal exception**, so the first time shiitake are weighed in the bare tray the yield comes out wrong by the mat’s whole weight. The warning below applies directly: a 9.5% tare error became an 18% yield error and flipped a component. **Weigh the bare tray once and the gap closes permanently.**
+
+⚠⚠⚠ **THERE ARE TWO INSTANT POT INNER POTS AND THEY ARE NOT THE SAME WEIGHT.** Found 2026-12-04, by Holger noticing it rather than by any check this file prescribed. The pot used that day weighs **831 g** against the **867 g** recorded on 2026-08-27 — **36 g, 4.2% apart**, which is too large for scale drift and too large for the stamping tolerance on a single part. ⚠⚠ **Which of the two every earlier cook used is unrecorded and cannot be recovered.**
+
+✅ **The 831 g reading is a direct weighing, and the makrut rice cook corroborates it independently** — that cook is **the first Instant Pot cook in this project whose input was known exactly**, because it was 300 g of rice and 409 g of water and nothing else, with no water added mid-cook. **709 g in, 677 g out: a 4.5% loss**, which is what a sealed vessel vented once should give. **At an 867 g tare the same cook reads as a 9.6% loss**, which a sealed pressure cooker should not produce. ⚠ That is a plausibility argument and not a measurement — no independent sealed-pressure-absorption loss figure exists on file to check it against.
+
+⚠⚠ **What it does NOT settle is whether the second pot genuinely weighs 867 g, or whether the 2026-08-27 reading was simply wrong.** **Weigh both pots back to back on one scale and the question closes completely:** two different readings means two different parts and every past yield stands; two identical readings means 867 g was an error and **every net Instant Pot yield on file is understated by 36 g.** **Until that is done, treat 867 g as unconfirmed.**
+
+**What is at stake, if 831 g turns out to be the only true tare:** the 4–5 kg soups move by **under 1%** and are immaterial. **The kasha rows are not** — 36 g on a 633 g yield is **5.7%**, moving **2.53× to 2.68×** and **2.36× to 2.48×**, and a hydration multiplier is used to specify water, so the error would propagate into every future buckwheat cook.
+
+⚠ **Mark the two pots.** The ceramic trays are self-identifying because they sit 70 g apart; 831 against 867 is close enough to misread on a busy scale. An engraved dot or a notch filed in the underside of the rim survives everything a pot meets.
+
+⚠⚠ **And this is the "ask which vessel" rule below failing one level deeper, which is why it is worth writing out.** Every one of those cooks *did* name the vessel — "the Instant Pot inner pot" — and it still was not enough, because the name turned out not to identify one object. **Naming a vessel only works if the name is unique.**
 
 ⚠ **Ask which vessel a "with pot" weight was taken in. Never infer it.** A yield
 given as "5240 with pot" is unusable until the vessel is named, and the tares
@@ -114,12 +127,19 @@ pot and subtracting its tare.
 |:--|--:|:--|
 | Millet | **3.16×** | 250 g → 792 g (2026-09-19); 300 g → 947 g (2026-09-24) |
 | Brown rice, pressure-cooked | **3.02×** | 205 g → 620 g (2026-09-22) |
+| **White jasmine rice (Thai Hom Mali), pressure-cooked by absorption AT 1 : 1.363, 4 min HP + 10 min natural release then vented** | **2.26×** | 300 g → **677 g** (2026-12-04; 1508 g gross in the **831 g** Instant Pot inner pot). ⚠⚠ **QUOTE THE RATIO WITH THIS NUMBER OR IT IS USELESS — see the note below.** ✅ **The first white-rice figure on file**, and the first absorption cook here with an exactly known input: 300 g rice + 409 g water = **709 g in, 677 g out, a 4.5% loss** to the pressure-up phase and the vent. |
 | **Black-eyed peas, stovetop, pulled for bite** | **1.81×** | 100 g → 181 g (2026-10-08). ⚠ **Not a general figure — see the note below.** |
 | **Chickpea pasta (fusilli), boiled 5–7 min** | **1.88×** | 392 g dry → 735 g (2026-12-01, Pink Harvest Farms). ⚠ **The first pasta figure in this file, and it is well below wheat pasta**, which typically reaches 2.2–2.5×. Legume pasta absorbs less because it has no gluten network to hold water and its starch is bound up with 22% protein. ⚠ **Do not use this row for wheat pasta.** |
 | Chickpeas, pressure-cooked from dry | **2.07×** | measured 2026-09; confirmed 2026-09-24, 250 g → 518 g (503 g weighed plus 15 g eaten) |
 | **Kidney beans, soaked ~5 h then 8 min HP, natural release, pulled for chew** | **2.31×** | 305 g → 706 g (2026-10-15). ⚠ **A for-chew figure, like the black-eyed peas.** |
 | **Millet, GLUTINOUS (waxy) ⚠⚠, open-simmered at 2.1 : 1** | **2.69×** | 400 g → 1075 g (2026-11-19; 2070 g gross in the IKEA 3 L pot, tare 995 g). ⚠⚠ **Do NOT read this as a millet figure.** The grain was a **waxy variety**, essentially pure amylopectin with no amylose, which absorbs and holds water differently from ordinary foxtail or proso millet. It also lost **165 g, 13.3%, to evaporation** — the pot was not sealed, so the grain received about **1.69 : 1**, not the 2.1 : 1 put in. **Two reasons this row cannot forecast a normal millet cook.** |
-| **Buckwheat (kasha), pressure-cooked by absorption, 0 min low pressure + 10-min defined release** | **2.36–2.53×** | **2.53×** — 250 g → 633 g (2026-10-20; 1500 g gross in the Instant Pot inner pot, tare 867 g). **2.36×** — 300 g → 707 g (2026-11-30; 1574 g gross, same pot and tare). ⚠⚠ **Water-limited, not doneness-limited, and NEITHER cook recorded the water — see the note below.** |
+| **Buckwheat (kasha), pressure-cooked by absorption, 0 min low pressure + 10-min defined release** | **2.36–2.53×** | **2.53×** — 250 g → 633 g (2026-10-20; 1500 g gross in the Instant Pot inner pot, tare 867 g). **2.36×** — 300 g → 707 g (2026-11-30; 1574 g gross, same pot and tare). ⚠⚠ **Water-limited, not doneness-limited, and NEITHER cook recorded the water — see the note below.** ⚠⚠ **"10-minute defined release" does NOT mean the pot is depressurized at 10 minutes.** Measured 2026-12-04 on a **709 g** load, about the lightest thing this pot is ever given: **the float valve had not dropped at 10 minutes** and the remaining pressure had to be vented by hand. The pot body and housing hold enough heat to keep the contents above 100 °C well past that. **So both kasha cooks were vented under residual pressure too, and the grain spent those 10 minutes cooking rather than resting.** |
+
+⚠⚠ **For a SEALED ABSORPTION cook the multiplier is a property of the recipe, not of the grain, and quoting it without the ratio is how this table gets misused.** The white rice above came out at **2.26×** and **could not have exceeded 2.363× whatever was done to it**, because that is 709 g of input over 300 g of rice: in a sealed pot with no drain, **the grain cannot gain more mass than the water put in.** Cook it longer and it softens; it does not absorb more, because there is nothing left to absorb. So **2.26× forecasts nothing except another cook at 1 : 1.363** — at 1 : 1.2 the ceiling is 2.2× and at 1 : 1.5 it is 2.5×, and the rice will land just under whichever one you choose.
+
+✅ **This is exactly why the kasha rows below are weak**, and the fault is recorded there already: they give **2.36–2.53×** with **the water unrecorded on both cooks**, so the range cannot be read as doneness, variety or technique — most likely it is just two different amounts of water. **Record the water on every absorption cook; without it the multiplier is a description of one pot and not a figure anyone can plan with.**
+
+⚠ **A boil-and-drain cook is the opposite case** and this reasoning does not apply to it: there the grain absorbs to its own saturation and the surplus is poured away, so the multiplier really is a property of the grain. **The pasta and legume rows in this table are of that kind; the rice, millet and kasha rows are not.**
 
 ⚠ **A yield ratio is a hydration figure, so cooking for bite lowers it — a lot.** The
 black-eyed peas above were deliberately pulled while the centre still resisted, and came out
