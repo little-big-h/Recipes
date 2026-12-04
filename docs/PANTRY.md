@@ -208,6 +208,22 @@ Short by design — this is only what there's actual evidence for.
     - ⚠⚠ **Form matters more than flavour here, because of Lara.** Observation 58 holds that her mushroom objection is **form, not taste** — she scores blended and powdered mushroom near her ceiling and complained about 8 mm dice in a visible layer on the Zwiebelkuchen. **A whole canned button is the most recognisable mushroom shape there is.** Quarter or slice them at the very least; for her specifically, blended is the only form with a track record.
     - **180 g drained is a small contribution for five** — budget two cans if they are meant to be noticed.
   - File: `examples/food-definitions/Whole Mushrooms canned drained (Narcissus).foodnoms`, map key `local:7D3A5C91-…`.
+- ✅ **Ciabatta — Hayley, BHF Pte Ltd, Senoko South Road** (300 g loaf, barcode `8886471904175`, **made in Singapore**, halal C 11072). ✅ **Marked VEGAN and no colouring, and the ingredient list agrees** — no egg, no dairy. ⚠ Made in a facility also handling eggs, dairy, fish, tree nuts, sulphite and sesame, so the claim covers the recipe, not the plant. Per 100 g: **220.5 kcal, 6.7 g protein, 3.1 g fat (1.3 saturated, 0 trans), 40.5 g carbohydrate, 0.2 g sugars, 1.3 g fibre, sodium 446.3 mg.** Store cool and dry.
+  - **Ingredients: wheat flour, water, salt, bread improver [wheat gluten, wheat starch, barley malt, dextrose, wheat enzymes, ascorbic acid], dried yeast [S. cerevisiae, emulsifier E491, vegetable oil (soya), ascorbic acid], vegetable oil [100% RBD palm olein], calcium propionate.** ⚠ **No added sugar at all** beyond the trace dextrose in the improver, which the 0.2 g sugars line confirms. ⚠ Calcium propionate again, so not preservative-free.
+  - ⚠ **The panel reconciles to within 1.7%, not exactly.** Atwater on the declared rows gives **216.7 kcal** against a declared **220.5**. The decimal places on the energy and sodium suggest a **calculated** panel rather than an analysed one, which would explain a small factor difference. Immaterial at this size, and carried as declared.
+  - ✅✅ **Three breads are now on file and they form a clean gradient** — worth keeping together because none of them substitutes for another:
+
+| per 100 g | Sunshine wholemeal | Sunshine Shokupan Gold | **Hayley ciabatta** |
+|:--|--:|--:|--:|
+| Protein | **14.8** g | 10.2 | 6.7 |
+| Carbohydrate | 32.8 g | **43.0** | 40.5 |
+| Fibre | **6.5** g | 3.3 | 1.3 |
+| Sugars | — | present, 2nd ingredient | **0.2** |
+| Carb : fibre ratio | 5.0 | 13.0 | **31.2** |
+
+  - ✅✅ **For carb-loading the ciabatta is the best of the three, and the carb-to-fibre ratio is why.** Its carbohydrate is slightly below the shokupan's, but at **1.3 g of fibre per 100 g** it carries **31 g of carbohydrate per gram of fibre against the shokupan's 13 and the wholemeal's 5**. Where fibre is the limiting factor — which it is in the days before a race, since fibre is the usual cause of race-day gut trouble — that ratio is the number that matters, not the carbohydrate alone.
+  - ✅ **For ordinary eating the ranking reverses**: the wholemeal loaf leads on both protein and fibre, and this one is last on both.
+  - File: `examples/food-definitions/Ciabatta (Hayley).foodnoms`, map key `local:7A2F5D81-…`.
 - ✅ **Shokupan Gold, Shiro Barley Shokupan Loaf — Sunshine** (食パン金の / 白い大麦, thick slice 厚切り; 5 servings of 60 g = 2 slices, so **~300 g a loaf at ~30 g a slice**; halal Malaysia, imported by Sunshine Bakeries Singapore; barcode not captured, only partly legible in the photograph). Per 100 g: **251 kcal, 10.2 g protein, 4.2 g fat, 43.0 g carbohydrate including 3.3 g fibre**, iron 1.2 mg, calcium 56 mg, thiamine 0.22 mg, riboflavin 0.07 mg, niacin 0.84 mg. **A 60 g two-slice serving is 151 kcal.**
   - ✅ **The panel reconciles exactly, and that settles the carbohydrate basis.** Atwater on the declared rows gives 43.0×4 + 10.2×4 + 4.2×9 = **250.6 kcal** against a declared 251 — which only works if **the 3.3 g of fibre sits inside the 43.0 g**, not beside it. Read as separate the energy would come to 264 and miss. The per-serving column checks out independently too: 60 g × 2.51 = 150.6 against a declared 151.
   - ⚠⚠ **It is a white loaf with a wholegrain accent, not a wholegrain loaf.** The order is **enriched high protein wheat flour, granulated cane sugar, wholegrains (barley flour, dark rye flour)** — so **sugar outranks the wholegrains**, and the barley the name is built on comes third. 白い大麦 means *white barley*; it describes the grain, not the proportion.
