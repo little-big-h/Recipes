@@ -63,6 +63,10 @@ It did on 2026-09-24: the yellow curry corn soup was recorded against the IKEA
 5 L on exactly that reasoning and was actually in the Instant Pot, putting the
 yield out by 341 g.
 
+✅✅ **One narrow exception, established 2026-12-05 — and it is worth stating, because the rule above is otherwise easy to treat as absolute when a real discriminator does exist.** **Arithmetic CAN identify the vessel, but only when the input is completely weighed and the vessel is sealed.** The second jasmine rice cook came in at 1493 g gross with no pot named. Against pot A's 828 g tare it reads as a **5.7% loss**; against pot B's 865 g, **10.9%**. **A sealed pressure cooker vented once does not lose 10.9%**, and the previous day's cook had lost 4.5%, so pot A was the only possible answer. **Holger confirmed it independently.**
+
+⚠ **What makes this case different from the 2026-09-24 failure is specific, not a matter of being more careful.** That one rested on *"yield cannot exceed inputs"*, which fails here because water gets added mid-cook and goes unrecorded — the argument has a hole and the hole is invisible. **A sealed absorption cook has no such hole**: every gram in was weighed, nothing was added, and the loss is bounded by what a sealed vessel can vent. **The discriminator is not arithmetic in general, it is a known input plus a physical bound on the loss.** Where either is missing, the rule above stands unchanged — ask.
+
 ### The standard two-vessel workflow
 
 Recorded 2026-11-04, from Holger: **"base in Instant Pot, aromatics in the small wok."** This is the default division of labour for a soup or a braise in this kitchen, not a per-recipe choice, so plan around it rather than proposing single-vessel sequences.
