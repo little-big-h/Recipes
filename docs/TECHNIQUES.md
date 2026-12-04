@@ -12,7 +12,8 @@ Recorded so a finished dish can be **weighed in its pot** and the yield read off
 
 | Vessel | Tare | Recorded |
 |:--|--:|:--|
-| Instant Pot inner pot ⚠⚠ | **~828 g** — three readings, see below | 826 g (2026-12-05), 831 g (2026-12-04), 867 g (2026-08-27) |
+| Instant Pot inner pot **A** — the lighter one ⚠⚠ | **828 g** | 831 g (2026-12-04), 826 g (2026-12-05) |
+| Instant Pot inner pot **B** — the heavier one ⚠⚠ | **865 g** | 867 g (2026-08-27), 864 g (2026-12-05) |
 | IKEA 5 L | **1208 g** | 2026-09-20 |
 | IKEA 2 L (Ø 19 cm, art. 20535) | **743 g** | 2026-09-24 |
 | IKEA 3 L | **995 g** | 2026-10-11 |
@@ -27,29 +28,28 @@ Recorded so a finished dish can be **weighed in its pot** and the yield read off
 
 ⚠⚠ **There is no BARE sheet-pan tare, and the 1141 g figure cannot be adjusted into one** because the mat was never weighed separately. With the mat as the standing default (2026-11-26) that is consistent and nothing is wrong — but **mushrooms are the documented bare-metal exception**, so the first time shiitake are weighed in the bare tray the yield comes out wrong by the mat’s whole weight. The warning below applies directly: a 9.5% tare error became an 18% yield error and flipped a component. **Weigh the bare tray once and the gap closes permanently.**
 
-⚠⚠⚠ **THE INSTANT POT INNER-POT TARE HAS THREE DIFFERENT READINGS AND THE STORED ONE IS THE OUTLIER.** Found 2026-12-04 by Holger noticing that his two inner pots did not look like the same weight, then extended 2026-12-05 by a third weighing:
+⚠⚠⚠ **THERE ARE TWO INSTANT POT INNER POTS, THEY ARE 37 g APART, AND WHICH ONE EVERY COOK BEFORE 2026-12 USED IS UNRECOVERABLE.** Settled 2026-12-05 after four weighings over three days, prompted by Holger noticing the two pots did not look like the same weight:
 
-| Reading | Date | Pot |
-|--:|:--|:--|
-| **867 g** | 2026-08-27 | unknown — the stored figure every cook before 2026-12 was costed against |
-| **831 g** | 2026-12-04 | the one used for the makrut rice |
-| **826 g** | 2026-12-05 | **not yet established whether this is the same pot or the other one** |
+| Pot | Readings | Mean | Within-pot scatter |
+|:--|:--|--:|--:|
+| **A**, lighter | 831 g (2026-12-04), 826 g (2026-12-05) | **828 g** | 5 g |
+| **B**, heavier | 867 g (2026-08-27), 864 g (2026-12-05) | **865 g** | 3 g |
 
-✅✅ **The 5 g between 826 and 831 is noise; the ~39 g to 867 is not, and the gap between those two statements is the whole finding.** At 830 g a 1 g kitchen scale is routinely 2–3 g out, more once linearity is counted; a pot washed and not fully dried holds several grams of water film; and a wide pot overhanging a small platform reads differently depending on how it sits. **5 g is every one of those. 39 g is none of them.**
+✅✅ **Each pot is self-consistent and the two are not, which is what makes this a settled finding rather than a measurement problem.** Within-pot scatter of 3–5 g is ordinary: at 830 g a 1 g kitchen scale is routinely 2–3 g out before linearity is counted, a washed pot holds several grams of water film, and a wide pot overhanging a small platform reads differently depending on how it sits. **Between-pot, 37 g is none of those.** ✅ **The 2026-08-27 figure of 867 g was correct all along** — it was simply a reading of pot B, taken before anyone knew there were two pots to distinguish.
 
-⚠⚠ **So the live reading has changed: the likeliest explanation is now that BOTH pots weigh about 826–831 g and the 2026-08-27 figure of 867 g is simply wrong** — not that there are two parts 36 g apart. **That is not yet established.** It turns on one question nobody has answered: **was 2026-12-05's 826 g the same pot as 2026-12-04's 831 g, or the other one?** Two readings of *one* pot means the scatter is noise and the other pot is still unweighed. Two readings of *different* pots means the pair is near-identical and **867 g is an error, in which case every net Instant Pot yield recorded before 2026-12 is understated by roughly 39 g.**
+⚠⚠ **The cost is that no past cook can be repaired.** Every yield before 2026-12 subtracted 867 g. **If that cook used pot B it is right to within 2 g; if it used pot A it is understated by 37 g, and nothing in the record says which.** The 4–5 kg soups absorb it at under 1% and are immaterial either way. **The kasha rows do not**: 250 g → **633 g (2.53×) or 670 g (2.68×)**, and 300 g → **707 g (2.36×) or 744 g (2.48×)**, with no way to choose. A hydration multiplier is used to specify water, so that ambiguity propagates into every future buckwheat cook and **will only clear when kasha is cooked again in a marked pot.**
 
-✅✅ **The practice lesson does not wait on that answer, and it is the useful part: a STORED tare is worse than a SAME-SESSION tare.** This whole table assumes a vessel weighed once in August is still that weight in December. **The three readings show that assumption costs a few grams at best and possibly 39.** ✅ **Yesterday's rice cook happens to be the right pattern by accident** — the 831 g tare and the 1508 g gross were taken on the same scale on the same day, so whatever that scale's offset was, it cancelled. **When a yield figure matters, weigh the empty vessel at the start of the cook. Use this table as a fallback, not as a source.**
+✅✅ **The practice lesson is the transferable part: a STORED tare is worse than a SAME-SESSION tare.** This table has been assuming a vessel weighed once in August is still that weight in December, and on a kitchen scale that assumption costs a few grams even when nothing is wrong. ✅ **The makrut rice cook was the right pattern by accident** — its 831 g tare and 1508 g gross were taken on one scale on one day, so the scale's offset cancelled and the 677 g stands regardless of what the stored figure says. **When a yield figure matters, weigh the empty vessel at the start of that cook, and use this table as a fallback rather than a source.**
 
-✅ **A reading near 830 g is corroborated independently by the makrut rice cook** — that cook is **the first Instant Pot cook in this project whose input was known exactly**, because it was 300 g of rice and 409 g of water and nothing else, with no water added mid-cook. **709 g in, 677 g out: a 4.5% loss**, which is what a sealed vessel vented once should give. **At an 867 g tare the same cook reads as a 9.6% loss**, which a sealed pressure cooker should not produce. ⚠ That is a plausibility argument and not a measurement — no independent sealed-pressure-absorption loss figure exists on file to check it against.
+### Marking the vessels
 
-⚠⚠ **What it does NOT settle is whether the second pot genuinely weighs 867 g, or whether the 2026-08-27 reading was simply wrong.** **Weigh both pots back to back on one scale and the question closes completely:** two different readings means two different parts and every past yield stands; two identical readings means 867 g was an error and **every net Instant Pot yield on file is understated by 36 g.** **Until that is done, treat 867 g as unconfirmed.**
+**Decided 2026-12-05: engrave the tare weight itself onto each vessel, not an identifying symbol.** A symbol still has to be looked up in this table; **a number read off the pot is the tare**, and the table stops being on the critical path. Punch or engrave **828** and **865** on the two inner pots, **654** and **584** on the ceramic trays.
 
-**What is at stake, if ~828 g turns out to be the only true tare:** the 4–5 kg soups move by **under 1%** and are immaterial. **The kasha rows are not** — 36 g on a 633 g yield is **5.7%**, moving **2.53× to 2.68×** and **2.36× to 2.48×**, and a hydration multiplier is used to specify water, so the error would propagate into every future buckwheat cook.
-
-⚠⚠ **Mark the two pots, and this now matters MORE than it did at 36 g apart.** The ceramic trays are self-identifying because they sit 70 g apart. **If the two inner pots are really about 5 g apart, no scale in this kitchen can tell them apart at all** — the difference is inside the measurement noise, so a physical mark is the only way the question above ever gets answered. An engraved dot or a notch filed in the underside of the rim survives everything a pot meets.
-
-⚠⚠ **And this is the "ask which vessel" rule below failing one level deeper, which is why it is worth writing out.** Every one of those cooks *did* name the vessel — "the Instant Pot inner pot" — and it still was not enough, because the name turned out not to identify one object. **Naming a vessel only works if the name is unique.**
+- ✅ **Check for a visible difference before marking anything.** 37 g of stainless steel usually has a physical cause — a different generation or production run, handles against no handles, interior volume graduations, a thicker base disc, a different stamp underneath. **If the pots already differ visibly, record which feature goes with which weight and no marking is needed at all.**
+- ✅ **On stainless, a centre punch is the best tool**, in preference to a rotary grinder: it **deforms** the metal rather than removing it, so it disturbs less of the passive chromium-oxide layer and gives less of a site for corrosion. No power tool needed. ⚠ **Mark the OUTSIDE of the base rim or the underside** — never the interior cooking surface, and never the sealing area.
+- ✅ **For the ceramic trays, scribe the unglazed foot ring** with a diamond-tipped scribe, or use a **porcelain marker baked at ~150–160 °C**, which survives both the oven and the dishwasher. ⚠ **Do not scratch the glazed surface** — a scratch in the glaze is a site for cracking and holds residue. ⚠ **Nail polish does not survive 220 °C** and has already been ruled out.
+- ⚠ **The engraved number is good to about ±3 g**, which is the scale's own scatter. That is the right precision for reading a yield off a pot; where more is needed, the same-session rule above covers it.
+- ⚠⚠ **Marking matters more here than it did for the trays.** The two ceramic trays are 70 g apart and the scale identifies them on its own. **At 37 g the inner pots are distinguishable by scale too — but only if you weigh the pot empty first, which is the step that gets skipped.** A number on the metal is readable without a scale at all.
 
 ⚠ **Ask which vessel a "with pot" weight was taken in. Never infer it.** A yield
 given as "5240 with pot" is unusable until the vessel is named, and the tares
