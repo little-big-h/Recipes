@@ -138,7 +138,15 @@ pot and subtracting its tare.
 |:--|--:|:--|
 | Millet | **3.16×** | 250 g → 792 g (2026-09-19); 300 g → 947 g (2026-09-24) |
 | Brown rice, pressure-cooked | **3.02×** | 205 g → 620 g (2026-09-22) |
-| **White jasmine rice (Thai Hom Mali), pressure-cooked by absorption AT 1 : 1.363, 4 min HP + 10 min natural release then vented** | **2.26×** | 300 g → **677 g** (2026-12-04; 1508 g gross in the **831 g** Instant Pot inner pot). ⚠⚠ **QUOTE THE RATIO WITH THIS NUMBER OR IT IS USELESS — see the note below.** ✅ **The first white-rice figure on file**, and the first absorption cook here with an exactly known input: 300 g rice + 409 g water = **709 g in, 677 g out, a 4.5% loss** to the pressure-up phase and the vent. |
+| **White jasmine rice (Thai Hom Mali), pressure-cooked by absorption at 1 : 1.35–1.36, 4 min HP + 10 min natural release then vented** | **2.22–2.26×** | **2.26×** — 300 g → **677 g** (2026-12-04; 1508 g gross, pot A, tare taken the same day at 831 g; 409 g water, 1 : 1.363). **2.22×** — 300 g → **665 g** (2026-12-05; 1493 g gross less pot A's 828 g; 405 g water, 1 : 1.350). ⚠⚠ **QUOTE THE RATIO WITH THESE NUMBERS OR THEY ARE USELESS — see the note below.** ✅✅ **A genuine replicate, and the only one in this table**: same rice, same method, 4 g of water apart, yields 12 g apart. |
+
+✅✅ **The two rice cooks give a planning rule that a single multiplier cannot, and it is the first time this table can predict a yield rather than report one.** Both cooks lost a similar amount to the pressure-up phase and the vent — **32 g (4.5%) and 40 g (5.7%)** on inputs of 709 g and 705 g — so for a 300 g cook in this pot:
+
+> **net yield ≈ (rice + water) − about 35 g**, equivalently **multiplier ≈ (1 + ratio) − 0.12**
+
+Checked against the two cooks: predicted 674 g against 677 measured, and 670 g against 665 measured. ⚠ **Two points, both at 300 g and both within 4 g of the same ratio**, so the subtracted constant is not yet known to scale with batch size — a 150 g or 600 g cook would test that and neither has been run. ⚠ It also assumes the same vent behaviour: the loss is dominated by **venting under residual pressure at 10 minutes**, so a full natural release should land nearer the ceiling.
+
+
 | **Black-eyed peas, stovetop, pulled for bite** | **1.81×** | 100 g → 181 g (2026-10-08). ⚠ **Not a general figure — see the note below.** |
 | **Chickpea pasta (fusilli), boiled 5–7 min** | **1.88×** | 392 g dry → 735 g (2026-12-01, Pink Harvest Farms). ⚠ **The first pasta figure in this file, and it is well below wheat pasta**, which typically reaches 2.2–2.5×. Legume pasta absorbs less because it has no gluten network to hold water and its starch is bound up with 22% protein. ⚠ **Do not use this row for wheat pasta.** |
 | Chickpeas, pressure-cooked from dry | **2.07×** | measured 2026-09; confirmed 2026-09-24, 250 g → 518 g (503 g weighed plus 15 g eaten) |
