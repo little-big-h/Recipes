@@ -4478,6 +4478,35 @@
   "secondary": "mext-fooddb-2_02045_7",
   "source": "jp-standard-tables-8th-suppl-2023"
  },
+ "local:8E4B6C17-2D95-4A38-B10F-7C3A5E9D2B64": {
+  "barcode": "8888626138657",
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "brand": "Royal Golden Grain",
+  "foodID": "local:8E4B6C17-2D95-4A38-B10F-7C3A5E9D2B64",
+  "name": "Thai Hom Mali Fragrant Rice, dry (Royal Golden Grain)",
+  "per100": {
+   "calories": 353.0,
+   "carbs": 79.1,
+   "cholesterol": 0.0,
+   "fat": 1.0,
+   "fatSaturated": 0.0,
+   "fatTrans": 0.0,
+   "fiber": 0.15,
+   "magnesium": 26.53,
+   "niacin": 1.434,
+   "phosphorus": 108.2,
+   "potassium": 82.26,
+   "protein": 6.6,
+   "selenium": 6.6,
+   "sodium": 0.0,
+   "sugars": 0.0,
+   "thiamin": 0.065,
+   "zinc": 1.354
+  },
+  "secondary": "label+usda-2512381-micros",
+  "source": "label"
+ },
  "local:8E4C1B73-2F59-4A06-B38D-7C5E2A9F4D61": {
   "barcode": "8881300341022",
   "baseAmount": 100.0,
