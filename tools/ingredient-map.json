@@ -2317,6 +2317,26 @@
   "secondary": "label",
   "source": "label"
  },
+ "local:2E7B9A43-5C18-4D60-B2F7-8A4E1D9C6305": {
+  "barcode": "4589651160548",
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "brand": "Saurus Japan",
+  "foodID": "local:2E7B9A43-5C18-4D60-B2F7-8A4E1D9C6305",
+  "name": "Natural Saurus Gel, Orange",
+  "per100": {
+   "calories": 262.20,
+   "carbs": 65.11,
+   "fat": 0.0,
+   "magnesium": 4.44,
+   "potassium": 91.11,
+   "protein": 0.444,
+   "sodium": 174.98,
+   "vitaminC": 17.78
+  },
+  "secondary": "label",
+  "source": "label"
+ },
  "local:2FD209A7-4292-467D-BE37-E9E704F325F0": {
   "baseAmount": 100,
   "baseUnit": "gram",
