@@ -1463,6 +1463,16 @@ dishes that want its umami.
 - "Kaffir" is the colonial-era English name; "makrut" is the original Thai name and preferred modern term (kaffir is an ethnic slur in southern Africa). Same plant: *Citrus hystrix*.
 - **Bruise lightly** in your palm before adding (cracks the surface, releases aromatic oils) — don't tear (makes removal harder)
 - Remove with tongs before blending or serving
+- ⚠ **The aroma is about 65–80% (−)-citronellal**, an aldehyde, with citronellol and linalool behind it. ⚠⚠ **It is the leaf, not the fruit: there is NO citric acid in it and it changes no pH.** That distinction decides whether the leaf is available to Lara — see `RATINGS.md` remark 88, where the test is recorded and still unrun.
+
+**✅✅ In rice, pressure-cooked: 4 whole leaves per 300 g of dry rice, and the sealed pot is the right vessel rather than a compromise.** Cooked 2026-12-04 at 1 : 1.363, 4 min high pressure, natural release — Holger: *"Fantastic rice!"*
+
+- ✅ **Why sealed works better than an open pot:** citronellal is volatile, so in an open pot the leaf oil leaves with the steam. Sealed, it extracts into the water and the rice takes it up as the water is absorbed. **Pressure plus absorption is the most efficient way to get leaf aroma into a grain.**
+- ⚠⚠ **Correcting the dose guidance given before this cook: 2–3 leaves was advised and it was too cautious.** The reasoning was that citronellal reads soapy or medicinal at concentration, which is true in an open pot and at the stovetop doses this file's curries use. **It does not transfer to a 4-minute sealed grain cook**, where the extraction window is short and the aroma is diluted through 677 g of finished rice. **4 whole leaves is the recorded dose; treat 2–3 as under-seasoned here.**
+- ⚠ **Whole, not torn or bruised, for this application specifically** — which contradicts the bruising rule above, and deliberately. Pressure already drives extraction hard, so the bruising that a simmered curry needs would overshoot. **Bruise for an open pot; leave whole for a sealed one.**
+- ⚠ **Pull the leaves before fluffing**, or they shred through the grain.
+- ⚠⚠ **It does NOT amplify jasmine rice the way pandan would**, and the mechanism is worth keeping straight. Pandan's aroma compound **is 2-acetyl-1-pyrroline, the same molecule that makes Hom Mali fragrant**, so pandan reinforces it. Citronellal is unrelated and adds **a second, independent layer** beside the rice's own. ✅ It does not bury the 2AP, because it is purely aromatic and contributes no taste — unlike an acid such as Chinkiang vinegar, which changes taste as well as aroma and does override it.
+- ⚠ **Serve promptly either way.** Both the 2AP and the citronellal are volatile and are the first things lost on standing or reheating.
 
 ### Coconut milk
 
