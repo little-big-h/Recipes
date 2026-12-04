@@ -51,6 +51,8 @@ All family dinners are cooked vegetarian (since three of five are vegetarian and
 
 Lara dislikes:
 - **Sourness / acid-forward dishes** — keep lime/lemon/vinegar/pickled items off the main pot; offer at the table for adults
+  - ⚠⚠ **Open question, and it changes which aromatics are available: is the objection the ACID, or the PERCEPT of sourness?** The two give opposite answers for citrus *leaf*. **A makrut lime leaf contains no acid at all** — it is the leaf, not the fruit, so there is no citric acid and no pH change; its aroma is about 65–80% **(−)-citronellal**, an aldehyde, with citronellol and linalool behind it. If the dislike is acid, **makrut is free for her on any night.** But **citrus aroma raises perceived sourness at constant pH** through odour-taste integration, so a makrut-scented dish can read as sourer than it is with nothing acidic in it — and then it trips the same preference. **Untested.** See `RATINGS.md` remark 88 for the test, which is cheap and has not been run.
+  - ⚠ **Do not conflate this with Jannes.** His flag (remark 61) is **aromatic assertiveness**, not sourness — the lemongrass-makrut-coriander register against a mild one. Two different people, two different mechanisms, and a dish can clear one and fail the other.
 - **Cooked peppers** (raw is fine)
 - **Smoked paprika** (suspected — ablation experiment pending)
 - **Warm aromatics** — possibly cinnamon, cardamom, galangal. Not firmly established but worth caution
