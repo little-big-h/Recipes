@@ -4576,6 +4576,33 @@
   "secondary": null,
   "source": "label"
  },
+ "local:9C2A5E71-4B38-4F06-A9D5-6E1C7B3F0A24": {
+  "baseAmount": 100.0,
+  "baseUnit": "milliliter",
+  "brand": "100PLUS",
+  "foodID": "local:9C2A5E71-4B38-4F06-A9D5-6E1C7B3F0A24",
+  "name": "100PLUS Active isotonic electrolyte drink, non-carbonated",
+  "per100": {
+   "calcium": 1.0,
+   "calories": 20.0,
+   "carbs": 5.0,
+   "cholesterol": 0.0,
+   "fat": 0.0,
+   "fatSaturated": 0.0,
+   "fatTrans": 0.0,
+   "fiber": 0.0,
+   "niacin": 1.4,
+   "phosphorus": 5.87,
+   "potassium": 17.0,
+   "protein": 0.0,
+   "sodium": 48.0,
+   "sugars": 4.8,
+   "vitaminB12": 0.3,
+   "vitaminB6": 0.2
+  },
+  "secondary": "label",
+  "source": "label"
+ },
  "local:9C2F7A48-6E13-4B95-8D27-3A0F5C8E1B46": {
   "baseAmount": 100.0,
   "baseUnit": "gram",

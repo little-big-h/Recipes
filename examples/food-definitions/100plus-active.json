@@ -1,0 +1,8 @@
+{
+  "name": "100PLUS Active isotonic electrolyte drink [04-12-26] ✴️",
+  "servings": 1,
+  "foodnoms": { "collectionType": 3, "totalServingSize": 100 },
+  "ingredients": [
+    { "ref": "100PLUS Active isotonic electrolyte drink, non-carbonated", "grams": 100, "note": "per 100 ml, from the 300 ml can panel. Phosphorus converted from the declared 18 mg phosphate. Chloride 39 mg/100 ml is declared but has no FoodNoms field" }
+  ]
+}
