@@ -3457,6 +3457,26 @@
   "secondary": "label",
   "source": "label"
  },
+ "local:6A2D9F74-3B58-41E6-8C07-5F1A4B9E3D28": {
+  "barcode": "5000169383018",
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "brand": "Waitrose",
+  "foodID": "local:6A2D9F74-3B58-41E6-8C07-5F1A4B9E3D28",
+  "name": "Bucatini, Pasta di Gragnano PGI, dry (Waitrose)",
+  "per100": {
+   "calories": 360.0,
+   "carbs": 75.2,
+   "fat": 1.6,
+   "fatSaturated": 0.4,
+   "fiber": 4.0,
+   "protein": 13.2,
+   "sodium": 0.0,
+   "sugars": 1.4
+  },
+  "secondary": "label-as-prepared-x2",
+  "source": "label"
+ },
  "local:6A4AE1C2-7310-4968-9B44-EC519652DFE2": {
   "baseAmount": 100,
   "baseUnit": "gram",
