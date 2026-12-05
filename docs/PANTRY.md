@@ -241,6 +241,24 @@ Short by design — this is only what there's actual evidence for.
   - ⚠ **Sugars are not declared either**, although sugar is the second ingredient. Not estimated.
   - ⚠ Contains gluten and soy; may contain traces of egg, milk, nuts and sesame. **Freezer storage is the pack's own recommendation**, and it says the buns may be toasted from frozen.
   - File: `examples/food-definitions/Bun 55 g (Gardenia).foodnoms`, map key `local:5E3B8D27-…`.
+- ✅ **Plain Ciabatta — Swissbake / Culinary Creations Pte Ltd, Singapore 618291** (400 g pack, **4 × 100 g pieces**, S$5.20 = **S$13/kg**, best before 08-12-2026; recorded 2026-12-05). Per 100 g, which is also one piece: **261 kcal, 10.7 g protein, 2.4 g fat (0.6 saturated, 0 trans), 49.1 g available carbohydrate, 3.0 g sugars, 3.3 g fibre, cholesterol 0.**
+  - ✅✅ **The panel reconciles exactly — 260.8 kcal against a declared 261 — and only on ONE reading**: 49.1×4 + 10.7×4 + 2.4×9, with the **fibre beside the carbohydrate and counted at ZERO kcal.** Counted at 2 kcal/g it gives 267.4 and read as inside the carbohydrate it gives 254.2; both miss.
+  - ⚠⚠⚠ **THAT IS A THIRD CONVENTION ON A THIRD SINGAPORE LABEL, and the three are now on file side by side:** Sunshine Shokupan Gold counts **fibre inside** the carbohydrate; the Gardenia bun counts it **beside, at 2 kcal/g**; this one counts it **beside, at 0 kcal/g**. **There is no house style to assume. Run Atwater all three ways on every panel and take the one that lands.**
+  - ⚠ **The file carries 52.4 g of carbohydrate per 100 g, not 49.1**, folding the fibre in because FoodNoms expects total carbohydrate.
+  - ⚠⚠ **SODIUM IS MISSING** — the shop's price sticker covers that row and no figure has been estimated. **Peel the sticker and the entry can be completed.**
+  - ✅✅ **Against the Hayley ciabatta already on file this is a better bread and a WORSE carb-load bread, and both halves matter.** Per 100 g it brings **10.7 g of protein against 6.7, 49.1 g of carbohydrate against 40.5, and half the saturated fat** — but also **3.3 g of fibre against 1.3**, which is where the carb-load case turns:
+
+| For a carbohydrate load | Hayley | **Swissbake** |
+|:--|--:|--:|
+| Carb : fibre ratio | **31.2** | 14.9 |
+| Bread eaten per 100 g of carbohydrate | 247 g | **204 g** |
+| **Fibre swallowed per 100 g of carbohydrate** | **3.2 g** | 6.7 g |
+
+  - ⚠⚠ **So it is a genuine trade and not a ranking: 43 g less bread eaten, for more than twice the fibre.** Over a loading day of 400–600 g of carbohydrate that is roughly **13–20 g of fibre on the Hayley against 27–40 g on this one**, and 40 g of fibre the day before a race is a lot. **For the load, stay with the Hayley. For every other day this is the better loaf.**
+  - ✅ **The 10.7 g of protein is not an accident** — **wheat gluten** is a named ingredient, alongside semolina, wheat malt flour, malted barley extract and **wheat dried sourdough**.
+  - **Additives, decoded:** E300 ascorbic acid, E322 lecithins, E491 sorbitan monostearate, E170(i) calcium carbonate, E481(i) sodium stearoyl-2-lactylate, plus guar gum, fungal amylase and other enzymes. ⚠ **E928 is a flour treatment and bleaching agent** and is one of the additives whose permitted status differs between jurisdictions — worth knowing it is here, since it appears on no other bread on file.
+  - ⚠ Contains gluten and soy. ⚠ The ingredient list is partly obscured in the photograph, so this transcription is incomplete.
+  - File: `examples/food-definitions/Plain Ciabatta (Swissbake).foodnoms`, map key `local:8B5F2E94-…`.
 - ✅ **Ciabatta — Hayley, BHF Pte Ltd, Senoko South Road** (300 g loaf, barcode `8886471904175`, **made in Singapore**, halal C 11072). ✅ **Marked VEGAN and no colouring, and the ingredient list agrees** — no egg, no dairy. ⚠ Made in a facility also handling eggs, dairy, fish, tree nuts, sulphite and sesame, so the claim covers the recipe, not the plant. Per 100 g: **220.5 kcal, 6.7 g protein, 3.1 g fat (1.3 saturated, 0 trans), 40.5 g carbohydrate, 0.2 g sugars, 1.3 g fibre, sodium 446.3 mg.** Store cool and dry.
   - **Ingredients: wheat flour, water, salt, bread improver [wheat gluten, wheat starch, barley malt, dextrose, wheat enzymes, ascorbic acid], dried yeast [S. cerevisiae, emulsifier E491, vegetable oil (soya), ascorbic acid], vegetable oil [100% RBD palm olein], calcium propionate.** ⚠ **No added sugar at all** beyond the trace dextrose in the improver, which the 0.2 g sugars line confirms. ⚠ Calcium propionate again, so not preservative-free.
   - ⚠ **The panel reconciles to within 1.7%, not exactly.** Atwater on the declared rows gives **216.7 kcal** against a declared **220.5**. The decimal places on the energy and sodium suggest a **calculated** panel rather than an analysed one, which would explain a small factor difference. Immaterial at this size, and carried as declared.

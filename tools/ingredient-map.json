@@ -4277,6 +4277,26 @@
   "secondary": null,
   "source": "label"
  },
+ "local:8B5F2E94-6C37-4A18-9D05-3E7B1F6A248C": {
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "brand": "Swissbake",
+  "foodID": "local:8B5F2E94-6C37-4A18-9D05-3E7B1F6A248C",
+  "name": "Plain Ciabatta (Swissbake)",
+  "per100": {
+   "calories": 261.0,
+   "carbs": 52.4,
+   "cholesterol": 0.0,
+   "fat": 2.4,
+   "fatSaturated": 0.6,
+   "fatTrans": 0.0,
+   "fiber": 3.3,
+   "protein": 10.7,
+   "sugars": 3.0
+  },
+  "secondary": "label",
+  "source": "label"
+ },
  "local:8B6C4D29-3E71-4A05-9F28-6D1B7E4C3A80": {
   "barcode": "9555309300302",
   "baseAmount": 100.0,
