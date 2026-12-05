@@ -1,0 +1,9 @@
+{
+  "name": "Milchreis from Leftover Jasmine Rice [05-12-26] ✴️",
+  "servings": 3,
+  "foodnoms": { "collectionType": 3, "totalServingSize": 729 },
+  "ingredients": [
+    { "ref": "Thai Hom Mali Fragrant Rice, dry (Royal Golden Grain)", "grams": 141.6, "note": "dry-weight equivalent of 314 g cooked rice at this kitchen's measured 2.217x" },
+    { "ref": "Low Fat Milk (F&N Farmhouse)", "grams": 500, "note": "UHT low fat milk" }
+  ]
+}
