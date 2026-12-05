@@ -231,18 +231,30 @@ Short by design — this is only what there's actual evidence for.
     - ⚠⚠ **Form matters more than flavour here, because of Lara.** Observation 58 holds that her mushroom objection is **form, not taste** — she scores blended and powdered mushroom near her ceiling and complained about 8 mm dice in a visible layer on the Zwiebelkuchen. **A whole canned button is the most recognisable mushroom shape there is.** Quarter or slice them at the very least; for her specifically, blended is the only form with a track record.
     - **180 g drained is a small contribution for five** — budget two cans if they are meant to be noticed.
   - File: `examples/food-definitions/Whole Mushrooms canned drained (Narcissus).foodnoms`, map key `local:7D3A5C91-…`.
+- ✅ **Bun, 55 g — Gardenia Singapore** (pack of 4, barcode `8886325720112`; ⚠ **the variety name was not captured** — the photograph is the back of the pack). Per 55 g bun: **141 kcal, 5.0 g protein, 1.0 g fat, 26.5 g available carbohydrate, 3.0 g fibre, sodium 210 mg.** Per 100 g: **257 kcal, 9.1 g protein, 1.9 g fat, 48.2 g available carbohydrate, 5.4 g fibre, sodium 382 mg.**
+  - ✅✅ **The panel reconciles EXACTLY on both columns, and that settles which carbohydrate convention it uses.** 48.2×4 + 9.1×4 + 1.9×9 + **5.4×2** = **257.1** against a declared 257, and the serving column gives **141.0** against 141. ⚠⚠ **It only works if the fibre sits BESIDE the carbohydrate and is counted at 2 kcal/g** — read as inside, the energy comes to 235 and misses by 8%.
+  - ⚠⚠ **This is the OPPOSITE convention to the Sunshine Shokupan Gold**, where the same arithmetic established that the fibre sits *inside* the declared 43.0 g. **Two Singapore labels, two conventions, and the only way to tell is to run Atwater both ways and see which lands.** Do that on every panel rather than assuming.
+  - ⚠ **The file therefore carries 53.6 g of carbohydrate per 100 g, not 48.2** — FoodNoms expects total carbohydrate with fibre included, so the declared available carbohydrate is folded, the same correction the BWFO nori record needed.
+  - ⚠⚠ **For carb-loading this is the WRONG bread, and the carb-to-fibre ratio says why: 8.9.** Against the ciabatta's 31.2, the bagel class at ~26 and the Shokupan's 13.0, **this sits nearer the wholemeal loaf's 5.0 than anything else on file.** Where fibre is the limiting factor it is close to the worst choice here. ✅ **For ordinary eating it is a good one** — 9.1 g of protein and 5.4 g of fibre per 100 g, with only 1.9 g of fat.
+  - ⚠ **5.4 g of fibre per 100 g is unexplained by the ingredient list**, which names only wheat flour with no wholemeal and no added fibre source. White bread normally runs 2.5–3 g. **Either the flour is wholemeal under a plain name, or the pack is a variety the photograph does not show.**
+  - **Ingredients: wheat flour, sugar, vegetable fat (palm, fully hydrogenated), baker's yeast, common salt, calcium propionate, dough improver (calcium sulphate, ascorbic acid, sodium chloride).** ✅ **"Fully hydrogenated" is not the trans-fat case** — full hydrogenation saturates every double bond and leaves none to isomerise; it is *partial* hydrogenation that creates trans fats. The fat here is highly saturated and trans-free. ⚠ Saturated fat is not declared and has not been estimated.
+  - ⚠ **Sugars are not declared either**, although sugar is the second ingredient. Not estimated.
+  - ⚠ Contains gluten and soy; may contain traces of egg, milk, nuts and sesame. **Freezer storage is the pack's own recommendation**, and it says the buns may be toasted from frozen.
+  - File: `examples/food-definitions/Bun 55 g (Gardenia).foodnoms`, map key `local:5E3B8D27-…`.
 - ✅ **Ciabatta — Hayley, BHF Pte Ltd, Senoko South Road** (300 g loaf, barcode `8886471904175`, **made in Singapore**, halal C 11072). ✅ **Marked VEGAN and no colouring, and the ingredient list agrees** — no egg, no dairy. ⚠ Made in a facility also handling eggs, dairy, fish, tree nuts, sulphite and sesame, so the claim covers the recipe, not the plant. Per 100 g: **220.5 kcal, 6.7 g protein, 3.1 g fat (1.3 saturated, 0 trans), 40.5 g carbohydrate, 0.2 g sugars, 1.3 g fibre, sodium 446.3 mg.** Store cool and dry.
   - **Ingredients: wheat flour, water, salt, bread improver [wheat gluten, wheat starch, barley malt, dextrose, wheat enzymes, ascorbic acid], dried yeast [S. cerevisiae, emulsifier E491, vegetable oil (soya), ascorbic acid], vegetable oil [100% RBD palm olein], calcium propionate.** ⚠ **No added sugar at all** beyond the trace dextrose in the improver, which the 0.2 g sugars line confirms. ⚠ Calcium propionate again, so not preservative-free.
   - ⚠ **The panel reconciles to within 1.7%, not exactly.** Atwater on the declared rows gives **216.7 kcal** against a declared **220.5**. The decimal places on the energy and sodium suggest a **calculated** panel rather than an analysed one, which would explain a small factor difference. Immaterial at this size, and carried as declared.
   - ✅✅ **Three breads are now on file and they form a clean gradient** — worth keeping together because none of them substitutes for another:
 
-| per 100 g | Sunshine wholemeal | Sunshine Shokupan Gold | **Hayley ciabatta** |
-|:--|--:|--:|--:|
-| Protein | **14.8** g | 10.2 | 6.7 |
-| Carbohydrate | 32.8 g | **43.0** | 40.5 |
-| Fibre | **6.5** g | 3.3 | 1.3 |
-| Sugars | — | present, 2nd ingredient | **0.2** |
-| Carb : fibre ratio | 5.0 | 13.0 | **31.2** |
+| per 100 g | Sunshine wholemeal | **Gardenia bun** | Sunshine Shokupan Gold | **Hayley ciabatta** |
+|:--|--:|--:|--:|--:|
+| Protein | **14.8** g | 9.1 | 10.2 | 6.7 |
+| Carbohydrate | 32.8 g | **48.2** | 43.0 | 40.5 |
+| Fibre | **6.5** g | 5.4 | 3.3 | 1.3 |
+| Sugars | — | not declared | present, 2nd ingredient | **0.2** |
+| Carb : fibre ratio | 5.0 | 8.9 | 13.0 | **31.2** |
+
+⚠ **The carbohydrate row is not on one basis** — the Gardenia and ciabatta figures are **available** carbohydrate, the Shokupan's 43.0 is **total including its fibre**. Each was settled by running Atwater both ways against the declared energy. **The ratio row is the comparable one.**
 
   - ✅✅ **For carb-loading the ciabatta is the best of the three, and the carb-to-fibre ratio is why.** Its carbohydrate is slightly below the shokupan's, but at **1.3 g of fibre per 100 g** it carries **31 g of carbohydrate per gram of fibre against the shokupan's 13 and the wholemeal's 5**. Where fibre is the limiting factor — which it is in the days before a race, since fibre is the usual cause of race-day gut trouble — that ratio is the number that matters, not the carbohydrate alone.
   - ✅ **For ordinary eating the ranking reverses**: the wholemeal loaf leads on both protein and fibre, and this one is last on both.

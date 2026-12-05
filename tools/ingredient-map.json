@@ -3365,6 +3365,24 @@
   "secondary": "label",
   "source": "label"
  },
+ "local:5E3B8D27-1A64-4C90-B7F2-6D9A4E1C8537": {
+  "barcode": "8886325720112",
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "brand": "Gardenia",
+  "foodID": "local:5E3B8D27-1A64-4C90-B7F2-6D9A4E1C8537",
+  "name": "Bun, 55 g (Gardenia Singapore)",
+  "per100": {
+   "calories": 257.0,
+   "carbs": 53.6,
+   "fat": 1.9,
+   "fiber": 5.4,
+   "protein": 9.1,
+   "sodium": 382.0
+  },
+  "secondary": "label",
+  "source": "label"
+ },
  "local:5E7B2F94-6A18-4D53-B027-3C9E1F5A8D60": {
   "barcode": "011152085074",
   "baseAmount": 100.0,

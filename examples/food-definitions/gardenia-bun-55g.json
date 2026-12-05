@@ -1,0 +1,8 @@
+{
+  "name": "Gardenia Bun, one 55 g bun [05-12-26] ✴️",
+  "servings": 1,
+  "foodnoms": { "collectionType": 3, "totalServingSize": 55 },
+  "ingredients": [
+    { "ref": "Bun, 55 g (Gardenia Singapore)", "grams": 55, "note": "one bun. Carbohydrate folded to total for FoodNoms (48.2 available + 5.4 fibre) because the panel declares available carbohydrate only" }
+  ]
+}
