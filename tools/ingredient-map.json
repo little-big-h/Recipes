@@ -4071,6 +4071,27 @@
   "secondary": "label-macros+usda-169254-micros",
   "source": "label"
  },
+ "local:7D4A1C68-3E92-4B57-A6D0-9F2B5E8C413A": {
+  "barcode": "8801007310572",
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "brand": "CJ Hetbahn",
+  "foodID": "local:7D4A1C68-3E92-4B57-A6D0-9F2B5E8C413A",
+  "name": "Hetbahn Cooked White Rice (CJ)",
+  "per100": {
+   "calories": 149.0,
+   "carbs": 33.3,
+   "cholesterol": 0.0,
+   "fat": 0.7,
+   "fatSaturated": 0.0,
+   "fatTrans": 0.0,
+   "protein": 2.4,
+   "sodium": 7.0,
+   "sugars": 0.0
+  },
+  "secondary": "label",
+  "source": "label"
+ },
  "local:7E2C5A94-6B18-4D37-A05C-91F4B8E62D73": {
   "barcode": "8881300341206",
   "baseAmount": 100.0,
