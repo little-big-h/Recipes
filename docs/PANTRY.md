@@ -241,6 +241,16 @@ Short by design — this is only what there's actual evidence for.
   - ⚠ **Sugars are not declared either**, although sugar is the second ingredient. Not estimated.
   - ⚠ Contains gluten and soy; may contain traces of egg, milk, nuts and sesame. **Freezer storage is the pack's own recommendation**, and it says the buns may be toasted from frozen.
   - File: `examples/food-definitions/Bun 55 g (Gardenia).foodnoms`, map key `local:5E3B8D27-…`.
+- ✅✅ **HAWAIIAN BAGELS, hearth baked — Toufayan Bakeries, Ridgefield NJ / Orlando FL** (**567 g pack, 6 sliced bagels of 95 g**, made in the USA, marked **pareve**; bought 2026-12-05 for the carbohydrate load). Per 95 g bagel: **250 kcal, 8 g protein, 2.5 g fat (0 saturated, 0 trans), 50 g total carbohydrate, 2 g fibre, 6 g sugars of which 5 g added, sodium 400 mg, calcium 130 mg, iron 2.6 mg, potassium 120 mg.** Per 100 g: **263 kcal, 8.4 g protein, 52.6 g carbohydrate, 2.1 g fibre.**
+  - ✅✅ **THE BEST CARB-LOAD BREAD ON FILE ON DENSITY, AND SECOND ONLY TO THE HAYLEY CIABATTA ON FIBRE.** 52.6 g of carbohydrate per 100 g is the highest of the six breads recorded, and **one 95 g unit carries 50 g of it** — no slicing, no weighing, no decision.
+  - ✅ **It is a US label, so the 50 g of carbohydrate ALREADY INCLUDES the 2 g of fibre** and no folding is needed. ⚠ That is worth stating beside the three Singapore breads above, each of which handles fibre differently: **the convention problem is an ASEAN-labelling problem, not a universal one.**
+  - ⚠ **The declared 250 kcal is rounded.** Atwater on the rows gives **254.5**, and US rules round energy to the nearest 10 above 50 kcal. The entry carries the declared figure scaled, so it runs about 1.8% low. Immaterial at one or two bagels.
+  - ✅ **"Made with real pineapple" is substantive, not decoration — pineapple is the THIRD ingredient**, after the flour and the water and **ahead of the sugar**. ⚠ The yellow comes from a **spice colour blend of turmeric and annatto**, not from egg: an earlier guess that the colouring implied an egg bagel was wrong.
+  - ✅ **The fat is olive oil**, and at 2.5 g a bagel with **0 g saturated** it is the leanest fat profile of the breads on file.
+  - ✅ **Vegan by composition and marked pareve** — no egg, no dairy in the list. ⚠ **Contains wheat and SESAME** (sesame seeds are a named ingredient, not a trace).
+  - ⚠ **Calcium 130 mg a bagel is unusually high for a bread** and is not explained by the ingredient list, where the only calcium source named is **calcium propionate** at under 2%. **Unresolved**, but it is the reason this pack was chosen over the plain Toufayan, which declares 14 mg.
+  - ⚠ 6 × 95 g is 570 g against a declared net of 567 g, so the bagels average marginally under 95 g.
+  - File: `examples/food-definitions/Hawaiian Bagel (Toufayan).foodnoms`, map key `local:4F7C3A52-…`.
 - ✅ **Plain Ciabatta — Swissbake / Culinary Creations Pte Ltd, Singapore 618291** (400 g pack, **4 × 100 g pieces**, S$5.20 = **S$13/kg**, best before 08-12-2026; recorded 2026-12-05). Per 100 g, which is also one piece: **261 kcal, 10.7 g protein, 2.4 g fat (0.6 saturated, 0 trans), 49.1 g available carbohydrate, 3.0 g sugars, 3.3 g fibre, cholesterol 0.**
   - ✅✅ **The panel reconciles exactly — 260.8 kcal against a declared 261 — and only on ONE reading**: 49.1×4 + 10.7×4 + 2.4×9, with the **fibre beside the carbohydrate and counted at ZERO kcal.** Counted at 2 kcal/g it gives 267.4 and read as inside the carbohydrate it gives 254.2; both miss.
   - ⚠⚠⚠ **THAT IS A THIRD CONVENTION ON A THIRD SINGAPORE LABEL, and the three are now on file side by side:** Sunshine Shokupan Gold counts **fibre inside** the carbohydrate; the Gardenia bun counts it **beside, at 2 kcal/g**; this one counts it **beside, at 0 kcal/g**. **There is no house style to assume. Run Atwater all three ways on every panel and take the one that lands.**
@@ -264,15 +274,20 @@ Short by design — this is only what there's actual evidence for.
   - ⚠ **The panel reconciles to within 1.7%, not exactly.** Atwater on the declared rows gives **216.7 kcal** against a declared **220.5**. The decimal places on the energy and sodium suggest a **calculated** panel rather than an analysed one, which would explain a small factor difference. Immaterial at this size, and carried as declared.
   - ✅✅ **Three breads are now on file and they form a clean gradient** — worth keeping together because none of them substitutes for another:
 
-| per 100 g | Sunshine wholemeal | **Gardenia bun** | Sunshine Shokupan Gold | **Hayley ciabatta** |
-|:--|--:|--:|--:|--:|
-| Protein | **14.8** g | 9.1 | 10.2 | 6.7 |
-| Carbohydrate | 32.8 g | **48.2** | 43.0 | 40.5 |
-| Fibre | **6.5** g | 5.4 | 3.3 | 1.3 |
-| Sugars | — | not declared | present, 2nd ingredient | **0.2** |
-| Carb : fibre ratio | 5.0 | 8.9 | 13.0 | **31.2** |
+**Six breads are now on file. The column that decides a carbohydrate load is the last one: how much fibre you have to swallow to get 100 g of carbohydrate.** Lower is better before a race; higher is better the rest of the year.
 
-⚠ **The carbohydrate row is not on one basis** — the Gardenia and ciabatta figures are **available** carbohydrate, the Shokupan's 43.0 is **total including its fibre**. Each was settled by running Atwater both ways against the declared energy. **The ratio row is the comparable one.**
+| per 100 g | Protein | Carbohydrate | Fibre | **Fibre per 100 g of available carb** |
+|:--|--:|--:|--:|--:|
+| Sunshine wholemeal | **14.8** g | 32.8 | **6.5** | **19.8 g** |
+| Gardenia bun 55 g | 9.1 | 48.2 | 5.4 | 11.2 g |
+| Sunshine Shokupan Gold | 10.2 | 43.0 † | 3.3 | 8.3 g |
+| Swissbake plain ciabatta | **10.7** | **49.1** | 3.3 | 6.7 g |
+| **Toufayan Hawaiian bagel** | 8.4 | **52.6** † | 2.1 | **4.2 g** |
+| **Hayley ciabatta** | 6.7 | 40.5 | **1.3** | **3.2 g** |
+
+† **total carbohydrate, fibre included**; every other row is **available** carbohydrate with the fibre declared separately. **The last column is computed on available carbohydrate throughout, so it is the only column that compares like with like.** ⚠ The Sunshine wholemeal's basis was never established and its row is the least certain.
+
+✅✅ **For the load: the Hayley ciabatta and the Toufayan bagel, in that order.** They are close on fibre (3.2 against 4.2 g per 100 g of carbohydrate) and the bagel wins decisively on everything else — **52.6 g of carbohydrate per 100 g against 40.5, and 50 g in one unit that needs no slicing or weighing.** ⚠ **The wholemeal loaf is the worst choice by a factor of six** and is the right bread every other week of the year.
 
   - ✅✅ **For carb-loading the ciabatta is the best of the three, and the carb-to-fibre ratio is why.** Its carbohydrate is slightly below the shokupan's, but at **1.3 g of fibre per 100 g** it carries **31 g of carbohydrate per gram of fibre against the shokupan's 13 and the wholemeal's 5**. Where fibre is the limiting factor — which it is in the days before a race, since fibre is the usual cause of race-day gut trouble — that ratio is the number that matters, not the carbohydrate alone.
   - ✅ **For ordinary eating the ranking reverses**: the wholemeal loaf leads on both protein and fibre, and this one is last on both.

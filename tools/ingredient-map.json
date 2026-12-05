@@ -3016,6 +3016,31 @@
   "secondary": "usda-branded-396377-generic-stand-in",
   "source": "estimate"
  },
+ "local:4F7C3A52-8D19-46E0-B35A-2C8E7B1D950F": {
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "brand": "Toufayan Bakeries",
+  "foodID": "local:4F7C3A52-8D19-46E0-B35A-2C8E7B1D950F",
+  "name": "Hawaiian Bagel (Toufayan)",
+  "per100": {
+   "calcium": 136.84,
+   "calories": 263.16,
+   "carbs": 52.63,
+   "cholesterol": 0.0,
+   "fat": 2.63,
+   "fatSaturated": 0.0,
+   "fatTrans": 0.0,
+   "fiber": 2.11,
+   "iron": 2.74,
+   "potassium": 126.32,
+   "protein": 8.42,
+   "sodium": 421.05,
+   "sugars": 6.32,
+   "vitaminD": 0.0
+  },
+  "secondary": "label",
+  "source": "label"
+ },
  "local:5202374B-110E-4719-8237-CBB28AA7BC97": {
   "baseAmount": 100,
   "baseUnit": "gram",
