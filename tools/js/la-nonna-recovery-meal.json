@@ -68,25 +68,25 @@
       }
     },
     {
-      "name": "Pannacotta with berries (La Nonna)",
-      "grams": 150,
-      "uncertainty": 30,
+      "name": "Pannacotta with raspberry & passion fruit coulis (La Nonna)",
+      "grams": 113.0,
+      "uncertainty": 10,
       "nutrients": {
-        "calories": 257,
-        "protein": 2.1,
-        "carbs": 18.1,
-        "sugars": 15,
-        "fat": 19.3,
-        "fiber": 0.4,
-        "sodium": 33,
-        "potassium": 134,
-        "calcium": 75,
-        "iron": 0.14,
-        "magnesium": 8.4,
-        "zinc": 0.24,
-        "folate": 7,
+        "calories": 269,
+        "protein": 2.17,
+        "carbs": 21.4,
+        "sugars": 18.45,
+        "fat": 20.2,
+        "fiber": 0.1,
+        "sodium": 34,
+        "potassium": 129,
+        "calcium": 76,
+        "iron": 0.12,
+        "magnesium": 7.8,
+        "zinc": 0.25,
+        "folate": 5.5,
         "vitaminD": 0.08,
-        "vitaminB12": 0.16
+        "vitaminB12": 0.17
       }
     }
   ],
