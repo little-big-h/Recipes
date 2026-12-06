@@ -1,5 +1,5 @@
 {
-  "name": "La Nonna - Pumpkin Tomato Soup, Gnocchi all'Arrabbiata & Pannacotta (meal log)",
+  "name": "La Nonna - Pumpkin Tomato Soup, Gnocchi all'Arrabbiata, Eggplant Parmigiana & Pannacotta (meal log)",
   "ingredients": [
     {
       "name": "Pumpkin Tomato Soup (Zuppa Della Nonna, La Nonna)",
@@ -43,6 +43,28 @@
         "folate": 12,
         "vitaminD": 0,
         "vitaminB12": 0
+      }
+    },
+    {
+      "name": "Eggplant Parmigiana, not very oily (La Nonna)",
+      "grams": 66.6,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 87,
+        "protein": 4.5,
+        "carbs": 7.2,
+        "sugars": 1.7,
+        "fat": 5.2,
+        "fiber": 2.05,
+        "sodium": 430,
+        "potassium": 223,
+        "calcium": 105,
+        "iron": 0.31,
+        "magnesium": 15.6,
+        "zinc": 0.55,
+        "folate": 18.5,
+        "vitaminD": 0.05,
+        "vitaminB12": 0.09
       }
     },
     {
