@@ -1,26 +1,26 @@
 {
-  "name": "La Nonna - Bruschetta, Gnocchi Alla Sorrentina & Pannacotta (meal log)",
+  "name": "La Nonna - Carrot & Pumpkin Soup, Gnocchi Alla Sorrentina & Pannacotta (meal log)",
   "ingredients": [
     {
-      "name": "Bruschetta, porcini & goat cheese (La Nonna)",
-      "grams": 183,
+      "name": "Carrot & Pumpkin Soup, Small (Zuppa Della Nonna, La Nonna)",
+      "grams": 200,
       "uncertainty": 30,
       "nutrients": {
-        "calories": 173,
-        "protein": 6.6,
-        "carbs": 18.3,
-        "sugars": 2.5,
-        "fat": 8.1,
-        "fiber": 1.2,
-        "sodium": 235,
-        "potassium": 182,
-        "calcium": 52,
-        "iron": 1.15,
-        "magnesium": 13,
-        "zinc": 0.3,
-        "folate": 18,
+        "calories": 72,
+        "protein": 1.3,
+        "carbs": 9,
+        "sugars": 5,
+        "fat": 3.2,
+        "fiber": 1.8,
+        "sodium": 320,
+        "potassium": 280,
+        "calcium": 25,
+        "iron": 0.4,
+        "magnesium": 12,
+        "zinc": 0.25,
+        "folate": 12,
         "vitaminD": 0,
-        "vitaminB12": 0.05
+        "vitaminB12": 0.02
       }
     },
     {
