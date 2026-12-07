@@ -4,16 +4,16 @@
 
 *The 10 most recently created dishes (recipes + Anja's cooks), newest first. Kept current on every new dish (see `CLAUDE.md`).*
 
-1. **[Cauliflower Sauce (Anja)](anjas-cooking/cauliflower-sauce.md)** — 2026-12-01
-2. **[Vegetable Lasagna (Anja)](anjas-cooking/vegetable-lasagna.md)** — 2026-11-23
-3. **[Buckwheat & Mushroom Patties](recipes/stovetop-mains/buckwheat-mushroom-patties.md)** — 2026-11-22
-4. **[Chickpea & Apricot Tagine, with Millet (Anja)](anjas-cooking/chickpea-apricot-tagine.md)** — 2026-11-19
-5. **[Beetroot & Coconut Soup with Roasted Purple Sweet Potato](recipes/soups/beetroot-coconut-soup-purple-sweet-potato.md)** — 2026-11-17
-6. **[Masala-Zwiebelkuchen — v2](recipes/oven-mains/masala-zwiebelkuchen.md)** — 2026-11-14
-7. **[Quinoa Bake (Anja)](anjas-cooking/quinoa-bake.md)** — 2026-11-13
-8. **[Vegetable & Potato Soup (Anja) — v2](anjas-cooking/vegetable-potato-soup.md)** — 2026-11-12
-9. **[Cheesy Roasted Cauliflower Soup](recipes/soups/cheesy-roasted-cauliflower-soup.md)** — 2026-11-11
-10. **[Purple Sweet Potato & Mushroom Bowls](recipes/stovetop-mains/purple-sweet-potato-mushroom-bowls.md)** — 2026-11-10
+1. **[Chili con Hongos](recipes/stovetop-mains/chili-con-hongos.md)** — 2026-12-07
+2. **[Cauliflower Sauce (Anja)](anjas-cooking/cauliflower-sauce.md)** — 2026-12-01
+3. **[Vegetable Lasagna (Anja)](anjas-cooking/vegetable-lasagna.md)** — 2026-11-23
+4. **[Buckwheat & Mushroom Patties](recipes/stovetop-mains/buckwheat-mushroom-patties.md)** — 2026-11-22
+5. **[Chickpea & Apricot Tagine, with Millet (Anja)](anjas-cooking/chickpea-apricot-tagine.md)** — 2026-11-19
+6. **[Beetroot & Coconut Soup with Roasted Purple Sweet Potato](recipes/soups/beetroot-coconut-soup-purple-sweet-potato.md)** — 2026-11-17
+7. **[Masala-Zwiebelkuchen — v2](recipes/oven-mains/masala-zwiebelkuchen.md)** — 2026-11-14
+8. **[Quinoa Bake (Anja)](anjas-cooking/quinoa-bake.md)** — 2026-11-13
+9. **[Vegetable & Potato Soup (Anja) — v2](anjas-cooking/vegetable-potato-soup.md)** — 2026-11-12
+10. **[Cheesy Roasted Cauliflower Soup](recipes/soups/cheesy-roasted-cauliflower-soup.md)** — 2026-11-11
 
 ---
 

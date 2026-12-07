@@ -1,0 +1,80 @@
+{
+  "name": "Chili con Hongos [07-12-26] ✴️",
+  "servings": 6,
+  "foodnoms": {
+    "collectionType": 3,
+    "totalServingSize": 3300
+  },
+  "ingredients": [
+    {
+      "ref": "Kidney Beans, red, DRY (USDA 173744)",
+      "grams": 400,
+      "note": "dried weight, soaked about 5 h"
+    },
+    {
+      "fdcId": 2258590,
+      "grams": 450,
+      "note": "red bell peppers, charred and peeled"
+    },
+    {
+      "fdcId": 171413,
+      "grams": 25,
+      "note": "olive oil"
+    },
+    {
+      "ref": "Onion",
+      "grams": 500,
+      "note": "diced, browned to deep gold"
+    },
+    {
+      "ref": "Garlic (Raw)",
+      "grams": 40,
+      "note": "crushed"
+    },
+    {
+      "ref": "Cumin Seeds",
+      "grams": 8,
+      "note": "toasted whole then ground"
+    },
+    {
+      "ref": "Paprika",
+      "grams": 25,
+      "note": "PROXY for gochugaru, which has no USDA or FoodNoms record. Bloomed in the fat, never dry-toasted"
+    },
+    {
+      "fdcId": 2685580,
+      "grams": 60,
+      "note": "tomato paste, fried in"
+    },
+    {
+      "ref": "Cirio Canned Tomatoes",
+      "grams": 800,
+      "note": "2 x 400 g cans of whole peeled tomatoes, hand-crushed"
+    },
+    {
+      "fdcId": 2003599,
+      "grams": 240,
+      "note": "king oyster caps, diced, into the base early"
+    },
+    {
+      "fdcId": 171328,
+      "grams": 4,
+      "note": "dried oregano"
+    },
+    {
+      "fdcId": 2003599,
+      "grams": 560,
+      "note": "king oyster stems, pulled RAW along the grain, browned hard, folded in at the end"
+    },
+    {
+      "ref": "White Miso",
+      "grams": 40,
+      "note": "stirred in off the heat"
+    },
+    {
+      "fdcId": 173468,
+      "grams": 4,
+      "note": "salt"
+    }
+  ]
+}
