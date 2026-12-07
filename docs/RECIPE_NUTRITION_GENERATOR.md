@@ -385,3 +385,37 @@ so this is a plain parse — no codec, and never Python.
 Note FoodNoms' *own* exports are compressed (`'bvxn'` / `'bvx2'`);
 `foodnomsDecode` refuses those loudly rather than parsing compressed bytes as
 JSON. Read one of those in FoodNoms, or re-export.
+
+---
+
+## ⚠⚠⚠ The `baseAmount` trap in `ingredient-map.json` — found 2026-12-07
+
+**The tool scales a map entry by its `baseAmount`, but the values live in a field called `per100`.** Where `baseAmount` is 100 those agree and nothing goes wrong. **Where it is not, the figures are silently multiplied by `100 / baseAmount`,** and nothing in the entry's name or shape warns you.
+
+**How it surfaced:** the Chili con Hongos design came out at **59.6 g of fat against a hand-sum of 42.3 g**. Every USDA record checked out individually. **8 g of `Cumin Seeds` was returning 18.8 g of fat**, because the entry declared `baseAmount: 8` while its `per100` block held genuine per-100 g values — so the tool read 375 kcal as the figure for 8 g, a **4688 kcal/100 g** cumin seed.
+
+✅ **Seven entries were corrected to `baseAmount: 100`**, chosen by a test that leaves no judgement: *their per-baseAmount reading is physically impossible, and their stored kcal matches the known per-100 g value for that food.*
+
+| Entry | was | per-base implied | Real |
+|:--|--:|--:|--:|
+| Cumin Seeds | 8 g | 4688 kcal/100 g | 375 |
+| Dried Coriander | 3 g | 10000 | 300 |
+| Black Sesame Seeds | 5 g | 11600 | 580 |
+| Shiitake Mushroom Powder | 8 g | 3594 | 287.5 |
+| Goji Berries, Dried | 15 g | 2311 | 346.7 |
+| Dashi-Soy Sauce (Emma Basic) | 10 ml | 500 kcal/100 ml | 50 |
+| Bok Choi | 400 g | 3 kcal/100 g | 13 |
+
+⚠⚠ **Any recipe that used one of these overstated it by `100 / baseAmount`** — 12.5× for cumin, 33× for dried coriander, 20× for black sesame. **The absolute error is small where the dose is small**, which is why it went unnoticed, but it is not zero and it hit micronutrients harder than energy.
+
+### ⚠ Still unresolved — do NOT assume these are wrong
+
+| Entry | baseAmount | Why it was left alone |
+|:--|--:|:--|
+| Creamy Oat Organic | 250 ml | **146 kcal is correct for 250 ml**, so this entry is genuinely per-baseAmount and the tool reads it right |
+| Kombu (removed before cooking) | 20 g | 15 kcal looks like a deliberate **leached** figure for 20 g, not a per-100 value |
+| Tsuyu Concentrate (Clearspring) | 45 ml | 99 kcal/100 ml is plausible for a concentrate, so neither reading is impossible |
+| Water (for the dashi brew) | 1800 ml | Zero either way |
+| Ground Cumin · Garlic Powder · Nori Flakes · Sesame Seeds · Sesame Oil · Spring Onion · Algae Omega | `serving` | **The unit is `serving`, not grams, and how the tool scales grams against it is unverified.** `Ground Cumin` holds 2600 kcal and `Sesame Seeds` 5200 — if those scale per gram the error would be enormous. **Check before using any of them in a recipe.** |
+
+✅ **Standing rule from this: when a map entry gives a figure that surprises you, check `baseAmount` before you check the food.** And prefer a direct `fdcId` over a map `ref` for anything used in small quantities, since USDA records are always per 100 g.

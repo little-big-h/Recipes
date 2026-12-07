@@ -176,7 +176,7 @@
   "source": "fn"
  },
  "foodnoms:openai:31a17dc5-eacb-4320-956b-8f8579f13e1c": {
-  "baseAmount": 3,
+  "baseAmount": 100.0,
   "baseUnit": "gram",
   "brand": null,
   "foodID": "foodnoms:openai:31a17dc5-eacb-4320-956b-8f8579f13e1c",
@@ -197,7 +197,7 @@
   "source": "fn"
  },
  "foodnoms:openai:5177cfb0-eca3-4468-94f5-98589ed8dd1f": {
-  "baseAmount": 5,
+  "baseAmount": 100.0,
   "baseUnit": "gram",
   "brand": null,
   "foodID": "foodnoms:openai:5177cfb0-eca3-4468-94f5-98589ed8dd1f",
@@ -218,7 +218,7 @@
   "source": "fn"
  },
  "foodnoms:openai:6b16585d-3026-4f43-a844-f6af002e6615": {
-  "baseAmount": 8,
+  "baseAmount": 100.0,
   "baseUnit": "gram",
   "brand": null,
   "foodID": "foodnoms:openai:6b16585d-3026-4f43-a844-f6af002e6615",
@@ -239,7 +239,7 @@
   "source": "fn"
  },
  "foodnoms:openai:75acc603-2922-45a0-8f77-75b549022191": {
-  "baseAmount": 15,
+  "baseAmount": 100.0,
   "baseUnit": "gram",
   "brand": null,
   "foodID": "foodnoms:openai:75acc603-2922-45a0-8f77-75b549022191",
@@ -281,7 +281,7 @@
   "source": "fn"
  },
  "foodnoms:openai:e276b2c8-e28b-4bd5-939c-95d42714ab92": {
-  "baseAmount": 8,
+  "baseAmount": 100.0,
   "baseUnit": "gram",
   "brand": null,
   "foodID": "foodnoms:openai:e276b2c8-e28b-4bd5-939c-95d42714ab92",
@@ -1059,7 +1059,7 @@
   "baseUnit": "gram",
   "brand": null,
   "foodID": "foodnoms:usda:2707379",
-  "name": "Kidney Beans",
+  "name": "Kidney Beans, AS CONSUMED with fat added - FNDDS, NOT dry beans",
   "per100": {
    "alcohol": 0.0,
    "caffeine": 0.0,
@@ -1702,7 +1702,7 @@
   "source": "usda"
  },
  "local:0159CF00-07C8-45B4-9844-6C34731320D9": {
-  "baseAmount": 10,
+  "baseAmount": 100.0,
   "baseUnit": "milliliter",
   "brand": null,
   "foodID": "local:0159CF00-07C8-45B4-9844-6C34731320D9",
@@ -2567,6 +2567,38 @@
   },
   "secondary": null,
   "source": "label"
+ },
+ "local:3C8E5B19-7A24-4D60-BF31-2E9C6A4D8B75": {
+  "baseAmount": 100.0,
+  "baseUnit": "gram",
+  "foodID": "local:3C8E5B19-7A24-4D60-BF31-2E9C6A4D8B75",
+  "name": "Kidney Beans, red, DRY (USDA 173744)",
+  "per100": {
+   "calcium": 83.0,
+   "calories": 337.0,
+   "carbs": 61.29,
+   "copper": 0.699,
+   "fat": 1.06,
+   "fiber": 15.2,
+   "folate": 394.0,
+   "iron": 6.69,
+   "magnesium": 138.0,
+   "manganese": 1.021,
+   "niacin": 2.11,
+   "phosphorus": 406.0,
+   "potassium": 1359.0,
+   "protein": 22.53,
+   "riboflavin": 0.219,
+   "selenium": 3.2,
+   "sodium": 12.0,
+   "sugars": 2.1,
+   "thiamin": 0.529,
+   "vitaminB6": 0.397,
+   "vitaminC": 4.5,
+   "zinc": 2.79
+  },
+  "secondary": "usda-173744-SR-Legacy",
+  "source": "usda"
  },
  "local:3D5F9B28-6C14-4A70-BE93-5F2A8D1C6704": {
   "baseAmount": 100.0,
@@ -3924,7 +3956,7 @@
   "source": "label"
  },
  "local:7A94FF9B-E956-4FDA-B07E-5F139C778EBB": {
-  "baseAmount": 400,
+  "baseAmount": 100.0,
   "baseUnit": "gram",
   "brand": null,
   "foodID": "local:7A94FF9B-E956-4FDA-B07E-5F139C778EBB",
