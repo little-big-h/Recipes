@@ -159,7 +159,7 @@
   "baseUnit": "serving",
   "brand": null,
   "foodID": "foodnoms:openai:1a2ce535-7207-4a5d-bd3a-6be2f1dc84bd",
-  "name": "Ground Cumin",
+  "name": "Ground Cumin - DO NOT USE, values inconsistent (energy x6.9 but fibre x12.4 vs real per-100 g)",
   "per100": {
    "calories": 2600.0,
    "carbs": 298.0,
@@ -264,7 +264,7 @@
   "baseUnit": "serving",
   "brand": null,
   "foodID": "foodnoms:openai:c12d3878-957a-4223-9800-cbe0fb4e5e2c",
-  "name": "Garlic Powder",
+  "name": "Garlic Powder - DO NOT USE, values inconsistent (macros ~x5.5 vs real per-100 g, fat zeroed)",
   "per100": {
    "calories": 1800.0,
    "carbs": 400.0,
@@ -2440,7 +2440,7 @@
   "source": "label"
  },
  "local:3514212A-FDC4-43BD-8C21-0A3AAF51F4F2": {
-  "baseAmount": 1,
+  "baseAmount": 100.0,
   "baseUnit": "serving",
   "brand": null,
   "foodID": "local:3514212A-FDC4-43BD-8C21-0A3AAF51F4F2",
@@ -3690,7 +3690,7 @@
   "baseUnit": "serving",
   "brand": null,
   "foodID": "local:6C8317A7-F72D-4964-B711-B2E0A7CAF4B3",
-  "name": "Sesame Seeds (garnish)",
+  "name": "Sesame Seeds garnish - DO NOT USE, 5200 kcal matches no basis (x9.1 vs real per-100 g)",
   "per100": {
    "calories": 5200.0
   },
@@ -5356,7 +5356,7 @@
   "baseUnit": "serving",
   "brand": null,
   "foodID": "local:EFC1C598-5279-4952-8CB9-922499A0BF10",
-  "name": "Spring Onion",
+  "name": "Spring Onion - DO NOT USE, 480 kcal at baseAmount 5 matches no basis (x15 vs real per-100 g)",
   "per100": {
    "calories": 480.0
   },

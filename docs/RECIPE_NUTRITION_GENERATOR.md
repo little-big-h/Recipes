@@ -408,6 +408,35 @@ JSON. Read one of those in FoodNoms, or re-export.
 
 ⚠⚠ **Any recipe that used one of these overstated it by `100 / baseAmount`** — 12.5× for cumin, 33× for dried coriander, 20× for black sesame. **The absolute error is small where the dose is small**, which is why it went unnoticed, but it is not zero and it hit micronutrients harder than energy.
 
+### ✅ The serving-based entries, chased 2026-12-07
+
+**The scaling code settles how they behave: `factor = quantity / baseAmount`, and `baseUnit` is NEVER consulted** (`lib/recipe.js`). So an entry declaring `baseAmount: 1 serving` multiplies its figures by the **gram count** — asking for 8 g of a 2600 kcal entry would have returned 20,800 kcal.
+
+✅✅ **Nothing in the repository used any of them.** No recipe spec and no built `.foodnoms` references a single one, so **no existing work is wrong because of this.** They were landmines, not damage.
+
+| Entry | Verdict |
+|:--|:--|
+| **Nori Flakes (garnish)** | ✅ **FIXED.** Its 200 kcal is exactly the real per-100 g figure (×1.0), so `baseAmount` went 1 → 100. Unambiguous. |
+| **Algae Omega softgel** | ✅ **Correct as it stands.** 5 kcal and 0.5 g fat genuinely is one softgel, so per-serving is the right basis. |
+| **Sesame Oil (at-table drizzle)** | ✅ **Correct.** Zero by design — the at-table `—` convention, nothing to scale. |
+| **Ground Cumin** | ⚠⚠ **RENAMED "DO NOT USE".** No consistent factor exists: energy is ×6.9 against real ground cumin but **fibre is ×12.4**. The entry is internally inconsistent, so no divisor can repair it. |
+| **Garlic Powder** | ⚠⚠ **RENAMED "DO NOT USE".** Macros sit at about ×5.5 but **fat is declared 0** where real garlic powder has 0.73 g. |
+| **Sesame Seeds (garnish)** | ⚠ **RENAMED.** 5200 kcal is ×9.1 against real sesame and matches no basis. |
+| **Spring Onion** | ⚠ **RENAMED.** 480 kcal at `baseAmount: 5` is ×15 against real spring onion. |
+
+⚠⚠ **The four were renamed, NOT re-valued. Picking a divisor to make them look right would be fabricating data** — the whole reason they are untrustworthy is that their numbers correspond to nothing.
+
+### ⚠⚠⚠ The provenance pattern — the real lesson
+
+**Every one of the seven `foodnoms:openai:*` entries in the map was defective, and they are exactly the set of defects found today.** No USDA-sourced or label-sourced entry had this problem.
+
+- **Five** (Cumin Seeds, Dried Coriander, Black Sesame Seeds, Shiitake Mushroom Powder, Goji Berries) carried **correct per-100 g composition with a wrong `baseAmount`** — the values match real foods closely once read per 100 g.
+- **Two** (Ground Cumin, Garlic Powder) had **both wrong**, with no self-consistent reading.
+
+✅ **So model-generated entries got the chemistry roughly right and the metadata wrong** — which is the harder failure to notice, because the numbers look sane in isolation and only the scaling betrays them.
+
+⚠⚠ **This contradicts the project's own forward-protocol decision that "nutrition ground truth = the USDA → FoodNoms pipeline."** These seven predate that rule or slipped past it. **Treat any `foodnoms:openai:` key as unverified until its `baseAmount` and composition have both been checked against USDA.** There are no others left unexamined as of 2026-12-07, but the key prefix is the thing to grep for.
+
 ### ⚠ Still unresolved — do NOT assume these are wrong
 
 | Entry | baseAmount | Why it was left alone |
