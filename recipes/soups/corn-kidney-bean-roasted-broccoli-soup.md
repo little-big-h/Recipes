@@ -13,13 +13,14 @@
 | Type | Ingredient | Planned | Est. kcal | Actual used |
 |:----:|:-----------|--------:|----------:|:------------|
 | 🟢 | 🌽 Frozen corn kernels *(Farmland)* | 1533 g | 1242 | **1533 g** |
-| 🟤 | 🫘 Kidney beans, dried *(no soak, pot-in-pot in plain water)* | 250 g | 843 | |
-| 🟢 | 🍄 Dried shiitake, **caps only** *(trim the stems off)* | 25 g | 74 | |
-| 🔵 | 🧊 Vegetable stock cube *(one 10 g cube, half the usual dose)* | 10 g | 32 | |
+| 🟤 | 🫘 Kidney beans, dried *(no soak, pot-in-pot in plain water)* | 250 g | 843 | **250 g** |
+| 🟢 | 🍄 Dried shiitake, **caps only** *(trim the stems off)* | 25 g | 74 | **25 g** |
+| 🔵 | 🧊 Vegetable stock cube *(one 10 g cube, half the usual dose)* | 10 g | 32 | **10 g** |
 | 🟡 | 🧅 Onion *(diced, browned DRY — no oil)* | 400 g | 215 | **567 g** |
-| 🟡 | 🧄 Garlic *(crushed)* | 40 g | 57 | |
+| 🟡 | 🧄 Garlic *(crushed)* | 40 g | 57 | **40 g** |
 | 🟢 | 🥦 Broccoli *(roasted, then stirred in off the heat)* | 500 g | 207 | **532 g raw in** |
-| 🟣 | 🍶 White miso *(whisk in off heat, never boil)* | 45 g | 86 | |
+| 🟣 | 🍶 White miso *(whisk in off heat, never boil)* | 45 g | 86 | **45 g** |
+| 🟣 | 🧂 Salt | 5 g | 0 | **5 g** |
 | | **Total** | **~3.0 kg** | **~2756** | |
 
 *Legend: 🟢 Vegetables · 🟡 Aromatics · 🔵 Stock · 🟤 Protein · 🟣 Seasoning*
@@ -72,7 +73,7 @@
 | Fat | 20.4 g | Potassium | 10079 mg |
 | — of which saturates | 4.0 g | Vitamin D | 1.0 µg |
 | Fibre | 102 g | Vitamin B12 | 0.0 µg |
-| Salt | 11.0 g | Folate | 2017 µg |
+| Salt | 15.9 g | Folate | 2017 µg |
 
 *Whole recipe. **USDA-derived, not FoodNoms-verified.***
 
@@ -128,7 +129,8 @@
 - ✅ **🥦 Broccoli goes into the pot**, off the heat at the end, not into the bowls.
 - ⚠⚠ **🧅 567 g onion** against a planned 400 — **+42%**, pushing the onion-to-corn ratio to 0.37 against the Cantonese soup's 0.26. See the sweetness note in the design notes.
 - ✅ **🥦 532 g broccoli, raw in.** ⚠⚠ **The weight OUT of the oven is still outstanding and vanishes once it goes into the soup.**
-- ⚠ Everything else as planned above, unconfirmed.
+- ✅ **🧂 5 g salt added.**
+- ✅ **Everything else as prescribed** — 250 g beans, 25 g shiitake caps, one 10 g cube, 40 g garlic, 45 g miso, no oil, 8–10 min HP with natural release.
 
 **⚠⚠ Three measurements outstanding, all of them gaps in the project:**
 
