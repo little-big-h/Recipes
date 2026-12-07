@@ -2,7 +2,7 @@
 
 *A **weeknight** corn soup — a ninth profile, outside the seven-profile matrix. Built around three things the lineage had never done: **unsoaked beans cooked pot-in-pot in the same cycle**, **dried shiitake blended whole into the soup** rather than steeped and strained, and **roasted broccoli meeting the soup in the bowl.** The last of those is the v2 the Cantonese corn soup argued for and never got.*
 
-**⚠ Cooked 2026-12-08. Corn weight measured; the rest is as planned and the cook log is open.**
+**✅ Cooked 2026-12-08 — 4512 g. Ratings pending.**
 
 > **See also** [`../../design/CORN-SOUPS.md`](../../design/CORN-SOUPS.md), the seven-profile matrix this sits outside of, and [`cantonese-corn-soup-torn-seitan.md`](cantonese-corn-soup-torn-seitan.md), the eighth.
 
@@ -75,7 +75,7 @@
 | Fibre | 102 g | Vitamin B12 | 0.0 µg |
 | Salt | 15.9 g | Folate | 2017 µg |
 
-*Whole recipe. **USDA-derived, not FoodNoms-verified.***
+*Whole recipe, **4512 g** — **61 kcal per 100 g**. **USDA-derived, not FoodNoms-verified.***
 
 *FoodNoms collection: **Corn, Kidney Bean & Roasted Broccoli Soup [08-12-26] ✴️**. ⚠⚠ **The `BuildFoodNomsRecipe` link is REJECTED by the endpoint (HTTP 400)** — eight rows with eight different nutrient-name sets trip the sparse-column rule. **The local file `examples/Corn Kidney Bean and Roasted Broccoli Soup.foodnoms` is the artifact.** Not cross-checked.*
 
@@ -131,6 +131,8 @@
 - ✅ **🥦 532 g broccoli, raw in.** ⚠⚠ **The weight OUT of the oven is still outstanding and vanishes once it goes into the soup.**
 - ✅ **🧂 5 g salt added.**
 - ✅ **Everything else as prescribed** — 250 g beans, 25 g shiitake caps, one 10 g cube, 40 g garlic, 45 g miso, no oil, 8–10 min HP with natural release.
+- ✅✅ **Yield 4512 g** — 5340 g gross in pot A, less its 828 g tare. **2756 kcal over 4512 g is 61 kcal per 100 g.**
+- ⚠⚠ **NO LOSS FIGURE CAN BE COMPUTED — the base water was not recorded.** **This is the third cook in a row to miss it**, after the Cantonese corn soup (specced at 1800 ml, never confirmed) and the beetroot soup (water added mid-cook, unmeasured). **It is the single measurement the stick-blender prediction needs**, and the prediction has now been open since 2026-11-09.
 
 **⚠⚠ Three measurements outstanding, all of them gaps in the project:**
 
