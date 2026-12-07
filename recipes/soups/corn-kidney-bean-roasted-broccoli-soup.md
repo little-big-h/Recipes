@@ -18,9 +18,9 @@
 | 🔵 | 🧊 Vegetable stock cube *(one 10 g cube, half the usual dose)* | 10 g | 32 | |
 | 🟡 | 🧅 Onion *(diced, browned DRY — no oil)* | 400 g | 215 | **567 g** |
 | 🟡 | 🧄 Garlic *(crushed)* | 40 g | 57 | |
-| 🟢 | 🥦 Broccoli *(roasted, then stirred in off the heat)* | 500 g | 195 | |
+| 🟢 | 🥦 Broccoli *(roasted, then stirred in off the heat)* | 500 g | 207 | **532 g raw in** |
 | 🟣 | 🍶 White miso *(whisk in off heat, never boil)* | 45 g | 86 | |
-| | **Total** | **~3.0 kg** | **~2743** | |
+| | **Total** | **~3.0 kg** | **~2756** | |
 
 *Legend: 🟢 Vegetables · 🟡 Aromatics · 🔵 Stock · 🟤 Protein · 🟣 Seasoning*
 
@@ -65,14 +65,14 @@
 
 | Macro | Total | Micro | Total |
 |:------|------:|:------|------:|
-| Energy | 2743 kcal | Iron | 29.9 mg |
-| Protein | 123 g | Calcium | 655 mg |
-| Carbohydrates | 571 g | Zinc | 22.1 mg |
-| — of which sugars | 96.5 g | Magnesium | 973 mg |
-| Fat | 20.3 g | Potassium | 9983 mg |
+| Energy | 2756 kcal | Iron | 30.0 mg |
+| Protein | 124 g | Calcium | 670 mg |
+| Carbohydrates | 573 g | Zinc | 22.2 mg |
+| — of which sugars | 96.9 g | Magnesium | 983 mg |
+| Fat | 20.4 g | Potassium | 10079 mg |
 | — of which saturates | 4.0 g | Vitamin D | 1.0 µg |
 | Fibre | 102 g | Vitamin B12 | 0.0 µg |
-| Salt | 11.0 g | Folate | 1996 µg |
+| Salt | 11.0 g | Folate | 2017 µg |
 
 *Whole recipe. **USDA-derived, not FoodNoms-verified.***
 
@@ -127,6 +127,7 @@
 - ✅ **No oil.** The onions are browned dry.
 - ✅ **🥦 Broccoli goes into the pot**, off the heat at the end, not into the bowls.
 - ⚠⚠ **🧅 567 g onion** against a planned 400 — **+42%**, pushing the onion-to-corn ratio to 0.37 against the Cantonese soup's 0.26. See the sweetness note in the design notes.
+- ✅ **🥦 532 g broccoli, raw in.** ⚠⚠ **The weight OUT of the oven is still outstanding and vanishes once it goes into the soup.**
 - ⚠ Everything else as planned above, unconfirmed.
 
 **⚠⚠ Three measurements outstanding, all of them gaps in the project:**
