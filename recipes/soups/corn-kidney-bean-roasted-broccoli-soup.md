@@ -2,7 +2,7 @@
 
 *A **weeknight** corn soup — a ninth profile, outside the seven-profile matrix. Built around three things the lineage had never done: **unsoaked beans cooked pot-in-pot in the same cycle**, **dried shiitake blended whole into the soup** rather than steeped and strained, and **roasted broccoli meeting the soup in the bowl.** The last of those is the v2 the Cantonese corn soup argued for and never got.*
 
-**✅ Cooked 2026-12-08 — 4512 g. Ratings pending.**
+**✅ Cooked and rated 2026-12-08 — Anja 8.7, Julina 8.5, Holger 8.1, Jannes 8.0, Lara 7.6. Average 8.18, the second-highest corn soup on file.**
 
 > **See also** [`../../design/CORN-SOUPS.md`](../../design/CORN-SOUPS.md), the seven-profile matrix this sits outside of, and [`cantonese-corn-soup-torn-seitan.md`](cantonese-corn-soup-torn-seitan.md), the eighth.
 
