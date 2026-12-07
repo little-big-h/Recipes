@@ -16,11 +16,11 @@
 | 🟤 | 🫘 Kidney beans, dried *(no soak, pot-in-pot in plain water)* | 250 g | 843 | |
 | 🟢 | 🍄 Dried shiitake, **caps only** *(trim the stems off)* | 25 g | 74 | |
 | 🔵 | 🧊 Vegetable stock cube *(one 10 g cube, half the usual dose)* | 10 g | 32 | |
-| 🟡 | 🧅 Onion *(diced, browned DRY — no oil)* | 400 g | 152 | |
+| 🟡 | 🧅 Onion *(diced, browned DRY — no oil)* | 400 g | 215 | **567 g** |
 | 🟡 | 🧄 Garlic *(crushed)* | 40 g | 57 | |
 | 🟢 | 🥦 Broccoli *(roasted, then stirred in off the heat)* | 500 g | 195 | |
 | 🟣 | 🍶 White miso *(whisk in off heat, never boil)* | 45 g | 86 | |
-| | **Total** | **~2.8 kg** | **~2680** | |
+| | **Total** | **~3.0 kg** | **~2743** | |
 
 *Legend: 🟢 Vegetables · 🟡 Aromatics · 🔵 Stock · 🟤 Protein · 🟣 Seasoning*
 
@@ -65,14 +65,14 @@
 
 | Macro | Total | Micro | Total |
 |:------|------:|:------|------:|
-| Energy | 2680 kcal | Iron | 29.5 mg |
-| Protein | 122 g | Calcium | 627 mg |
-| Carbohydrates | 557 g | Zinc | 21.8 mg |
-| — of which sugars | 86.9 g | Magnesium | 958 mg |
-| Fat | 20.1 g | Potassium | 9697 mg |
-| — of which saturates | 3.9 g | Vitamin D | 1.0 µg |
-| Fibre | 98.9 g | Vitamin B12 | 0.0 µg |
-| Salt | 11.0 g | Folate | 1965 µg |
+| Energy | 2743 kcal | Iron | 29.9 mg |
+| Protein | 123 g | Calcium | 655 mg |
+| Carbohydrates | 571 g | Zinc | 22.1 mg |
+| — of which sugars | 96.5 g | Magnesium | 973 mg |
+| Fat | 20.3 g | Potassium | 9983 mg |
+| — of which saturates | 4.0 g | Vitamin D | 1.0 µg |
+| Fibre | 102 g | Vitamin B12 | 0.0 µg |
+| Salt | 11.0 g | Folate | 1996 µg |
 
 *Whole recipe. **USDA-derived, not FoodNoms-verified.***
 
@@ -104,6 +104,12 @@
 
 ✅ **Adding it off the heat at the very end is what makes the cost affordable**, and it is not a binary between "bowls" and "simmered twenty minutes". Three minutes in hot liquid keeps most of the roast and most of the colour. ⚠ **No acid in this pot**, which is what slows the chlorophyll-to-pheophytin shift — the Cantonese entry makes the same point. ⚠⚠ **Leftovers will grey overnight regardless**; that is unavoidable once it is in the soup and is the real price of the decision.
 
+**⚠⚠⚠ THE ONION CAME IN AT 567 g AGAINST A PLANNED 400, AND THIS SOUP HAS NO COUNTERWEIGHT FOR IT.** The Cantonese entry states the problem for the whole lineage: *"1.5 kg of corn plus 390 g of onion is a sweet pot by default and the charred Maillard is the only savoury counterweight in the dish."* **This pot runs a HIGHER onion-to-corn ratio than that one — 0.37 against 0.26 — and the dry-char was deliberately declined as too much for a Monday.** Declared sugars rise from 86.9 g to **96.5 g**.
+
+✅ **What is left to lean on, in order of how much each can move:** **brown the onions properly dark**, not merely gold — Maillard is the counterweight the char would have supplied, and dry browning will go darker than oiled; the **🍄 shiitake and 🍶 miso**, with the miso worth taking to 55–60 g if it tastes sweet at the end; the **🥦 roasted broccoli**, whose brassica bitterness and browned edges both cut sweetness; and **acid at the table** — observation 60, lime, which Lara will skip at no cost to her.
+
+⚠ **Taste before the miso goes in and decide then.** That is the last point at which anything can still be added.
+
 **✅ The umami is the observation-62 pair and nothing more.** Guanylate from the 🍄 shiitake, glutamate from the 🍶 miso. **The LKK mushroom powder was dropped once the dried shiitake went in** — it was standing in for exactly the nucleotide the shiitake supplies properly, and dropping it takes one of three salted sources out of the stack. ⚠ The 🧊 stock cube is at **half** the usual dose for the same reason.
 
 ⚠ **Phytohaemagglutinin, because undercooking kidney beans is deliberate here:** it is destroyed at pressure **long before the bean turns tender**, so a firm bean out of a pressure cycle is firm, not dangerous. ⚠⚠ **The hazard belongs only to the low-temperature route** — around 80 °C the lectin becomes several times more toxic than raw, which is the known slow-cooker case. **Never give these a long gentle simmer instead.**
@@ -120,6 +126,7 @@
 - ✅ **🧊 Stock cubes are 10 g each** — one cube, confirmed 2026-12-08.
 - ✅ **No oil.** The onions are browned dry.
 - ✅ **🥦 Broccoli goes into the pot**, off the heat at the end, not into the bowls.
+- ⚠⚠ **🧅 567 g onion** against a planned 400 — **+42%**, pushing the onion-to-corn ratio to 0.37 against the Cantonese soup's 0.26. See the sweetness note in the design notes.
 - ⚠ Everything else as planned above, unconfirmed.
 
 **⚠⚠ Three measurements outstanding, all of them gaps in the project:**
