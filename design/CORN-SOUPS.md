@@ -43,8 +43,11 @@ This file documents the 7-profile matrix at reference level. Specific cooked ite
 | **Mediterranean** | Herby, tangy, bright | White beans 150 g + chickpeas 150 g | Courgette, artichoke | Concept only | — |
 | **Nordic** | Creamy, sharp, savoury | White beans 300 g dry | Beetroot, leek | Cooked v1 (qualitative ratings only) | [creamy-corn-soup-nordic.md](../recipes/soups/creamy-corn-soup-nordic.md) |
 | **Cantonese** ⭐ | Savoury, charred, light-bodied | *(none — torn seitan instead)* | Broccoli, sweetcorn whole | **Cooked 2026-11-09** | [cantonese-corn-soup-torn-seitan.md](../recipes/soups/cantonese-corn-soup-torn-seitan.md) |
+| **Weeknight corn, bean & roasted broccoli** ⭐⭐ | *(no cuisine identity — assembled for speed)* | Red kidney 250 g dry, **unsoaked, pot-in-pot** | Broccoli, **roasted, served in the bowls** | **Cooked 2026-12-08** | [corn-kidney-bean-roasted-broccoli-soup.md](../recipes/soups/corn-kidney-bean-roasted-broccoli-soup.md) |
 
 > ⭐ **An eighth profile, added 2026-11-09, and it breaks two of the matrix rules on purpose.** It carries **no legume** — the protein is torn seitan — and it **does not finish as a blended purée**, because a shredded protein needs a liquid to sit in rather than a purée to be coated by. It also adds the step none of the original seven has: **a third of the corn charred dry before anything else**, which is what stops a 1.5 kg corn pot reading as one-note sweet.
+
+> ⭐⭐ **A ninth, added 2026-12-08, and it is the first with no cuisine behind it at all** — it was assembled from what was fast on a Monday. **Three things in it are new to the lineage**: the legume is **unsoaked and pot-in-pot in the same cycle** rather than soaked or cooked separately; **dried shiitake is blended whole into the soup** instead of steeped and strained, which works only because drying has already made the guanylate; and **the broccoli is roasted and meets the soup in the bowl.** ✅ **That last one is the v2 the Cantonese entry argued for and never got** — separate cooking runs ~1.4% loss against ~20%, and broccoli simmered in soup greys and turns sulfurous.
 
 ---
 

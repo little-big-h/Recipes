@@ -4,16 +4,16 @@
 
 *The 10 most recently created dishes (recipes + Anja's cooks), newest first. Kept current on every new dish (see `CLAUDE.md`).*
 
-1. **[Chili con Hongos](recipes/stovetop-mains/chili-con-hongos.md)** — 2026-12-07
-2. **[Cauliflower Sauce (Anja)](anjas-cooking/cauliflower-sauce.md)** — 2026-12-01
-3. **[Vegetable Lasagna (Anja)](anjas-cooking/vegetable-lasagna.md)** — 2026-11-23
-4. **[Buckwheat & Mushroom Patties](recipes/stovetop-mains/buckwheat-mushroom-patties.md)** — 2026-11-22
-5. **[Chickpea & Apricot Tagine, with Millet (Anja)](anjas-cooking/chickpea-apricot-tagine.md)** — 2026-11-19
-6. **[Beetroot & Coconut Soup with Roasted Purple Sweet Potato](recipes/soups/beetroot-coconut-soup-purple-sweet-potato.md)** — 2026-11-17
-7. **[Masala-Zwiebelkuchen — v2](recipes/oven-mains/masala-zwiebelkuchen.md)** — 2026-11-14
-8. **[Quinoa Bake (Anja)](anjas-cooking/quinoa-bake.md)** — 2026-11-13
-9. **[Vegetable & Potato Soup (Anja) — v2](anjas-cooking/vegetable-potato-soup.md)** — 2026-11-12
-10. **[Cheesy Roasted Cauliflower Soup](recipes/soups/cheesy-roasted-cauliflower-soup.md)** — 2026-11-11
+1. **[Corn, Kidney Bean & Roasted Broccoli Soup](recipes/soups/corn-kidney-bean-roasted-broccoli-soup.md)** — 2026-12-08
+2. **[Chili con Hongos](recipes/stovetop-mains/chili-con-hongos.md)** — 2026-12-07
+3. **[Cauliflower Sauce (Anja)](anjas-cooking/cauliflower-sauce.md)** — 2026-12-01
+4. **[Vegetable Lasagna (Anja)](anjas-cooking/vegetable-lasagna.md)** — 2026-11-23
+5. **[Buckwheat & Mushroom Patties](recipes/stovetop-mains/buckwheat-mushroom-patties.md)** — 2026-11-22
+6. **[Chickpea & Apricot Tagine, with Millet (Anja)](anjas-cooking/chickpea-apricot-tagine.md)** — 2026-11-19
+7. **[Beetroot & Coconut Soup with Roasted Purple Sweet Potato](recipes/soups/beetroot-coconut-soup-purple-sweet-potato.md)** — 2026-11-17
+8. **[Masala-Zwiebelkuchen — v2](recipes/oven-mains/masala-zwiebelkuchen.md)** — 2026-11-14
+9. **[Quinoa Bake (Anja)](anjas-cooking/quinoa-bake.md)** — 2026-11-13
+10. **[Vegetable & Potato Soup (Anja) — v2](anjas-cooking/vegetable-potato-soup.md)** — 2026-11-12
 
 ---
 
