@@ -1,16 +1,50 @@
 {
   "name": "Corn, Kidney Bean & Roasted Broccoli Soup [08-12-26] ✴️",
   "servings": 6,
-  "foodnoms": { "collectionType": 3, "totalServingSize": 4000 },
+  "foodnoms": {
+    "collectionType": 3,
+    "totalServingSize": 4000
+  },
   "ingredients": [
-    { "fdcId": 2709911, "grams": 1533, "note": "Farmland frozen corn kernels, measured in. PROXY until the pack panel is recorded" },
-    { "ref": "Kidney Beans, red, DRY (USDA 173744)", "grams": 250, "note": "dried, unsoaked, pot-in-pot in plain water" },
-    { "fdcId": 168436, "grams": 25, "note": "dried shiitake CAPS, stems trimmed off, blended into the soup" },
-    { "ref": "Vegetable Stock Cube (Knorr)", "grams": 11, "note": "about one cube, halved from the usual dose because the miso also salts" },
-    { "ref": "Oil (Avocado)", "grams": 15, "note": "for the onions" },
-    { "ref": "Onion", "grams": 400, "note": "browned to deep gold in the wok, added after the cycle" },
-    { "ref": "Garlic (Raw)", "grams": 40, "note": "last minute with the onions" },
-    { "ref": "Broccoli", "grams": 500, "note": "roasted 220 C, served in the bowls not the pot" },
-    { "ref": "White Miso", "grams": 45, "note": "stirred in off the heat after blending" }
+    {
+      "fdcId": 2709911,
+      "grams": 1533,
+      "note": "Farmland frozen corn kernels, measured in. PROXY until the pack panel is recorded"
+    },
+    {
+      "ref": "Kidney Beans, red, DRY (USDA 173744)",
+      "grams": 250,
+      "note": "dried, unsoaked, pot-in-pot in plain water"
+    },
+    {
+      "fdcId": 168436,
+      "grams": 25,
+      "note": "dried shiitake CAPS, stems trimmed off, blended into the soup"
+    },
+    {
+      "ref": "Vegetable Stock Cube (Knorr)",
+      "grams": 10,
+      "note": "one 10 g cube, half the usual dose because the miso also salts"
+    },
+    {
+      "ref": "Onion",
+      "grams": 400,
+      "note": "browned DRY to deep gold in the wok, no oil, added after the cycle"
+    },
+    {
+      "ref": "Garlic (Raw)",
+      "grams": 40,
+      "note": "last minute with the onions"
+    },
+    {
+      "ref": "Broccoli",
+      "grams": 500,
+      "note": "roasted 220 C, then stirred into the soup off the heat"
+    },
+    {
+      "ref": "White Miso",
+      "grams": 45,
+      "note": "stirred in off the heat after blending"
+    }
   ]
 }

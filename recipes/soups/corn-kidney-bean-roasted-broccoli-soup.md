@@ -15,13 +15,12 @@
 | 🟢 | 🌽 Frozen corn kernels *(Farmland)* | 1533 g | 1242 | **1533 g** |
 | 🟤 | 🫘 Kidney beans, dried *(no soak, pot-in-pot in plain water)* | 250 g | 843 | |
 | 🟢 | 🍄 Dried shiitake, **caps only** *(trim the stems off)* | 25 g | 74 | |
-| 🔵 | 🧊 Vegetable stock cube *(half the usual dose)* | 11 g | 35 | |
-| 🟣 | 🫒 Avocado oil | 15 g | 133 | |
-| 🟡 | 🧅 Onion *(diced)* | 400 g | 152 | |
+| 🔵 | 🧊 Vegetable stock cube *(one 10 g cube, half the usual dose)* | 10 g | 32 | |
+| 🟡 | 🧅 Onion *(diced, browned DRY — no oil)* | 400 g | 152 | |
 | 🟡 | 🧄 Garlic *(crushed)* | 40 g | 57 | |
-| 🟢 | 🥦 Broccoli *(roasted, served in the bowls)* | 500 g | 195 | |
+| 🟢 | 🥦 Broccoli *(roasted, then stirred in off the heat)* | 500 g | 195 | |
 | 🟣 | 🍶 White miso *(whisk in off heat, never boil)* | 45 g | 86 | |
-| | **Total** | **~2.8 kg** | **~2815** | |
+| | **Total** | **~2.8 kg** | **~2680** | |
 
 *Legend: 🟢 Vegetables · 🟡 Aromatics · 🔵 Stock · 🟤 Protein · 🟣 Seasoning*
 
@@ -44,9 +43,10 @@
    - ⚠⚠ **8–10 min, not Nussinow's 12–15, because the release keeps cooking them.** Her times already include natural release, and on a pot this size that is a long time above 100 °C — the float valve had not dropped at 10 minutes on a **709 g** load (2026-12-05). ⚠ **Never vent early**: the standing rule, and the beans would seize.
    - ✅ **The 🍄 shiitake go in dry.** The cycle rehydrates them completely, which is what a stick blender needs before it can do anything with them.
 
-2. **Oven, from ~t=18.** 🥦 Broccoli in florets, 220 °C, ~20 min, until browned at the edges. ⚠⚠ **It does not go in the pot.**
+2. **Oven, from ~t=18.** 🥦 Broccoli in florets, 220 °C, ~20 min, until browned at the edges.
 
-3. **Wok, from ~t=15.** 🫒 Oil, 🧅 onion 15 min to a real deep gold. 🧄 Garlic in the last minute only — it burns.
+3. **Wok, from ~t=15.** 🧅 Onion **dry, no oil**, 15 min to a real deep gold. 🧄 Garlic in the last minute only — it burns.
+   - ✅ **Dry browning works here and costs almost nothing**, because there is nothing fat-soluble to extract — no whole spices, no chilli. Onion browning is Maillard, and Maillard does not need fat. ⚠ **It will stick**: medium heat, and a splash of water whenever it catches, scraped up. That builds fond faster than oil does.
 
 4. **Open the pot.** Lift the bean bowl out and set it aside. **Deglaze the wok with a ladle of the hot soup**, scrape, and tip the onions and all of it into the base.
    - ⚠⚠ **Skipping the deglaze throws away the reason for browning the onions.**
@@ -55,7 +55,9 @@
 
 6. **Finish off the heat.** 🫘 Beans stirred through **whole**. 🍶 Miso whisked in **off the heat**. Taste.
 
-7. **Bowls.** 🥦 Roasted broccoli in first, soup ladled over.
+7. **🥦 Broccoli in, off the heat, last.** Stir the roasted florets through just before serving.
+   - ⚠⚠ **In the pot rather than the bowls, and the reason is compliance, not cooking** — in the bowls the children can leave it. See the design notes.
+   - ✅ **Off the heat and at the very end is what makes that affordable.** Three minutes in hot liquid instead of twenty keeps most of the roast and most of the colour.
 
 ---
 
@@ -63,20 +65,20 @@
 
 | Macro | Total | Micro | Total |
 |:------|------:|:------|------:|
-| Energy | 2815 kcal | Iron | 29.5 mg |
+| Energy | 2680 kcal | Iron | 29.5 mg |
 | Protein | 122 g | Calcium | 627 mg |
-| Carbohydrates | 558 g | Zinc | 21.8 mg |
+| Carbohydrates | 557 g | Zinc | 21.8 mg |
 | — of which sugars | 86.9 g | Magnesium | 958 mg |
-| Fat | 35.4 g | Potassium | 9697 mg |
-| — of which saturates | 5.8 g | Vitamin D | 1.0 µg |
+| Fat | 20.1 g | Potassium | 9697 mg |
+| — of which saturates | 3.9 g | Vitamin D | 1.0 µg |
 | Fibre | 98.9 g | Vitamin B12 | 0.0 µg |
-| Salt | 11.4 g | Folate | 1965 µg |
+| Salt | 11.0 g | Folate | 1965 µg |
 
 *Whole recipe. **USDA-derived, not FoodNoms-verified.***
 
-*FoodNoms collection: **Corn, Kidney Bean & Roasted Broccoli Soup [08-12-26] ✴️**. ⚠⚠ **The `BuildFoodNomsRecipe` link is REJECTED by the endpoint (HTTP 400)** — nine rows with nine different nutrient-name sets trip the sparse-column rule. **The local file `examples/Corn Kidney Bean and Roasted Broccoli Soup.foodnoms` is the artifact.** Not cross-checked.*
+*FoodNoms collection: **Corn, Kidney Bean & Roasted Broccoli Soup [08-12-26] ✴️**. ⚠⚠ **The `BuildFoodNomsRecipe` link is REJECTED by the endpoint (HTTP 400)** — eight rows with eight different nutrient-name sets trip the sparse-column rule. **The local file `examples/Corn Kidney Bean and Roasted Broccoli Soup.foodnoms` is the artifact.** Not cross-checked.*
 
-⚠ **28 nutrients are flagged partial coverage** and are **floors**, not totals.
+⚠ **Partial coverage is flagged on most micronutrients** and are **floors**, not totals.
 
 ⚠⚠ **🌽 The corn is a proxy.** `Corn (Frozen, Cooked, No Added Fat)` stands in until the Farmland pack panel is recorded; there is no Farmland frozen-corn entry on file.
 
@@ -96,6 +98,12 @@
 
 ⚠ **Roasted was chosen over stir-fried because the binding constraint on a Monday is attention, not clock.** The oven is unattended and parallel; the wok competes for both hands at the moment the aromatics need them — and the wok is busy.
 
+**⚠⚠⚠ THE BROCCOLI GOES IN THE POT, AND THE REASON OVERRIDES THE COOKING ARGUMENT: in the bowls, the children can leave it.** Holger's call, 2026-12-08.
+
+✅✅ **This is the second time the bowl plan has lost to the table, and the pattern is worth more than either individual decision.** The Cantonese soup designed the broccoli into the bowls and it went into the pot on the night; this recipe did the same and was overruled before the cook. **Twice is a pattern, and it sharpens observation 10.** The build-your-own structure exists so that people can *remove* a component they do not want — Lara skipping the squash, Jannes the sweet potato, both still scoring in band. **It is the wrong tool when the goal is the opposite: getting a green eaten by someone who would rather not.** Separating a component makes it skippable, and skippable is exactly what broccoli must not be here.
+
+✅ **Adding it off the heat at the very end is what makes the cost affordable**, and it is not a binary between "bowls" and "simmered twenty minutes". Three minutes in hot liquid keeps most of the roast and most of the colour. ⚠ **No acid in this pot**, which is what slows the chlorophyll-to-pheophytin shift — the Cantonese entry makes the same point. ⚠⚠ **Leftovers will grey overnight regardless**; that is unavoidable once it is in the soup and is the real price of the decision.
+
 **✅ The umami is the observation-62 pair and nothing more.** Guanylate from the 🍄 shiitake, glutamate from the 🍶 miso. **The LKK mushroom powder was dropped once the dried shiitake went in** — it was standing in for exactly the nucleotide the shiitake supplies properly, and dropping it takes one of three salted sources out of the stack. ⚠ The 🧊 stock cube is at **half** the usual dose for the same reason.
 
 ⚠ **Phytohaemagglutinin, because undercooking kidney beans is deliberate here:** it is destroyed at pressure **long before the bean turns tender**, so a firm bean out of a pressure cycle is firm, not dangerous. ⚠⚠ **The hazard belongs only to the low-temperature route** — around 80 °C the lectin becomes several times more toxic than raw, which is the known slow-cooker case. **Never give these a long gentle simmer instead.**
@@ -109,10 +117,13 @@
 **2026-12-08 — in progress.**
 
 - ✅ **🌽 1533 g Farmland frozen corn**, into **Instant Pot inner pot A** (828 g tare).
+- ✅ **🧊 Stock cubes are 10 g each** — one cube, confirmed 2026-12-08.
+- ✅ **No oil.** The onions are browned dry.
+- ✅ **🥦 Broccoli goes into the pot**, off the heat at the end, not into the bowls.
 - ⚠ Everything else as planned above, unconfirmed.
 
 **⚠⚠ Three measurements outstanding, all of them gaps in the project:**
 
 1. **The water in, and blend with the stick blender in the pot.** `TECHNIQUES.md` predicts this should cut the Cantonese soup's 18.7% loss by several points, and **the prediction is still untested** — the beetroot soup was meant to settle it and the water went unrecorded.
-2. **🥦 Broccoli weighed in and out of the oven.** **No roasted-broccoli figure exists** — only microwave-steamed at 1.4% and a cited ~20% for stir-fried. Expect higher than both; florets are nearly all surface.
+2. **🥦 Broccoli weighed in and out of the OVEN** — before it goes into the soup, since once it is in the pot the figure is gone. **No roasted-broccoli figure exists** — only microwave-steamed at 1.4% and a cited ~20% for stir-fried. Expect higher than both; florets are nearly all surface.
 3. **🫘 Beans in and out.** No **unsoaked** kidney figure exists; the only one on file is soaked, 8 min HP → 2.31× (2026-10-15).
