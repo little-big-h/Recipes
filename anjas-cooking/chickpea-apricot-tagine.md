@@ -148,3 +148,31 @@
 ⚠⚠ **214 g of sugars, and the apricots more than doubled** — 150 g against v1's 70 g, which alone adds ~42 g of sugar, with another 4 g of maple syrup behind it. ✅ **110 g of fibre** is near the project record.
 
 ⚠⚠ **The 🫑 155 g of green bell pepper is worth watching.** Lara dislikes **cooked peppers**, and green is the most assertively vegetal of the capsicums — it carries the most 2-isobutyl-3-methoxypyrazine. **If she eats and rates this normally, it is unplanned evidence on the question the Chili con Hongos was designed to test** (remark 90): whether her objection is form or flavour. **Ratings pending.**
+
+### Quinoa — v2's side (2026-12-09)
+
+**v1 was served with millet; v2 is served with quinoa.**
+
+| | |
+|:--|--:|
+| Quinoa, dry | **496 g** |
+| Cooked yield | **1261 g** |
+| **Multiplier** | **2.54×** |
+
+**✅✅ The first quinoa hydration figure in the project.** The grain had **no row in `TECHNIQUES.md` and no entry in `ingredient-map.json`**, despite the Quinoa Bake already being on file.
+
+⚠ **Boil-and-drain, so this multiplier is a property of the grain** — unlike the absorption rows (rice, kasha, millet), where the figure is set by the water put in and is useless without the ratio. ⚠ Water volume and whether it was rinsed were not recorded.
+
+**Against the other grains on file:** millet **3.16×** · brown rice **3.02×** · **quinoa 2.54×** · kasha 2.36–2.53× · white rice 2.22–2.26×. ✅ Quinoa sits just above buckwheat and well below millet.
+
+| Macro | Total | Micro | Total |
+|:------|------:|:------|------:|
+| Energy | 1825 kcal | Iron | 22.7 mg |
+| Protein | 70.0 g | Magnesium | 977 mg |
+| Carbohydrates | 318 g | Zinc | 15.4 mg |
+| Fat | 30.1 g | Potassium | 2792 mg |
+| Fibre | 34.7 g | Folate | 913 µg |
+
+*Whole batch, 1261 g, from 496 g dry. **USDA-derived** (`168874`, quinoa uncooked), not FoodNoms-verified. ⚠ Cross-check returned the documented v6/v8 field skew only.*
+
+⚠⚠ **This is a separate dish from the tagine and must not be summed with it** — same rule as v1's millet, and as the Cantonese soup and its seitan. Both are logged, and they add only on the plate.
