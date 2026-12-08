@@ -109,7 +109,7 @@
 | 🫑 **Green bell pepper** | **155 g** | — |
 | 🍑 Dried apricots | **150 g** | 70 g |
 | 🥕 Carrots | **138 g** | 381 g |
-| 🥫 Tomato paste | 80 g | 70 g |
+| 🥫 Tomato purée / paste ⚠ | 80 g | 70 g |
 | 🧄 Garlic | 55 g | 45 g |
 | 🫚 Ginger, minced | **55 g** | 27 g |
 | 🫒 Olive oil | 12 g | 15 g *(avocado)* |
@@ -142,6 +142,8 @@
 | Salt | 13.0 g | | |
 
 *Whole recipe, 3647 g. **USDA-derived, not FoodNoms-verified.** ⚠ Not cross-checked — seventeen rows with seventeen nutrient-name sets trip the endpoint's sparse-column rule.*
+
+⚠⚠ **"Paste" and "purée" are the same product here, and the naming is a three-way trap.** In **UK and German usage (Tomatenmark), "tomato purée" IS the concentrated tube product** — identical to what Americans call **tomato paste**. In **US usage, "tomato puree" is a thin ~10%-solids sauce**, roughly 40 kcal/100 g against paste’s 104. ✅ **Both cooks are costed against the concentrated record** (USDA `2685580`, 104 kcal/100 g), which is correct under the UK/German reading and is corroborated by the dose — **80 g of concentrate is a normal tagine amount, where 80 g of the thin kind would do nothing.** ⚠ Reading it the American way would move the dish by about 50 kcal and shift the sugars.
 
 ⚠⚠ **214 g of sugars, and the apricots more than doubled** — 150 g against v1's 70 g, which alone adds ~42 g of sugar, with another 4 g of maple syrup behind it. ✅ **110 g of fibre** is near the project record.
 
