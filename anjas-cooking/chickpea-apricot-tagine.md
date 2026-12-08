@@ -92,3 +92,57 @@
 - ⚠ **Ground cumin and ground coriander are costed against whole seed records** — FoodData Central has no ground entry for either. Grinding does not change composition, so the only error is whatever moisture the ground product has lost, which at 4 g and 3 g is immaterial.
 - ⚠ **The spinach went in as 75 g of leaf and 74 g of stem, weighed separately, and is costed entirely against the raw leaf record.** The stem is roughly half of it. Same proxy, and the same direction of error, as the sweet potato greens in the beetroot soup: **the leaf is denser in micronutrients than the stem, so folate, vitamin K and iron from this row read high.**
 - ✅ **The harissa is identified and corrected.** It is **Malouf’s Spice Mezza Red Harissa**, confirmed by photograph on 2026-11-19, **not** The SOS Kitchen jar this was first costed against. ⚠⚠ **The two are not interchangeable**: 16.4 g of fat per 100 g against 4.7, and 4.7 g of carbohydrate against 17.65. At the 10 g dose here it moves the tagine by 8 kcal and nothing else that matters, but a recipe using harissa by the spoonful would be badly wrong with the other record.
+
+---
+
+## Tagine — v2 (2026-12-09)
+
+**Anja's second cook, 43 days after v1 — and the yield is the finding.**
+
+| Ingredient | Amount | v1 was |
+|:-----------|-------:|-------:|
+| 🍅 Whole peeled tomatoes (4 cans) | 1600 g | 1600 g *(chopped)* |
+| 🫘 Chickpeas, drained | 735 g | 755 g |
+| 🧅 Onions | 420 g | 422 g |
+| 🥦 **Broccoli** | **277 g** | — |
+| 💧 Water | 200 g | 300 g |
+| 🫑 **Green bell pepper** | **155 g** | — |
+| 🍑 Dried apricots | **150 g** | 70 g |
+| 🥕 Carrots | **138 g** | 381 g |
+| 🥫 Tomato paste | 80 g | 70 g |
+| 🧄 Garlic | 55 g | 45 g |
+| 🫚 Ginger, minced | **55 g** | 27 g |
+| 🫒 Olive oil | 12 g | 15 g *(avocado)* |
+| 🌶️ Harissa — Malouf's Red Harissa | 10 g | 10 g |
+| 🌻 **Sweet paprika** | **4 g** | — |
+| 🍁 **Maple syrup** | **4 g** | — |
+| 🌰 Cumin | 3 g | 4 g |
+| 🧂 Salt | 2 g | 2 g |
+| 🫐 **Black pepper** | **2 g** | — |
+| | | *(v1 also had 149 g spinach, 6 g turmeric, 3 g coriander)* |
+| **Cooked yield** | **3647 g** | 3287 g |
+
+**✅✅ 3902 g in → 3647 g out, a 255 g loss: 6.5%. That is the lowest loss recorded in this project**, below the cauliflower sauce's 10.5% which previously held the position.
+
+**⚠⚠ And it is a clean same-dish comparison, which is what makes it worth more than a single figure.** v1 went **3859 g in → 3287 g out, 14.8%**, and is described there as *"straightforward open-pot evaporation — nothing composite about it, no decanting and no second vessel."* **Same dish, same cook, near-identical input mass (3859 vs 3902), less than half the loss.**
+
+⚠⚠ **The composition cannot explain it.** The inputs differ in detail but not in kind — both are roughly 1.6 kg of tomato, 0.75 kg of chickpeas and 0.4 kg of onion in a covered-braise format. **A 8.3-point swing in evaporation is a difference in how the pot was run, not in what went into it — almost certainly the lid, or a much shorter simmer.** ⚠ **Unconfirmed: nobody recorded whether v2 was covered.** If it was, this is the project's first properly-covered braise figure and the pair becomes a controlled measurement of what a lid is worth.
+
+### Nutrition — v2
+
+| Macro | Total | Micro | Total |
+|:------|------:|:------|------:|
+| Energy | 2516 kcal | Iron | 36.4 mg |
+| Protein | 100 g | Calcium | 1259 mg |
+| Carbohydrates | 474 g | Zinc | 12.4 mg |
+| — of which sugars | **214 g** | Magnesium | 704 mg |
+| Fat | 42.4 g | Potassium | 9851 mg |
+| — of which saturates | 4.6 g | Vitamin C | 588 mg |
+| Fibre | 110 g | Folate | 888 µg |
+| Salt | 13.0 g | | |
+
+*Whole recipe, 3647 g. **USDA-derived, not FoodNoms-verified.** ⚠ Not cross-checked — seventeen rows with seventeen nutrient-name sets trip the endpoint's sparse-column rule.*
+
+⚠⚠ **214 g of sugars, and the apricots more than doubled** — 150 g against v1's 70 g, which alone adds ~42 g of sugar, with another 4 g of maple syrup behind it. ✅ **110 g of fibre** is near the project record.
+
+⚠⚠ **The 🫑 155 g of green bell pepper is worth watching.** Lara dislikes **cooked peppers**, and green is the most assertively vegetal of the capsicums — it carries the most 2-isobutyl-3-methoxypyrazine. **If she eats and rates this normally, it is unplanned evidence on the question the Chili con Hongos was designed to test** (remark 90): whether her objection is form or flavour. **Ratings pending.**

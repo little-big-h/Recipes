@@ -1,0 +1,24 @@
+{
+  "name": "Chickpea & Apricot Tagine v2 (Anja) [09-12-26] ✴️",
+  "servings": 6,
+  "foodnoms": { "collectionType": 3, "totalServingSize": 3647 },
+  "ingredients": [
+    { "fdcId": 171413, "grams": 12, "note": "olive oil" },
+    { "fdcId": 2709795, "grams": 420, "note": "onions" },
+    { "fdcId": 2709786, "grams": 55, "note": "garlic" },
+    { "fdcId": 2685580, "grams": 80, "note": "tomato paste" },
+    { "ref": "Cumin Seeds", "grams": 3, "note": "cumin" },
+    { "ref": "Paprika", "grams": 4, "note": "sweet paprika" },
+    { "fdcId": 169231, "grams": 55, "note": "minced ginger" },
+    { "ref": "Cirio Canned Tomatoes", "grams": 1600, "note": "whole peeled tomatoes, 4 cans" },
+    { "fdcId": 173941, "grams": 150, "note": "dried apricots" },
+    { "fdcId": 173800, "grams": 735, "note": "chickpeas, drained" },
+    { "fdcId": 2709660, "grams": 138, "note": "carrots" },
+    { "ref": "Broccoli", "grams": 277, "note": "broccoli" },
+    { "fdcId": 2258588, "grams": 155, "note": "green bell pepper" },
+    { "fdcId": 173468, "grams": 2, "note": "salt" },
+    { "fdcId": 170931, "grams": 2, "note": "black pepper" },
+    { "ref": "Red Harissa, 260 g jar (Malouf's Spice Mezza)", "grams": 10, "note": "harissa" },
+    { "fdcId": 169661, "grams": 4, "note": "maple syrup" }
+  ]
+}
