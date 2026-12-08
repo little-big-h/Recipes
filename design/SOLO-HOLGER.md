@@ -96,3 +96,61 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 - One section per recipe. Keep them short.
 - Skip the colour-coded ingredient table and Wolfram timeline — overkill for single-serving recipes.
 - If a solo recipe ever gets promoted to a family meal, *then* move it to a full `recipe-name.md` file with the standard format.
+
+---
+
+## Pumpkin Spice Squash & Carrot Soup
+
+**Designed 2026-12-08, not yet cooked.** A deliberately **sweet** soup — the first dish in the project where sweetness is the goal rather than the hazard. ⚠⚠ **Solo precisely because it is: cinnamon and nutmeg are Lara's "warm aromatics" flag, and here they are the concept rather than a garnish that could be dropped.**
+
+| Ingredient | Amount | Notes |
+|:-----------|-------:|:------|
+| 🎃 Butternut squash | 600 g | Peeled, 25 mm dice. **Roasted hard, not boiled** |
+| 🥕 Carrot | 300 g | Same tray |
+| 🧅 Onion | 150 g | Same tray |
+| 🫒 Avocado oil | 10 g | Tray, and blooming the spices |
+| 🪵 Cinnamon sticks | 2 sticks | **Bloom in the fat** — *(removed before blending)* |
+| 🌸 Cloves, whole | **3 only** | *(removed before blending)* ⚠ See the warning below |
+| 🌰 Nutmeg | 0.5 g | **Grated from whole**, at the end |
+| 🫚 Ginger, fresh | 15 g | Grated |
+| 🫐 Black pepper | 1 g | **More than feels right** — this is what makes it a soup |
+| 🧊 Vegetable stock cube | 5 g | Half a cube, ~600 ml water |
+| 🥥 Coconut milk, light (Kara) | 100 g | Optional finish |
+| 🍶 White miso | 20 g | **Off the heat**, never boiled |
+
+**Method.** Toss 🎃 squash, 🥕 carrot and 🧅 onion in the 🫒 oil and **roast at 220 °C for 35–40 min until the edges are properly browned**, not merely soft. Meanwhile warm a little oil in the pot, **bloom the 🪵 cinnamon sticks and 🌸 cloves in it for 30 seconds**, add the 🫚 ginger for another 30, then the stock. Tip the roasted vegetables in, simmer 10 min, **fish out the cinnamon and cloves**, then blend. 🥥 Coconut milk if using, 🍶 miso and 🫐 pepper **off the heat**. Grate the 🌰 nutmeg over at the very end.
+
+**Nutrition (whole recipe, ~1.1 kg):**
+
+| Macro | Total | Micro | Total |
+|:------|------:|:------|------:|
+| Energy | 769 kcal | Vitamin A | **2286 µg** |
+| Protein | 14.9 g | Potassium | 3367 mg |
+| Carbohydrates | 119 g | Magnesium | 148 mg |
+| — of which sugars | 27.6 g | Calcium | 272 mg |
+| Fat | 27.0 g | Iron | 2.2 mg |
+| — of which saturates | 14.3 g | Zinc | 2.1 mg |
+| Fibre | 24.7 g | Folate | 481 µg |
+| Salt | 3.5 g | | |
+
+⚠ **The 🪵 cinnamon and 🌸 cloves are excluded from the totals** — they come out before blending. ⚠ **Not cross-checked**: ten rows with ten nutrient-name sets trip the endpoint's sparse-column rule. ⚠ Yield is an estimate; **weigh it** and the first roasted-root-soup figure follows.
+
+✅ **2286 µg of vitamin A is by a distance the highest in the project** — squash and carrot are both dense in beta-carotene, and roasting concentrates rather than destroys it.
+
+### Why it is built this way
+
+**✅✅ Roasting serves the sweetness here instead of fighting it, which is the reverse of every other dish in this project.** Roasting caramelises and drives off water, so the roots come out **sweeter**, while Maillard adds the depth that stops a sweet soup being one-note. **Boiling gives neither.** Elsewhere — the Cantonese corn soup, the chili — browning is the counterweight *against* sweetness; here it does both jobs at once.
+
+**⚠⚠ Cinnamon and nutmeg are perceptual sweeteners, not just flavours.** They raise perceived sweetness without adding sugar — the same cross-modal effect as citrus aroma raising perceived sourness. **That is why this register is dangerous in a family dish and useful here.** Butternut and carrot are the two sweetest vegetables in regular use, and the spices amplify rather than balance them.
+
+**✅✅ Bloom the whole spices in fat.** Cinnamaldehyde and eugenol are **fat-soluble**: 30 seconds in hot oil extracts far more than 20 minutes of simmering in water. ⚠ Whole sticks deliver much less than ground, which is why there are **two**, and why blooming is not optional.
+
+**⚠⚠ Three cloves, no more.** `PANTRY.md`: *"the most overdosable spice in the cupboard — eugenol dominates a dish irreversibly… a teaspoon ruins one."*
+
+**✅ Three things keep it a soup rather than a pudding: a savoury base, salt, and black pepper.** The pepper especially — the American versions carry more than people expect, and that is why they work as a course.
+
+⚠⚠ **Ceylon or cassia is still open and it changes the dose.** **Cassia is what American pumpkin spice tastes like** — hotter, sweeter, assertive; **Ceylon is delicate and floral and will read as under-spiced here.** The fingernail test: **Ceylon quills are thin, papery, multi-layered and crumble by hand; cassia is a single thick curl you cannot break.** ⚠ If it is Ceylon, use three sticks. ⚠ Note `PANTRY.md` still lists 🛒 cassia bark as **absent**, so whichever these are, the pantry entry needs updating once identified.
+
+⚠ **🌰 Nutmeg is not in `PANTRY.md` at all** — buy one **whole**; it grates fresh and keeps for years, and pre-ground is markedly worse here.
+
+⚠ **🥥 The coconut milk is the only real fat and is optional.** Dropping it costs ~120 kcal and ~12 g of saturated fat and loses some body; the roasted squash carries most of the texture on its own.
