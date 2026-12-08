@@ -99,58 +99,54 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 
 ---
 
-## Pumpkin Spice Squash & Carrot Soup
+## Squash, Carrot, Cinnamon & Ginger Soup
 
-**Designed 2026-12-08, not yet cooked.** A deliberately **sweet** soup — the first dish in the project where sweetness is the goal rather than the hazard. ⚠⚠ **Solo precisely because it is: cinnamon and nutmeg are Lara's "warm aromatics" flag, and here they are the concept rather than a garnish that could be dropped.**
+**Designed 2026-12-08, not yet cooked.** Holger's brief: **a pumpkin-carrot soup he ate in a restaurant and liked, which had cinnamon in it**, plus **ginger** from *The Flavour Thesaurus*. ⚠⚠ **Four flavours and nothing else. Everything beyond them is optional and most of it was cut.**
+
+⚠ **Solo because cinnamon is Lara's "warm aromatics" flag** — see `../docs/CONTEXT.md`. It is the concept here, not a garnish that could be dropped.
 
 | Ingredient | Amount | Notes |
 |:-----------|-------:|:------|
 | 🎃 Butternut squash | 600 g | Peeled, 25 mm dice. **Roasted hard, not boiled** |
 | 🥕 Carrot | 300 g | Same tray |
 | 🧅 Onion | 150 g | Same tray |
-| 🫒 Avocado oil | 10 g | Tray, and blooming the spices |
-| 🪵 Cassia bark (桂皮) | **5 g** | **Bloom in the fat** — *(removed before blending)* |
-| 🌸 Cloves, whole | **3 only** | *(removed before blending)* ⚠ See the warning below |
-| 🌰 Nutmeg | 0.5 g | **Grated from whole**, at the end |
-| 🫚 Ginger, fresh | 15 g | Grated |
-| 🫐 Black pepper | 1 g | **More than feels right** — this is what makes it a soup |
+| 🫒 Avocado oil | 10 g | Tray, and blooming the cassia |
+| 🪵 Cassia bark (桂皮) | 5 g | **Bloom in the fat** — *(removed before blending)* |
+| 🫚 Ginger, fresh | 20 g | **SPLIT: 12 g early, 8 g grated in off the heat** |
+| 🫐 Black pepper | 1 g | Invisible, structural |
 | 🧊 Vegetable stock cube | 5 g | Half a cube, ~600 ml water |
-| 🥥 Coconut milk, light (Kara) | 100 g | Optional finish |
-| 🍶 White miso | 20 g | **Off the heat**, never boiled |
+| 🧂 Salt | 3 g | |
+| 🥥 Coconut milk, light (Kara) | 100 g | **Optional** — see below |
 
-**Method.** Toss 🎃 squash, 🥕 carrot and 🧅 onion in the 🫒 oil and **roast at 220 °C for 35–40 min until the edges are properly browned**, not merely soft. Meanwhile warm a little oil in the pot, **bloom the 🪵 cinnamon sticks and 🌸 cloves in it for 30 seconds**, add the 🫚 ginger for another 30, then the stock. Tip the roasted vegetables in, simmer 10 min, **fish out the cinnamon and cloves**, then blend. 🥥 Coconut milk if using, 🍶 miso and 🫐 pepper **off the heat**. Grate the 🌰 nutmeg over at the very end.
+**Method.** Toss 🎃 squash, 🥕 carrot and 🧅 onion in the 🫒 oil and **roast at 220 °C for 35–40 min, until the edges are properly browned** — not merely soft. Meanwhile warm a little oil in the pot and **bloom the 🪵 cassia in it for 30 seconds**; add **12 g of the 🫚 ginger** for another 30, then the stock. Tip the roasted vegetables in, simmer 10 min, **fish out the cassia**, blend. Off the heat: the remaining **8 g of 🫚 ginger grated in**, 🫐 pepper, 🧂 salt, and 🥥 coconut milk if using.
 
 **Nutrition (whole recipe, ~1.1 kg):**
 
 | Macro | Total | Micro | Total |
 |:------|------:|:------|------:|
-| Energy | 769 kcal | Vitamin A | **2286 µg** |
-| Protein | 14.9 g | Potassium | 3367 mg |
-| Carbohydrates | 119 g | Magnesium | 148 mg |
-| — of which sugars | 27.6 g | Calcium | 272 mg |
-| Fat | 27.0 g | Iron | 2.2 mg |
-| — of which saturates | 14.3 g | Zinc | 2.1 mg |
-| Fibre | 24.7 g | Folate | 481 µg |
-| Salt | 3.5 g | | |
+| Energy | 733 kcal | Vitamin A | **2286 µg** |
+| Protein | 12.8 g | Potassium | 3386 mg |
+| Carbohydrates | 114 g | Magnesium | 150 mg |
+| — of which sugars | 26.4 g | Calcium | 272 mg |
+| Fat | 25.7 g | Iron | 2.2 mg |
+| — of which saturates | 14.0 g | Zinc | 2.1 mg |
+| Fibre | 24.2 g | Folate | 481 µg |
+| Salt | 5.2 g | | |
 
-⚠ **The 🪵 cinnamon and 🌸 cloves are excluded from the totals** — they come out before blending. ⚠ **Not cross-checked**: ten rows with ten nutrient-name sets trip the endpoint's sparse-column rule. ⚠ Yield is an estimate; **weigh it** and the first roasted-root-soup figure follows.
+⚠ **The 🪵 cassia is excluded from the totals** — it comes out before blending. ⚠ **Not cross-checked**: nine rows with nine nutrient-name sets trip the endpoint's sparse-column rule. ⚠ Yield is an estimate; **weigh it** and the project gets its first roasted-root-soup figure.
 
-✅ **2286 µg of vitamin A is by a distance the highest in the project** — squash and carrot are both dense in beta-carotene, and roasting concentrates rather than destroys it.
+✅ **2286 µg of vitamin A is by a distance the highest in the project** — squash and carrot are both beta-carotene dense, and roasting concentrates rather than destroys it.
 
 ### Why it is built this way
 
-**✅✅ Roasting serves the sweetness here instead of fighting it, which is the reverse of every other dish in this project.** Roasting caramelises and drives off water, so the roots come out **sweeter**, while Maillard adds the depth that stops a sweet soup being one-note. **Boiling gives neither.** Elsewhere — the Cantonese corn soup, the chili — browning is the counterweight *against* sweetness; here it does both jobs at once.
+**⚠⚠ What was cut, and why cutting it is the design.** An earlier draft built a full American pumpkin-spice blend — nutmeg, cloves, allspice, miso. **That was the wrong target.** ✅ **The tell is that Holger could identify the cinnamon in the restaurant soup: a pumpkin-spice blend is precisely the thing where no single spice is nameable.** Cloves would have been the worst of them — `PANTRY.md` records eugenol as *"dominating a dish irreversibly"* — so the blend would have buried exactly what the dish is for. **Four flavours, each identifiable.**
 
-**⚠⚠ Cinnamon and nutmeg are perceptual sweeteners, not just flavours.** They raise perceived sweetness without adding sugar — the same cross-modal effect as citrus aroma raising perceived sourness. **That is why this register is dangerous in a family dish and useful here.** Butternut and carrot are the two sweetest vegetables in regular use, and the spices amplify rather than balance them.
+**✅✅ Roast, do not boil — and here roasting serves the sweetness rather than fighting it**, which is the reverse of every other dish in this project. Caramelisation concentrates the sugars while Maillard adds the depth that stops a sweet soup being one-note. ⚠ **With only cassia and ginger in the pot, the roast is carrying all the complexity**, so under-roasting is the main way this fails.
 
-**✅✅ Bloom the whole spices in fat.** Cinnamaldehyde and eugenol are **fat-soluble**: 30 seconds in hot oil extracts far more than 20 minutes of simmering in water. ⚠ Whole sticks deliver much less than ground, which is why there are **two**, and why blooming is not optional.
+**✅✅ Split the ginger, and the reason is chemical.** Fresh ginger's pungency is **gingerol**, which converts to **zingerone** under prolonged heat — and zingerone is sweeter and far less pungent. **So ginger cooked from the start stops tasting of ginger and starts tasting of sweetness**, which in this soup is the one direction that needs no help. **12 g early for depth, 8 g grated in off the heat for the note he actually wants.**
 
-**⚠⚠ Three cloves, no more.** `PANTRY.md`: *"the most overdosable spice in the cupboard — eugenol dominates a dish irreversibly… a teaspoon ruins one."*
+**✅ Bloom the cassia in fat.** Cinnamaldehyde is **fat-soluble**: 30 seconds in hot oil extracts far more than twenty minutes of simmering. ⚠ Not optional here — **cassia is hard bark that will defeat a domestic grinder**, so whole-and-bloomed is the only route to the flavour.
 
-**✅ Three things keep it a soup rather than a pudding: a savoury base, salt, and black pepper.** The pepper especially — the American versions carry more than people expect, and that is why they work as a course.
+**⚠ 🫐 Black pepper stays, though it is not one of the four.** It is invisible in the finished soup and it is what makes a sweet purée read as a course rather than a dessert.
 
-✅✅ **Settled 2026-12-08: it is CASSIA — the pack is labelled 桂皮** and the bark is visibly thick single-curl slabs rather than Ceylon's thin papery quills. **That is the right one for this dish**: cassia is hotter, sweeter and more assertive, and it is what American "pumpkin spice" actually tastes like. **5 g is the dose; no adjustment needed.** ⚠ Ceylon would have needed half again as much to register. ✅ The identification also closed the 2026-10-10 pantry gap, which had been open since a trip for "cassia" returned 决明子 instead.
-
-⚠ **🌰 Nutmeg is not in `PANTRY.md` at all** — buy one **whole**; it grates fresh and keeps for years, and pre-ground is markedly worse here.
-
-⚠ **🥥 The coconut milk is the only real fat and is optional.** Dropping it costs ~120 kcal and ~12 g of saturated fat and loses some body; the roasted squash carries most of the texture on its own.
+**⚠ 🥥 The coconut milk is the only real fat and is genuinely optional.** Dropping it costs ~120 kcal and ~12 g of saturated fat and loses some body. ⚠ A restaurant version was almost certainly cream-finished, so it is probably part of what he liked — but the roasted squash carries most of the texture alone.
