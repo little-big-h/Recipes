@@ -4,6 +4,38 @@ Hard-won knowledge from recipe iteration. This file complements `RECIPE_FORMAT.m
 
 ---
 
+## Seasoning: nutrition in the pot, flavour on the table
+
+**Holger's principle, 2026-12-09, from cooking one pot two ways on consecutive days.** **Build the base complete and hold back the finishing layer**, so each person seasons their own bowl — and so leftovers can be a different dish on day two.
+
+✅✅ **It was demonstrated before it was proposed.** The Corn, Kidney Bean & Roasted Broccoli Soup was seasoned at the table on successive days as **lemon juice, mushroom powder, chilli and sichuan pepper** (Mexican-leaning), then as **ginger, Chinkiang vinegar, mushroom powder and white pepper** (Chinese). **Both worked. One pot, two cuisines.**
+
+⚠⚠ **"Bland" is the wrong word for it and would produce the wrong dish. Three things can ONLY happen in the pot and are lost permanently if deferred:**
+
+| | Why it cannot move to the table |
+|:--|:--|
+| **Fat-soluble extraction** | Cumin, cassia, gochugaru: cuminaldehyde, cinnamaldehyde and capsanthin all need **fat and heat**. Sprinkled on hot soup they under-deliver against the same spice bloomed in oil, and no amount at the table recovers it. |
+| **Browning** | No condiment supplies Maillard. |
+| **Long infusion** | Kombu, lemongrass, the 60 °C shiitake liquor — all need time in the pot. |
+
+⚠ **And the children do not season.** Jannes and Lara eat the bowl as it comes, so **the unseasoned version has to be good on its own** — which rules out an actually neutral base.
+
+✅✅ **The working form: a complete base with its top notes withheld.** The corn soup succeeded as a canvas *because* its base was not bland — roasted vegetables, dried shiitake, miso. What was held back was acid, heat, pungency and the finishing umami.
+
+✅✅✅ **The rule that follows, and it reconciles this with putting the broccoli in the pot so the children could not avoid it:**
+
+> **Nutrition in the pot. Flavour on the table.**
+
+**Components go where they cannot be skipped. Seasoning goes where it can be chosen.** ⚠ This sharpens observation 10 rather than repeating it — that one is about *components* people may legitimately decline, and is the wrong tool when the goal is getting a green eaten.
+
+✅ **Table sets that have worked**, both on the same pot:
+- **Chinese** — ginger · Chinkiang black vinegar · white pepper · mushroom powder · a pinch of sichuan pepper. ✅ **Chinkiang does double duty**: it is aged and carries free amino acids from its grain, so it brings **glutamate alongside the acid** and multiplies with the mushroom powder's guanylate.
+- **Mexican-leaning** — toasted cumin · lemon or lime · chilli · mushroom powder.
+
+⚠ **Do not mix the two sets in one bowl.** Cumin and white pepper are both earthy-musty and blur rather than layer; picking a lane per bowl is the point of the method.
+
+---
+
 ## Vessel tare weights
 
 ⚠ **The sheet-pan figure is tray PLUS silicone mat, not the bare tray.** Weighed together on 2026-11-22 and only usable when the mat is on it. ✅ It also settles a reading taken before it existed: the Masala-Zwiebelkuchen v2 yield of **2055 g on 2026-11-14 was net — confirmed by Holger 2026-11-22**, and independently implied by the arithmetic, since 2055 g gross would leave 914 g of tart against 2744 g of input, a 67% loss. The assumption made at the time was right.
