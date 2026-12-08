@@ -109,7 +109,7 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 | 🥕 Carrot | 300 g | Same tray |
 | 🧅 Onion | 150 g | Same tray |
 | 🫒 Avocado oil | 10 g | Tray, and blooming the spices |
-| 🪵 Cinnamon sticks | 2 sticks | **Bloom in the fat** — *(removed before blending)* |
+| 🪵 Cassia bark (桂皮) | **5 g** | **Bloom in the fat** — *(removed before blending)* |
 | 🌸 Cloves, whole | **3 only** | *(removed before blending)* ⚠ See the warning below |
 | 🌰 Nutmeg | 0.5 g | **Grated from whole**, at the end |
 | 🫚 Ginger, fresh | 15 g | Grated |
@@ -149,7 +149,7 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 
 **✅ Three things keep it a soup rather than a pudding: a savoury base, salt, and black pepper.** The pepper especially — the American versions carry more than people expect, and that is why they work as a course.
 
-⚠⚠ **Ceylon or cassia is still open and it changes the dose.** **Cassia is what American pumpkin spice tastes like** — hotter, sweeter, assertive; **Ceylon is delicate and floral and will read as under-spiced here.** The fingernail test: **Ceylon quills are thin, papery, multi-layered and crumble by hand; cassia is a single thick curl you cannot break.** ⚠ If it is Ceylon, use three sticks. ⚠ Note `PANTRY.md` still lists 🛒 cassia bark as **absent**, so whichever these are, the pantry entry needs updating once identified.
+✅✅ **Settled 2026-12-08: it is CASSIA — the pack is labelled 桂皮** and the bark is visibly thick single-curl slabs rather than Ceylon's thin papery quills. **That is the right one for this dish**: cassia is hotter, sweeter and more assertive, and it is what American "pumpkin spice" actually tastes like. **5 g is the dose; no adjustment needed.** ⚠ Ceylon would have needed half again as much to register. ✅ The identification also closed the 2026-10-10 pantry gap, which had been open since a trip for "cassia" returned 决明子 instead.
 
 ⚠ **🌰 Nutmeg is not in `PANTRY.md` at all** — buy one **whole**; it grates fresh and keeps for years, and pre-ground is markedly worse here.
 
