@@ -2,7 +2,7 @@
 
 *A reconstruction of a restaurant **pumpkin-carrot soup** Holger liked, built from the one detail that gives the original away: **he could identify the cinnamon.** That means it was not a spice blend — a blend reads as "warm spice" and no single note survives it. So this is four flavours and no more: **🎃 roasted squash, 🥕 carrot, 🪵 cassia and 🫚 ginger**, with 🍶 miso as a background and 🍋‍🟩 lime at the table. **Every nutmeg-allspice-clove instinct was cut**, twice.*
 
-**⚠ Not yet cooked** — designed 2026-12-08, revised 2026-12-09. Numbers below are planned, not measured.
+**🍳 COOKED 2026-12-09 — as-cooked amounts are in the *Actual used* column; the Nutrition table below is still the PLANNED single batch and must be recomputed from actuals.** ⚠ This was a **double batch**: 2092 g of roots against the planned 1050 g.
 
 > **Solo dish** — designed for Holger alone, three sittings. It was promoted here from [`../../design/SOLO-HOLGER.md`](../../design/SOLO-HOLGER.md) on 2026-12-09 so it appears in the recipes app, and it is rated normally from its first cook.
 
@@ -12,22 +12,22 @@
 
 | Type | Ingredient | Planned | Est. kcal | Actual used |
 |:----:|:-----------|--------:|----------:|:------------|
-| 🟢 | 🎃 Butternut squash *(**skin on, scrubbed**; triangular wedges 25–30 mm thick that stand upright)* | 600 g | 289 | |
-| 🟢 | 🥕 Carrot *(lies flat — the one part of the tray that cannot stand)* | 300 g | 132 | |
-| 🟡 | 🧅 Onion *(wedges cut through the root, which stand)* | 150 g | 57 | |
-| 🟣 | 🫒 Avocado oil *(10 g sprayed on the tray, 5 g in the pot)* | 15 g | 133 | |
-| 🟢 | 🍠 Beetroot *(peeled, diced, own tray; spooned on top, never blended in)* | to taste | — | |
+| 🟢 | 🎃 Butternut squash *(**skin on, scrubbed**; triangular wedges 25–30 mm thick that stand upright)* | 600 g | 289 | **1185 g** |
+| 🟢 | 🥕 Carrot *(lies flat — the one part of the tray that cannot stand)* | 300 g | 132 | **448 g** |
+| 🟡 | 🧅 Onion *(wedges cut through the root, which stand)* | 150 g | 57 | **459 g** |
+| 🟣 | 🫒 Avocado oil *(10 g sprayed on the tray, 5 g in the pot)* | 15 g | 133 | **15 g** — 10 g trays, 5 g bloom |
+| 🟢 | 🍠 Beetroot *(diced, own tray; spooned on top, never blended in)* | to taste | — | **427 g + 3.5 g oil**, unpeeled |
 | 🟠 | 🪵 Cassia bark 桂皮 *(remove before blending)* | 5 g | ~0 | |
-| 🟡 | 🫚 Ginger, fresh *(split: 12 g into the bloom, 8 g grated in off the heat)* | 20 g | 16 | |
+| 🟡 | 🫚 Ginger, fresh *(split: into the bloom, and the rest grated fine AT THE TABLE)* | 20 g | 16 | **24 g** in the bloom; rest at the table |
 | 🔵 | 🧊 Vegetable stock cube *(half a 10 g cube, with ~700 ml water)* | 5 g | 16 | |
-| 🟤 | 🫘 Red lentils, dry *(no soak)* | 100 g | 352 | |
+| 🟤 | 🫘 Red lentils, dry *(no soak)* | 100 g | 352 | **200 g** |
 | 🟠 | 🍶 White miso *(whisk in off heat, never boil)* | 20 g | 38 | |
 | 🟠 | 🫐 Black pepper | 1 g | 3 | |
-| 🟣 | 🧂 Salt | 3 g | 0 | |
+| 🟣 | 🧂 Salt | 3 g | 0 | **7.5 g** |
 | 🔵 | 🥥 Coconut milk, light *(Kara — optional)* | 100 g | 132 | |
 | ⚪ | 🍋‍🟩 Lime *(juice only, no zest; at table)* | ¼ per bowl | — | |
 | 🟢 | 🌿 Flat-leaf parsley *(chopped, at table, never stirred in)* | 15 g | 5 | |
-| | **Total** | **~1.3 kg** | **~1172** | |
+| **Total** | **~1.3 kg** | **~1172** | |
 
 *Legend: 🟢 Vegetables · 🟡 Aromatics · 🟠 Spices / Pastes · 🔵 Stock · 🟤 Protein · 🟣 Seasoning · ⚪ Acid*
 
@@ -153,7 +153,14 @@
 
 | Date | Note |
 |:--|:--|
-| — | **Not yet cooked.** |
+| 2026-12-09 | **Cooked as a DOUBLE batch** — 1185 g 🎃 squash drove everything; roots came to **2092 g**, almost exactly 2× the planned 1050 g. Instant Pot **B, the heavy one, tare 865 g**. |
+| 2026-12-09 | ⚠⚠ **The 🥕 carrot ran at 2.65 : 1 against the design's 2 : 1** — 448 g was what was in the house. The band's purpose is to stop the soup thinning, so the error is on the safe side, but **the carrot may not register as a named flavour. Judge it in the bowl.** |
+| 2026-12-09 | ⚠ **🧅 Onion ran at 39% of the squash weight against 25% planned.** Roasted onion is sweet, in a dish built around managing sweetness — it also brings Maillard depth, so not one-sided, but **the 🍋‍🟩 lime at the table matters more than the design assumed.** |
+| 2026-12-09 | ⚠⚠⚠ **The tray loss measurement is dead — three confounds, none quantified.** Standing wedges push loss **up**, skin-on pushes it **down**, and oil at **0.48 g per 100 g** (10 g on 2092 g, half the reference rate) pushes it **up** again. **A number from this tray cannot answer whether standing wedges beat the formula's mass term.** Weigh it anyway as its own row — skin-on, under-oiled, standing — but the clean run is another day. |
+| 2026-12-09 | ⚠ **Total 🫒 oil was 15 g on a double batch**, the same absolute amount the single batch specified, so fat per serving lands near half the scaled plan. **Less oil means less surface heat transfer and less browning**, and under-roasting is this dish's main failure mode — buy the colour back with time rather than the clock. |
+| 2026-12-09 | ✅ **The late 🫚 ginger moved from off-the-heat to the table.** Better here than the design was: gingerol keeps its pungency with no heat exposure, and **at ~3.6 kg over six sittings a pot seasoned on day one is not the same on day three.** The table set is now 🍋‍🟩 lime, 🌿 parsley, 🫚 ginger and 🍠 beetroot — the most at-table seasoning this project has put on one dish. ⚠ Grate it fine; raw fibres show in a smooth purée. |
+| 2026-12-09 | 🍠 **Beetroot: 427 g in with 3.5 g oil, UNPEELED, own tray, weighed off the tray rather than by tare.** ✅✅ **This is the project's FIRST beetroot roasting figure** and, unlike the root tray, it is clean — one vegetable, **0.82 g oil per 100 g**, close to the reference rate. **Prediction: the formula says 22.6% (~330 g); if skin acts as the barrier the project's rule claims, expect high teens (~345–355 g).** Either result is informative. Yield pending. |
+| 2026-12-09 | ⚠ **Flagged, not verified: the loss formula may already mix peel states.** The butternut points were peeled and the project carries a skin-on food record for the purple sweet potato. **Peel status was never recorded as a variable when those points were fitted together.** Check the 2026-11-10 sweet potato cook before anyone leans on the formula again. |
 
 **Measurements this cook owes the project, none of which exist on file:**
 
