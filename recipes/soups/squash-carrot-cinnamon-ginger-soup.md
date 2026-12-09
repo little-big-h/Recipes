@@ -2,7 +2,7 @@
 
 *A reconstruction of a restaurant **pumpkin-carrot soup** Holger liked, built from the one detail that gives the original away: **he could identify the cinnamon.** That means it was not a spice blend — a blend reads as "warm spice" and no single note survives it. So this is four flavours and no more: **🎃 roasted squash, 🥕 carrot, 🪵 cassia and 🫚 ginger**, with 🍶 miso as a background and 🍋‍🟩 lime at the table. **Every nutmeg-allspice-clove instinct was cut**, twice.*
 
-**🍳 COOKED 2026-12-09 — as-cooked amounts are in the *Actual used* column; the Nutrition table below is still the PLANNED single batch and must be recomputed from actuals.** ⚠ This was a **double batch**: 2092 g of roots against the planned 1050 g.
+**🍳 COOKED 2026-12-09, as a DOUBLE batch** — 2092 g of roots against the planned 1050 g. **Nutrition below is recomputed from the as-cooked amounts.** ⚠ **Five rows are still assumed rather than weighed** (🪵 cassia, 🧊 stock, 🌿 parsley, 🍶 miso, 🥥 coconut, 🫐 pepper and the 🫚 ginger total) — they are marked in the table and in the spec.
 
 > **Solo dish** — designed for Holger alone, three sittings. It was promoted here from [`../../design/SOLO-HOLGER.md`](../../design/SOLO-HOLGER.md) on 2026-12-09 so it appears in the recipes app, and it is rated normally from its first cook.
 
@@ -10,28 +10,28 @@
 
 ## Ingredients
 
-| Type | Ingredient | Planned | Est. kcal | Actual used |
+| Type | Ingredient | As cooked | Est. kcal | Note |
 |:----:|:-----------|--------:|----------:|:------------|
-| 🟢 | 🎃 Butternut squash *(**skin on, scrubbed**; triangular wedges 25–30 mm thick that stand upright)* | 600 g | 289 | **1185 g** |
-| 🟢 | 🥕 Carrot *(lies flat — the one part of the tray that cannot stand)* | 300 g | 132 | **448 g** |
-| 🟡 | 🧅 Onion *(wedges cut through the root, which stand)* | 150 g | 57 | **459 g** |
-| 🟣 | 🫒 Avocado oil *(10 g sprayed on the tray, 5 g in the pot)* | 15 g | 133 | **15 g** — 10 g trays, 5 g bloom |
-| 🟢 | 🍠 Beetroot *(diced, own tray; spooned on top, never blended in)* | to taste | — | **427 g + 3.5 g oil**, unpeeled |
-| 🟠 | 🪵 Cassia bark 桂皮 *(remove before blending)* | 5 g | ~0 | |
-| 🟡 | 🫚 Ginger, fresh *(split: into the bloom, and the rest grated fine AT THE TABLE)* | 20 g | 16 | **24 g** in the bloom; rest at the table |
-| 🔵 | 🧊 Vegetable stock cube *(half a 10 g cube, with ~700 ml water)* | 5 g | 16 | |
-| 🟤 | 🫘 Red lentils, dry *(no soak)* | 100 g | 352 | **200 g** |
-| 🟠 | 🍶 White miso *(whisk in off heat, never boil)* | 20 g | 38 | |
-| 🟠 | 🫐 Black pepper | 1 g | 3 | |
-| 🟣 | 🧂 Salt | 3 g | 0 | **7.5 g** |
-| 🔵 | 🥥 Coconut milk, light *(Kara — optional)* | 100 g | 132 | |
+| 🟢 | 🎃 Butternut squash *(**skin on, scrubbed**; triangular wedges 25–30 mm thick that stand upright)* | 1185 g | 570 | **1185 g** — skin on |
+| 🟢 | 🥕 Carrot *(lies flat — the one part of the tray that cannot stand)* | 448 g | 197 | **448 g** — 2.65 : 1, wider than design |
+| 🟡 | 🧅 Onion *(wedges cut through the root, which stand)* | 459 g | 174 | **459 g** — 39% of squash vs 25% planned |
+| 🟣 | 🫒 Avocado oil *(sprayed on the trays, plus the bloom)* | 15 g | 133 | **15 g** — 10 g trays (0.48 g/100 g), 5 g bloom |
+| 🟢 | 🍠 Beetroot *(diced, own tray; spooned on top, never blended in)* | 427 g | 184 | **427 g raw → 286 g roasted, a 33.0% loss** |
+| 🟠 | 🪵 Cassia bark 桂皮 *(remove before blending)* | 10 g | ~0 | *assumed* |
+| 🟡 | 🫚 Ginger, fresh *(split: into the bloom, and the rest grated fine AT THE TABLE)* | 40 g | 32 | **24 g** in the bloom, rest at table — *total assumed* |
+| 🔵 | 🧊 Vegetable stock cube *(one full cube, with ~1400 ml water)* | 10 g | 32 | *assumed — one full cube* |
+| 🟤 | 🫘 Red lentils, dry *(no soak)* | 200 g | 704 | **200 g** |
+| 🟠 | 🍶 White miso *(whisk in off heat, never boil)* | 40 g | 76 | *assumed* |
+| 🟠 | 🫐 Black pepper | 2 g | 5 | *assumed* |
+| 🟣 | 🧂 Salt | 7.5 g | 0 | **7.5 g** |
+| 🔵 | 🥥 Coconut milk, light *(Kara — optional)* | 200 g | 264 | *assumed* |
 | ⚪ | 🍋‍🟩 Lime *(juice only, no zest; at table)* | ¼ per bowl | — | |
-| 🟢 | 🌿 Flat-leaf parsley *(chopped, at table, never stirred in)* | 15 g | 5 | |
-| **Total** | **~1.3 kg** | **~1172** | |
+| 🟢 | 🌿 Flat-leaf parsley *(chopped, at table, never stirred in)* | 30 g | 11 | *assumed* |
+| | **Total** | **~3.1 kg** | **~2382** | **3375 g pot + 286 g 🍠 beetroot = 3661 g** |
 
 *Legend: 🟢 Vegetables · 🟡 Aromatics · 🟠 Spices / Pastes · 🔵 Stock · 🟤 Protein · 🟣 Seasoning · ⚪ Acid*
 
-*Excludes ~700 ml of water. 🫘 Lentils are the **dry** weight. 🪵 Cassia is removed before blending and carries `~0`. 🍠 Beetroot is eaten, so it belongs in the totals — it is absent only because the amount is undecided; **weigh it and add it.** 🍋‍🟩 Lime is juice at the table and uncosted.*
+*Excludes ~1400 ml of water (assumed). 🫘 Lentils are the **dry** weight. 🪵 Cassia is removed before blending and carries `~0`. ✅ **🍠 Beetroot is now costed at its 427 g RAW weight** — roasting drives off water but takes no nutrients with it, and it is eaten, so it belongs in the totals. 🍋‍🟩 Lime is juice at the table and uncosted.*
 
 ---
 
@@ -97,16 +97,16 @@
 
 | Macro | Total | Micro | Total |
 |:------|------:|:------|------:|
-| Energy | 1172 kcal | Iron | 9.7 mg |
-| Protein | 40.0 g | Calcium | 328 mg |
-| Carbohydrates | 184 g | Zinc | 5.5 mg |
-| — of which sugars | 29.8 g | Magnesium | 204 mg |
-| Fat | 33.1 g | Potassium | 4146 mg |
-| — of which saturates | 14.9 g | Vitamin D | 0.0 µg |
-| Fibre | 35.8 g | Vitamin B12 | 0.0 µg |
-| Salt | 6.5 g | Folate | 983 µg |
+| Energy | 2382 kcal | Iron | 22.9 mg |
+| Protein | 86.8 g | Calcium | 694 mg |
+| Carbohydrates | 406 g | Zinc | 12.5 mg |
+| — of which sugars | 90.6 g | Magnesium | 500 mg |
+| Fat | 51.6 g | Potassium | 9510 mg |
+| — of which saturates | 28.2 g | Vitamin D | 0.0 µg |
+| Fibre | 81.7 g | Vitamin B12 | 0.0 µg |
+| Salt | 15.0 g | Folate | 2392 µg |
 
-*Whole recipe, three servings. Also **2351 µg vitamin A** — the highest in the project, and the reason the dish exists visually — and **287 µg vitamin K**, 246 µg of which is the 15 g of 🌿 parsley.*
+*Whole recipe as cooked — **3661 g across six servings**. Also **3553 µg vitamin A** and **559 µg vitamin K**. ⚠⚠ **81.7 g of fibre in one pot**, 13.6 g a serving, and **9.5 g of potassium**.*
 
 *FoodNoms collection: **Squash, Carrot, Cinnamon & Ginger Soup [08-12-26] ✴️**, written locally by `cli.js build` to [`../../examples/Squash Carrot Cinnamon and Ginger Soup.foodnoms`](../../examples/Squash%20Carrot%20Cinnamon%20and%20Ginger%20Soup.foodnoms). ⚠⚠ **The `BuildFoodNomsRecipe` download link is omitted deliberately: it returns HTTP 400** on the sparse-column rule — twelve rows carrying twelve different nutrient-name sets — and `RECIPE_NUTRITION_GENERATOR.md` says that is **not fixable for `ref`/`fdcId` rows.* **The local file is the working artifact; a broken URL is worse than none.** The same rule blocked the build-time cross-check, so these totals are **locally computed and NOT cross-checked.***
 
@@ -114,7 +114,7 @@
 
 *⚠ **USDA-derived, not FoodNoms-verified.** Micros are committed best-estimates and final.*
 
-*⚠ **Yield ≈ 1.8 kg**, not the 1500 g currently in the spec — the sealed cook evaporates nothing. **Weigh it and correct `totalServingSize`.***
+*✅ **Yield measured: 3375 g in the pot** (4240 g gross less pot B's 865 g tare) **plus 286 g of roasted 🍠 beetroot on top = 3661 g**, which is now the spec's `totalServingSize`. The project had no roasted-root-soup yield figure before this.*
 
 ---
 
@@ -160,14 +160,16 @@
 | 2026-12-09 | ⚠ **Total 🫒 oil was 15 g on a double batch**, the same absolute amount the single batch specified, so fat per serving lands near half the scaled plan. **Less oil means less surface heat transfer and less browning**, and under-roasting is this dish's main failure mode — buy the colour back with time rather than the clock. |
 | 2026-12-09 | ✅ **The late 🫚 ginger moved from off-the-heat to the table.** Better here than the design was: gingerol keeps its pungency with no heat exposure, and **at ~3.6 kg over six sittings a pot seasoned on day one is not the same on day three.** The table set is now 🍋‍🟩 lime, 🌿 parsley, 🫚 ginger and 🍠 beetroot — the most at-table seasoning this project has put on one dish. ⚠ Grate it fine; raw fibres show in a smooth purée. |
 | 2026-12-09 | 🍠 **Beetroot: 427 g in with 3.5 g oil, UNPEELED, own tray, weighed off the tray rather than by tare.** ✅✅ **This is the project's FIRST beetroot roasting figure** and, unlike the root tray, it is clean — one vegetable, **0.82 g oil per 100 g**, close to the reference rate. **Prediction: the formula says 22.6% (~330 g); if skin acts as the barrier the project's rule claims, expect high teens (~345–355 g).** Either result is informative. Yield pending. |
+| 2026-12-09 | ⚠⚠⚠ **🍠 BEETROOT: 427 g → 286 g, a 33.0% LOSS — and both predictions were wrong, one of them backwards.** The formula predicted **22.6%**; Claude predicted **high teens** on the grounds that skin is a barrier to water leaving. **It lost half again as much as the formula said.** ✅✅ **The likely mechanism is starch.** Butternut and sweet potato — the only two vegetables behind `loss% ≈ 24.6 − 0.0046 × load` — are **starch-storing roots, and gelatinised starch holds water. Beetroot stores sucrose and has no starch matrix**, so a sugar solution gives its water up freely where a starch gel does not. ⚠ A second contributor: 427 g is lighter than the formula's lightest point (548 g), and a linear fit probably understates loss as a tray empties. ⚠⚠ **This also undermines the skin-barrier claim**, which failed its first real test — it may be real and simply swamped, but it should not be leaned on. |
+| 2026-12-09 | ⚠⚠ **ROOTS: ~27.6% loss against 19.8% predicted**, back-calculated as ~1515 g out of 2092 g in from the finished soup weight, and **conditional on the five assumed rows.** ✅✅ **Both of today's figures came in far above the formula and in the same direction**, which says it is not a beetroot quirk. **The most likely single cause is that the roast ran longer than the cooks the formula was fitted on** — Claude advised extending it to buy back browning after the low oil, and longer at 220 °C means more water gone. **Roast DURATION looks like a missing term in a formula that only has tray load.** |
 | 2026-12-09 | ⚠ **Flagged, not verified: the loss formula may already mix peel states.** The butternut points were peeled and the project carries a skin-on food record for the purple sweet potato. **Peel status was never recorded as a variable when those points were fitted together.** Check the 2026-11-10 sweet potato cook before anyone leans on the formula again. |
 
 **Measurements this cook owes the project, none of which exist on file:**
 
 | Measurement | Why it matters |
 |:--|:--|
-| **Root tray, in and out** | ⚠ **Confounded, and worth taking anyway.** Standing wedges push loss up, skin-on pushes it down, and the formula's points are all peeled. A low number proves nothing; **~22% despite the skin proves the geometry worked.** Record it as a **skin-on** figure. |
-| **Finished soup weight** | There is **no roasted-root-soup yield figure** anywhere in the project, and `totalServingSize` is probably 1800 rather than 1500. |
-| **Roasted 🍠 beetroot weight** | Currently uncosted; once weighed it joins the totals, since it is eaten. |
+| ~~**Root tray, in and out**~~ | ✅ **Answered indirectly: ~27.6%**, back-calculated from the soup weight. ⚠ Still confounded and still conditional on the assumed rows. |
+| ~~**Finished soup weight**~~ | ✅ **Answered: 3375 g in the pot, 3661 g with the beetroot.** The project's first roasted-root-soup yield. |
+| ~~**Roasted 🍠 beetroot weight**~~ | ✅ **Answered: 427 g → 286 g, 33.0%.** Costed at the raw weight and now in the totals. |
 
-**⚠ Shopping before this cook:** 🫘 **red lentils** and 🌿 **parsley** are both ❓ unconfirmed in [`../../docs/PANTRY.md`](../../docs/PANTRY.md), and both are now load-bearing — the lentils carry the protein and go in first, the parsley carries most of the vitamin K.
+**⚠ Still owed, to turn the assumed rows into measured ones:** 💧 water, 🧊 stock, 🍶 miso, 🥥 coconut, 🫐 pepper, 🪵 cassia, 🌿 parsley and the **total** 🫚 ginger. Until then the root-tray loss figure stays conditional, because it is derived by subtracting those from the soup weight.
