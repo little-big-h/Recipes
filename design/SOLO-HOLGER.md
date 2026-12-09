@@ -136,7 +136,10 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
    > ⚠ **Keep the wedges 25–30 mm thick.** At 25 mm a wedge has a surface-to-volume ratio near 0.22 per mm against 0.24 for 25 mm dice — within 7%, so nothing is lost. Thinner and taller and they slump before the faces have set.
    > ⚠⚠ **This cook is a measurement. Weigh the root tray in and out.** `loss% ≈ 24.6 − 0.0046 × tray load in g` predicts **19.8% at 1050 g on one tray** and **22.2% split across two**. Low loss at high load is the signature of steaming rather than roasting, which is what the formula is really recording. **If the standing wedges come in near 22% at the full load, the geometry broke the relationship and the formula needs a footprint term rather than a mass term.**
    > ⚠⚠⚠ **🟣 Beetroot on its own tray regardless, peeled and diced — never a corner of a shared one. Betanin bleeds and will streak the squash and carrot**, undoing the pigment separation before the soup exists.
-2. **Bloom.** Warm **the remaining 5 g of 🫒 oil** in the pot, **🪵 cassia for 30 seconds**, then **12 g of the 🫚 ginger** for another 30. Stock in. ⚠⚠ **This fat is not optional and cannot come out of the tray's 10 g.** Cinnamaldehyde and gingerol are both fat-soluble; a dry pot extracts neither, which would remove the only reason the cassia is whole bark rather than ground.
+2. **Dry-toast, then bloom.** **🪵 Cassia in the EMPTY hot pot, dry, 30–60 seconds until it smells.** Then **the remaining 5 g of 🫒 oil** in, **🪵 cassia 30 seconds more**, then **12 g of the 🫚 ginger** for another 30. Stock in.
+   > ⚠⚠ **The 5 g of fat is not optional and cannot come out of the tray's 10 g.** Cinnamaldehyde and gingerol are both fat-soluble; a dry pot extracts neither, which would remove the only reason the cassia is whole bark rather than ground.
+   > ✅ **The dry-toast is the keepable half of a rejected idea** (Holger, 2026-12-09: spray and roast the cassia with the vegetables). Dry heat on bark develops toasted, woodier notes from the bark's own surface that an oil bloom alone does not. **Thirty seconds of that is development; forty minutes of it is loss.**
+   > ⚠ **Keep it short, and drop it first if the soup reads woody.** The brief is a restaurant soup where the cinnamon was *identifiable*; toasting moves the profile woody and away from bright recognisable cinnamon.
 3. **🫘 Lentils FIRST — 15–20 min, alone, until collapsed.** ⚠ They foam and catch; stir.
 4. **Roasted vegetables join for the last 10 min.** **Fish out the 🪵 cassia**, then blend.
 5. **Off the heat:** the remaining **8 g of 🫚 ginger** grated in, 🍶 miso whisked in, 🫐 pepper, 🧂 salt, 🥥 coconut milk if using.
@@ -172,6 +175,16 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 **✅✅ Split the ginger, and the reason is chemical.** Fresh ginger's pungency is **gingerol**, which converts to **zingerone** under prolonged heat — and zingerone is sweeter and far less pungent. **So ginger cooked from the start stops tasting of ginger and starts tasting of sweetness**, which in this soup is the one direction that needs no help. **12 g early for depth, 8 g grated in off the heat for the note he actually wants.**
 
 **✅ Bloom the cassia in fat.** Cinnamaldehyde is **fat-soluble**: 30 seconds in hot oil extracts far more than twenty minutes of simmering. ⚠ Not optional here — **cassia is hard bark that will defeat a domestic grinder**, so whole-and-bloomed is the only route to the flavour.
+
+**❌ Rejected: oiling the 🪵 cassia and roasting it on the tray** (Holger, 2026-12-09 — the idea being that surface oil would take up flavour in the oven and release it in the pot). The mechanism is the bloom's own mechanism, but every quantity goes the wrong way.
+
+- ⚠⚠ **Solvent volume, which is the decisive one.** A sprayed film on 5 g of bark — hard, low-surface-area, not absorbent, perhaps 30–50 cm² — is about **0.05–0.2 g of oil**. The pot bloom gives the same bark **5 g**, so **25 to 100 times more solvent**. **Extraction here is solvent-limited rather than time-limited**: a 0.1 g film saturates with cinnamaldehyde and then stops accepting more, so 40 minutes in 0.1 g of oil loses to 30 seconds in 5 g.
+- ⚠⚠ **220 °C for 40 minutes destroys the compound rather than extracting it.** Cinnamaldehyde boils at **248 °C**, so a thin film at 220 °C under moving air evaporates fast; and as an α,β-unsaturated aldehyde it oxidises to **cinnamic acid**, which is weakly sour and barely aromatic. **The bloom is 30 seconds deliberately. Forty minutes is eighty times longer.**
+- ⚠ **The carrier would not reach the soup.** The bark comes out before blending, so whatever stays in or on it leaves with it, and most of its sprayed oil runs onto the tray. The bloom's 5 g disperses through the pot and stays there.
+- ⚠⚠ **Brittleness is a real hazard.** Forty minutes dry at 220 °C makes bark snap rather than bend — and the reason this is whole bark is that a domestic grinder cannot reduce it, so a fragment that breaks off and survives into the blender will not be ground smooth either. **Grit in a purée.**
+- ⚠ Finding a 5 g piece of bark in 1050 g of roasted vegetables is also fiddly.
+
+✅ **What survived the idea is the dry-toast in step 2** — it happens in the vessel the oil stays in, and the bark never leaves the pot.
 
 **⚠ 🫐 Black pepper stays, though it is not one of the four.** It is invisible in the finished soup and it is what makes a sweet purée read as a course rather than a dessert.
 

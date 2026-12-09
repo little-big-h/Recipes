@@ -989,6 +989,17 @@ Order matters:
 
 Ground spices scorch easily. Have the next ingredient ready before the spice bloom starts.
 
+#### Hard whole spices (cassia bark, cinnamon quills): dry-toast briefly, THEN bloom
+
+**✅ 30–60 seconds dry in the empty hot pot until it smells, then the oil in and 30 seconds more.** Dry heat develops toasted, woodier notes from the bark's own surface that an oil bloom alone does not; the oil then extracts the fat-soluble aroma into a fat that stays in the dish. ⚠ **Keep it short, and drop the dry stage where bright recognisable cinnamon is the point** — toasting moves the profile woody.
+
+❌❌ **Do NOT oil hard whole spices and roast them on a tray with the vegetables.** Proposed 2026-12-09, rejected on four grounds — the mechanism is the bloom's own, but every quantity runs backwards:
+
+- ⚠⚠ **Solvent volume decides it.** A sprayed film on 5 g of bark (hard, low-surface-area, not absorbent, perhaps 30–50 cm²) is about **0.05–0.2 g of oil** against the bloom's **5 g** — **25 to 100 times less**. **This extraction is solvent-limited, not time-limited**: a thin film saturates and then stops accepting more, so **40 minutes in 0.1 g of oil loses to 30 seconds in 5 g.** The general rule: when a step is solvent-limited, more time buys nothing and more solvent buys everything.
+- ⚠⚠ **A long hot roast destroys these compounds.** Cinnamaldehyde boils at **248 °C**, so a thin film at 220 °C under moving air evaporates quickly, and as an α,β-unsaturated aldehyde it oxidises to **cinnamic acid** — weakly sour, barely aromatic. **A bloom is 30 seconds on purpose.** Aroma you can smell across the kitchen from a 40-minute roast is aroma that has left the food.
+- ⚠ **Whole spices are removed before serving, so a carrier on the spice is a carrier that leaves.** Oil on the bark goes out with the bark, or onto the tray. Oil in the pot disperses and stays.
+- ⚠⚠ **Brittleness, where the dish gets blended.** A long dry roast makes bark snap rather than bend. Hard bark is used whole precisely because a domestic grinder cannot reduce it — so a fragment that breaks off and reaches the blender will not be ground smooth either. **Grit in a purée.**
+
 ### Bloom curry paste
 
 For Thai curries: bloom the paste in oil for **1–2 minutes** until fragrant. This is the most critical step for curry-based dishes.
