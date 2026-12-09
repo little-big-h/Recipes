@@ -1,0 +1,10 @@
+{
+  "name": "Beetroot, roasted, unpeeled [09-12-26] ✴️",
+  "servings": 1,
+  "foodnoms": { "collectionType": 3, "totalServingSize": 286 },
+  "ingredients": [
+    { "fdcId": 169145, "grams": 427,
+      "note": "Raw unpeeled weight. USDA 169145 is the peeled edible portion - no skin-on beet record exists - so fibre and minerals here are slightly low. Diced, 3.5 g oil, own tray, 220 C alongside a root roast" },
+    { "ref": "Oil (Avocado)", "grams": 3.5, "note": "0.82 g per 100 g, sprayed" }
+  ]
+}
