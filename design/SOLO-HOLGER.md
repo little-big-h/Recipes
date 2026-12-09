@@ -108,7 +108,7 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 | Ingredient | Amount | Notes |
 |:-----------|-------:|:------|
 | 🎃 Butternut squash | 600 g | Peeled, 25 mm dice. **Roasted hard, not boiled** |
-| 🥕 Carrot | 300 g | Same tray |
+| 🥕 Carrot | 300 g | Same tray. ⚠ **2:1 squash to carrot** — see below |
 | 🧅 Onion | 150 g | Same tray |
 | 🫒 Avocado oil | 10 g | Tray, and blooming the cassia |
 | 🪵 Cassia bark (桂皮) | 5 g | **Bloom in the fat** — *(removed before blending)* |
@@ -117,8 +117,9 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 | 🧊 Vegetable stock cube | 5 g | Half a cube, ~600 ml water |
 | 🧂 Salt | 3 g | |
 | 🥥 Coconut milk, light (Kara) | 100 g | **Optional** — see below |
+| 🍋‍🟩 Lime | ¼ per bowl | **Juice only, no zest. At the table** — *(not costed)* |
 
-**Method.** Toss 🎃 squash, 🥕 carrot and 🧅 onion in the 🫒 oil and **roast at 220 °C for 35–40 min, until the edges are properly browned** — not merely soft. Meanwhile warm a little oil in the pot and **bloom the 🪵 cassia in it for 30 seconds**; add **12 g of the 🫚 ginger** for another 30, then the stock. Tip the roasted vegetables in, simmer 10 min, **fish out the cassia**, blend. Off the heat: the remaining **8 g of 🫚 ginger grated in**, 🫐 pepper, 🧂 salt, and 🥥 coconut milk if using.
+**Method.** Toss 🎃 squash, 🥕 carrot and 🧅 onion in the 🫒 oil and **roast at 220 °C for 35–40 min, until the edges are properly browned** — not merely soft. Meanwhile warm a little oil in the pot and **bloom the 🪵 cassia in it for 30 seconds**; add **12 g of the 🫚 ginger** for another 30, then the stock. Tip the roasted vegetables in, simmer 10 min, **fish out the cassia**, blend. Off the heat: the remaining **8 g of 🫚 ginger grated in**, 🫐 pepper, 🧂 salt, and 🥥 coconut milk if using. **🍋‍🟩 Lime is squeezed per bowl, not into the pot.**
 
 **Nutrition (whole recipe, ~1.1 kg):**
 
@@ -141,6 +142,8 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 
 **⚠⚠ What was cut, and why cutting it is the design.** An earlier draft built a full American pumpkin-spice blend — nutmeg, cloves, allspice, miso. **That was the wrong target.** ✅ **The tell is that Holger could identify the cinnamon in the restaurant soup: a pumpkin-spice blend is precisely the thing where no single spice is nameable.** Cloves would have been the worst of them — `PANTRY.md` records eugenol as *"dominating a dish irreversibly"* — so the blend would have buried exactly what the dish is for. **Four flavours, each identifiable.**
 
+**⚠ The 2:1 ratio is about body, not flavour.** Butternut carries the starch that makes this a soup; **carrot carries very little.** Past about 3:2 it thins out and needs the coconut milk to rescue it; below 2:1 the carrot stops being a named ingredient. ⚠⚠ **And the batch size is limited by tray space, not appetite** — a 40 × 30 cm tray holds **700–800 g in a single layer** and a crowded kilo steams. **900 g is already a full tray spread carefully; a bigger batch needs two.** ⚠ Crowding is fatal here specifically, because the roast is carrying all the complexity.
+
 **✅✅ Roast, do not boil — and here roasting serves the sweetness rather than fighting it**, which is the reverse of every other dish in this project. Caramelisation concentrates the sugars while Maillard adds the depth that stops a sweet soup being one-note. ⚠ **With only cassia and ginger in the pot, the roast is carrying all the complexity**, so under-roasting is the main way this fails.
 
 **✅✅ Split the ginger, and the reason is chemical.** Fresh ginger's pungency is **gingerol**, which converts to **zingerone** under prolonged heat — and zingerone is sweeter and far less pungent. **So ginger cooked from the start stops tasting of ginger and starts tasting of sweetness**, which in this soup is the one direction that needs no help. **12 g early for depth, 8 g grated in off the heat for the note he actually wants.**
@@ -148,5 +151,14 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 **✅ Bloom the cassia in fat.** Cinnamaldehyde is **fat-soluble**: 30 seconds in hot oil extracts far more than twenty minutes of simmering. ⚠ Not optional here — **cassia is hard bark that will defeat a domestic grinder**, so whole-and-bloomed is the only route to the flavour.
 
 **⚠ 🫐 Black pepper stays, though it is not one of the four.** It is invisible in the finished soup and it is what makes a sweet purée read as a course rather than a dessert.
+
+**✅✅ Balancing it — and the reframe matters: the goal is NOT less sweetness.** It is a bowl that does not cloy by the third spoonful, and done properly **balance lets you keep MORE sweetness, not less.** Four levers, in order of how much they move:
+
+1. **🍋‍🟩 Acid, the biggest.** ⚠⚠ **Lime juice only, never the zest.** Lemon brings mostly acid; **lime brings acid plus a strong identity, and that identity lives in the PEEL OIL** — α-terpineol and the pine-floral terpenes. **Lime juice is close to a plain acid; lime zest is not.** ⚠ Squeeze, do not grate, or the dish drifts toward Latin America: **lime and ginger is excellent, but lime and cinnamon is unconventional** — cinnamon's natural partners are apple, orange and lemon. ⚠ Acidity is comparable to lemon (pH ~2.0–2.35 against ~2.0–2.6) but reads slightly more sour, so use a touch less. **A quarter of a lime per bowl.**
+2. **🥥 Fat, which moderates sweetness by perception rather than chemistry** — it coats the palate and slows the rate at which sweetness registers. That is why restaurant versions are cream-finished, and it is the main argument for keeping the coconut milk.
+3. **✅ Bitterness, barely used anywhere in this project, and the cheapest source is already on the tray.** **Maillard products are bitter**, so taking **one corner of the squash genuinely dark rather than golden** buys bitterness and depth from an ingredient already bought. Same principle as the Cantonese char, at a tenth of the scale.
+4. **🫐 Black pepper**, already in — invisible, and what keeps a sweet purée reading as a course. ✅ **Toasted pumpkin seeds at the table** would add crunch, fat and toasted bitterness in one spoonful; ⚠ not confirmed in `PANTRY.md`.
+
+**⚠⚠ The acid goes in the BOWL, not the pot, and leftovers are the reason.** The aroma compounds are volatile and degrade with heat — **acid cooked into a pot that is then reheated keeps its sourness and loses its lift.** Per bowl is the only way it is still bright on day three. ✅ Consistent with the standing principle in `../docs/TECHNIQUES.md` → Seasoning.
 
 **⚠ 🥥 The coconut milk is the only real fat and is genuinely optional.** Dropping it costs ~120 kcal and ~12 g of saturated fat and loses some body. ⚠ A restaurant version was almost certainly cream-finished, so it is probably part of what he liked — but the roasted squash carries most of the texture alone.
