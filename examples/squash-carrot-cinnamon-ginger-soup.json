@@ -1,70 +1,18 @@
 {
   "name": "Squash, Carrot, Cinnamon & Ginger Soup [08-12-26] ✴️",
   "servings": 6,
-  "foodnoms": {
-    "collectionType": 3,
-    "totalServingSize": 3661
-  },
+  "foodnoms": { "collectionType": 3, "totalServingSize": 3375 },
   "ingredients": [
-    {
-      "ref": "Butternut Squash (Raw)",
-      "grams": 1185,
-      "note": "AS COOKED. Skin on, scrubbed, standing wedges, roasted hard. Costed against a peeled record - no skin-on butternut entry exists, so fibre and minerals here are slightly low"
-    },
-    {
-      "ref": "Carrot",
-      "grams": 448,
-      "note": "AS COOKED. 2.65 to 1 against squash, wider than the design's 2 to 1"
-    },
-    {
-      "ref": "Onion",
-      "grams": 459,
-      "note": "AS COOKED. 39 pct of squash weight against 25 pct planned"
-    },
-    {
-      "ref": "Oil (Avocado)",
-      "grams": 15,
-      "note": "AS COOKED. 10 g sprayed on the root trays, 5 g in the bloom. 0.48 g per 100 g of roots, half the reference rate"
-    },
-    {
-      "fdcId": 169145,
-      "grams": 427,
-      "note": "AS COOKED. Beetroot, unpeeled, own tray with 3.5 g oil, roasted 427 g to 286 g, a 33.0 pct loss. Raw weight costed - water leaves, nutrients do not. Spooned on top at the table, never blended"
-    },
-    {
-      "fdcId": 172420,
-      "grams": 200,
-      "note": "AS COOKED. Red lentils, dry, no soak, 6 min high pressure with the cassia and the early ginger, natural release"
-    },
-    {
-      "ref": "Ginger Root (Raw)",
-      "grams": 40,
-      "note": "ASSUMED TOTAL - 24 g confirmed into the bloom, the remainder grated fine at the table"
-    },
-    {
-      "fdcId": 170931,
-      "grams": 2,
-      "note": "ASSUMED - black pepper, scaled"
-    },
-    {
-      "ref": "Vegetable Stock Cube (Knorr)",
-      "grams": 10,
-      "note": "AS COOKED - one full 10 g cube"
-    },
-    {
-      "fdcId": 173468,
-      "grams": 7.5,
-      "note": "AS COOKED"
-    },
-    {
-      "ref": "White Miso",
-      "grams": 40,
-      "note": "AS COOKED - stirred in off the heat"
-    },
-    {
-      "fdcId": 170416,
-      "grams": 30,
-      "note": "ASSUMED - flat-leaf parsley, scaled, at the table, eaten so costed in full"
-    }
+    { "ref": "Butternut Squash (Raw)", "grams": 1185, "note": "skin on, standing wedges, roasted hard. Peeled record used - no skin-on entry exists" },
+    { "ref": "Carrot", "grams": 448, "note": "roasted" },
+    { "ref": "Onion", "grams": 459, "note": "roasted" },
+    { "ref": "Oil (Avocado)", "grams": 15, "note": "10 g on the trays, 5 g in the bloom" },
+    { "fdcId": 172420, "grams": 200, "note": "red lentils, dry, 6 min high pressure, natural release" },
+    { "ref": "Ginger Root (Raw)", "grams": 40, "note": "24 g bloomed, the rest grated at the table. Total assumed" },
+    { "fdcId": 170931, "grams": 2, "note": "black pepper. Assumed" },
+    { "ref": "Vegetable Stock Cube (Knorr)", "grams": 10, "note": "one full cube" },
+    { "fdcId": 173468, "grams": 7.5, "note": "salt" },
+    { "ref": "White Miso", "grams": 40, "note": "off the heat" },
+    { "fdcId": 170416, "grams": 30, "note": "flat-leaf parsley at the table. Assumed" }
   ]
 }

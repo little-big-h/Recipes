@@ -16,7 +16,7 @@
 | 🟢 | 🥕 Carrot *(lies flat — the one part of the tray that cannot stand)* | 448 g | 197 | **448 g** — 2.65 : 1, wider than design |
 | 🟡 | 🧅 Onion *(wedges cut through the root, which stand)* | 459 g | 174 | **459 g** — 39% of squash vs 25% planned |
 | 🟣 | 🫒 Avocado oil *(sprayed on the trays, plus the bloom)* | 15 g | 133 | **15 g** — 10 g trays (0.48 g/100 g), 5 g bloom |
-| 🟢 | 🍠 Beetroot *(diced, own tray; spooned on top, never blended in)* | 427 g | 184 | **427 g raw → 286 g roasted, a 33.0% loss** |
+| 🟢 | 🍠 Beetroot *(diced, own tray; spooned on top, never blended in)* | 427 g | — | **427 g raw → 286 g roasted, a 33.0% loss.** ⚠ **Costed in its OWN file, not here** |
 | 🟠 | 🪵 Cassia bark 桂皮 *(remove before blending)* | 10 g | ~0 | *assumed* |
 | 🟡 | 🫚 Ginger, fresh *(split: into the bloom, and the rest grated fine AT THE TABLE)* | 40 g | 32 | **24 g** in the bloom, rest at table — *total assumed* |
 | 🔵 | 🧊 Vegetable stock cube *(one full cube)* | 10 g | 32 | **10 g** |
@@ -27,7 +27,7 @@
 | 🔵 | 🥥 Coconut milk, light *(Kara — optional)* | — | — | **NOT USED this cook** |
 | ⚪ | 🍋‍🟩 Lime *(juice only, no zest; at table)* | ¼ per bowl | — | |
 | 🟢 | 🌿 Flat-leaf parsley *(chopped, at table, never stirred in)* | 30 g | 11 | *assumed* |
-| | **Total** | **~2.9 kg** | **~2118** | **3375 g pot + 286 g 🍠 beetroot = 3661 g** |
+| | **Total** | **~2.4 kg** | **~1934** | **3375 g in the pot** — 🍠 beetroot counted separately |
 
 *Legend: 🟢 Vegetables · 🟡 Aromatics · 🟠 Spices / Pastes · 🔵 Stock · 🟤 Protein · 🟣 Seasoning · ⚪ Acid*
 
@@ -97,16 +97,20 @@
 
 | Macro | Total | Micro | Total |
 |:------|------:|:------|------:|
-| Energy | 2118 kcal | Iron | 22.9 mg |
-| Protein | 84.2 g | Calcium | 694 mg |
-| Carbohydrates | 398 g | Zinc | 12.5 mg |
-| — of which sugars | 85.0 g | Magnesium | 500 mg |
-| Fat | 26.4 g | Potassium | 8942 mg |
-| — of which saturates | 4.4 g | Vitamin D | 0.0 µg |
-| Fibre | 80.9 g | Vitamin B12 | 0.0 µg |
-| Salt | 14.7 g | Folate | 2392 µg |
+| Energy | 1934 kcal | Iron | 19.5 mg |
+| Protein | 77.3 g | Calcium | 625 mg |
+| Carbohydrates | 357 g | Zinc | 11.0 mg |
+| — of which sugars | 56.1 g | Magnesium | 402 mg |
+| Fat | 25.6 g | Potassium | 7554 mg |
+| — of which saturates | 4.3 g | Vitamin D | 0.0 µg |
+| Fibre | 68.9 g | Vitamin B12 | 0.0 µg |
+| Salt | 13.9 g | Folate | 1927 µg |
 
-*Whole recipe as cooked — **3661 g across six servings**. Also **3553 µg vitamin A** and **559 µg vitamin K**. ⚠⚠ **80.9 g of fibre in one pot**, 13.5 g a serving, and **8.9 g of potassium**. ✅ **Dropping the 🥥 coconut took fat from 51.6 g to 26.4 g and saturates from 28.2 g to 4.4 g** — the design called it “the only real fat” and that is now measured: it was 95% of the saturated fat in the dish.*
+***The pot only — 3375 g across six servings.*** Also **3545 µg vitamin A** and **558 µg vitamin K**. ⚠⚠ **68.9 g of fibre**, 11.5 g a serving, and **7.6 g of potassium**.
+
+⚠⚠ **The 🍠 BEETROOT IS NOT IN THESE NUMBERS.** It is served on top, spooned per bowl, so it has its own file — [`../../examples/food-definitions/Beetroot, roasted, unpeeled [09-12-26] ✴️.foodnoms`](../../examples/food-definitions/) — carrying **286 g at 215 kcal, 12 g fibre, 1388 mg potassium and 465 µg folate.** **Log the two separately**, or the beetroot is counted twice. ✅ That also lets the portion vary per bowl, which a fixed 427 g inside the soup collection could not.
+
+✅ **Dropping the 🥥 coconut took fat from 51.6 g to 26.4 g and saturates from 28.2 g to 4.4 g** — the design called it “the only real fat” and that is now measured: **it was 95% of the saturated fat in the dish.**
 
 *FoodNoms collection: **Squash, Carrot, Cinnamon & Ginger Soup [08-12-26] ✴️**, written locally by `cli.js build` to [`../../examples/Squash Carrot Cinnamon and Ginger Soup.foodnoms`](../../examples/Squash%20Carrot%20Cinnamon%20and%20Ginger%20Soup.foodnoms). ⚠⚠ **The `BuildFoodNomsRecipe` download link is omitted deliberately: it returns HTTP 400** on the sparse-column rule — twelve rows carrying twelve different nutrient-name sets — and `RECIPE_NUTRITION_GENERATOR.md` says that is **not fixable for `ref`/`fdcId` rows.* **The local file is the working artifact; a broken URL is worse than none.** The same rule blocked the build-time cross-check, so these totals are **locally computed and NOT cross-checked.***
 
@@ -114,7 +118,7 @@
 
 *⚠ **USDA-derived, not FoodNoms-verified.** Micros are committed best-estimates and final.*
 
-*✅ **Yield measured: 3375 g in the pot** (4240 g gross less pot B's 865 g tare) **plus 286 g of roasted 🍠 beetroot on top = 3661 g**, which is now the spec's `totalServingSize`. The project had no roasted-root-soup yield figure before this.*
+*✅ **Yield measured: 3375 g in the pot** (4240 g gross less pot B's 865 g tare), which is the spec's `totalServingSize`; the roasted 🍠 beetroot adds **286 g** on top from its own file, for **3661 g of food in total**. The project had no roasted-root-soup yield figure before this.*
 
 ---
 
