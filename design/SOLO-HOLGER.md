@@ -116,25 +116,26 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 | 🫐 Black pepper | 1 g | Invisible, structural |
 | 🧊 Vegetable stock cube | 5 g | Half a cube, ~600 ml water |
 | 🧂 Salt | 3 g | |
+| 🍶 White miso | 20 g | **Off the heat, never boiled.** Grounds, does not compete |
 | 🥥 Coconut milk, light (Kara) | 100 g | **Optional** — see below |
 | 🍋‍🟩 Lime | ¼ per bowl | **Juice only, no zest. At the table** — *(not costed)* |
 
-**Method.** Toss 🎃 squash, 🥕 carrot and 🧅 onion in the 🫒 oil and **roast at 220 °C for 35–40 min, until the edges are properly browned** — not merely soft. Meanwhile warm a little oil in the pot and **bloom the 🪵 cassia in it for 30 seconds**; add **12 g of the 🫚 ginger** for another 30, then the stock. Tip the roasted vegetables in, simmer 10 min, **fish out the cassia**, blend. Off the heat: the remaining **8 g of 🫚 ginger grated in**, 🫐 pepper, 🧂 salt, and 🥥 coconut milk if using. **🍋‍🟩 Lime is squeezed per bowl, not into the pot.**
+**Method.** Toss 🎃 squash, 🥕 carrot and 🧅 onion in the 🫒 oil and **roast at 220 °C for 35–40 min, until the edges are properly browned** — not merely soft. Meanwhile warm a little oil in the pot and **bloom the 🪵 cassia in it for 30 seconds**; add **12 g of the 🫚 ginger** for another 30, then the stock. Tip the roasted vegetables in, simmer 10 min, **fish out the cassia**, blend. Off the heat: the remaining **8 g of 🫚 ginger grated in**, 🍶 miso whisked in, 🫐 pepper, 🧂 salt, and 🥥 coconut milk if using. **🍋‍🟩 Lime is squeezed per bowl, not into the pot.**
 
 **Nutrition (whole recipe, ~1.1 kg):**
 
 | Macro | Total | Micro | Total |
 |:------|------:|:------|------:|
-| Energy | 733 kcal | Vitamin A | **2286 µg** |
-| Protein | 12.8 g | Potassium | 3386 mg |
-| Carbohydrates | 114 g | Magnesium | 150 mg |
-| — of which sugars | 26.4 g | Calcium | 272 mg |
-| Fat | 25.7 g | Iron | 2.2 mg |
-| — of which saturates | 14.0 g | Zinc | 2.1 mg |
+| Energy | 771 kcal | Vitamin A | **2286 µg** |
+| Protein | 15.0 g | Potassium | 3386 mg |
+| Carbohydrates | 120 g | Magnesium | 150 mg |
+| — of which sugars | 27.7 g | Calcium | 272 mg |
+| Fat | 26.9 g | Iron | 2.2 mg |
+| — of which saturates | 14.2 g | Zinc | 2.1 mg |
 | Fibre | 24.2 g | Folate | 481 µg |
-| Salt | 5.2 g | | |
+| Salt | 6.4 g | | |
 
-⚠ **The 🪵 cassia is excluded from the totals** — it comes out before blending. ⚠ **Not cross-checked**: nine rows with nine nutrient-name sets trip the endpoint's sparse-column rule. ⚠ Yield is an estimate; **weigh it** and the project gets its first roasted-root-soup figure.
+⚠ **The 🪵 cassia is excluded from the totals** — it comes out before blending. ⚠ **Not cross-checked**: ten rows with ten nutrient-name sets trip the endpoint's sparse-column rule. ⚠ Yield is an estimate; **weigh it** and the project gets its first roasted-root-soup figure.
 
 ✅ **2286 µg of vitamin A is by a distance the highest in the project** — squash and carrot are both beta-carotene dense, and roasting concentrates rather than destroys it.
 
@@ -160,5 +161,20 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 4. **🫐 Black pepper**, already in — invisible, and what keeps a sweet purée reading as a course. ✅ **Toasted pumpkin seeds at the table** would add crunch, fat and toasted bitterness in one spoonful; ⚠ not confirmed in `PANTRY.md`.
 
 **⚠⚠ The acid goes in the BOWL, not the pot, and leftovers are the reason.** The aroma compounds are volatile and degrade with heat — **acid cooked into a pot that is then reheated keeps its sourness and loses its lift.** Per bowl is the only way it is still bright on day three. ✅ Consistent with the standing principle in `../docs/TECHNIQUES.md` → Seasoning.
+
+**✅✅ 🍶 Miso is in, and the rule it illustrates is worth more than the ingredient: it GROUNDS rather than COMPETES.** ⚠ It was cut in the rebuild alongside nutmeg, cloves and allspice — **but those three are competing spices and miso is a background.** It did not belong in that cut and was restored 2026-12-09.
+
+✅✅✅ **The same distinction answers why blended dried shiitake does NOT belong here, despite working well in the Corn, Kidney Bean & Roasted Broccoli Soup.** Three of the four reasons it worked there do not transfer:
+
+| | Corn soup | This soup |
+|:--|:--|:--|
+| Register | savoury — shiitake fits | **sweet, cassia-led — mushroom and cinnamon is not a pairing** |
+| Glutamate partner | miso present | ✅ now present too — **this objection dissolved** |
+| Colour cost | yellow → darker, dose capped at 25 g | ⚠⚠⚠ **vivid orange → brown-grey**, and the colour IS the 2286 µg of carotenoid |
+| Voices in the dish | many already | **four, deliberately** |
+
+⚠⚠ **Shiitake and cassia compete for the same slot** — both are the dish's defining non-vegetable flavour, and there is room for one. ✅ **A savoury squash soup with shiitake, ginger and miso and NO cassia is a genuinely good dish**; it is simply a different one.
+
+✅ **What transferred from that cook is the TECHNIQUE, not the ingredient** — blending rehydrated caps rather than steeping and straining keeps everything insoluble and sidesteps Lara's form objection. **Save it for the savoury version.**
 
 **⚠ 🥥 The coconut milk is the only real fat and is genuinely optional.** Dropping it costs ~120 kcal and ~12 g of saturated fat and loses some body. ⚠ A restaurant version was almost certainly cream-finished, so it is probably part of what he liked — but the roasted squash carries most of the texture alone.

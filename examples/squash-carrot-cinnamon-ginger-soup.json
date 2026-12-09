@@ -1,16 +1,60 @@
 {
   "name": "Squash, Carrot, Cinnamon & Ginger Soup [08-12-26] ✴️",
   "servings": 3,
-  "foodnoms": { "collectionType": 3, "totalServingSize": 1100 },
+  "foodnoms": {
+    "collectionType": 3,
+    "totalServingSize": 1100
+  },
   "ingredients": [
-    { "ref": "Butternut Squash (Raw)", "grams": 600, "note": "peeled, 25 mm dice, roasted hard" },
-    { "ref": "Carrot", "grams": 300, "note": "roasted on the same tray" },
-    { "ref": "Onion", "grams": 150, "note": "roasted with the roots" },
-    { "ref": "Oil (Avocado)", "grams": 10, "note": "tray and blooming the cassia" },
-    { "ref": "Ginger Root (Raw)", "grams": 20, "note": "SPLIT: 12 g early, 8 g grated in off the heat" },
-    { "fdcId": 170931, "grams": 1, "note": "black pepper" },
-    { "ref": "Vegetable Stock Cube (Knorr)", "grams": 5, "note": "half a cube" },
-    { "fdcId": 173468, "grams": 3, "note": "salt" },
-    { "ref": "UHT Coconut Milk LIGHT (Kara)", "grams": 100, "note": "optional finish" }
+    {
+      "ref": "Butternut Squash (Raw)",
+      "grams": 600,
+      "note": "peeled, 25 mm dice, roasted hard"
+    },
+    {
+      "ref": "Carrot",
+      "grams": 300,
+      "note": "roasted on the same tray"
+    },
+    {
+      "ref": "Onion",
+      "grams": 150,
+      "note": "roasted with the roots"
+    },
+    {
+      "ref": "Oil (Avocado)",
+      "grams": 10,
+      "note": "tray and blooming the cassia"
+    },
+    {
+      "ref": "Ginger Root (Raw)",
+      "grams": 20,
+      "note": "SPLIT: 12 g early, 8 g grated in off the heat"
+    },
+    {
+      "fdcId": 170931,
+      "grams": 1,
+      "note": "black pepper"
+    },
+    {
+      "ref": "Vegetable Stock Cube (Knorr)",
+      "grams": 5,
+      "note": "half a cube"
+    },
+    {
+      "fdcId": 173468,
+      "grams": 3,
+      "note": "salt"
+    },
+    {
+      "ref": "UHT Coconut Milk LIGHT (Kara)",
+      "grams": 100,
+      "note": "optional finish"
+    },
+    {
+      "ref": "White Miso",
+      "grams": 20,
+      "note": "stirred in off the heat"
+    }
   ]
 }
