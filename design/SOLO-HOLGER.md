@@ -111,7 +111,7 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 | 🫘 Red lentils, dry | 100 g | **No soak.** In with the stock, **before** the vegetables |
 | 🥕 Carrot | 300 g | Same tray. ⚠ **2:1 squash to carrot** — see below |
 | 🧅 Onion | 150 g | Same tray |
-| 🫒 Avocado oil | 10 g | Tray, and blooming the cassia |
+| 🫒 Avocado oil | **15 g** | **10 g on the root tray, 5 g in the pot for the bloom** — the 10 g is not spare |
 | 🪵 Cassia bark (桂皮) | 5 g | **Bloom in the fat** — *(removed before blending)* |
 | 🫚 Ginger, fresh | 20 g | **SPLIT: 12 g early, 8 g grated in off the heat** |
 | 🫐 Black pepper | 1 g | Invisible, structural |
@@ -124,13 +124,15 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 
 **Method.**
 
-1. **Roast — TWO trays: roots on one, 🟣 beetroot on the other.** 🎃 Squash cut into **triangular wedges 25–30 mm thick that stand upright on the tray**, 🥕 carrot and 🧅 onion (wedges cut through the root, which also stand) tossed in the 🫒 oil, **220 °C for 35–40 min until the edges are properly browned** — not merely soft.
+1. **Roast — TWO trays: roots on one, 🟣 beetroot on the other.** 🎃 Squash cut into **triangular wedges 25–30 mm thick that stand upright on the tray**, 🥕 carrot and 🧅 onion (wedges cut through the root, which also stand) tossed with **10 g of the 🫒 oil**, **220 °C for 35–40 min until the edges are properly browned** — not merely soft.
+   > ⚠⚠ **Toss in the large mixing bowl (tare 557 g), do not spray.** A spray lays down a few tenths of a gram per pass and cannot hit a weighed figure. **10 g on 1050 g of roots is 0.95 g per 100 g, which is the reference rate every point in the loss formula was measured at** — and that matters more than usual here, because under-oiling raises the loss on its own (the purple sweet potato ran at 0.36 g/100 g and lost more, not less). **Change the oil rate and the geometry in the same cook and the 22% test says nothing about standing wedges.**
+   > ✅ **Toss first, then stand them up.** Oil runs down to the bottom edge once they are standing, which is where it is wanted — the thin tray-contact edge is the only part at risk of sticking. The upper faces end up drier, and a dry surface is what browning needs anyway.
    > ✅ **Standing the squash is why 1050 g fits one tray.** The file’s 700–800 g single-layer limit is a proxy for *footprint*, and it holds only because diced vegetables lying flat take up tray area in proportion to their mass. A wedge on its edge has roughly half the footprint of the same mass lying flat, so the proportionality breaks. Upright also exposes both large faces to moving air at once, so there is no flip, and steam leaves a vertical face more easily than one pressed against the tray.
    > ⚠ **What it costs is conductive browning** — a face on preheated steel browns better than a face in air, and standing, the piece touches the tray only along a thin edge. For a blended soup it is total browned area that matters rather than one perfect face, so two air-browned faces should beat one metal face plus one pale top.
    > ⚠ **Keep the wedges 25–30 mm thick.** At 25 mm a wedge has a surface-to-volume ratio near 0.22 per mm against 0.24 for 25 mm dice — within 7%, so nothing is lost. Thinner and taller and they slump before the faces have set.
    > ⚠⚠ **This cook is a measurement. Weigh the root tray in and out.** `loss% ≈ 24.6 − 0.0046 × tray load in g` predicts **19.8% at 1050 g on one tray** and **22.2% split across two**. Low loss at high load is the signature of steaming rather than roasting, which is what the formula is really recording. **If the standing wedges come in near 22% at the full load, the geometry broke the relationship and the formula needs a footprint term rather than a mass term.**
    > ⚠⚠⚠ **🟣 Beetroot on its own tray regardless, peeled and diced — never a corner of a shared one. Betanin bleeds and will streak the squash and carrot**, undoing the pigment separation before the soup exists.
-2. **Bloom.** Warm a little oil in the pot, **🪵 cassia for 30 seconds**, then **12 g of the 🫚 ginger** for another 30. Stock in.
+2. **Bloom.** Warm **the remaining 5 g of 🫒 oil** in the pot, **🪵 cassia for 30 seconds**, then **12 g of the 🫚 ginger** for another 30. Stock in. ⚠⚠ **This fat is not optional and cannot come out of the tray's 10 g.** Cinnamaldehyde and gingerol are both fat-soluble; a dry pot extracts neither, which would remove the only reason the cassia is whole bark rather than ground.
 3. **🫘 Lentils FIRST — 15–20 min, alone, until collapsed.** ⚠ They foam and catch; stir.
 4. **Roasted vegetables join for the last 10 min.** **Fish out the 🪵 cassia**, then blend.
 5. **Off the heat:** the remaining **8 g of 🫚 ginger** grated in, 🍶 miso whisked in, 🫐 pepper, 🧂 salt, 🥥 coconut milk if using.
@@ -140,16 +142,18 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 
 | Macro | Total | Micro | Total |
 |:------|------:|:------|------:|
-| Energy | 1123 kcal | Vitamin A | **2288 µg** |
+| Energy | **1167 kcal** | Vitamin A | **2288 µg** |
 | Protein | **39.6 g** | Potassium | 4063 mg |
 | Carbohydrates | 183 g | Folate | 960 µg |
 | — of which sugars | 29.7 g | Iron | 8.7 mg |
-| Fat | 27.9 g | Magnesium | 215 mg |
-| — of which saturates | 14.4 g | Zinc | 4.0 mg |
-| Fibre | 35.4 g | Calcium | 290 mg |
+| Fat | **32.9 g** | Magnesium | **197 mg** |
+| — of which saturates | **14.9 g** | Zinc | **5.4 mg** |
+| Fibre | 35.4 g | Calcium | **307 mg** |
 | Salt | 6.4 g | | |
 
 ⚠ **The 🪵 cassia is excluded from the totals** — it comes out before blending. ⚠ **Not cross-checked**: eleven rows with eleven nutrient-name sets trip the endpoint's sparse-column rule. ⚠ Yield is an estimate; **weigh it** and the project gets its first roasted-root-soup figure.
+
+⚠⚠ **Regenerated 2026-12-09 after the oil was split 10 g tray / 5 g bloom** (`cli.js build`, `examples/squash-carrot-cinnamon-ginger-soup.json`). The oil accounts for the energy, fat and saturates moving. ⚠ **It does not account for magnesium 215 → 197, zinc 4.0 → 5.4 and calcium 290 → 307 — avocado oil carries no minerals, so those three figures were simply wrong before**, written from an earlier state of the spec. Everything else reproduced exactly. **USDA-derived, not FoodNoms-verified.**
 
 ✅ **2286 µg of vitamin A is by a distance the highest in the project** — squash and carrot are both beta-carotene dense, and roasting concentrates rather than destroys it.
 
@@ -157,7 +161,7 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 
 **⚠⚠ What was cut, and why cutting it is the design.** An earlier draft built a full American pumpkin-spice blend — nutmeg, cloves, allspice, miso. **That was the wrong target.** ✅ **The tell is that Holger could identify the cinnamon in the restaurant soup: a pumpkin-spice blend is precisely the thing where no single spice is nameable.** Cloves would have been the worst of them — `PANTRY.md` records eugenol as *"dominating a dish irreversibly"* — so the blend would have buried exactly what the dish is for. **Four flavours, each identifiable.**
 
-**⚠ The 2:1 ratio is about body, not flavour.** Butternut carries the starch that makes this a soup; **carrot carries very little.** Past about 3:2 it thins out and needs the coconut milk to rescue it; below 2:1 the carrot stops being a named ingredient. ⚠⚠ **And the batch size is limited by tray space, not appetite** — a 40 × 30 cm tray holds **700–800 g in a single layer** and a crowded kilo steams. **900 g is already a full tray spread carefully; a bigger batch needs two.** ⚠ Crowding is fatal here specifically, because the roast is carrying all the complexity.
+**⚠ The 2:1 ratio is about body, not flavour.** Butternut carries the starch that makes this a soup; **carrot carries very little.** Past about 3:2 it thins out and needs the coconut milk to rescue it; below 2:1 the carrot stops being a named ingredient. ⚠⚠ **Batch size is limited by tray FOOTPRINT, not by appetite or by mass** — and the 700–800 g single-layer figure applies to dice lying flat, which is not what this recipe does. **Standing the squash as upright wedges puts all 1050 g of roots on one tray** (step 1). ⚠ Crowding is still fatal here specifically, because the roast is carrying all the complexity — so if the wedges will not stand with gaps between them, split the tray and accept the extra washing-up.
 
 **✅✅ Roast, do not boil — and here roasting serves the sweetness rather than fighting it**, which is the reverse of every other dish in this project. Caramelisation concentrates the sugars while Maillard adds the depth that stops a sweet soup being one-note. ⚠ **With only cassia and ginger in the pot, the roast is carrying all the complexity**, so under-roasting is the main way this fails.
 
