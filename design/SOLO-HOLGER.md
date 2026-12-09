@@ -108,7 +108,7 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 | Ingredient | Amount | Notes |
 |:-----------|-------:|:------|
 | 🎃 Butternut squash | 600 g | Peeled, 25 mm dice. **Roasted hard, not boiled** |
-| 🫘 Red lentils, dry | 100 g | **No soak.** In with the stock, **before** the vegetables |
+| 🫘 Red lentils, dry | 100 g | **No soak. 6 min high pressure with the 🪵 cassia**, before the vegetables |
 | 🥕 Carrot | 300 g | Same tray. ⚠ **2:1 squash to carrot** — see below |
 | 🧅 Onion | 150 g | Same tray |
 | 🫒 Avocado oil | **15 g** | **10 g on the root tray, 5 g in the pot for the bloom** — the 10 g is not spare |
@@ -120,6 +120,7 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 | 🍶 White miso | 20 g | **Off the heat, never boiled.** Grounds, does not compete |
 | 🥥 Coconut milk, light (Kara) | 100 g | **Optional** — see below |
 | 🍋‍🟩 Lime | ¼ per bowl | **Juice only, no zest. At the table** — *(not costed)* |
+| 🌿 Flat-leaf parsley | **15 g** | Chopped, **scattered on at the table, never stirred in** — ⚠ ❓ not in [`../docs/PANTRY.md`](../docs/PANTRY.md) until today |
 | 🟣 Beetroot | to taste | **Peeled, diced, OWN TRAY.** On the soup, never blended in — *(not costed, weigh it)* |
 
 **Method.**
@@ -147,22 +148,24 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 4. **Fish out the 🪵 cassia the moment the pressure is down, while the pot is still thin lentil mash** — not after 850 g of roasted vegetables have gone in. Same job, far easier.
 5. **Roasted vegetables straight from the oven into the pot, and blend.** ✅ **They never needed the 10-minute simmer** — they leave a 220 °C oven fully soft, so simmering them only heated them through and cost 10 minutes of open-pot aroma loss. ⚠ **Judge the consistency here and add the held-back water to taste.**
 6. **Off the heat:** the remaining **8 g of 🫚 ginger** grated in, 🍶 miso whisked in, 🫐 pepper, 🧂 salt, 🥥 coconut milk if using.
-7. **At the table:** 🍋‍🟩 lime squeezed per bowl, 🟣 roasted beetroot spooned on top.
+7. **At the table:** 🍋‍🟩 lime squeezed per bowl, 🟣 roasted beetroot spooned on top, **🌿 parsley scattered last**. ⚠ **On top, never stirred in** — stirred through hot soup it wilts and dulls within a minute.
 
-**Nutrition (whole recipe, ~1.5 kg):**
+**Nutrition (whole recipe):** ⚠ **Yield ≈ 1.8 kg**, not the 1500 g in the spec — the sealed cook evaporates nothing. **Weigh it and correct `totalServingSize`.**
 
 | Macro | Total | Micro | Total |
 |:------|------:|:------|------:|
-| Energy | **1167 kcal** | Vitamin A | **2288 µg** |
-| Protein | **39.6 g** | Potassium | 4063 mg |
-| Carbohydrates | 183 g | Folate | 960 µg |
-| — of which sugars | 29.7 g | Iron | 8.7 mg |
-| Fat | **32.9 g** | Magnesium | **197 mg** |
-| — of which saturates | **14.9 g** | Zinc | **5.4 mg** |
-| Fibre | 35.4 g | Calcium | **307 mg** |
-| Salt | 6.4 g | | |
+| Energy | **1172 kcal** | Vitamin A | **2351 µg** |
+| Protein | **40.0 g** | Potassium | 4146 mg |
+| Carbohydrates | 184 g | Folate | 983 µg |
+| — of which sugars | 29.8 g | Iron | **9.7 mg** |
+| Fat | **33.1 g** | Magnesium | 204 mg |
+| — of which saturates | 14.9 g | Zinc | 5.5 mg |
+| Fibre | 35.8 g | Calcium | 328 mg |
+| Salt | 6.5 g | Vitamin K | **287 µg** |
 
 ⚠ **The 🪵 cassia is excluded from the totals** — it comes out before blending. ⚠ **Not cross-checked**: eleven rows with eleven nutrient-name sets trip the endpoint's sparse-column rule. ⚠ Yield is an estimate; **weigh it** and the project gets its first roasted-root-soup figure.
+
+⚠⚠ **Regenerated 2026-12-09 again, after 15 g of 🌿 parsley was added** (eaten, so costed in full). Cross-check: the endpoint **REJECTED** the request, HTTP 400 on the known sparse-column rule — **the file stands on the local computation and was NOT cross-checked.**
 
 ⚠⚠ **Regenerated 2026-12-09 after the oil was split 10 g tray / 5 g bloom** (`cli.js build`, `examples/squash-carrot-cinnamon-ginger-soup.json`). The oil accounts for the energy, fat and saturates moving. ⚠ **It does not account for magnesium 215 → 197, zinc 4.0 → 5.4 and calcium 290 → 307 — avocado oil carries no minerals, so those three figures were simply wrong before**, written from an earlier state of the spec. Everything else reproduced exactly. **USDA-derived, not FoodNoms-verified.**
 
@@ -198,6 +201,22 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 2. **🥥 Fat, which moderates sweetness by perception rather than chemistry** — it coats the palate and slows the rate at which sweetness registers. That is why restaurant versions are cream-finished, and it is the main argument for keeping the coconut milk.
 3. **✅ Bitterness, barely used anywhere in this project, and the cheapest source is already on the tray.** **Maillard products are bitter**, so taking **one corner of the squash genuinely dark rather than golden** buys bitterness and depth from an ingredient already bought. Same principle as the Cantonese char, at a tenth of the scale.
 4. **🫐 Black pepper**, already in — invisible, and what keeps a sweet purée reading as a course. ✅ **Toasted pumpkin seeds at the table** would add crunch, fat and toasted bitterness in one spoonful; ⚠ not confirmed in `PANTRY.md`.
+
+### 🌿 The green on top — parsley, and why not the others
+
+Asked 2026-12-09: parsley or basil, then bay in the lentils, then paprika. **Parsley, and no to the other three.** The soup is orange with magenta beetroot on it, so a green is the third colour; the constraint is that it must not fight cinnamon, ginger and lime.
+
+**✅ 🌿 Parsley, on three grounds.** It **holds its colour** on a hot surface. It **contributes genuine bitterness** — the balance axis named above as barely used anywhere in this project and the one this sweet soup needs. And it **asserts no cuisine**: myrcene and β-phellandrene read as green and peppery rather than as a country.
+
+**❌❌ Basil fails on two specific grounds.** It **blackens on hot soup within a minute or two** (polyphenol oxidase, accelerated by bruising), which destroys the only reason for adding a green at all. And its aroma is **methyl chavicol, anise-like, plus eugenol, clove-like** — which pushes straight back toward the mulled-spice character that was cut from this design when the nutmeg and allspice went. **Basil would reintroduce it through the garnish.**
+
+**⚠ 🌿 Coriander leaf is the one real alternative, and it is available precisely BECAUSE this is a solo dish** — the family aversions that would normally rule it out do not apply here. Lime, ginger and coriander is a coherent trio. ⚠ But coriander leaf is **decanal and (E)-2-decenal**, and **coriander *leaf* with cinnamon is not an established pairing** — coriander *seed* with cinnamon is, and that is a different compound set.
+
+**❌❌ Bay in the lentils: no, and the argument is the pressure cook's own.** **Sealed retention cuts both ways.** The reason pressure helps the cinnamon is that nothing escapes, and that applies equally to bay's **1,8-cineole** — so **bay is STRONGER at pressure than in an open pot.** Anything added to that sealed cook punches above its usual weight, which makes it the wrong vessel for an optional background aromatic. ⚠ **And the slot is occupied**: bay's job in a lentil pot is a resinous woody background, which is what the cassia is in there doing, and bay's eugenol overlaps the clove direction already cut. The dry-toast was dropped to protect the cinnamon's clarity; bay works against the same goal. ✅ Cooked plain and separately, bay would be the obvious choice — **these lentils are not cooked plain.**
+
+**❌ Paprika: no.** **No colour contrast** — orange-red on a deep-orange soup is invisible, so it cannot do the job the green is for. **Sweet paprika adds sweetness**, which is the direction this dish is balancing against. ⚠ **Smoked paprika is genuinely interesting**, since smoke is savoury and faintly bitter, **but it becomes a fifth named flavour and a dominant one** — a smoked soup rather than a cinnamon one. ⚠ It also drifts North African, where Anja's tagine already lives. ⚠ Both are ❓ in `../docs/PANTRY.md` and neither is in the cupboard.
+
+⚠⚠ **The 🌿 parsley is COSTED IN FULL, because it is eaten.** 15 g contributes **246 µg of the dish's 287 µg of vitamin K and 0.93 mg of its 9.7 mg of iron** — **the same mechanism as the 2026-11-18 lemongrass error, with the opposite conclusion.** That error cost iron to a herb the method fishes out; this is an iron-dense herb that goes in the mouth, so it counts. **The test is eaten or not eaten, not how small the weight is.**
 
 **⚠⚠ The acid goes in the BOWL, not the pot, and leftovers are the reason.** The aroma compounds are volatile and degrade with heat — **acid cooked into a pot that is then reheated keeps its sourness and loses its lift.** Per bowl is the only way it is still bright on day three. ✅ Consistent with the standing principle in `../docs/TECHNIQUES.md` → Seasoning.
 

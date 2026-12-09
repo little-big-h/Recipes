@@ -454,6 +454,15 @@ These were UK standing stock and/or are trivially available in Singapore, but **
   - File: `examples/food-definitions/Tamarind Paste (Swetha Telugu Foods).foodnoms`, map key `local:8C5E2A71-…`.
 - ❓ **Rice vinegar.**
 
+### Fresh herbs
+
+⚠⚠ **Nothing fresh-herb was recorded anywhere in this file before 2026-12-09** — the gap surfaced when the squash soup needed a green on top. All of the below are ❓ by default under the restocking rule, not known absent.
+
+- ❓ **Flat-leaf parsley** — **load-bearing in the Squash, Carrot, Cinnamon & Ginger Soup** (`design/SOLO-HOLGER.md`), 15 g scattered at the table. Costed against USDA `170416` “Parsley, fresh”: per 100 g **36 kcal, 2.97 g protein, 6.33 g carbohydrate, 3.3 g fibre**, and the two that matter at garnish weights — **vitamin K 1640 µg** and **iron 6.2 mg**. ⚠ At just 15 g that is **246 µg of vitamin K and 0.93 mg of iron**, so parsley is not nutritionally free the way a garnish weight suggests. Not in `tools/ingredient-map.json`; referenced by `fdcId`.
+- ❓ **Basil.** ⚠ **Poor choice for a hot soup regardless of stock** — polyphenol oxidase blackens it within a minute or two, and its methyl chavicol (anise) and eugenol (clove) push a cinnamon dish toward mulled spice. Fine cold or off the heat.
+- ❓ **Coriander leaf.** Cheap and everywhere in Singapore. ⚠ **Carries a family flag** — usable in solo dishes without constraint.
+- ❓ **Bay leaves.** ⚠⚠ **Note for pressure cooking specifically: bay is stronger sealed than in an open pot**, because the sealed vessel retains its 1,8-cineole instead of simmering it off. Dose below the open-pot habit, and do not add it to a sealed cook that already has another woody aromatic in it. Removed before serving, so it carries `—` in any nutrition table.
+
 ### Spices and pastes
 
 - 🛒 **Horseradish, prepared — absent, flagged 2026-11-26.** Wanted as a **table condiment for beetroot soup**, which is the borscht pairing Holger grew up with. Costed against USDA `173472`: per 100 g **48 kcal, 1.18 g protein, 0.69 g fat, 11.29 g carbohydrate, 3.3 g fibre**, 85.1% water. At a 25 g dose that is **12 kcal**, so it is nutritionally free and bought purely for the pungency. ⚠ **Fresh root is hard to find in Singapore; jarred prepared horseradish is the realistic buy** and the vinegar in it stabilises the pungency, which is an advantage here. ✅ **Most "wasabi" sold here is horseradish, mustard and colouring**, so a tube is the same allyl isothiocyanate under another name and is available everywhere. Food definition: `examples/food-definitions/Horseradish, prepared.foodnoms`. Method and the form-it-cold rule: `TECHNIQUES.md` and the beetroot soup recipe, step 11.
