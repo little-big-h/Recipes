@@ -115,7 +115,7 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 | 🪵 Cassia bark (桂皮) | 5 g | **Bloom in the fat** — *(removed before blending)* |
 | 🫚 Ginger, fresh | 20 g | **SPLIT: 12 g early, 8 g grated in off the heat** |
 | 🫐 Black pepper | 1 g | Invisible, structural |
-| 🧊 Vegetable stock cube | 5 g | Half a cube, **~850 ml water** ⚠ up from 600 |
+| 🧊 Vegetable stock cube | 5 g | Half a cube, **~700 ml water** ⚠⚠ **down from 850 because the lentils now cook SEALED and nothing evaporates** — hold water back and add at the blend |
 | 🧂 Salt | 3 g | |
 | 🍶 White miso | 20 g | **Off the heat, never boiled.** Grounds, does not compete |
 | 🥥 Coconut milk, light (Kara) | 100 g | **Optional** — see below |
@@ -136,14 +136,18 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
    > ⚠ **Keep the wedges 25–30 mm thick.** At 25 mm a wedge has a surface-to-volume ratio near 0.22 per mm against 0.24 for 25 mm dice — within 7%, so nothing is lost. Thinner and taller and they slump before the faces have set.
    > ⚠⚠ **This cook is a measurement. Weigh the root tray in and out.** `loss% ≈ 24.6 − 0.0046 × tray load in g` predicts **19.8% at 1050 g on one tray** and **22.2% split across two**. Low loss at high load is the signature of steaming rather than roasting, which is what the formula is really recording. **If the standing wedges come in near 22% at the full load, the geometry broke the relationship and the formula needs a footprint term rather than a mass term.**
    > ⚠⚠⚠ **🟣 Beetroot on its own tray regardless, peeled and diced — never a corner of a shared one. Betanin bleeds and will streak the squash and carrot**, undoing the pigment separation before the soup exists.
-2. **Dry-toast, then bloom.** **🪵 Cassia in the EMPTY hot pot, dry, 30–60 seconds until it smells.** Then **the remaining 5 g of 🫒 oil** in, **🪵 cassia 30 seconds more**, then **12 g of the 🫚 ginger** for another 30. Stock in.
+2. **Bloom.** Warm **the remaining 5 g of 🫒 oil** in the pot, **🪵 cassia 30 seconds**, then **12 g of the 🫚 ginger** for another 30. Stock and **~700 ml water** in.
    > ⚠⚠ **The 5 g of fat is not optional and cannot come out of the tray's 10 g.** Cinnamaldehyde and gingerol are both fat-soluble; a dry pot extracts neither, which would remove the only reason the cassia is whole bark rather than ground.
-   > ✅ **The dry-toast is the keepable half of a rejected idea** (Holger, 2026-12-09: spray and roast the cassia with the vegetables). Dry heat on bark develops toasted, woodier notes from the bark's own surface that an oil bloom alone does not. **Thirty seconds of that is development; forty minutes of it is loss.**
-   > ⚠ **Keep it short, and drop it first if the soup reads woody.** The brief is a restaurant soup where the cinnamon was *identifiable*; toasting moves the profile woody and away from bright recognisable cinnamon.
-3. **🫘 Lentils FIRST — 15–20 min, alone, until collapsed.** ⚠ They foam and catch; stir.
-4. **Roasted vegetables join for the last 10 min.** **Fish out the 🪵 cassia**, then blend.
-5. **Off the heat:** the remaining **8 g of 🫚 ginger** grated in, 🍶 miso whisked in, 🫐 pepper, 🧂 salt, 🥥 coconut milk if using.
-6. **At the table:** 🍋‍🟩 lime squeezed per bowl, 🟣 roasted beetroot spooned on top.
+   > ❌ **No dry-toast.** It was offered and dropped the same day (Holger, 2026-12-09: *“I want the cinnamon flavor”*). Dry heat develops toasted, woodier notes, which moves the profile away from the bright recognisable cinnamon the whole dish is reconstructing. **Correct call — the brief beats the technique.**
+3. **🫘 Lentils under PRESSURE with the 🪵 cassia and the early 🫚 ginger — 6 min high pressure, natural release.** Unattended, and it runs while the oven does.
+   > ✅ `../docs/TECHNIQUES.md` gives **lentils of any colour at 4–6 min**; take the top of the range, because these are a blended thickener and want to be fully collapsed, not al dente.
+   > ✅✅ **Sealing the cassia in is BETTER for the cinnamon, not worse** — which is the reverse of what it looks like. **A sealed vessel cannot lose volatiles**: in an open simmer cinnamaldehyde leaves with the steam, and sealed it condenses back. **It is also less total thermal exposure**, 6 min at 115–117 °C plus a declining release against 25–30 min at 100 °C in the open pot the old method used. And **115 °C extracts faster than 100 °C.**
+   > ✅ **The 🫚 ginger split survives.** Gingerol converts to zingerone faster at 115 °C, but conversion is exactly what the early 12 g is for — background warmth. The 8 g off the heat still carries the pungency.
+   > ⚠ **Red lentils foam**, and the manual lists foaming foods as able to clog the steam-release pipe (`../docs/TECHNIQUES.md`). At 100 g in ~700 ml this is about 15% of the pot, far under the ½ limit — and **the bloom's 5 g of oil suppresses foam**. Natural release, never quick, as always.
+4. **Fish out the 🪵 cassia the moment the pressure is down, while the pot is still thin lentil mash** — not after 850 g of roasted vegetables have gone in. Same job, far easier.
+5. **Roasted vegetables straight from the oven into the pot, and blend.** ✅ **They never needed the 10-minute simmer** — they leave a 220 °C oven fully soft, so simmering them only heated them through and cost 10 minutes of open-pot aroma loss. ⚠ **Judge the consistency here and add the held-back water to taste.**
+6. **Off the heat:** the remaining **8 g of 🫚 ginger** grated in, 🍶 miso whisked in, 🫐 pepper, 🧂 salt, 🥥 coconut milk if using.
+7. **At the table:** 🍋‍🟩 lime squeezed per bowl, 🟣 roasted beetroot spooned on top.
 
 **Nutrition (whole recipe, ~1.5 kg):**
 
@@ -199,7 +203,12 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 
 **✅✅ 🧄 Red lentils carry the protein, and they were chosen over silken tofu and soy milk on COLOUR.** The soup goes from **15 g of protein to 39.6 g** — 5 g a serving to 13 — for about 350 kcal. ✅ **Red lentils cook to a golden-orange and disappear into the purée, so they reinforce the carotenoid colour instead of diluting it.** ⚠⚠ **Silken tofu and soy milk are both off-white**: 300 g of either would visibly pale the one thing this dish is visually notable for. ⚠⚠ **Soy milk has a second problem — the 🍋‍🟩 lime goes in at the table**, and acid meeting soy protein in the bowl is exactly the case this project's rule covers (*"temper the hot broth into the jug of soy, never soy into the pot"*). **Tofu is safe from that; soy milk is not.** ✅ Squash with red lentil is long-established — `tools/js/examples/butternut-soup.json` is the tool's own reference recipe.
 
-⚠⚠ **Stage the cooking, do not start everything together.** The lentils need **15–20 min to collapse** and the roasted vegetables need **10**; running them together means simmering the roast for twice as long as it needs and **leaching the browned compounds back into the liquid.** ⚠ **And the stock rises from ~600 to ~850 ml** — 100 g of dry lentils drinks roughly 250 g of it.
+✅✅ **Run the lentils and the oven in PARALLEL, not in sequence** (Holger, 2026-12-09). The lentils go under pressure with the 🪵 cassia and the early 🫚 ginger — 6 min plus natural release is roughly 20–25 minutes including the climb, which fits inside the 35–40 minute roast with room. **The roasted vegetables are then blended straight out of the oven.**
+
+- ✅ **The real gain is that it is unattended.** Red lentils on the hob foam and catch and have to be stirred; sealed, they do not need watching at all.
+- ✅ **It also stops the roast being simmered.** The old method held the roasted vegetables in liquid for 10 minutes, which leached browned compounds back out for no benefit — they come out of the oven already soft.
+- ⚠⚠ **The water drops from ~850 to ~700 ml, and this is the one number the change forces.** The 850 figure was sized for 25–30 minutes of open simmering that would have boiled off 100–150 ml. **A sealed pot evaporates nothing**, so keeping 850 gives a thin soup. **Hold water back and add it at the blend** — that is recoverable and over-watering is not. 100 g of dry lentils still drinks roughly 250 g of what is there.
+- ⚠ **Yield rises, and `totalServingSize: 1500` in the spec is now probably low.** With no evaporation anywhere: 1314 g of ingredients plus ~700 ml water less roughly 200 g of roasting loss is about **1.8 kg**. **Weigh it and correct the figure**, since per-serving display depends on it. ⚠ Nutrition totals are unaffected — no ingredient mass moved, so there is nothing to rebuild.
 
 ✅ **Two effects on the 🪵 cassia cancel, so leave it at 5 g.** The lentils add bulk, which dilutes it — but they also **double the simmer, so the bark infuses twice as long.** Taste before adding more.
 
