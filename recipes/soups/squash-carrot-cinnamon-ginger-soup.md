@@ -12,7 +12,7 @@
 
 | Type | Ingredient | Planned | Est. kcal | Actual used |
 |:----:|:-----------|--------:|----------:|:------------|
-| 🟢 | 🎃 Butternut squash *(peeled, triangular wedges 25–30 mm thick that stand upright)* | 600 g | 289 | |
+| 🟢 | 🎃 Butternut squash *(**skin on, scrubbed**; triangular wedges 25–30 mm thick that stand upright)* | 600 g | 289 | |
 | 🟢 | 🥕 Carrot *(lies flat — the one part of the tray that cannot stand)* | 300 g | 132 | |
 | 🟡 | 🧅 Onion *(wedges cut through the root, which stand)* | 150 g | 57 | |
 | 🟣 | 🫒 Avocado oil *(10 g sprayed on the tray, 5 g in the pot)* | 15 g | 133 | |
@@ -57,13 +57,17 @@
 
 ## Method
 
-> **Prep.** Peel the 🎃 squash and cut it into **triangles 25–30 mm thick that will stand on their own edge**. 🥕 Carrot in batons, 🧅 onion in wedges cut through the root. 🍠 Beetroot peeled and diced, kept separate.
+> **Prep.** **Scrub the 🎃 squash — do not peel it** — and cut it into **triangles 25–30 mm thick that will stand on their own edge**. ✅ The skin softens completely at 220 °C and the soup is blended, so there is no texture risk; it also **holds the wedges together, so they slump later and stand more reliably**, and 600 g is now the as-bought weight rather than a peeled yield. 🥕 Carrot in batons, 🧅 onion in wedges cut through the root. 🍠 Beetroot peeled and diced, kept separate.
 
 1. **Roast — two trays, 220 °C, 35–40 min, until the edges are properly browned rather than merely soft.** **Spray the tray first**, then stand the 🎃 squash wedges on it; 🥕 carrot and 🧅 onion alongside. **🍠 Beetroot on its own tray.**
    - ✅ **Standing the squash is what puts all 1050 g of roots on one tray.** The 700–800 g single-layer figure is a proxy for *footprint*, and it holds only because dice lying flat take tray area in proportion to mass. A wedge on its edge has about half the footprint of the same mass lying flat.
    - ✅ **Spray, do not toss** — dose it by weighing the sprayer before and after on the 0.1 g scale. Nothing is handled after oiling, no oil is spent on faces that end up against the tray, and a thin sprayed film stays put where a thick tossed coat runs. ⚠ **Work from two or three directions**: pieces in rows shade each other, and before−after gives you the dose, not the evenness. ⚠ The 🥕 carrot lies flat, so toss that or spray and turn once.
+   - ⚠ **Skin-on changes two things and one of them is a cost.** ✅ The wedges hold their shape better, which is exactly what the standing arrangement needs. ⚠ But **roasted skin blends in as darker flecks and will dull the orange slightly** — and colour is load-bearing in this dish. The compensation is that **dark roasted skin delivers the bitterness named in the balance notes**, from an ingredient already bought.
    - ⚠⚠ **🍠 Beetroot on its own tray is necessary, not tidy.** Betanin bleeds and would streak the 🎃 squash and 🥕 carrot, undoing the pigment separation before the soup exists.
-   - ⚠ **Weigh the root tray in and out.** `loss% ≈ 24.6 − 0.0046 × tray load in g` predicts **19.8% at 1050 g on one tray** against **22.2% split over two**. Low loss at high load is the steaming signature, so **near 22% at the full load means the standing geometry beat the formula's mass term.**
+   - ⚠⚠ **Weigh the root tray in and out — but the test is no longer clean, because the 🎃 squash is now skin-on.** `loss% ≈ 24.6 − 0.0046 × tray load in g` predicts **19.8% at 1050 g on one tray** against **22.2% split over two**, and every point behind that formula was measured on **peeled** butternut. **Skin is a barrier to water leaving, so it pushes loss DOWN while the standing geometry, if it works, pushes loss UP. The two confounds run in opposite directions.**
+     - ⚠ **So a low figure is now uninterpretable** — it could mean the geometry did nothing, or that it worked and the skin cancelled it.
+     - ✅ **A high figure still proves something.** If it loses near 22% *despite* skin holding water in, the standing geometry worked, and worked harder than the formula's gap suggests.
+     - ⚠⚠ **Record it as a SKIN-ON figure either way.** The project's rule, already written on the beetroot soup: a skin-on number and a peeled number are not interchangeable and must not be banked as if they were.
 
 2. **Bloom.** Warm the remaining **5 g of 🫒 oil** in the pot. 🪵 **Cassia 30 seconds**, then **12 g of the 🫚 ginger** for another 30. 🧊 Stock and **~700 ml water** in.
    - ⚠⚠ **This fat cannot come out of the tray's 10 g.** Cinnamaldehyde and gingerol are both fat-soluble; a dry pot extracts neither, which removes the only reason the 🪵 cassia is whole bark rather than ground.
@@ -105,6 +109,8 @@
 *Whole recipe, three servings. Also **2351 µg vitamin A** — the highest in the project, and the reason the dish exists visually — and **287 µg vitamin K**, 246 µg of which is the 15 g of 🌿 parsley.*
 
 *FoodNoms collection: **Squash, Carrot, Cinnamon & Ginger Soup [08-12-26] ✴️**, written locally by `cli.js build` to [`../../examples/Squash Carrot Cinnamon and Ginger Soup.foodnoms`](../../examples/Squash%20Carrot%20Cinnamon%20and%20Ginger%20Soup.foodnoms). ⚠⚠ **The `BuildFoodNomsRecipe` download link is omitted deliberately: it returns HTTP 400** on the sparse-column rule — twelve rows carrying twelve different nutrient-name sets — and `RECIPE_NUTRITION_GENERATOR.md` says that is **not fixable for `ref`/`fdcId` rows.* **The local file is the working artifact; a broken URL is worse than none.** The same rule blocked the build-time cross-check, so these totals are **locally computed and NOT cross-checked.***
+
+*⚠⚠ **The 🎃 squash goes in unpeeled and is costed against a PEELED record**, because **no skin-on butternut entry exists** — USDA carries only branded prepped products, and `tools/ingredient-map.json` has none. Butternut skin is thin, a few percent of a scrubbed squash, and compositionally close to the flesh, **so the error is small and runs one way: the fibre and mineral figures here are slightly low.** Same treatment and same reasoning as the unpeeled beetroot in the Beetroot & Coconut Soup. Not worth building a record for, unlike sweet potato, where the skin is a meaningful fraction and the project does carry skin-on entries.*
 
 *⚠ **USDA-derived, not FoodNoms-verified.** Micros are committed best-estimates and final.*
 
@@ -153,7 +159,7 @@
 
 | Measurement | Why it matters |
 |:--|:--|
-| **Root tray, in and out** | Tests whether standing wedges break the loss formula's mass term — 19.8% says no, ~22% says yes. |
+| **Root tray, in and out** | ⚠ **Confounded, and worth taking anyway.** Standing wedges push loss up, skin-on pushes it down, and the formula's points are all peeled. A low number proves nothing; **~22% despite the skin proves the geometry worked.** Record it as a **skin-on** figure. |
 | **Finished soup weight** | There is **no roasted-root-soup yield figure** anywhere in the project, and `totalServingSize` is probably 1800 rather than 1500. |
 | **Roasted 🍠 beetroot weight** | Currently uncosted; once weighed it joins the totals, since it is eaten. |
 
