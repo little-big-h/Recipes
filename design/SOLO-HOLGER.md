@@ -108,34 +108,43 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 | Ingredient | Amount | Notes |
 |:-----------|-------:|:------|
 | 🎃 Butternut squash | 600 g | Peeled, 25 mm dice. **Roasted hard, not boiled** |
+| 🫘 Red lentils, dry | 100 g | **No soak.** In with the stock, **before** the vegetables |
 | 🥕 Carrot | 300 g | Same tray. ⚠ **2:1 squash to carrot** — see below |
 | 🧅 Onion | 150 g | Same tray |
 | 🫒 Avocado oil | 10 g | Tray, and blooming the cassia |
 | 🪵 Cassia bark (桂皮) | 5 g | **Bloom in the fat** — *(removed before blending)* |
 | 🫚 Ginger, fresh | 20 g | **SPLIT: 12 g early, 8 g grated in off the heat** |
 | 🫐 Black pepper | 1 g | Invisible, structural |
-| 🧊 Vegetable stock cube | 5 g | Half a cube, ~600 ml water |
+| 🧊 Vegetable stock cube | 5 g | Half a cube, **~850 ml water** ⚠ up from 600 |
 | 🧂 Salt | 3 g | |
 | 🍶 White miso | 20 g | **Off the heat, never boiled.** Grounds, does not compete |
 | 🥥 Coconut milk, light (Kara) | 100 g | **Optional** — see below |
 | 🍋‍🟩 Lime | ¼ per bowl | **Juice only, no zest. At the table** — *(not costed)* |
+| 🟣 Beetroot, roasted and diced | to taste | **ON the soup, never blended in** — *(not costed, weigh it)* |
 
-**Method.** Toss 🎃 squash, 🥕 carrot and 🧅 onion in the 🫒 oil and **roast at 220 °C for 35–40 min, until the edges are properly browned** — not merely soft. Meanwhile warm a little oil in the pot and **bloom the 🪵 cassia in it for 30 seconds**; add **12 g of the 🫚 ginger** for another 30, then the stock. Tip the roasted vegetables in, simmer 10 min, **fish out the cassia**, blend. Off the heat: the remaining **8 g of 🫚 ginger grated in**, 🍶 miso whisked in, 🫐 pepper, 🧂 salt, and 🥥 coconut milk if using. **🍋‍🟩 Lime is squeezed per bowl, not into the pot.**
+**Method.**
 
-**Nutrition (whole recipe, ~1.1 kg):**
+1. **Roast.** 🎃 Squash, 🥕 carrot and 🧅 onion tossed in the 🫒 oil, **220 °C for 35–40 min until the edges are properly browned** — not merely soft. ⚠ Roast 🟣 the beetroot separately, diced, on its own corner or tray.
+2. **Bloom.** Warm a little oil in the pot, **🪵 cassia for 30 seconds**, then **12 g of the 🫚 ginger** for another 30. Stock in.
+3. **🫘 Lentils FIRST — 15–20 min, alone, until collapsed.** ⚠ They foam and catch; stir.
+4. **Roasted vegetables join for the last 10 min.** **Fish out the 🪵 cassia**, then blend.
+5. **Off the heat:** the remaining **8 g of 🫚 ginger** grated in, 🍶 miso whisked in, 🫐 pepper, 🧂 salt, 🥥 coconut milk if using.
+6. **At the table:** 🍋‍🟩 lime squeezed per bowl, 🟣 roasted beetroot spooned on top.
+
+**Nutrition (whole recipe, ~1.5 kg):**
 
 | Macro | Total | Micro | Total |
 |:------|------:|:------|------:|
-| Energy | 771 kcal | Vitamin A | **2286 µg** |
-| Protein | 15.0 g | Potassium | 3386 mg |
-| Carbohydrates | 120 g | Magnesium | 150 mg |
-| — of which sugars | 27.7 g | Calcium | 272 mg |
-| Fat | 26.9 g | Iron | 2.2 mg |
-| — of which saturates | 14.2 g | Zinc | 2.1 mg |
-| Fibre | 24.2 g | Folate | 481 µg |
+| Energy | 1123 kcal | Vitamin A | **2288 µg** |
+| Protein | **39.6 g** | Potassium | 4063 mg |
+| Carbohydrates | 183 g | Folate | 960 µg |
+| — of which sugars | 29.7 g | Iron | 8.7 mg |
+| Fat | 27.9 g | Magnesium | 215 mg |
+| — of which saturates | 14.4 g | Zinc | 4.0 mg |
+| Fibre | 35.4 g | Calcium | 290 mg |
 | Salt | 6.4 g | | |
 
-⚠ **The 🪵 cassia is excluded from the totals** — it comes out before blending. ⚠ **Not cross-checked**: ten rows with ten nutrient-name sets trip the endpoint's sparse-column rule. ⚠ Yield is an estimate; **weigh it** and the project gets its first roasted-root-soup figure.
+⚠ **The 🪵 cassia is excluded from the totals** — it comes out before blending. ⚠ **Not cross-checked**: eleven rows with eleven nutrient-name sets trip the endpoint's sparse-column rule. ⚠ Yield is an estimate; **weigh it** and the project gets its first roasted-root-soup figure.
 
 ✅ **2286 µg of vitamin A is by a distance the highest in the project** — squash and carrot are both beta-carotene dense, and roasting concentrates rather than destroys it.
 
@@ -161,6 +170,16 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 4. **🫐 Black pepper**, already in — invisible, and what keeps a sweet purée reading as a course. ✅ **Toasted pumpkin seeds at the table** would add crunch, fat and toasted bitterness in one spoonful; ⚠ not confirmed in `PANTRY.md`.
 
 **⚠⚠ The acid goes in the BOWL, not the pot, and leftovers are the reason.** The aroma compounds are volatile and degrade with heat — **acid cooked into a pot that is then reheated keeps its sourness and loses its lift.** Per bowl is the only way it is still bright on day three. ✅ Consistent with the standing principle in `../docs/TECHNIQUES.md` → Seasoning.
+
+**✅✅ 🧄 Red lentils carry the protein, and they were chosen over silken tofu and soy milk on COLOUR.** The soup goes from **15 g of protein to 39.6 g** — 5 g a serving to 13 — for about 350 kcal. ✅ **Red lentils cook to a golden-orange and disappear into the purée, so they reinforce the carotenoid colour instead of diluting it.** ⚠⚠ **Silken tofu and soy milk are both off-white**: 300 g of either would visibly pale the one thing this dish is visually notable for. ⚠⚠ **Soy milk has a second problem — the 🍋‍🟩 lime goes in at the table**, and acid meeting soy protein in the bowl is exactly the case this project's rule covers (*"temper the hot broth into the jug of soy, never soy into the pot"*). **Tofu is safe from that; soy milk is not.** ✅ Squash with red lentil is long-established — `tools/js/examples/butternut-soup.json` is the tool's own reference recipe.
+
+⚠⚠ **Stage the cooking, do not start everything together.** The lentils need **15–20 min to collapse** and the roasted vegetables need **10**; running them together means simmering the roast for twice as long as it needs and **leaching the browned compounds back into the liquid.** ⚠ **And the stock rises from ~600 to ~850 ml** — 100 g of dry lentils drinks roughly 250 g of it.
+
+✅ **Two effects on the 🪵 cassia cancel, so leave it at 5 g.** The lentils add bulk, which dilutes it — but they also **double the simmer, so the bark infuses twice as long.** Taste before adding more.
+
+⚠ **🧄 Red lentils are ❓ unconfirmed in `../docs/PANTRY.md`**, under dried legumes never checked since the move. ⚠ Costed against USDA `172420` (*Lentils, raw*), the same generic record the project's butternut soup example uses for red lentils.
+
+**✅✅ 🟣 The beetroot goes ON the soup, never into it, and the reason is pigment arithmetic.** Beetroot's **betanin is magenta; squash and carrot are beta-carotene, orange.** Both sit in the warm half of the spectrum, so **blended they average to a dull brick-brown rather than reinforcing** — and betanin degrades toward brown under heat anyway. ✅✅ **The same beetroot roasted, diced and spooned on top CONTRASTS instead of averaging**, keeps the 2288 µg of carotenoid undiluted, and gives the bowl the only texture in a dish that otherwise goes entirely through a blender. ⚠ **Beetroot is a superb colour ingredient when it LEADS** — that is why the Beetroot & Coconut Soup drew Anja's 9.9 with colour named — **and a poor one as a minority in an orange base.** ⚠ Not costed until weighed.
 
 **✅✅ 🍶 Miso is in, and the rule it illustrates is worth more than the ingredient: it GROUNDS rather than COMPETES.** ⚠ It was cut in the rebuild alongside nutmeg, cloves and allspice — **but those three are competing spices and miso is a background.** It did not belong in that cut and was restored 2026-12-09.
 

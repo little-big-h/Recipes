@@ -3,13 +3,18 @@
   "servings": 3,
   "foodnoms": {
     "collectionType": 3,
-    "totalServingSize": 1100
+    "totalServingSize": 1500
   },
   "ingredients": [
     {
       "ref": "Butternut Squash (Raw)",
       "grams": 600,
       "note": "peeled, 25 mm dice, roasted hard"
+    },
+    {
+      "fdcId": 172420,
+      "grams": 100,
+      "note": "red lentils, dry, no soak, simmered with the stock before the roasted vegetables join"
     },
     {
       "ref": "Carrot",
