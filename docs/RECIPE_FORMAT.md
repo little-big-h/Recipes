@@ -233,6 +233,15 @@ shorthand. Use "at about 85 minutes" or "once stage 2 is underway
 
 ## Timeline
 
+> ⚠⚠⚠ **ENDPOINT BROKEN — checked 2026-12-09. `RenderTimeline` currently returns a BLANK chart.**
+> It answers **HTTP 200 with a valid ~35 KB SVG**, but the file contains **only black text glyphs**: title, legend entries, axis label. **There are no bars, no sync labels and no device colours in it at all** — no `rect` elements, none of the palette hexes below, and the only fill in the whole document is `rgb(0%,0%,0%)`.
+>
+> **It is not a parameter problem.** The repo's existing timeline URLs, including ones spot-checked as working on 2026-06-28, render identically blank today. **The endpoint changed, not the URLs.**
+>
+> **Until it is fixed: still embed the image** (the rule below stands, and the embed costs nothing), **but put a textual schedule table directly beneath it**, which this file already permits as a caption. The Squash, Carrot, Cinnamon & Ginger Soup shows the pattern.
+>
+> **To re-test:** fetch the SVG with `curl`, then check it for bars rather than trusting the HTTP status — `grep -c '<rect' file.svg` and `grep -oE 'fill="#[0-9A-Fa-f]{6}"' file.svg`. A blank chart and a good one are both HTTP 200 and both about 35 KB, so **size and status prove nothing.** To see it, render it in the pre-installed Chromium via an HTML wrapper with an `<img>` tag; a `fullPage` screenshot of the bare SVG times out, and `convert` has no `rsvg-convert` delegate in this container.
+
 **Every recipe's Timeline section embeds the rendered `RenderTimeline` image — always, not a textual-only table.** It renders at markdown view-time (the URL is the whole artifact; nothing is fetched or stored when you write it), so it costs essentially nothing to include. A textual schedule may sit *beneath* the image as a caption, but never *instead* of it.
 
 Rendered at markdown render-time via the Wolfram Cloud endpoint.

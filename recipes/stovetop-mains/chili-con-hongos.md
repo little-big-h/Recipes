@@ -1,4 +1,4 @@
-# Chili con Hongos
+# Chili con Hongos [07-12-26] ✴️
 
 *A **fusion** chili built on **pulled king oyster** — the stems shredded raw along their grain and browned hard, so the mushroom reads as shredded meat rather than as mushroom pieces. **Not authentic and not trying to be**: no Mexican dried chiles are available here, so the chile character comes from **gochugaru bloomed in fat** and the depth from **white miso**, against a **60 °C shiitake liquor** that carries the guanylate.*
 

@@ -1,4 +1,4 @@
-# Corn, Kidney Bean & Roasted Broccoli Soup
+# Corn, Kidney Bean & Roasted Broccoli Soup [08-12-26] ✴️
 
 *A **weeknight** corn soup — a ninth profile, outside the seven-profile matrix. Built around three things the lineage had never done: **unsoaked beans cooked pot-in-pot in the same cycle**, **dried shiitake blended whole into the soup** rather than steeped and strained, and **roasted broccoli meeting the soup in the bowl.** The last of those is the v2 the Cantonese corn soup argued for and never got.*
 

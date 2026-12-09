@@ -1,0 +1,160 @@
+# Squash, Carrot, Cinnamon & Ginger Soup [08-12-26] ✴️
+
+*A reconstruction of a restaurant **pumpkin-carrot soup** Holger liked, built from the one detail that gives the original away: **he could identify the cinnamon.** That means it was not a spice blend — a blend reads as "warm spice" and no single note survives it. So this is four flavours and no more: **🎃 roasted squash, 🥕 carrot, 🪵 cassia and 🫚 ginger**, with 🍶 miso as a background and 🍋‍🟩 lime at the table. **Every nutmeg-allspice-clove instinct was cut**, twice.*
+
+**⚠ Not yet cooked** — designed 2026-12-08, revised 2026-12-09. Numbers below are planned, not measured.
+
+> **Solo dish** — designed for Holger alone, three sittings. It was promoted here from [`../../design/SOLO-HOLGER.md`](../../design/SOLO-HOLGER.md) on 2026-12-09 so it appears in the recipes app, and it is rated normally from its first cook.
+
+---
+
+## Ingredients
+
+| Type | Ingredient | Planned | Est. kcal | Actual used |
+|:----:|:-----------|--------:|----------:|:------------|
+| 🟢 | 🎃 Butternut squash *(peeled, triangular wedges 25–30 mm thick that stand upright)* | 600 g | 289 | |
+| 🟢 | 🥕 Carrot *(lies flat — the one part of the tray that cannot stand)* | 300 g | 132 | |
+| 🟡 | 🧅 Onion *(wedges cut through the root, which stand)* | 150 g | 57 | |
+| 🟣 | 🫒 Avocado oil *(10 g sprayed on the tray, 5 g in the pot)* | 15 g | 133 | |
+| 🟢 | 🍠 Beetroot *(peeled, diced, own tray; spooned on top, never blended in)* | to taste | — | |
+| 🟠 | 🪵 Cassia bark 桂皮 *(remove before blending)* | 5 g | ~0 | |
+| 🟡 | 🫚 Ginger, fresh *(split: 12 g into the bloom, 8 g grated in off the heat)* | 20 g | 16 | |
+| 🔵 | 🧊 Vegetable stock cube *(half a 10 g cube, with ~700 ml water)* | 5 g | 16 | |
+| 🟤 | 🫘 Red lentils, dry *(no soak)* | 100 g | 352 | |
+| 🟠 | 🍶 White miso *(whisk in off heat, never boil)* | 20 g | 38 | |
+| 🟠 | 🫐 Black pepper | 1 g | 3 | |
+| 🟣 | 🧂 Salt | 3 g | 0 | |
+| 🔵 | 🥥 Coconut milk, light *(Kara — optional)* | 100 g | 132 | |
+| ⚪ | 🍋‍🟩 Lime *(juice only, no zest; at table)* | ¼ per bowl | — | |
+| 🟢 | 🌿 Flat-leaf parsley *(chopped, at table, never stirred in)* | 15 g | 5 | |
+| | **Total** | **~1.3 kg** | **~1172** | |
+
+*Legend: 🟢 Vegetables · 🟡 Aromatics · 🟠 Spices / Pastes · 🔵 Stock · 🟤 Protein · 🟣 Seasoning · ⚪ Acid*
+
+*Excludes ~700 ml of water. 🫘 Lentils are the **dry** weight. 🪵 Cassia is removed before blending and carries `~0`. 🍠 Beetroot is eaten, so it belongs in the totals — it is absent only because the amount is undecided; **weigh it and add it.** 🍋‍🟩 Lime is juice at the table and uncosted.*
+
+---
+
+## Timeline
+
+![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Oven%22%3A%5B%5B10%2C50%2C%22Roast%20roots%20220C%22%5D%5D%2C%22Instant%20Pot%22%3A%5B%5B22%2C48%2C%22Lentils%206%20min%20HP%22%5D%5D%2C%22Blend%22%3A%5B%5B50%2C55%2C%22Stick%20blender%20in%20pot%22%5D%5D%7D&syncs=%5B%7B%22t%22%3A48%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Cassia%20out%22%7D%2C%7B%22t%22%3A50%2C%22color%22%3A%22%238C7320%22%2C%22label%22%3A%22Roast%20veg%20in%22%7D%2C%7B%22t%22%3A58%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+
+> ⚠⚠ **The image above is currently blank, and it is not this recipe's fault.** Checked 2026-12-09: the `RenderTimeline` endpoint returns **HTTP 200 and a valid 35 KB SVG containing only black text glyphs** — title, legend and axis label — **with no bars, no sync labels and no device colours anywhere in the file.** The repo's own previously-verified URLs render identically blank, so **the endpoint has regressed since the 2026-06-28 spot-check** and every timeline in the project is affected. The textual schedule below is doing the work until it is fixed.
+
+**~58 minutes, two devices in parallel.** The oven run and the pressure cycle are deliberately concurrent — that is the whole shape of this cook.
+
+| Time | Oven | Instant Pot |
+|:--|:--|:--|
+| 0–10 | preheat to 220 °C; cut and spray | — |
+| 10–50 | 🎃🥕🧅 roots roast; 🍠 beetroot on its own tray | — |
+| 22–24 | | bloom 🪵 cassia, then 12 g 🫚 ginger |
+| 24–48 | | 🫘 lentils, **6 min high pressure, natural release** |
+| 48 | | 🪵 cassia out while the pot is still thin |
+| 50–55 | roots straight from the oven into the pot | blend |
+| 55–58 | | 🫚 ginger, 🍶 miso, 🥥 coconut off the heat |
+
+---
+
+## Method
+
+> **Prep.** Peel the 🎃 squash and cut it into **triangles 25–30 mm thick that will stand on their own edge**. 🥕 Carrot in batons, 🧅 onion in wedges cut through the root. 🍠 Beetroot peeled and diced, kept separate.
+
+1. **Roast — two trays, 220 °C, 35–40 min, until the edges are properly browned rather than merely soft.** **Spray the tray first**, then stand the 🎃 squash wedges on it; 🥕 carrot and 🧅 onion alongside. **🍠 Beetroot on its own tray.**
+   - ✅ **Standing the squash is what puts all 1050 g of roots on one tray.** The 700–800 g single-layer figure is a proxy for *footprint*, and it holds only because dice lying flat take tray area in proportion to mass. A wedge on its edge has about half the footprint of the same mass lying flat.
+   - ✅ **Spray, do not toss** — dose it by weighing the sprayer before and after on the 0.1 g scale. Nothing is handled after oiling, no oil is spent on faces that end up against the tray, and a thin sprayed film stays put where a thick tossed coat runs. ⚠ **Work from two or three directions**: pieces in rows shade each other, and before−after gives you the dose, not the evenness. ⚠ The 🥕 carrot lies flat, so toss that or spray and turn once.
+   - ⚠⚠ **🍠 Beetroot on its own tray is necessary, not tidy.** Betanin bleeds and would streak the 🎃 squash and 🥕 carrot, undoing the pigment separation before the soup exists.
+   - ⚠ **Weigh the root tray in and out.** `loss% ≈ 24.6 − 0.0046 × tray load in g` predicts **19.8% at 1050 g on one tray** against **22.2% split over two**. Low loss at high load is the steaming signature, so **near 22% at the full load means the standing geometry beat the formula's mass term.**
+
+2. **Bloom.** Warm the remaining **5 g of 🫒 oil** in the pot. 🪵 **Cassia 30 seconds**, then **12 g of the 🫚 ginger** for another 30. 🧊 Stock and **~700 ml water** in.
+   - ⚠⚠ **This fat cannot come out of the tray's 10 g.** Cinnamaldehyde and gingerol are both fat-soluble; a dry pot extracts neither, which removes the only reason the 🪵 cassia is whole bark rather than ground.
+   - ❌ **No dry-toast.** It was offered and dropped — dry heat develops woodier notes, and identifiable cinnamon is the brief.
+
+3. **🫘 Lentils in with the 🪵 cassia and the early 🫚 ginger. Seal — high pressure, 6 min, natural release.** Unattended, and it runs while the oven does.
+   - ✅ `TECHNIQUES.md` gives lentils of any colour at 4–6 min; take the top, because these are a blended thickener that wants full collapse.
+   - ✅✅ **Sealing the 🪵 cassia in is better for the cinnamon, not worse.** A sealed vessel cannot lose volatiles — in an open simmer cinnamaldehyde leaves with the steam. It is also **less** total thermal exposure than the open-pot route it replaced, and 115 °C extracts faster than 100 °C.
+   - ⚠ **Red lentils foam**, and the manual lists foaming foods as able to clog the release pipe. At 100 g in ~700 ml this is ~15% of the pot, well under the ½ limit, and the bloom's oil suppresses foam. **Never vent early.**
+
+4. **🪵 Cassia out the moment the pressure is down**, while the pot is still thin lentil mash — not after the vegetables go in.
+
+5. **Roasted vegetables straight from the oven into the pot, and blend.**
+   - ✅ **They never needed a simmer.** They leave a 220 °C oven fully soft, so holding them in liquid only leached browned compounds back out.
+   - ⚠ **Judge the consistency here** and add the held-back water to taste.
+
+6. **Off the heat:** the remaining **8 g of 🫚 ginger** grated in, 🍶 miso whisked in, 🫐 pepper, 🧂 salt, 🥥 coconut milk if using.
+   - ⚠ **🍶 Miso never boils.** ✅ The split 🫚 ginger is deliberate: gingerol converts to zingerone under heat, so the early 12 g gives background warmth and the late 8 g carries the pungency.
+
+7. **At the table:** 🍋‍🟩 lime squeezed per bowl, 🍠 roasted beetroot spooned on top, 🌿 parsley scattered last.
+   - ⚠ **🌿 Parsley on top, never stirred in** — stirred through hot soup it wilts and dulls within a minute.
+   - ⚠ **🍠 Beetroot on top, never blended.** Betanin is magenta and beta-carotene is orange; **they average to brick-brown rather than reinforcing.** Kept separate, the two colours are a dish.
+
+---
+
+## Nutrition
+
+| Macro | Total | Micro | Total |
+|:------|------:|:------|------:|
+| Energy | 1172 kcal | Iron | 9.7 mg |
+| Protein | 40.0 g | Calcium | 328 mg |
+| Carbohydrates | 184 g | Zinc | 5.5 mg |
+| — of which sugars | 29.8 g | Magnesium | 204 mg |
+| Fat | 33.1 g | Potassium | 4146 mg |
+| — of which saturates | 14.9 g | Vitamin D | 0.0 µg |
+| Fibre | 35.8 g | Vitamin B12 | 0.0 µg |
+| Salt | 6.5 g | Folate | 983 µg |
+
+*Whole recipe, three servings. Also **2351 µg vitamin A** — the highest in the project, and the reason the dish exists visually — and **287 µg vitamin K**, 246 µg of which is the 15 g of 🌿 parsley.*
+
+*FoodNoms collection: **Squash, Carrot, Cinnamon & Ginger Soup [08-12-26] ✴️**, written locally by `cli.js build` to [`../../examples/Squash Carrot Cinnamon and Ginger Soup.foodnoms`](../../examples/Squash%20Carrot%20Cinnamon%20and%20Ginger%20Soup.foodnoms). ⚠⚠ **The `BuildFoodNomsRecipe` download link is omitted deliberately: it returns HTTP 400** on the sparse-column rule — twelve rows carrying twelve different nutrient-name sets — and `RECIPE_NUTRITION_GENERATOR.md` says that is **not fixable for `ref`/`fdcId` rows.* **The local file is the working artifact; a broken URL is worse than none.** The same rule blocked the build-time cross-check, so these totals are **locally computed and NOT cross-checked.***
+
+*⚠ **USDA-derived, not FoodNoms-verified.** Micros are committed best-estimates and final.*
+
+*⚠ **Yield ≈ 1.8 kg**, not the 1500 g currently in the spec — the sealed cook evaporates nothing. **Weigh it and correct `totalServingSize`.***
+
+---
+
+## Design notes
+
+**✅✅ The brief came from one observation, and it ruled out almost everything.** Holger could **identify the cinnamon** in the restaurant original. A spice blend reads as "warm spice" and no component survives it, so the original cannot have been one. **Two separate attempts to add nutmeg, cloves and allspice were cut on that basis** — the second after the design had already been rebuilt once.
+
+**⚠ 2:1 squash to carrot is about body, not flavour.** Butternut carries the starch that makes this a soup; carrot carries very little. Past about 3:2 it thins and needs the coconut milk to rescue it; below 2:1 the carrot stops being a named ingredient.
+
+**✅ Roasting here serves the sweetness rather than fighting it**, which is the reverse of every other dish in this project. Caramelisation concentrates the sugars and Maillard adds the depth that stops a sweet soup being one-note. ⚠ **With only cassia and ginger in the pot, the roast carries all the complexity**, so under-roasting is the main way this fails.
+
+**✅✅ 🫘 Red lentils carry the protein, and they beat silken tofu and soy milk on COLOUR.** 15 g of protein becomes 40 for about 350 kcal. Red lentils cook to a golden-orange and disappear into the purée, **reinforcing the carotenoid colour**; tofu and soy milk are both off-white and 300 g of either would pale the one thing this dish is visually notable for. ⚠ Soy milk has a second problem — the 🍋‍🟩 lime goes in **at the table**, and acid meeting soy protein in the bowl is exactly the case the project's tempering rule covers.
+
+### Balancing a sweet soup
+
+1. **🍋‍🟩 Acid, the biggest lever — lime juice only, never zest.** Lime's identity lives in the **peel oil** (α-terpineol, the pine-floral terpenes); the juice is close to a plain acid. ⚠ **Lime and ginger is excellent; lime and cinnamon is unconventional** — cinnamon's natural partners are apple, orange and lemon — so squeezing rather than grating keeps the dish from drifting.
+2. **🥥 Fat moderates sweetness by perception rather than chemistry**, coating the palate and slowing the rate at which sweetness registers. That is why restaurant versions are cream-finished, and the main argument for keeping the coconut milk.
+3. **✅ Bitterness, barely used anywhere in this project, and the cheapest source is already on the tray.** Maillard products are bitter, so **taking one corner of the 🎃 squash genuinely dark rather than golden** buys bitterness and depth from an ingredient already bought.
+4. **🫐 Black pepper**, already in — invisible, and what keeps a sweet purée reading as a course.
+
+### 🌿 The green on top, and the three things rejected
+
+**✅ Parsley** holds its colour on a hot surface, **contributes genuine bitterness** (the axis above that this dish needs), and asserts no cuisine.
+
+**❌❌ Basil fails twice.** Polyphenol oxidase **blackens it on hot soup within a minute or two**, destroying the only reason to add a green; and its **methyl chavicol (anise) and eugenol (clove)** push straight back toward the mulled-spice character that was cut from this design. ⚠ 🌿 Coriander leaf is the one real alternative, available here because a solo dish is not bound by the family aversions — though coriander *leaf* with cinnamon is not an established pairing the way coriander *seed* is.
+
+**❌❌ Bay in the lentils: no, on the pressure cook's own argument.** **Sealed retention cuts both ways** — the vessel that keeps cinnamaldehyde in keeps bay's **1,8-cineole** in too, so **bay is stronger sealed than in an open pot**, and anything added there punches above its usual weight. ⚠ The slot is also occupied: a resinous woody background is what the 🪵 cassia is doing, and bay's eugenol overlaps the clove direction already cut. ✅ Cooked plain and separately, bay would be obvious — **these lentils are not cooked plain.**
+
+**❌ Paprika: no.** Orange-red on a deep-orange soup gives **no contrast**, so it cannot do the green's job. **Sweet paprika adds sweetness**, the direction this dish is balancing against. ⚠ Smoked is genuinely interesting — smoke is savoury and faintly bitter — but it **becomes a fifth and dominant named flavour**, and drifts North African where the tagine already lives.
+
+**❌ Oiling the 🪵 cassia and roasting it on the tray** was proposed and rejected on four grounds, the decisive one being **solvent volume**: a sprayed film on 5 g of hard bark is ~0.05–0.2 g of oil against the bloom's 5 g. **The extraction is solvent-limited, not time-limited** — a thin film saturates and stops accepting more, so 40 minutes in 0.1 g loses to 30 seconds in 5 g. ⚠ And cinnamaldehyde boils at **248 °C**, so 40 minutes at 220 °C evaporates it and oxidises the rest to weakly-sour cinnamic acid. **A bloom is 30 seconds on purpose.**
+
+---
+
+## Cook log
+
+| Date | Note |
+|:--|:--|
+| — | **Not yet cooked.** |
+
+**Measurements this cook owes the project, none of which exist on file:**
+
+| Measurement | Why it matters |
+|:--|:--|
+| **Root tray, in and out** | Tests whether standing wedges break the loss formula's mass term — 19.8% says no, ~22% says yes. |
+| **Finished soup weight** | There is **no roasted-root-soup yield figure** anywhere in the project, and `totalServingSize` is probably 1800 rather than 1500. |
+| **Roasted 🍠 beetroot weight** | Currently uncosted; once weighed it joins the totals, since it is eaten. |
+
+**⚠ Shopping before this cook:** 🫘 **red lentils** and 🌿 **parsley** are both ❓ unconfirmed in [`../../docs/PANTRY.md`](../../docs/PANTRY.md), and both are now load-bearing — the lentils carry the protein and go in first, the parsley carries most of the vitamin K.
