@@ -120,11 +120,11 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 | 🍶 White miso | 20 g | **Off the heat, never boiled.** Grounds, does not compete |
 | 🥥 Coconut milk, light (Kara) | 100 g | **Optional** — see below |
 | 🍋‍🟩 Lime | ¼ per bowl | **Juice only, no zest. At the table** — *(not costed)* |
-| 🟣 Beetroot, roasted and diced | to taste | **ON the soup, never blended in** — *(not costed, weigh it)* |
+| 🟣 Beetroot | to taste | **Peeled, diced, OWN TRAY.** On the soup, never blended in — *(not costed, weigh it)* |
 
 **Method.**
 
-1. **Roast.** 🎃 Squash, 🥕 carrot and 🧅 onion tossed in the 🫒 oil, **220 °C for 35–40 min until the edges are properly browned** — not merely soft. ⚠ Roast 🟣 the beetroot separately, diced, on its own corner or tray.
+1. **Roast — THREE trays.** 🎃 Squash, 🥕 carrot and 🧅 onion tossed in the 🫒 oil, **220 °C for 35–40 min until the edges are properly browned** — not merely soft. ⚠⚠ **1050 g of roots exceeds one tray**: the file’s single-layer limit is 700–800 g per 40 × 30 cm tray and a crowded tray steams. ⚠⚠⚠ **🟣 Beetroot on its OWN tray, peeled and diced — not a corner of a shared one. Betanin bleeds and will streak the squash and carrot**, undoing the pigment separation before the soup exists.
 2. **Bloom.** Warm a little oil in the pot, **🪵 cassia for 30 seconds**, then **12 g of the 🫚 ginger** for another 30. Stock in.
 3. **🫘 Lentils FIRST — 15–20 min, alone, until collapsed.** ⚠ They foam and catch; stir.
 4. **Roasted vegetables join for the last 10 min.** **Fish out the 🪵 cassia**, then blend.
