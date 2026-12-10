@@ -1,6 +1,6 @@
 # Chili con Hongos [07-12-26] ✴️
 
-*A **fusion** chili built on **king oyster cut into lardons** — the stems cut lengthwise into batons and browned hard, so the mushroom reads as **bacon** rather than as mushroom pieces. **Not authentic and not trying to be**: no Mexican dried chiles are available here, so the chile character comes from **gochugaru bloomed in fat** and the depth from **white miso**, against a **60 °C shiitake liquor** that carries the guanylate.*
+*A **fusion** chili built on **king oyster cut into lardons** — the stems cut lengthwise into batons and browned hard, so the mushroom reads as **bacon** rather than as mushroom pieces. **Not authentic and not trying to be**: no Mexican dried chiles are available here, so the chile character comes from **gochugaru bloomed in fat** and the depth from **white miso**, against **dried shiitake blended whole into the bean water**, which carries the guanylate and is eaten rather than strained out.*
 
 **⚠ Designed 2026-12-07, revised 2026-12-09. COOKING 2026-12-10.** ✅ Three techniques borrowed from a Catalan bean-and-mushroom recipe the night before — see the design note below.
 
@@ -14,7 +14,7 @@
 | 🟡 | 🧅 Onion, whole *(boiled with the beans, then BLENDED back in)* | 150 g | 57 | |
 | 🟡 | 🧄 Garlic, whole cloves *(boiled with the beans)* | 10 g | 14 | |
 | 🟠 | 🍃 Bay leaf *(ONE, removed before serving)* | 1 leaf | — | |
-| 🔵 | 🪵 Shiitake stems, frozen *(removed before serving)* | 150 g | — | |
+| 🔵 | 🪵 Dried shiitake, **caps only** *(stems trimmed off; blended into the bean water)* | 30 g | 89 | |
 | 🟢 | 🫑 Red bell peppers *(charred and peeled)* | 450 g | 141 | |
 | 🟣 | 🫒 Olive oil | 25 g | 221 | |
 | 🟡 | 🧅 Onion *(diced)* | 500 g | 190 | |
@@ -42,7 +42,7 @@
 
 ![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Instant+Pot%22%3a%5b%5b0%2c30%2c%22Shiitake+60C+steep%22%5d%2c%5b32%2c75%2c%22Kidney+beans+HP%22%5d%5d%2c%22Grill%22%3a%5b%5b0%2c20%2c%22Char+peppers%22%5d%2c%5b20%2c35%2c%22Steam+and+peel%22%5d%5d%2c%22Hands%22%3a%5b%5b35%2c55%2c%22Pull+stems+raw%22%5d%5d%2c%22Wok%22%3a%5b%5b55%2c70%2c%22Onion+to+deep+gold%22%5d%2c%5b70%2c73%2c%22Bloom+gochugaru%22%5d%2c%5b73%2c115%2c%22Simmer%22%5d%5d%2c%22Second+wok%22%3a%5b%5b100%2c115%2c%22Brown+pulled+stems%22%5d%5d%7d&syncs=%5b%7b%22t%22%3a30%2c%22color%22%3a%22%231E3A5F%22%2c%22label%22%3a%22Liquor+strained%22%7d%2c%7b%22t%22%3a75%2c%22color%22%3a%22%231F4D7A%22%2c%22label%22%3a%22Beans+in%22%7d%2c%7b%22t%22%3a115%2c%22color%22%3a%22%238C5A2B%22%2c%22label%22%3a%22Stems+folded+in%22%7d%2c%7b%22t%22%3a120%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Ready%22%7d%5d)
 
-**~120 minutes active-day**, plus the overnight 🫘 soak. **Two Instant Pot inner pots** — the 🪵 steep in the first, the 🫘 beans in the second, so the two never queue.
+**~120 minutes active-day**, plus the overnight 🫘 soak. ✅ **ONE Instant Pot now, not two** — dropping the 60 °C 🪵 steep removed a 30-minute stage and a whole vessel. ⚠ The timeline image above still shows the old two-pot schedule and is stale.
 
 ---
 
@@ -50,11 +50,19 @@
 
 > **The night before.** Soak the 🫘 kidney beans. ⚠ **Discard the soaking water.**
 
-1. **🪵 Shiitake liquor (Instant Pot, pot A).** Frozen stems straight in with ~600 g cold water, **Sous Vide 60 °C, 30 min.** ⚠⚠ **This temperature is the point, not convenience** — phosphomonoesterase destroys 5′-GMP at 40–50 °C and ribonuclease makes it at 60–70 °C, so a pot climbing from cold spends the climb in the destructive band. **Strain and keep the liquor. The stems are discarded** and are not in the nutrition.
+1. **🪵 Dried shiitake — rehydrate and blend, no separate stage.** Cover **30 g of dried caps** with hot water, leave 15–20 min, then **blend caps and soaking water together** and use the whole lot as part of the 🫘 beans' cooking liquid in step 3.
+   > ✅✅ **Changed 2026-12-10 (Holger), and it DELETES a stage rather than adding one.** The design used **frozen stems steeped at Sous Vide 60 °C for 30 minutes**, because phosphomonoesterase destroys 5′-GMP at 40–50 °C and ribonuclease makes it at 60–70, so a pot climbing from cold spends the climb in the destructive band. ⚠⚠⚠ **That entire argument applies to FROZEN mushroom only. Drying is itself the enzymatic step, so dried shiitake already carries its GMP** — which `../../docs/TECHNIQUES.md` already records. **Dried needs no 60 °C hold, no Sous Vide, and no second Instant Pot.**
+   > ✅✅ **And nothing is thrown away.** The old step strained the liquor and **discarded 150 g of stems**, which is why they were not in the nutrition at all. **Blended in, the mushroom is eaten and costed** — precedent from the Corn, Kidney Bean & Roasted Broccoli Soup, where blending dried caps whole rather than steeping and straining is on record as having worked well.
+   > ⚠ **Caps, not stems.** Dried stems stay woody even after blending — the corn soup trimmed them off for the same reason.
+   > ⚠ **30 g of dried is MORE mushroom than the old steep extracted, not less.** Dried shiitake is roughly a tenth of fresh weight, so 150 g of frozen stems was on the order of 15 g of dry matter, and only the soluble fraction of that ever reached the pot.
 
 2. **🫑 Char the peppers.** Under a hot grill until blackened in patches, ~20 min, turning. **Into a covered bowl for 15 min**, then peel. ⚠⚠ **The skin is the part that survives a long simmer and curls into tough strips — peeling is not cosmetic.**
 
-3. **🫘 Beans (Instant Pot, pot B) — with aromatics, not in bare water.** Soaked beans, fresh water, plus a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves** and **ONE 🍃 bay leaf**. **8 min high pressure, natural release.** ⚠ Never quick release.
+3. **🫘 Beans (Instant Pot) — in the blended 🪵 shiitake, with aromatics, not in bare water.** Soaked beans, the **blended shiitake from step 1**, more water to cover, plus a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves** and **ONE 🍃 bay leaf**. **8 min high pressure, natural release.** ⚠ Never quick release.
+   > ✅✅ **Cooking the beans IN the mushroom is better than adding liquor to the pot later, and sealed is the reason.** An open 40-minute simmer loses volatiles; a sealed vessel cannot. The beans also take the umami up from the inside over 8 minutes at 115 °C instead of meeting it at the end. ✅ **Nothing is lost to the swap** — step 7 already puts the beans in *with their water*, so all of it reaches the dish.
+   > ⚠ **Mushroom is near-neutral at about pH 6–6.5 and brings no salt, so this does NOT break the bean rule.** Acid and salt stop pectin solubilising; blended mushroom does neither.
+   > ⚠⚠ **Keep the blend THIN and stir before sealing.** 30 g of dried into the full bean liquid is dilute, which is the point — **a thick slurry would settle on the directly-heated base and scorch**, and beans already foam. At this dose the pot stays well under the half-fill line that foaming foods need.
+   > ⚠ **The bean pot is now doing four jobs** — cooking the beans, infusing them with mushroom, seasoning them with aromatics, and producing the onion that gets blended back as body. All four end up in the dish, so none is wasted, but it is worth knowing if something tastes off.
    > ✅✅ **Borrowed from *Mongetes amb Bolets*** (Catalan beans and mushrooms, *The Mushroom Hunter's Kitchen*, p. 199) — **the beans were cooking in water that flavoured nothing.** Aromatics season them from the inside at no cost, and **the book independently confirms this project's bean rule**: it salts only *after* the beans are tender, for the same reason we do — **salt and acid stop pectin solubilising.**
    > ⚠⚠ **ONE bay leaf, not the book's two, and that is a measured difference rather than caution.** Those beans **simmer open for 90 minutes**; ours are **sealed under pressure**, and a sealed vessel retains aromatics instead of boiling them off. **Bay is stronger at pressure than an open-pot recipe assumes.** Removed before serving, so it carries `—` in the table and nothing in the totals.
 
@@ -67,7 +75,7 @@
 
 6. **Bloom the spices — and have the tomatoes open first.** 🌰 Ground toasted cumin in, then **🌶️ gochugaru for 20–30 seconds on lowered heat.** ⚠⚠ **Never dry-toast gochugaru.** Flakes have enormous surface per gram and burn in about fifteen seconds, and its red is **capsanthin, a carotenoid that dry heat degrades to brown.** In fat both the colour and the capsaicin dissolve out and stain the whole pot. 🥫 Tomato paste, 2 min.
 
-7. **Build and simmer.** 🍅 Hand-crushed tomatoes — **the brake on the spices** — then the peeled 🫑 peppers, sliced 🍄‍🟫 caps, 🌿 oregano and the 🪵 liquor. 🫘 Beans with their water when they are ready. **Simmer uncovered until there are no puddles of free water left sitting on the surface — about 40 min.**
+7. **Build and simmer.** 🍅 Hand-crushed tomatoes — **the brake on the spices** — then the peeled 🫑 peppers, sliced 🍄‍🟫 caps and 🌿 oregano. 🫘 **Beans with all their liquid** when they are ready — that liquid is now carrying the 🪵 shiitake as well. **Simmer uncovered until there are no puddles of free water left sitting on the surface — about 40 min.**
    > ✅ **The doneness test is borrowed from the same book** (*Oyster Mushroom Chilaquiles*, p. 137–138): *“until there are no puddles of extra water released by the tomatoes left simmering in the sauce.”* ⚠ **That is something you can look at, where “40 min, to thick” is a clock and an adjective.** The tomatoes release water and the simmer is done when that water has gone — **which may be 30 minutes or 50, depending on the tomatoes.**
    > ✅✅ **Fish the boiled 🧅 onion out of the bean pot and blend it smooth with a ladle of bean liquid, then stir it in here.** The second borrowing from the Catalan recipe, where it is a **picada**: the aromatic that flavoured the beans comes back as **body** rather than going in the bin. ⚠ **This is a different onion doing a different job from step 5** — boiled-and-blended is texture, deep-gold is Maillard. Keep both.
    > ✅ **Optional, and the same idea taken further: blend toasted nuts in with it.** That is what a picada is. ⚠ **Pepitas or almonds rather than the book's pine nuts** — toasted nuts and seeds are exactly how a mole thickens, so it stays inside the fusion. ⚠ None of the three is in `../../docs/PANTRY.md`.
@@ -105,18 +113,18 @@ Holger brought *Mongetes amb Bolets* (**Catalan beans and mushrooms**, *The Mush
 
 | Macro | Total | Micro | Total |
 |:------|------:|:------|------:|
-| Energy | 2858 kcal | Iron | 50.4 mg |
-| Protein | 145 g | Calcium | 919 mg |
-| Carbohydrates | 500 g | Zinc | 21.9 mg |
-| — of which sugars | 86.5 g | Magnesium | 991 mg |
-| Fat | 42.5 g | Potassium | 13096 mg |
+| Energy | 2947 kcal | Iron | 50.9 mg |
+| Protein | 148 g | Calcium | 922 mg |
+| Carbohydrates | 522 g | Zinc | 24.2 mg |
+| — of which sugars | 87.1 g | Magnesium | 1030 mg |
+| Fat | 42.8 g | Potassium | 13557 mg |
 | — of which saturates | 5.1 g | Vitamin D | 0.6 µg |
-| Fibre | 130 g | Vitamin B12 | 0.0 µg |
-| Salt | 9.5 g | Folate | 2005 µg |
+| Fibre | 133 g | Vitamin B12 | 0.0 µg |
+| Salt | 9.5 g | Folate | 2054 µg |
 
 *Whole recipe, ~3.4 kg. ⚠ **Recomputed 2026-12-09** after the bean-pot aromatics were added — the 🧅 onion row rises 500 → 650 g and 🧄 garlic 40 → 50 g, which is **+71 kcal and +3 g of fibre**. ✅ **The 🍃 bay leaf is NOT in the totals**: it is fished out before serving, so it carries `—` in the ingredient table and nothing here. ⚠ **Cross-check REJECTED — HTTP 414, URL too long at 8256 chars**, so these totals are locally computed and **NOT cross-checked.** **USDA-derived, not FoodNoms-verified.***
 
-*⚠⚠ **130 g of fibre and 13.1 g of potassium across the pot** — 21.7 g of fibre a serving, which is among the highest in the project.*
+*⚠⚠ **133 g of fibre and 13.6 g of potassium across the pot** — 22.2 g of fibre a serving, which is among the highest in the project. ✅ **Recomputed again 2026-12-10**: the 🪵 shiitake went from 150 g of frozen stems **discarded and uncosted** to **30 g of dried caps blended in and eaten**, which adds **89 kcal, 3 g of fibre and 2.3 mg of zinc** that the dish previously threw away.*
 
 *FoodNoms collection: **Chili con Hongos [07-12-26] ✴️**. ⚠⚠ **The `BuildFoodNomsRecipe` link is currently REJECTED by the endpoint (HTTP 400)** — fourteen rows each declaring a different nutrient-name set trips the sparse-column rule, and the URL also runs to 8071 characters. **The local file `examples/Chili con Hongos.foodnoms` is the artifact**; it was written by `cli.js build` and is unaffected. **Not cross-checked.***
 
