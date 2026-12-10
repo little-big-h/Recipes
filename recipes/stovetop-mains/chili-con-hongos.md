@@ -2,7 +2,7 @@
 
 *A **fusion** chili built on **king oyster cut into lardons** — the stems cut lengthwise into batons and browned hard, so the mushroom reads as **bacon** rather than as mushroom pieces. **Not authentic and not trying to be**: no Mexican dried chiles are available here, so the chile character comes from **gochugaru bloomed in fat** and the depth from **white miso**, against **dried shiitake blended whole into the bean water**, which carries the guanylate and is eaten rather than strained out.*
 
-**⚠ Designed 2026-12-07, revised 2026-12-09. COOKING 2026-12-10.** ✅ Three techniques borrowed from a Catalan bean-and-mushroom recipe the night before — see the design note below.
+**⚠ Designed 2026-12-07, revised 2026-12-09 and 2026-12-10. COOKING 2026-12-11** (moved back a day; leftovers eaten 12-10). ✅ Three techniques borrowed from a Catalan bean-and-mushroom recipe the night before — see the design note below.
 
 ---
 
