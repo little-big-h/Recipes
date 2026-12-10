@@ -1209,6 +1209,26 @@ The vegetarian umami backbone. Kombu (dried kelp) supplies **glutamate**; shiita
 - **Acidity slows vegetable softening** — avoid braising delicate vegetables directly in heavily acidic sauce. Cook veg separately if texture matters.
 - Tomato paste benefits from blooming in hot oil (1 min) before adding liquid — deepens colour and umami.
 
+### ⚠⚠⚠ Sticking and tearing — and the rule in this file that causes it
+
+**Holger, 2026-12-10: mushrooms stick to the stainless wok, tear when moved, and the torn fragments burn.** He had been tossing constantly to prevent it. **The cause is this file's own late-oil rule.**
+
+✅✅✅ **OIL THE PAN EARLY. OIL THE MUSHROOMS LATE. They are different instructions and this file conflated them.**
+
+The rule — *“oil goes in late, dry mushroom drinks it like a sponge”* — is about not wasting oil **into the mushrooms**. It gets followed as **no oil in the pan at all**, which leaves bare hot steel against food with no fat between, and **stainless is the worst surface there is for that**: sugars and proteins concentrate at the contact point exactly as the water runs out, and weld. ⚠ **A film just sufficient to coat the metal is not enough for the sponge to drink**, and on hot steel it forms a release layer.
+
+⚠ **The source is less strict than we are.** *The Mushroom Hunter's Kitchen*, p. 42: *“make sure there is enough to coat the bottom of the pan and just barely coat the mushrooms... If the pan or the mushrooms look dry, add a little more oil. Otherwise, they won't cook well or evenly.”* It also notes that **even a dry or wet sauté may need some oil** to protect a nonstick coating.
+
+#### The tearing has the same answer as the crust
+
+✅✅ **Stuck food releases itself once the crust forms. Pulling at a piece that is still gripping tears it** — and the fragment then has enormous surface, no moisture, and scorches in seconds, which is where the burnt bits come from. **If something is gripping, give it another 20–30 seconds rather than forcing it.** ⚠ This is the opposite of the instinct that makes a cook toss, and it is why **stillness is not only a crust technique — it is the anti-tearing move.**
+
+#### Three more
+
+- ⚠⚠ **Preheat stainless properly before anything goes in — probably the single biggest cause.** Water test: a droplet should **bead and skitter**, not spread and hiss. **Food meeting a lukewarm stainless pan welds on**, and it has happened before the cook has done anything else wrong.
+- ✅ **Deglaze rather than scrape.** A splash of water lifts caught fond cleanly. ⚠⚠ **This project already does exactly this for onions** — the Corn, Kidney Bean & Roasted Broccoli Soup says *“a splash of water whenever it catches, scraped up”* — **and it was never carried across to mushrooms.** ⚠ Use it during the water phase, not once browning has started, or it undoes the browning.
+- ⚠ **Stainless is the hard case.** A **seasoned carbon-steel wok** is the traditional tool for this exact reason and would make the problem mostly disappear. Recorded as equipment, not as a fix for tonight.
+
 ### ⚠⚠ “It will steam” — what that actually costs
 
 **This file warns against crowding on almost every page and never says what steaming does.** Holger asked, 2026-12-10. The answer, and **one correction to this file's own wording.**
@@ -1318,9 +1338,11 @@ also sponges and will drink a lot of a 17%-salt liquid — a real hit to the sal
 side dish. **Cook first, season after:** soy goes on in the last two or three minutes, where
 it glazes rather than steams. Salt likewise.
 
-⚠ **Go in dry or barely oiled.** Raw mushrooms absorb oil greedily and release it again once
-the walls collapse, so oiling at the start wastes it and leaves them greasy. Dry-roast until
-the water has gone and colour starts, *then* toss with oil. This matters here, where dishes
+⚠ **The MUSHROOMS go in dry or barely oiled — but the PAN should not be bare.** Raw mushrooms
+absorb oil greedily and release it again once the walls collapse, so oiling *them* at the start
+wastes it and leaves them greasy. Dry-roast until the water has gone and colour starts, *then*
+toss with oil. ⚠⚠ **A film on the pan is a different thing from oil on the mushrooms, and leaving
+the pan bare is what makes them stick and tear on stainless** — see the sticking section above. This matters here, where dishes
 run on 2–5 g of oil.
 
 | Method | When | Settings |
