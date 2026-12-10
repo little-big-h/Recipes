@@ -1219,7 +1219,17 @@ The vegetarian umami backbone. Kombu (dried kelp) supplies **glutamate**; shiita
 3. **⚠ The liquor never gets reduced back onto the mushrooms.** This file calls that liquid *“the most concentrated flavour in the pan — free glutamate, nucleotides and sugars”*. Spread thin across a crowded tray it evaporates where it sits or scorches in patches, and never becomes the syrup that goes back through the pieces.
 4. **⚠⚠ Texture — and this corrects wording elsewhere in this file.** “Grey” is right. **“Rubbery” is right. But steamed mushrooms do NOT go soft, waterlogged or mushy** — **mushroom structure is chitin, which does not soften significantly in water and often firms up.** What is lost is **the crust and the contrast**: uniformly chewy-resistant instead of crisp outside and yielding inside.
 
-✅✅ **The reframing that makes it concrete: steaming is not a different outcome, it is a DELAY.** Leave a crowded tray in long enough and the water does go and browning does start — by which time the pieces are overcooked and badly shrunken. **So crowding does not cost you browning. It costs you the CHOICE: pale and properly cooked, or browned and overcooked. Browned-and-just-cooked is not available from a crowded tray at any duration.**
+✅✅ **The reframing that makes it concrete: steaming is not a different outcome, it is a DELAY.** Leave a crowded tray in long enough and the water does go and browning does start. **But what you get then is not an evenly browned tray.**
+
+⚠⚠⚠ **CORRECTED 2026-12-10, same day it was written. The first version of this section said the pieces would be “overcooked”, and Holger pushed back: you cannot really overcook a mushroom. He is right, and the correction follows from the chitin point written two sections below.** The ordinary overcooking failure is **structural collapse** — pectin dissolving in vegetables, starch over-hydrating in pasta. **Mushrooms have neither, so that route is closed.** The kitchen maxim is sound, and so is the advice that follows from it: **keep going until they are properly browned, because you will not ruin them the way you would ruin a courgette.**
+
+**What actually goes wrong on a crowded tray left in longer is not collapse but these three:**
+
+- **Shrinkage past the point you wanted.** They keep losing water and get smaller and denser. ⚠ **Whether that is a fault depends on the target** — press-and-sear exists precisely to make mushrooms denser and chewier, so “more shrunken” is sometimes the goal.
+- **Scorching, which is real and irreversible.** Once the surface is dry, brown goes to black and bitter fast. **That is burning, not overcooking.**
+- ✅✅ **UNEVENNESS — and this is the actual failure.** Water does not leave a pile uniformly. **The perimeter and the top dry first and start browning, then scorching, while the middle of the pile is still sitting wet at 100 °C.** So waiting does not deliver an evenly browned tray — **it delivers burnt edges and pale centres.** That is why the extra time does not rescue a crowded tray, and it has nothing to do with texture.
+
+⚠ **One flavour cost that does accrue with time**: volatiles keep leaving an open tray. **1-octen-3-ol, the compound that smells like mushroom, does not survive a long open roast.** The guanylate and glutamate do; the aroma does not.
 
 ✅✅ **And it is measurable, which is the convincing part.** Masala-Zwiebelkuchen, measured 10-11: **a crowded tray lost 16% and a spread one 22%**, same mushrooms and same oven. **The crowded tray is the one that KEPT its water** — that is the signature — and the roasting-loss row records the same relationship across every vegetable measured since.
 
