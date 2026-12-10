@@ -1367,7 +1367,10 @@ against sourness.** For a family table, drop the in-pan vinegar — the table al
 the lever, per observation 60.
 
 ⚠ **Crowding is the usual failure, in either method.** Trapped steam gives grey and rubbery
-instead of brown. Two trays beat one full one.
+instead of brown. Two trays beat one full one. ⚠⚠ **What steaming actually costs is written
+up above under “It will steam” — and note that “rubbery” is right where “waterlogged” or
+“mushy” would be wrong: chitin does not soften in water. What is lost is the crust, not the
+structure.**
 
 ⚠ **Frozen shiitake dumps far more water than fresh** — ice crystals rupture the cells — so
 the wok is the better tool for it: straight from frozen into a hot dry pan, spread out, let
