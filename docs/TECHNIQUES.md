@@ -1208,6 +1208,23 @@ The vegetarian umami backbone. Kombu (dried kelp) supplies **glutamate**; shiita
 - **Acidity slows vegetable softening** — avoid braising delicate vegetables directly in heavily acidic sauce. Cook veg separately if texture matters.
 - Tomato paste benefits from blooming in hot oil (1 min) before adding liquid — deepens colour and umami.
 
+### ⚠⚠ “It will steam” — what that actually costs
+
+**This file warns against crowding on almost every page and never says what steaming does.** Holger asked, 2026-12-10. The answer, and **one correction to this file's own wording.**
+
+**The mechanism: a wet surface is pinned near 100 °C.** While liquid water is present, essentially all the arriving energy goes into **latent heat of vaporisation — 2260 J per gram** — instead of raising the temperature. Crowding keeps the surface wet, because water released per unit of open tray area exceeds what can escape.
+
+1. **⚠⚠ No Maillard, and that is FLAVOUR rather than appearance.** Maillard needs roughly **140–150 °C** and caramelisation about **160 °C**; at 100 °C neither runs usefully. **The pyrazines, furans and thiophenes that make roasted mushroom taste meaty and nutty are never made at all.** A steamed mushroom does not taste like a paler roasted one — **it tastes boiled.**
+2. **⚠⚠ Volatiles leave with the steam.** Same mechanism as the sealed-vessel finding on the Squash soup, run backwards: **a sealed pot cannot lose aroma, and an open tray venting steam for half an hour is carrying aromatics out of the dish.**
+3. **⚠ The liquor never gets reduced back onto the mushrooms.** This file calls that liquid *“the most concentrated flavour in the pan — free glutamate, nucleotides and sugars”*. Spread thin across a crowded tray it evaporates where it sits or scorches in patches, and never becomes the syrup that goes back through the pieces.
+4. **⚠⚠ Texture — and this corrects wording elsewhere in this file.** “Grey” is right. **“Rubbery” is right. But steamed mushrooms do NOT go soft, waterlogged or mushy** — **mushroom structure is chitin, which does not soften significantly in water and often firms up.** What is lost is **the crust and the contrast**: uniformly chewy-resistant instead of crisp outside and yielding inside.
+
+✅✅ **The reframing that makes it concrete: steaming is not a different outcome, it is a DELAY.** Leave a crowded tray in long enough and the water does go and browning does start — by which time the pieces are overcooked and badly shrunken. **So crowding does not cost you browning. It costs you the CHOICE: pale and properly cooked, or browned and overcooked. Browned-and-just-cooked is not available from a crowded tray at any duration.**
+
+✅✅ **And it is measurable, which is the convincing part.** Masala-Zwiebelkuchen, measured 10-11: **a crowded tray lost 16% and a spread one 22%**, same mushrooms and same oven. **The crowded tray is the one that KEPT its water** — that is the signature — and the roasting-loss row records the same relationship across every vegetable measured since.
+
+⚠ **One caveat, so the rule is not over-applied: steaming on purpose is a legitimate technique.** The **wet sauté** above is deliberately boiling mushrooms in added water, and the book uses it to take milk caps *“from grainy to firm, juicy and almost crisp”*. **The warning is about unintended steaming during a step where browning was the goal**, not about steam as such.
+
 ### Mushroom cooking — the method reference
 
 **Source: *The Mushroom Hunter's Kitchen*, “Essential Mushroom Cooking Techniques”, pp. 42–45** (photographed 2026-12-10). The project had a well-developed wok method and no general reference; this is that reference. ✅✅ **Three of its rules independently confirm ones this project reached on its own, and one of them corrects us.**
