@@ -50,7 +50,7 @@ Recorded so a finished dish can be **weighed in its pot** and the yield read off
 | IKEA 2 L (Ø 19 cm, art. 20535) | **743 g** | 2026-09-24 |
 | IKEA 3 L | **995 g** | 2026-10-11 |
 | Small wok — **the stainless steel one** | **810 g** | 2026-10-15 (identified 2026-10-26) |
-| Large wok ⚠⚠ | **NOT WEIGHED** | — — flagged 2026-12-10. Weigh it empty and clean; it is used for mushrooms and greens and has no tare on file. |
+| Large wok — **SEASONED CARBON STEEL** | **NOT WEIGHED** ⚠ | Material recorded 2026-12-10 (Holger); it had never been on file. ⚠ Weigh it empty and clean.
 | Large mixing bowl | **557 g** | 2026-09-30 |
 | Large Pyrex bowl | **749 g** | 2026-09-30 |
 | Ceramic baking tray **A** — 🎃 **squash** | **654 g** | 2026-11-10 |
@@ -115,7 +115,8 @@ Recorded 2026-11-04, from Holger: **"base in Instant Pot, aromatics in the small
 | Vessel | Job |
 |:--|:--|
 | **Instant Pot** (inner pot tare **867 g**) | The base — stock, the bulk vegetables, the long cook, the blend-down |
-| **Small wok**, the stainless steel one (tare **810 g**) | Aromatics — onion, garlic, ginger, a tadka, anything browned |
+| **Small wok**, **stainless steel** (tare **810 g**) | Aromatics — onion, garlic, ginger, a tadka, anything browned. ✅ **And anything ACIDIC**: soy, vinegar, tomato. Stainless is inert; those are exactly what strips carbon-steel seasoning. |
+| **Large wok**, **seasoned carbon steel** (tare not taken) | 🍄 **Mushrooms** and greens — anything wanting a hard dry sear. ✅ **The seasoning is a polymerised oil layer that genuinely releases food, where stainless has nothing** — which is why mushrooms stick in the small wok and largely do not in this one. ⚠ Not PTFE: still preheat, still a film of oil. |
 
 **The consequence that matters: the fond ends up in the wok, not in the pot.** Browning aromatics is only worth doing if what sticks to the pan gets recovered, so **deglaze the wok with a ladle of the cooking liquid and pour it into the Instant Pot.** A plan that browns aromatics and then forgets this throws away the reason for browning them.
 
@@ -1227,7 +1228,8 @@ The rule — *“oil goes in late, dry mushroom drinks it like a sponge”* — 
 
 - ⚠⚠ **Preheat stainless properly before anything goes in — probably the single biggest cause.** Water test: a droplet should **bead and skitter**, not spread and hiss. **Food meeting a lukewarm stainless pan welds on**, and it has happened before the cook has done anything else wrong.
 - ✅ **Deglaze rather than scrape.** A splash of water lifts caught fond cleanly. ⚠⚠ **This project already does exactly this for onions** — the Corn, Kidney Bean & Roasted Broccoli Soup says *“a splash of water whenever it catches, scraped up”* — **and it was never carried across to mushrooms.** ⚠ Use it during the water phase, not once browning has started, or it undoes the browning.
-- ⚠ **Stainless is the hard case.** A **seasoned carbon-steel wok** is the traditional tool for this exact reason and would make the problem mostly disappear. Recorded as equipment, not as a fix for tonight.
+- ✅✅ **Stainless is the hard case, and this kitchen already owns the easy one.** The **large wok is seasoned carbon steel** — recorded 2026-12-10, after Claude advised buying one, not knowing. **The repo had never stated the large wok's material**, only ever describing the small one as “the stainless steel one”. ⚠⚠ **So the sticking-and-tearing problem is largely an artefact of using the wrong pan for the job: move mushrooms to the carbon steel.**
+- ⚠⚠ **A catch that follows, and it is in this file’s own method.** The wok mushroom sequence ends *“soy sauce, then a little Chinkiang black vinegar”* — **acid in the carbon steel wok.** A quick splash onto a hot pan that flashes off is tolerated; **what strips seasoning is acid that sits and simmers.** Keep it brief, do not let it pool.
 
 ### ⚠⚠ “It will steam” — what that actually costs
 
