@@ -1242,6 +1242,8 @@ The vegetarian umami backbone. Kombu (dried kelp) supplies **glutamate**; shiita
 3. **Undisturbed 3–5 min until they release their liquid. When it has boiled off completely, remove the top pan and salt.** Replace the weight and **sear undisturbed to deep brown, 5–10 min.**
 4. **Flip, a little more oil if needed, salt, re-weight, 5 more min.**
 
+✅✅ **Holger already does a version of this for “Oyster Mushroom Steaks”, pressing with a large silicone spatula** (2026-12-10) — the fourth technique in this book he had converged on independently. ⚠⚠ **But a spatula and a weighted pan do two different jobs, and the spatula only does one of them.** The book presses **undisturbed for 5–10 minutes**; five hand-presses of three seconds each is fifteen seconds of contact across a ten-minute sear, so **the spatula flattens them but does not press them WHILE they sear**, which is what builds an even crust. ✅ **The spatula keeps a job the pan cannot do, though: feeling the resistance drop is how you know the water has gone** — the exact moment the book marks for lifting the weight and salting. **Best version is both: press by hand early for the flattening and the feedback, then set the weighted pan on and leave it.** ⚠⚠ **“Oyster Mushroom Steaks” is not on disk anywhere in this project** — same position as Post-Workout Cream in the CLAUDE.md open questions. Two of Holger's own dishes exist only in conversation.
+
 #### Other methods, in brief
 
 | Method | Settings | Note |
