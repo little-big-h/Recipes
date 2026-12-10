@@ -50,6 +50,7 @@ Recorded so a finished dish can be **weighed in its pot** and the yield read off
 | IKEA 2 L (Ø 19 cm, art. 20535) | **743 g** | 2026-09-24 |
 | IKEA 3 L | **995 g** | 2026-10-11 |
 | Small wok — **the stainless steel one** | **810 g** | 2026-10-15 (identified 2026-10-26) |
+| Large wok ⚠⚠ | **NOT WEIGHED** | — — flagged 2026-12-10. Weigh it empty and clean; it is used for mushrooms and greens and has no tare on file. |
 | Large mixing bowl | **557 g** | 2026-09-30 |
 | Large Pyrex bowl | **749 g** | 2026-09-30 |
 | Ceramic baking tray **A** — 🎃 **squash** | **654 g** | 2026-11-10 |
@@ -1375,6 +1376,8 @@ sharper and do less.
 ⚠ **Vinegar in the pan plus vinegar at the table is two doses of acid, and Lara is flagged
 against sourness.** For a family table, drop the in-pan vinegar — the table already carries
 the lever, per observation 60.
+
+✅✅ **Judge a wok by its FLAT BASE, not by its size** (2026-12-10). The sloped sides run far cooler than the base and **only the base browns**, so moving to a bigger wok helps exactly as much as its flat bottom is bigger — usually far less than the difference in overall size suggests. **Decision rule: more than one layer deep on the flat part, move; otherwise the bigger wok buys nothing.** ⚠ A larger wok on the same domestic burner also has a proportionally cooler periphery, which is more surface to park mushrooms on by accident once the water has gone and what they need is contact with hot metal. ⚠⚠ **A microwave pre-dry weakens the whole crowding argument**, since the failure is driven by the water-release phase — mushrooms that went in matte are already past it.
 
 ⚠ **Crowding is the usual failure, in either method.** Trapped steam gives grey and rubbery
 instead of brown. Two trays beat one full one. ⚠⚠ **What steaming actually costs is written
