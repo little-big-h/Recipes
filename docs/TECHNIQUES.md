@@ -1229,7 +1229,10 @@ The rule — *“oil goes in late, dry mushroom drinks it like a sponge”* — 
 - ⚠⚠ **Preheat stainless properly before anything goes in — probably the single biggest cause.** Water test: a droplet should **bead and skitter**, not spread and hiss. **Food meeting a lukewarm stainless pan welds on**, and it has happened before the cook has done anything else wrong.
 - ✅ **Deglaze rather than scrape.** A splash of water lifts caught fond cleanly. ⚠⚠ **This project already does exactly this for onions** — the Corn, Kidney Bean & Roasted Broccoli Soup says *“a splash of water whenever it catches, scraped up”* — **and it was never carried across to mushrooms.** ⚠ Use it during the water phase, not once browning has started, or it undoes the browning.
 - ✅✅ **Stainless is the hard case, and this kitchen already owns the easy one.** The **large wok is seasoned carbon steel** — recorded 2026-12-10, after Claude advised buying one, not knowing. **The repo had never stated the large wok's material**, only ever describing the small one as “the stainless steel one”. ⚠⚠ **So the sticking-and-tearing problem is largely an artefact of using the wrong pan for the job: move mushrooms to the carbon steel.**
-- ⚠⚠ **A catch that follows, and it is in this file’s own method.** The wok mushroom sequence ends *“soy sauce, then a little Chinkiang black vinegar”* — **acid in the carbon steel wok.** A quick splash onto a hot pan that flashes off is tolerated; **what strips seasoning is acid that sits and simmers.** Keep it brief, do not let it pool.
+- ✅✅✅ **THE RULE, corrected by Holger the same evening after cooking on it: the carbon-steel wok is for DRY, HIGH-HEAT SEARING ONLY. Anything wet, sweet, salty or acidic goes in the stainless, or off the heat. Transfer the mushrooms to the sauce — never bring the sauce to the sear.**
+  - ⚠⚠ **Claude first wrote this as “keep acid brief”. The line is wider than acid.** Holger: *“splashing the mushrooms with soy sauce in the big wok is not a good idea as the soy sauce remains cling to the wok. If I want soy-sauce-soaked mushrooms, I should have the soy sauce in the smaller wok and transfer the browned mushrooms from the big to the small wok.”*
+  - **Why soy behaves worse on carbon steel than on stainless.** Soy is sugars, amino acids and salt. On the carbon steel it meets a **hotter, drier, micro-textured surface** — thin metal run hard for searing, and seasoning is a polymerised layer rather than a smooth one — so it **reduces to lacquer before it can glaze anything.** On the stainless it meets a smoother, cooler surface with aromatics and fat already present to carry it, and stays liquid enough to coat the food.
+  - ⚠⚠ **And a second reason that is about the pan, not the food: carbon steel cannot be scrubbed hard without stripping the seasoning.** Fond in a stainless wok is treasure — this file deglazes it back into the dish. **A soy lacquer on carbon steel is the opposite: either it stays on, or removing it damages the pan.**
 
 ### ⚠⚠ “It will steam” — what that actually costs
 
@@ -1367,7 +1370,8 @@ it is still cold.**
    liquid pool and boil in the hot centre.**
 4. **Once dry, spray with about 1 g of oil** and fry to the colour wanted.
 5. Optional: a starch or protein component in here — sweet potato, tofu, parboiled beans.
-6. **Soy sauce**, then **a little Chinkiang black vinegar**, then cook until done.
+6. **TRANSFER to the small stainless wok for the sauce.** **Soy sauce**, then **a little Chinkiang black vinegar**, then cook until done.
+   > ⚠⚠ **Revised 2026-12-10. This step was written when the mushrooms browned in the stainless wok, and it is wrong once they brown in the carbon steel one.** Soy on hot carbon steel lacquers onto the pan instead of glazing the mushrooms, and it cannot be scrubbed off without taking seasoning with it. **Brown in the carbon steel, sauce in the stainless.** Both are on the hob anyway, so the transfer costs nothing.
 7. **At the table: chilli sauce, Sichuan pepper, apple cider vinegar.**
 
 ✅✅ **The microwave step is what makes the wok the right pan.** A wok concentrates heat in a
