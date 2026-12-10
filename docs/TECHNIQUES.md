@@ -1208,6 +1208,72 @@ The vegetarian umami backbone. Kombu (dried kelp) supplies **glutamate**; shiita
 - **Acidity slows vegetable softening** — avoid braising delicate vegetables directly in heavily acidic sauce. Cook veg separately if texture matters.
 - Tomato paste benefits from blooming in hot oil (1 min) before adding liquid — deepens colour and umami.
 
+### Mushroom cooking — the method reference
+
+**Source: *The Mushroom Hunter's Kitchen*, “Essential Mushroom Cooking Techniques”, pp. 42–45** (photographed 2026-12-10). The project had a well-developed wok method and no general reference; this is that reference. ✅✅ **Three of its rules independently confirm ones this project reached on its own, and one of them corrects us.**
+
+#### ⚠⚠⚠ Dry or wet sauté — the rule is the OPPOSITE of the obvious one
+
+> **Dry sauté mushrooms that contain MORE moisture** (most wild mushrooms — chanterelles, porcini). **Wet sauté mushrooms on the DRIER side** (most cultivated mushrooms — crimini, shiitake).
+
+**Read it twice: wet mushroom gets the dry pan, dry mushroom gets added water.** The logic is that each method supplies what the mushroom lacks. A **dry sauté drives off excess moisture**, so it needs excess moisture to work on. A **wet sauté adds water** to remoisten a mushroom that would otherwise dry out and scorch before it cooked through. ⚠ Wet sauté is also the choice where **thorough cooking is needed for safety**, or to transform texture — the book uses it on milk caps and *Russula* to take them **from grainy to firm, juicy and almost crisp**.
+
+#### Dry sauté
+
+1. **Heavy pan, high heat. Mushrooms in a single layer**, stir frequently until they start to release moisture. Keep the heat high to evaporate it as fast as possible.
+   - ✅✅ **The decision point: if no liquid appears within about 15 seconds, go straight to step 2.** That is the test for whether a dry sauté was the right choice at all, and this project had no such test.
+2. **When the liquid has almost gone, drop to medium-low, push the mushrooms to the SIDES, and add the oil to the cleared centre** as the last of the moisture goes. Stir to coat.
+3. **Keep cooking, stirring frequently, until browned as far as wanted.**
+
+✅✅ **This is the wok method below, arrived at independently.** The one refinement worth taking: **our step 3 clears the centre to boil the liquor; the book clears it to heat the oil on bare metal.** Both, in that order, is the complete move — **pool and reduce in the hot centre, then oil into the same cleared space.**
+
+#### Wet sauté
+
+1. **Single layer, high heat, water to cover by about 6 mm.** The level may visibly *rise* as the mushrooms release their own. **Boil until reduced almost entirely, 5–10 min.**
+2. As above — **sides, oil into the cleared centre.**
+3. Brown to taste.
+
+#### ⭐ Pressing and searing — the technique for making mushrooms read as meat
+
+**The book's purpose-built method for exactly the effect the Chili con Hongos is chasing**, and it names the right mushrooms: **cultivated cluster mushrooms — oysters, shimeji** — where *“the small, clustered stems take on a texture like the individual muscle fibers in meat.”* Also lion's mane, maitake, whole porcini.
+
+1. **Tear into pieces about the size of a small fist, ~7.5 cm.**
+2. Medium heat, oil to coat the pan, **single layer spaced 2.5–5 cm apart. Set a second pan of about the same size on top and weight it** (unopened cans, or a Dutch oven). Enough weight to **slowly flatten, not to crush paper thin.**
+3. **Undisturbed 3–5 min until they release their liquid. When it has boiled off completely, remove the top pan and salt.** Replace the weight and **sear undisturbed to deep brown, 5–10 min.**
+4. **Flip, a little more oil if needed, salt, re-weight, 5 more min.**
+
+#### Other methods, in brief
+
+| Method | Settings | Note |
+|:--|:--|:--|
+| **Oven roasting** | **200 °C** for smaller pieces or more browning; **160 °C** when you want them cooked through *before* they colour | 10 min for small, **45–60 min for large dense pieces**. ⚠ Very wet mushrooms need drying first — a rack overnight in the fridge, or hours in front of a fan. |
+| **Pan roasting** | Dry-sauté start on the hob, then into a **200 °C** oven; stir every 3–5 min | Combines a sauté's browning with the oven's evenness, **faster than oven roasting**. Works best on **larger pieces**, which dry out less. |
+| **Boiling** | Salted water at a rolling boil; **3–5 min** for bite-size | Timing starts when the water returns to the boil. Batch it. |
+| **Simmering** | Straight into the soup or broth, **5–7 min** before serving | For mushrooms needing no separate cooking. |
+| **Grilling** | **Medium-hot**, not hot | Too hot chars before cooking through; too low dries them out without colour. Baste with a little fat. |
+
+#### ⚠⚠ Chitin — and the correction it forces on this project
+
+> *“Boiling does not turn most mushrooms to mush. Unlike in plants, much of mushrooms' structural strength comes from **chitin**, a long-chain polymer also found in crustacean shells. Chitin does not soften significantly from boiling in water... In many cases, mushrooms' texture will actually become **firmer** after boiling.”*
+
+⚠⚠⚠ **This file already knew mushrooms are “~90% water in a chitin cell wall” and failed to draw the conclusion.** The Chili con Hongos justified folding its browned strands in at the very end by saying a fibrous protein left in liquid **waterlogs** — *“the same failure the torn seitan records.”* **That analogy is wrong. Seitan is gluten, which hydrates and softens; chitin does not.** The mushroom does not structurally collapse in liquid and may even firm up.
+
+✅ **The instruction was right and the reason was wrong. Fold browned mushrooms in late to preserve the BROWNED SURFACE** — the crust dissolves into the sauce and the piece goes from seared to stewed — **not because the mushroom falls apart.** Corrected in the chili 2026-12-10.
+
+#### Three things the book confirms that this project reached independently
+
+- ✅ **Don't crowd the pan** — single layer, or a bigger pan, or batches. This file calls crowding the variable that “dominates every other variable”.
+- ✅ **Get the pan hot first**, 10–15 seconds, longer for heavy cast iron.
+- ✅ **Use just enough oil** — enough to coat the pan and barely coat the mushrooms. *“Some mushrooms will soak up fat while cooking”*, so add more if the pan looks dry. ⚠ Matches this project's “oil goes in LATE” rule, which exists because dry mushroom drinks oil like a sponge.
+
+#### Salt timing — a texture decision, nothing else
+
+Salt draws moisture out of mushroom cells, so they shrink more. **Salting near the end of browning gives plumper, juicier pieces; salting early lets it penetrate more deeply.** ⚠ **For anything puréed or cooked long — a stew, a soup — the book says it makes no difference, because they shrink regardless.** Recorded as a technique note only.
+
+#### ✅ Mushroom liquid is an ingredient, not a by-product
+
+*“The liquid released by mushrooms during cooking is often quite flavorful, and sometimes, rather than completely reducing it and concentrating its flavor back into the mushrooms, you can reserve it and use it for other purposes, such as the base for a broth.”* ⚠ **Wet sautéing: simmer a few minutes in the liquid before draining and reserving it.** ✅ This project already treats shiitake liquor this way; the generalisation to *any* mushroom's released liquid is new.
+
 ### Shiitake — browning, and why the soy marinade is wrong
 
 A mushroom is ~90% water in a chitin cell wall, and cooking runs in three phases:
