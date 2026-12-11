@@ -207,6 +207,13 @@ gets it onto a device. See `RECIPE_NUTRITION_GENERATOR.md` → Appendix A.
 
 ## Method
 
+🚫🚫 **INSTRUCTIONS ONLY. The method tells the cook what to do, and nothing else.** (Holger, 2026-12-11, emphatic.)
+
+- **One to three lines per step.** Quantities, temperatures, times, order.
+- **Keep only the warnings a cook acts on in the moment** — *never quick release*, *stir before sealing*, *it burns in fifteen seconds*, *peeling is not cosmetic*. If knowing it changes what the hands do in the next minute, it stays.
+- ⚠⚠ **Everything else goes to Design notes**: why a technique was chosen, what it replaced, what was measured, what a book said, what changed and when, what was rejected and on what grounds. **Moved, not deleted** — the reasoning is what stops the next version repeating a mistake, it just does not belong where someone is cooking.
+- ⚠ **Blockquotes under a numbered step are the symptom.** The Chili con Hongos had **37 of them and 2138 words** inside its method before this rule; the method is now ten steps and the file is 30% shorter overall, because moving the prose also exposed how much of it was duplicated.
+
 Numbered steps. Every ingredient mention is emoji-prefixed on every
 occurrence. Soak/prep notes go in a blockquote before step 1.
 
