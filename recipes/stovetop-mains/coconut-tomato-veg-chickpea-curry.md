@@ -52,8 +52,6 @@ tickInterval 15minute
     Off heat - coconut + tofu; fold cauli :active, ninja-hob-off-heat-coconut-tofu-fold-c, 0:25, 5m
 ```
 
-*Active assembly ~30 min, three streams in parallel (air fryer · microwave · hob). The 🫘 dried chickpeas are a separate ~40-min pressure-cook **make-ahead** (see below) — not on this clock.*
-
 ---
 
 ## Method

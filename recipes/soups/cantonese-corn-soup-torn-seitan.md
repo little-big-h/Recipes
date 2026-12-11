@@ -62,8 +62,6 @@ tickInterval 15minute
     Assemble :milestone, sync-assemble, 1:00, 0m
 ```
 
-**About an hour, and the 🥦 broccoli and 🥩 seitan both run in parallel with the blender.** The standing two-vessel workflow applies — base in the Instant Pot, aromatics in the small wok — with the addition that the **wok does the charring first** and is then deglazed into the pot.
-
 ---
 
 ## Method

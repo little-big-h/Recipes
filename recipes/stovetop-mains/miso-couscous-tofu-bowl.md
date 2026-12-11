@@ -49,8 +49,6 @@ tickInterval 15minute
     Broth ready :milestone, sync-broth-ready, 0:09, 0m
 ```
 
-*~14 min, mostly parallel. Boil the water; the pearl couscous simmers ~8–10 min in one pan (it's toasted pasta — it needs a real simmer, not just a soak) while the tofu crisps in the air fryer (if not already made) and the broth comes together in a small pan — dashi warmed, mirin's alcohol cooked off, then miso whisked in off the heat. Everything lands together for assembly.*
-
 ---
 
 ## Method

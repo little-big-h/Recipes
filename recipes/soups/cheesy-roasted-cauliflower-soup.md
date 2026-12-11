@@ -55,8 +55,6 @@ tickInterval 15minute
     Blend off heat :active, blender-blend-off-heat, 1:05, 13m
 ```
 
-**About 80 minutes, and the oven and the wok run in parallel the whole way.** Nothing has to be timed tightly — the roasted cauliflower and the sweated onion both hold happily while the other finishes.
-
 ---
 
 ## Method

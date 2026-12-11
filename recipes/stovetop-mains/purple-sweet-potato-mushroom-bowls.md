@@ -71,8 +71,6 @@ tickInterval 15minute
     Sauce and leaves :active, small-wok-sauce-and-leaves, 0:52, 16m
 ```
 
-**About 75 minutes, five stations, and the Instant Pot is now the long pole.** The sous-vide steep has to finish before the 🌰 buckwheat can start, so the pot runs from minute zero; the roots, the buckwheat and the sauce still land within four minutes of each other. The 🍄‍🟫 shiitake can be done well ahead and held, and **only the sauce has to be hot and fresh at the end.**
-
 ---
 
 ## Method

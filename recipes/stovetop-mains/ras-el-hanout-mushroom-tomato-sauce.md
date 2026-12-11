@@ -46,8 +46,6 @@ tickInterval 15minute
     Mushrooms into sauce :milestone, sync-mushrooms-into-sauce, 0:14, 0m
 ```
 
-*Mushrooms dry-roast in the air fryer (~12 min, high heat or grill mode) while the tomato sauce blooms and simmers in the wok — two devices running in parallel, not sequential. They meet at minute 14 and simmer together briefly to marry, then off heat for the miso and capers. ~20 min for the sauce; tofu and barley reheat separately, timed to be ready alongside.*
-
 ---
 
 ## Method

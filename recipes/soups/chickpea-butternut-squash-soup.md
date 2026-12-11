@@ -52,8 +52,6 @@ tickInterval 30minute
     Serve :milestone, sync-serve, 1:32, 0m
 ```
 
-*~92 min, mostly the pressure cook. The 🫘 chickpeas set the clock — a ~2 kg load takes ~28 min to come up, then 38 min at high pressure (chickpeas are one of the longest-cooking legumes unsoaked), then a natural release. The 🎃 squash steams in the basket above the whole time — it collapses to purée-soft, which is exactly what you want. While that runs, build the 🥥 bhuna in a pan and steam the 🥦 cauliflower separately. Once the Ninja releases, blend and salt.*
-
 ---
 
 ## Method

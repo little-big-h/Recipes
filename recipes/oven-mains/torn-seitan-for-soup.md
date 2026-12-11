@@ -61,8 +61,6 @@ tickInterval 60minute
     Steam done :milestone, sync-steam-done, 3:57, 0m
 ```
 
-**About five and a half hours to tearable, and roughly 25 minutes of it is hands-on.** The three stretches are spaced ten minutes apart and take two minutes each — the rests between them are not idle time, they are what lets the next stretch go further. **The log proofs in the bamboo basket it will be steamed in**, so there is no transfer between the proof and the heat.
-
 ---
 
 ## Method

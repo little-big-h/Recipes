@@ -53,8 +53,6 @@ tickInterval 15minute
     Blended :milestone, sync-blended, 0:54, 0m
 ```
 
-*The oven carries the whole first half — 🍠 sweet potato from 10 to 45 minutes with the 🍅 tomatoes joining at 30, since they need only 15. The pan starts at 36 for the 🧅 onion and 🍲 paste fry, so the paste is ready the moment the trays come out. The steamer and the blender overlap between 46 and 54, then everything meets in the pan for a **gentle** warm-through that never reaches a simmer. **~64 minutes end to end**, of which about 35 is unattended oven time.*
-
 ---
 
 ## Method

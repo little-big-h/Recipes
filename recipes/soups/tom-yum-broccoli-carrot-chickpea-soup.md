@@ -55,8 +55,6 @@ tickInterval 15minute
     Temper broth into soy :active, jug-temper-broth-into-soy, 1:15, 4m
 ```
 
-*The 🫘 chickpeas are the long pole and everything else fits inside them — ~10 minutes up to pressure, 35 at high pressure, then a natural release that runs to about minute 68. Veg prep happens during that dead time. The pan doesn't start until minute 52, so the 🍲 paste is fried and the 🥕 carrots are already softening when the beans come out. The pan opens by cracking the thick 🥥 cream off the top of the can, which is why no oil appears anywhere. The last ten minutes are the delicate part: the rest of the cream in, then off heat for the 🥛 soy temper, then a warm-through that never reaches a simmer. **~85 minutes end to end**, of which about 45 is unattended.*
-
 ---
 
 ## Method

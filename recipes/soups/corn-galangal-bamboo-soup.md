@@ -71,8 +71,6 @@ tickInterval 15minute
     Base blended :milestone, sync-base-blended, 0:26, 0m
 ```
 
-*About **35 minutes**, two burners, no pressure cooker and **no air fryer** (it did not move to Singapore). The 🫛 bean pan and the soup pot start together; the beans want tasting from minute 18 and the soup needs nothing coaxed. The only narrow window is the 🥦 broccoli at minute 28 — two to three minutes, not more.*
-
 ---
 
 ## Method

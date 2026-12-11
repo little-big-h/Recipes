@@ -69,15 +69,6 @@ section Oven
     Batons and miso in :milestone, sync-batons-and-miso-in, 2:06, 0m
 ```
 
-**About 2 hours — and the hands-on work is scheduled AS LATE AS POSSIBLE.** ✅ **Holger's heuristic, 2026-12-11: “have me do hands-on tasks as late as possible.”**
-
-- ✅✅ **Hands-off starts as early as it can; hands-on starts as late as it can.** The 🪵 shiitake and the 🫑 peppers go at 0:00 because they are on the critical path, **and nothing needs doing by hand until 0:20.** The 🧅 **onion is cut at 0:23 and hits the wok at 0:51**, instead of being cut at 0:00 and sitting for three quarters of an hour.
-- ⚠ **The cost of as-late-as-possible is that there is no slack.** The hands-on bars run back to back from 0:20 to 1:28 with no gap, so a step that overruns pushes everything after it. **Nothing is lost by starting a cut early if you prefer the buffer** — it is the onion that suffers, not the schedule.
-- ✅ **“Steam and peel” is split**, because steaming the charred 🫑 peppers in a covered bowl is waiting and peeling them is work. Splitting it let the peeling slide to 0:43.
-- ✅ **The 🍄 batons are cut at 1:09 and browned from 1:28**, both inside the simmer.
-
-✅ **Grey bars run without you.** Reading the chart, the free time is the grey.
-
 ---
 
 ## Method

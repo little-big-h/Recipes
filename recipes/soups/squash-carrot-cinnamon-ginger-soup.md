@@ -55,18 +55,6 @@ tickInterval 15minute
     Stick blender in pot :active, blend-stick-blender-in-pot, 0:50, 5m
 ```
 
-**~58 minutes, two devices in parallel.** The oven run and the pressure cycle are deliberately concurrent — that is the whole shape of this cook.
-
-| Time | Oven | Instant Pot |
-|:--|:--|:--|
-| 0–10 | preheat to 220 °C; cut and spray | — |
-| 10–50 | 🎃🥕🧅 roots roast; 🍠 beetroot on its own tray | — |
-| 22–24 | | bloom 🪵 cassia, then 12 g 🫚 ginger |
-| 24–48 | | 🫘 lentils, **6 min high pressure, natural release** |
-| 48 | | 🪵 cassia out while the pot is still thin |
-| 50–55 | roots straight from the oven into the pot | blend |
-| 55–58 | | 🫚 ginger, 🍶 miso, 🥥 coconut off the heat |
-
 ---
 
 ## Method

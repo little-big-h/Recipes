@@ -53,15 +53,6 @@ tickInterval 30minute
     Miso :active, wok-miso, 2:46, 2m
 ```
 
-*Three sequential Ninja jobs are the long pole: air-fry the squash (two batches), then two pressure stages — beans (25 min HP + release), then spelt cooked in the reserved liquor. The wok sauce runs during the spelt cook; beans + spelt fold in, miso off heat, squash piled on top. ~168 min end to end. The squash can be air-fried at any free Ninja moment — it's folded in at the end and rewarms — so it doesn't have to be first.*
-
-| Phase | Ninja | Wok |
-|:------|:------|:----|
-| Squash | Air-fry butternut (200C, ~40 min, two batches), set aside | — |
-| Beans | Kidney + pinto + stock cube, **25 min HP, natural release**, drain & reserve liquor | — |
-| Spelt | Spelt in reserved liquor + water, **~30-35 min HP, natural release** | bloom spices, bhuna paste, passata simmer |
-| Finish | — | fold beans + spelt, miso **off heat**, top with squash |
-
 ---
 
 ## Method

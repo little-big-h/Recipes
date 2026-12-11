@@ -48,8 +48,6 @@ tickInterval 15minute
     Miso + lemon off heat :active, wok-miso-lemon-off-heat, 1:08, 2m
 ```
 
-*Peas pressure-cook first (the Ninja is busy, ~46 min with heat-up + natural release), then the squash air-fries in two batches while the wok sauce comes together — bloom, bhuna, simmer, fold in the peas, miso + lemon off heat. Squash tops it the moment its second batch is done. ~86 min end to end.*
-
 ---
 
 ## Method

@@ -50,8 +50,6 @@ tickInterval 30minute
     Blend done :milestone, sync-blend-done, 2:26, 0m
 ```
 
-*~2h38m total, mostly unattended. The 665 g cauliflower likely needs **2 air-fry batches** rather than one (assumption — not basket-capacity-tested). The bean+water pressure-cook load is now only ~1.7 kg (416 g beans + 1300 ml water, water held back rather than the full 2328 ml), which keeps heat-up in the ~28 min bracket instead of ~40 — the reserved ~1028 ml goes in later at the blend, once the pot doesn't need to carry it through the pressure cook. The Ninja ML750 is a combined pressure cooker/air fryer, so it can't run both jobs at once — cauliflower goes first, then the same pot is loaded with beans and sealed for the long unattended pressure-cook while you're out.*
-
 ---
 
 ## Method

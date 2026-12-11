@@ -50,8 +50,6 @@ tickInterval 15minute
     Sauce ready :milestone, sync-sauce-ready, 0:43, 0m
 ```
 
-*Microwave-jumpstarted onions, then one wok (sauté → bhuna → bloom → simmer), then a quick blend. ~43 min to a finished sauce.*
-
 ---
 
 ## Method

@@ -24,6 +24,8 @@ blocks** — so it renders identically in GitHub, Obsidian, Bear, etc.:
 
 ## Ingredients
 ## Timeline
+
+🚫🚫 **THE CHART AND NOTHING ELSE. No caption.** (Holger, 2026-12-11: *“all of the notes in the timeline section are pointless”*.) **Do not write a paragraph under the chart summarising the schedule, naming the long pole, explaining which tracks overlap or saying how long the day is.** The chart shows all of it, and `:active` / `:done` show where the attention goes. **2487 words were removed from 31 recipes on the day this was written.**
 ## Method
 ## Nutrition
 ## Design notes (optional)

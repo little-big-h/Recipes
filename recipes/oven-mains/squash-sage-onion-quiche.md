@@ -59,8 +59,6 @@ tickInterval 30minute
     Filling in :milestone, sync-filling-in, 1:05, 0m
 ```
 
-*~135 min including a rest, in the deep springform. The oven does four jobs back to back: roast the 🎃 squash, blind bake the crust, set the 🥚 egg-wash seal, bake the quiche. The 🧅 onion caramelises on the hob in parallel — its liquor reduced to a glaze first — and the 🌾 oat flour gets toasted (plus the 🍚 rice-flour paste made and cooled) at the very start while the oven comes up. In a shallow tart tin the final bake is ~40 min rather than 60, so the whole thing lands nearer 115 min.*
-
 ---
 
 ## Method

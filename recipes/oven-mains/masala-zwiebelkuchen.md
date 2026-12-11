@@ -91,8 +91,6 @@ tickInterval 30minute
     Layer, pour custard, cumin on top :active, assembly-layer-pour-custard-cumin-on, 2:20, 10m
 ```
 
-**Four tracks, and the schedule only works because they overlap.** The dough's 78-minute rise is when the onions sweat and the tofu and mushroom brown. Run as a sequence this is over four hours; run as four tracks it is **190 minutes, about 80 of them active**.
-
 ---
 
 ## Method

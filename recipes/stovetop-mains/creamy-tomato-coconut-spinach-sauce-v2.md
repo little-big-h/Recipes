@@ -48,8 +48,6 @@ tickInterval 15minute
     Blend tofu smooth :active, blender-blend-tofu-smooth, 0:00, 1m
 ```
 
-*Same ~11 min shape as v1 — the three additions slot into existing steps rather than adding new ones: cinnamon joins the spice bloom, shiitake powder and nutmeg join the off-heat tofu stir.*
-
 ---
 
 ## Method

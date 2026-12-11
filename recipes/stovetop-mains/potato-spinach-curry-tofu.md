@@ -48,8 +48,6 @@ tickInterval 15minute
     Curry ready :milestone, sync-curry-ready, 0:40, 0m
 ```
 
-*Onion jumpstarts in the microwave (grey, 3 min) while the potato goes into the air fryer (teal, ~20 min). The bhuna, curry-powder bloom, a 1-min tomato-purée bhuna and the coconut-milk simmer (green) all happen in the wok alongside — by the time the potato's done, the sauce is ready to receive it. Tofu takes the air fryer's second batch (~15 min) while the sauce simmers with the potato; spinach folds in and wilts right at the end. ~40 min end to end, mostly unattended — shorter now that cauliflower's out of this dish's critical path.*
-
 ---
 
 ## Method

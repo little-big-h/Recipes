@@ -93,7 +93,7 @@ tickInterval 30minute
 ### 3. Pot — the base
 
 6. 🟣 Roasted beetroot in, 🫘 **taucheo**, 🧈 **silken tofu**, the 💧 water and 🌾 **the lemongrass — cut into 6–8 cm lengths and bruised hard** with the back of a knife. **Simmer gently, 10–12 minutes** — long enough to melt the taucheo, short enough that the colour holds. ⚠ **Keep the lemongrass pieces big enough to find again**, and do not hold the pot hot while everything else catches up.
-7. **Pull the lemongrass out. Immersion-blend smooth in the pot.** Then **off the heat**, stir in the 🥥 coconut cream — ⚠ **off the heat, not on it.** **Taste for body**: if it is genuinely thin, a cornflour slurry goes in here — **cornflour, not potato starch.**
+7. **Pull the lemongrass out. Immersion-blend smooth in the pot.** ⚠ **Then take it OFF the heat** and stir in the 🥥 coconut cream. **Taste for body**: if it is genuinely thin, a cornflour slurry goes in here — **cornflour, not potato starch.**
 
 ### 4. Table
 

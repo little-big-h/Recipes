@@ -53,8 +53,6 @@ tickInterval 15minute
     Serve :milestone, sync-serve, 1:22, 0m
 ```
 
-*~82 min, mostly parallel. The 🫘 white beans set the clock — the ~2 kg load takes ~28 min to come up, then 30 min at high pressure (white beans are denser than butter beans, so a longer cook to blend smooth), then a natural release. Everything else fits inside that window: 🍠 sweet potato roasts in the air fryer (in batches — 1200 g won't fit one load), the 🧅 onion and 🧄 garlic sauté and the 🌿 sage + 🌱 oregano bloom in the oil, and the 🎋 asparagus sears in a second pan. Once the beans release, blend the base with the miso off-heat and fold the asparagus through.*
-
 ---
 
 ## Method

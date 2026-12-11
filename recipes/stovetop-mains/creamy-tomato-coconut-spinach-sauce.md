@@ -46,8 +46,6 @@ tickInterval 15minute
     Blend tofu smooth :active, blender-blend-tofu-smooth, 0:00, 1m
 ```
 
-*One pan, ~11 min active: bhuna the paste, bloom the powdered aromatics, loosen with coconut milk and simmer gently, wilt the spinach, then pull off the heat and fold in the blended tofu. Short enough to run entirely inside the hasselback potatoes' ~23 min window — start it once the potatoes are cut and the first microwave pair is running, and it's done well before the potatoes are.*
-
 ---
 
 ## Method

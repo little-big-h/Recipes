@@ -49,8 +49,6 @@ tickInterval 15minute
     Warm tofu :done, pan-warm-tofu, 0:36, 2m
 ```
 
-*The salt rest (17 min) is dead time for the air fryer, so the mushrooms go in during it — a quick 10 min batch, well clear of the aubergine's t=22 start. On the stovetop: amaranth dry-fried first (undisturbed, to build a crust — not just reheated wet), then the tofu warmed through in the same pan, both timed to finish just as the aubergine does. Same ~41 min end to end as before.*
-
 ---
 
 ## Method

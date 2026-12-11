@@ -58,8 +58,6 @@ tickInterval 15minute
     Blended :milestone, sync-blended, 0:58, 0m
 ```
 
-*The 🟡 oven owns the first stretch — squash in at 10 minutes for 35 minutes — and the ⚙ air fryer overlaps from 33 to 53 so the cauliflower finishes crisp just as the base is coming together. The pan only starts at 38, which is deliberate: the paste fry is four minutes of work and there is no reason to do it early and let it sit. Blending at 52 and the final off-heat finish at 58 mean the 🥬 spinach and 🍄 mushroom powder never see a boil. **~66 minutes end to end**, of which roughly 45 is unattended oven and fryer time.*
-
 ---
 
 ## Method

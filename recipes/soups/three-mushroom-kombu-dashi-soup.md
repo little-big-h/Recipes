@@ -58,8 +58,6 @@ tickInterval 30minute
     Serve :milestone, sync-serve, 2:38, 0m
 ```
 
-**Three tracks run in parallel, which is the whole point of the schedule.** The dashi occupies the Instant Pot unattended for 110 minutes, and that is exactly when the oven and the wok do their work. Written as a sequence this recipe looks like three hours; run as three tracks it is about 160 minutes with roughly 50 of them active.
-
 ---
 
 ## Method

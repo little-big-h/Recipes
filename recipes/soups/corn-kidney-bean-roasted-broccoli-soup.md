@@ -49,8 +49,6 @@ tickInterval 15minute
     Miso off heat :milestone, sync-miso-off-heat, 0:48, 0m
 ```
 
-**~50 minutes, three vessels in parallel.** ⚠ **Start the Instant Pot first.** The onions take 15 minutes and the pot takes 40 — if the pot waits for the wok you have added a quarter of an hour to a weeknight for nothing.
-
 ---
 
 ## Method

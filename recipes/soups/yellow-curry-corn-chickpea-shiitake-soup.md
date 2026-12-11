@@ -67,8 +67,6 @@ tickInterval 15minute
     Base blended, millet done :milestone, sync-base-blended-millet-done, 0:38, 0m
 ```
 
-*About **50 minutes**, no pressure cooker, two burners. The 🌾 millet pan and the soup pot both start at minute 10 and the millet finishes just as the base comes out of the blender. Nothing in the soup pot needs coaxing — no temperature to steer, no ingredient that has to go in cold — so it can be run at whatever pace suits. The only step with a narrow window is the 🥦 broccoli at minute 42: it is already blanched and wants 2–3 minutes, not more.*
-
 ---
 
 ## Method

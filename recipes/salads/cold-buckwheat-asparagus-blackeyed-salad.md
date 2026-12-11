@@ -54,8 +54,6 @@ tickInterval 15minute
     Ice bath + peel :active, pan-eggs-ice-bath-peel, 0:10, 2m
 ```
 
-*Then, just before dinner (~15 min): blanch + chill 🫛 asparagus, char the 🌽 corn, dice raw 🫑 peppers, whisk the dressing, assemble.*
-
 ---
 
 ## Method
