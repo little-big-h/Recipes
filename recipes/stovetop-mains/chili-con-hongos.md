@@ -11,11 +11,11 @@
 | Type | Ingredient | Planned | Est. kcal | Actual used |
 |:----:|:-----------|--------:|----------:|:------------|
 | 🟤 | 🫘 Kidney beans, dried *(**NO SOAK**)* | 400 g | 1348 | |
-| 🟡 | 🧅 Onion, whole *(boiled with the beans, then BLENDED back in)* | 150 g | 57 | |
+| 🟡 | 🧅 Onion, whole *(boiled with the beans, then BLENDED back in)* | 150 g | 57 | **160 g** |
 | 🟡 | 🧄 Garlic, whole cloves *(boiled with the beans)* | 10 g | 14 | |
 | 🟠 | 🍃 Bay leaf *(ONE, removed before serving)* | 1 leaf | — | |
-| 🔵 | 🪵 Dried shiitake, **caps only** *(stems trimmed off; blended into the bean water)* | 30 g | 89 | |
-| 🟢 | 🫑 Red bell peppers *(charred and peeled)* | 450 g | 141 | |
+| 🔵 | 🪵 Dried shiitake, **caps only** *(stems trimmed off; blended into the bean water)* | 30 g | 89 | **30 g** |
+| 🟢 | 🫑 Red bell peppers *(charred and peeled)* | 450 g | 141 | **450 g** |
 | 🟣 | 🫒 Olive oil | 25 g | 221 | |
 | 🟡 | 🧅 Onion *(diced)* | 500 g | 190 | |
 | 🟡 | 🧄 Garlic *(crushed)* | 40 g | 57 | |
