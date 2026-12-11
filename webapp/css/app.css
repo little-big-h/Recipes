@@ -10,6 +10,10 @@
   --chip-active-bg: var(--accent);
   --chip-active-text: #FFFFFF;
   --shadow: 0 1px 3px rgba(36, 28, 22, 0.08), 0 1px 2px rgba(36, 28, 22, 0.06);
+  /* Timeline milestone diamonds. These are the colours a milestone had before
+     hands-off bars were greyed through themeVariables; see the rule below. */
+  --timeline-milestone-fill: #8A90DD;
+  --timeline-milestone-stroke: #534FBC;
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   --safe-left: env(safe-area-inset-left, 0px);
@@ -28,6 +32,10 @@
     --chip-bg: #2B2119;
     --chip-active-bg: var(--accent);
     --chip-active-text: #17130F;
+    /* Dark keeps the same diamond but takes the white outline the dark Mermaid
+       theme already uses on its bars, since #534FBC disappears on #17130F. */
+    --timeline-milestone-fill: #8A90DD;
+    --timeline-milestone-stroke: #FFFFFF;
   }
 }
 
@@ -560,6 +568,29 @@ button {
 .recipe-content .mermaid-chart.is-drawn svg {
   display: block;
   height: auto;
+}
+
+/* Two fixes for timeline bars, both consequences of greying hands-off bars
+   through themeVariables.taskBkgColor (see webapp/js/mermaid-charts.js).
+   Mermaid's own rules are id-scoped — #mermaid-chart-N .task0 — which outranks
+   any class selector, so these need !important to land. */
+
+/* 1. Milestone diamonds. A milestone carries no fill of its own; it inherits
+      the untagged-task fill, which is now grey, so the markers disappeared
+      into the hands-off bars. Mermaid has no milestoneBkgColor to set. */
+.recipe-content .mermaid-chart.is-drawn svg rect.milestone {
+  fill: var(--timeline-milestone-fill) !important;
+  stroke: var(--timeline-milestone-stroke) !important;
+}
+
+/* 2. Labels sitting ON a hands-off bar. Mermaid colours .taskText0-3 for a bar
+      painted in its own accent — white in the light theme, cream in dark — and
+      against a light grey bar that is unreadable. Hands-on bars are excluded
+      because they carry an extra activeText class that Mermaid already
+      darkens, and labels drawn OUTSIDE a short bar are excluded because they
+      sit on the page background and must stay light in dark mode. */
+.recipe-content .mermaid-chart.is-drawn svg text.taskText:not([class*="activeText"]) {
+  fill: #000000 !important;
 }
 
 .recipe-content p code {
