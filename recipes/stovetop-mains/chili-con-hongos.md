@@ -52,7 +52,7 @@ tickInterval 30minute
     Crush tomatoes :active, prep-crush-tomatoes, 0:35, 5m
     Cut batons and caps :active, prep-cut-batons-and-caps, 1:00, 20m
     section Grill
-    Char peppers :active, grill-char-peppers, 0:00, 20m
+    Char peppers :grill-char-peppers, 0:00, 20m
     Steam and peel peppers :active, grill-steam-and-peel-peppers, 0:20, 15m
     Peppers peeled :milestone, sync-peppers-peeled, 0:35, 0m
     section Instant Pot
@@ -75,7 +75,7 @@ tickInterval 30minute
 - ✅✅ **And it is SPLIT by when each thing is needed, which is what makes the overlap safe.** 🧅 **Onion and garlic must be cut before the wok at 0:40**, so they go first. 🍄 **The batons are not needed until the oven at 1:20**, so they are cut during the simmer — **and then browned during the same simmer.**
 - ✅✅✅ **The oven question is moot.** The old schedule needed the oven to grill and roast at once, which nobody had confirmed. **The grill finishes at 0:35 and the oven does not start until 1:20.**
 
-✅ **`:active` marks the hands-on steps.** Everything untagged runs without you — the 🪵 shiitake steeping, the 🫘 beans under pressure, the simmer, the oven.
+✅ **`:active` marks the hands-on steps, and everything untagged runs without you** — the 🪵 shiitake steeping, the 🫑 peppers charring (two turns in twenty minutes), the 🫘 beans under pressure, the simmer and the oven. **That is where the knife work goes.**
 
 ---
 
