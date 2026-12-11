@@ -58,8 +58,6 @@ tickInterval 15minute
 
 ## Method
 
-> **Three things de-risk this cook:** the potatoes are par-cooked *out* of the pot (no scorch), the cauliflower is air-fried *ahead* (caramelised, holds shape), and the coconut + tofu go in *off the heat* (no split).
-
 > **Make ahead — the chickpeas.** Pressure-cook ~250 g dried 🫘 chickpeas in plain water (~800 ml–1 L; **no tomato** — acid stalls bean softening) in the Ninja, natural release: **unsoaked 30–40 min, or soaked 12–14 min** (Nussinow). Drain (reserve a little liquid). Yields ~660 g cooked. *(A tin of pre-cooked chickpeas, ~660 g drained, skips this.)*
 
 1. **Air-fry the cauliflower ahead.** Toss the 🌼 cauliflower in a little oil + salt (a pinch of the curry powder, optional). **200 °C, ~18–20 min**, shaking once, until browned at the edges. Single layer — two batches beats crowding. Set aside; it folds in at the very end.

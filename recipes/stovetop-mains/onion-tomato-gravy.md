@@ -65,7 +65,7 @@ tickInterval 15minute
 5. **Tomatoes + simmer.** Add the hand-crushed 🥫 canned tomatoes; simmer **15–20 min**, reducing to a **thick, jammy** gravy — whole tomatoes are juicy, so reduce them down properly. Salt to taste.
 6. **Blend smooth.** Cool slightly, then blend until silky in the standalone blender (vent the lid for hot liquid). **That's the sauce.**
 
-> **Optional umami finish** (off heat, never boil after): whisk in **a pinch (~2–3 g) shiitake powder**. This base is glutamate-only, so a little shiitake *multiplies* its umami without obvious mushroom — the highest-leverage add (see Design notes). *(White miso would do the same plus add body, but isn't in stock.)*
+> **Optional umami finish** (off heat, never boil after): whisk in **a pinch (~2–3 g) shiitake powder**.
 
 **To use it:** fold in a protein/veg and simmer to meld — tinned chickpeas, air-fried tofu, paneer, butternut, or kofta — loosening with water to a pourable gravy; finish with cream/cottage cheese/coconut for makhani-style richness. Or reduce thicker for a **shakshuka base** (streak eggs through it). 🍃 coriander over; 🌶️ chilli + 🍋 lemon at the table.
 

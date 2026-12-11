@@ -52,7 +52,7 @@ tickInterval 15minute
 
 ## Method
 
-> **Blend the tofu first.** Blitz the 🍮 silken tofu smooth in the standalone blender before starting the pan — Lara dislikes recognisable silken tofu in a dish, and it's one less thing to do while the pan is active.
+> **Blend the tofu first.** Blitz the 🍮 silken tofu smooth in the standalone blender before starting the pan.
 
 1. **Bhuna the tomato paste.** Heat the 🥑 oil in the wok/pan, add the 🍅 tomato paste, and fry **~2 min**, stirring constantly so it cooks against the hot base and darkens — the whole flavour base, same principle as the onion-tomato gravy's bhuna step.
 2. **Bloom the aromatics.** Stir in the 🧄 garlic powder and 🌰 ground cumin + 🌿 ground coriander (as cooked 2026-07-02 — the original design used 🫚 ground ginger instead; either works); bloom **~30 sec-1 min**, keeping it moving so the powders don't scorch.

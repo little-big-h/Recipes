@@ -100,19 +100,14 @@ tickInterval 30minute
 ### 1. Dough — start first, it gates everything
 
 1. **Autolyse.** Mix the 🫓 atta and ~230 ml warm 💧 alone. Rest **30 minutes**. No yeast, no salt, no oil yet.
-   > The highest-value step in this dough and it costs only clock time. The bran hydrates and softens so its edges cut less gluten, and gluten develops without kneading.
-2. Add 🫧 yeast, 🧂 **6 g** salt, 💪 16 g vital wheat gluten and 🥑 32 g oil. Knead to a smooth, slightly tacky dough. **Judge the water by feel** — atta's chakki-damaged starch is unusually thirsty and 230 ml is a starting point, not a target.
+2. Add 🫧 yeast, 🧂 **6 g** salt, 💪 16 g vital wheat gluten and 🥑 32 g oil. Knead to a smooth, slightly tacky dough. **Judge the water by feel** — atta is unusually thirsty and 230 ml is a starting point, not a target.
 3. Rise until roughly doubled, about **80 minutes**.
 
 ### 2. Onions — small wok
 
 4. **Tadka:** bloom 🌰 4 g cumin, 🌼 mustard and 🌿 fennel in 🥑 15 g oil until the seeds pop. Then 🫚 ginger, then 🌻 turmeric.
-5. 🧅 Onions in on top of that, with 🧀 **15 g** nooch, 🍄‍🟫 shiitake powder and 🧂 **14 g** salt. **Sweat soft with no colour.**
-   > ⚠⚠ **14 g of salt on 1201 g of onion draws water out faster than v1 did.** The onions release liquid sooner and more of it. **Sweat until that liquid has gone again, not just until they are soft** — otherwise the extra water lands in the custard. Expect the yield slightly under v1's 1550 g, not over.
-   > ⚠⚠ **Taste the onion layer before the custard goes on.** 15 g of nooch beside 4 g of shiitake powder will read stronger than the 3× increase suggests — see **Before you start**. Pulling back is possible at this point and impossible after assembly.
-   > ⚠ **Pale, not caramelised.** Zwiebelkuchen onion is juicy and pale. Browning collapses 1201 g to a fraction and buries the spices under sweetness. This is the opposite of the 26-10 butter masala, where caramelising was right.
-6. 🥭 **12 g amchur in at the very end.** It is a dried fruit powder and long dry heat dulls it and pushes it bitter.
-   > ⚠⚠ **At 12 g the acid now matters to the custard, where 5 g did not.** Amchur is roughly 15% citric acid, so this is ~1.8 g of acid, and soy protein flocculates near pH 4.5. **The amchur stays on the onions and never goes into the custard — and the onion layer must be off the heat and no longer steaming when the custard is poured.** Hot acidic onion plus soya-milk custard is how this curdles.
+5. 🧅 Onions in on top of that, with 🧀 **15 g** nooch, 🍄‍🟫 shiitake powder and 🧂 **14 g** salt. **Sweat soft with no colour** — ⚠ **pale, not caramelised.** ⚠ **Sweat until the released liquid has gone again, not just until they are soft** — otherwise it lands in the custard. ⚠ **Taste the onion layer here**; pulling the 🧀 nooch back is impossible after assembly.
+6. 🥭 **12 g amchur in at the very end.** ⚠ **It stays on the onions and never goes into the custard**, and the onion layer must be **off the heat and no longer steaming** when the custard is poured.
 
 ### 3. Speck layer — oven
 

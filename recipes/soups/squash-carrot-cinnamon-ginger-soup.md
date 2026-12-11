@@ -71,7 +71,7 @@ tickInterval 15minute
 
 ## Method
 
-> **Prep.** **Scrub the 🎃 squash — do not peel it** — and cut it into **triangles 25–30 mm thick that will stand on their own edge**. ✅ The skin softens completely at 220 °C and the soup is blended, so there is no texture risk; it also **holds the wedges together, so they slump later and stand more reliably**, and 600 g is now the as-bought weight rather than a peeled yield. 🥕 Carrot in batons, 🧅 onion in wedges cut through the root. 🍠 Beetroot peeled and diced, kept separate.
+> **Prep.** **Scrub the 🎃 squash — do not peel it** — and cut it into **triangles 25–30 mm thick that will stand on their own edge**. 🥕 Carrot in batons, 🧅 onion in wedges cut through the root. 🍠 Beetroot peeled and diced, kept separate.
 
 1. **Roast — two trays, 220 °C, 35–40 min, until the edges are properly browned rather than merely soft.** **Spray the tray first**, then stand the 🎃 squash wedges on it; 🥕 carrot and 🧅 onion alongside. **🍠 Beetroot on its own tray.**
    - ✅ **Standing the squash is what puts all 1050 g of roots on one tray.** The 700–800 g single-layer figure is a proxy for *footprint*, and it holds only because dice lying flat take tray area in proportion to mass. A wedge on its edge has about half the footprint of the same mass lying flat.
@@ -165,6 +165,10 @@ tickInterval 15minute
 **❌ Paprika: no.** Orange-red on a deep-orange soup gives **no contrast**, so it cannot do the green's job. **Sweet paprika adds sweetness**, the direction this dish is balancing against. ⚠ Smoked is genuinely interesting — smoke is savoury and faintly bitter — but it **becomes a fifth and dominant named flavour**, and drifts North African where the tagine already lives.
 
 **❌ Oiling the 🪵 cassia and roasting it on the tray** was proposed and rejected on four grounds, the decisive one being **solvent volume**: a sprayed film on 5 g of hard bark is ~0.05–0.2 g of oil against the bloom's 5 g. **The extraction is solvent-limited, not time-limited** — a thin film saturates and stops accepting more, so 40 minutes in 0.1 g loses to 30 seconds in 5 g. ⚠ And cinnamaldehyde boils at **248 °C**, so 40 minutes at 220 °C evaporates it and oxidises the rest to weakly-sour cinnamic acid. **A bloom is 30 seconds on purpose.**
+
+### Why the method says what it says
+
+**✅ The 🎃 squash is not peeled.** The skin softens completely at 220 °C and the soup is blended, so there is no texture risk; it also **holds the wedges together, so they slump later and stand more reliably**, and **600 g is now the as-bought weight rather than a peeled yield**.
 
 ---
 

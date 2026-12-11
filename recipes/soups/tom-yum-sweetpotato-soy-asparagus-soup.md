@@ -59,7 +59,7 @@ tickInterval 15minute
 
 ## Method
 
-> ⚠ **The one rule that governs this recipe: soy curdles in acid.** 🍲 Tom yum paste is 5.3% citric acid and 6.4% tamarind, and 🍅 tomatoes are acidic too. Soy protein flocculates around pH 4.5 and is far more acid-sensitive than dairy. So **both the 🥛 soy milk and the 🍮 tofu go in at the blender, off the heat, and nothing boils afterwards** — and the 🍅 tomatoes never share a pan with the soy until the last minute. Heat *and* acid together do the damage; either alone is largely survivable.
+> ⚠ **The one rule that governs this recipe: soy curdles in acid.** **Both the 🥛 soy milk and the 🍮 tofu go in at the blender, off the heat, and nothing boils afterwards** — and the 🍅 tomatoes never share a pan with the soy until the last minute.
 
 1. **Roast the 🍠 sweet potato.** Peel, cube to ~3 cm, toss with about half the 🥑 oil, spread in a single layer and roast at 200 C for ~35 minutes until the edges caramelise and a cube collapses under a spoon. **Two trays rather than one crowded one** — crowded sweet potato steams, and the roast is the entire reason there is no stock in this recipe.
 2. **Roast the 🍅 cherry tomatoes** on a separate tray for the last ~15 minutes, halved, cut side up, until blistered and slightly collapsed. Set aside whole — they are not going in the blender.

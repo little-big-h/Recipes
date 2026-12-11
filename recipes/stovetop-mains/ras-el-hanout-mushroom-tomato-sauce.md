@@ -52,7 +52,7 @@ tickInterval 15minute
 
 ## Method
 
-> **No oil on the mushrooms.** They're going into a soup-like sauce, not eaten crisp on their own — plain dry heat drives off their water and browns them just as well, and skips a step. See Design notes for why oil isn't doing much for browning here anyway.
+> **No oil on the mushrooms.** Dry heat only.
 
 1. **Slice the 🍄 mushrooms flat.** ~4–6 mm slices, not quarters — more surface area means more of each piece actually browns rather than steaming on the inside. Especially matters if using grill mode: a flat slice lies flush against the element, a quarter only touches at a few points.
 2. **Dry-air-roast the mushrooms.** No oil, no salt needed yet. **High heat** — 220–240 °C air-fry, or grill mode if your unit has it (expect to flip partway on grill, since it's mostly one-directional radiant heat). **~10–12 min**, checking more often than you would at 200 °C — thin slices swing from browned to dried out fast at this heat. Some char on the edges is good here, not a flaw; it's headed into a sauce.

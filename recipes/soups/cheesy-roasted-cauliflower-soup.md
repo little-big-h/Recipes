@@ -63,28 +63,18 @@ tickInterval 15minute
 
 ### 1. Cauliflower — the oven, and this is the flavour
 
-1. **Break into florets, peel and dice the stalk.** ~1 g 🥑 oil per 100 g. **220 °C, convection with fan, ~35 min**, until deep golden at the edges.
-   > ⚠⚠ **Roasting is the entire reason this tastes of anything.** Steamed cauliflower is bland and faintly sulfurous; roasted is nutty and sweet, and those Maillard notes are what the "cheesy" reading is built on top of. Microwaving would have been right for broccoli, for colour reasons that do not exist here.
-   > ⚠⚠ **Convection with fan, not a roast mode.** Moving air strips the humid boundary layer off a vegetable that is 92% water and has to shed a third of its weight. A top-element roast browns the upper surface while the florets beneath sit in their own steam.
-   > ⚠⚠ **Do not crowd the tray.** On 2026-11-10 a spread tray of roots lost 22% and a crowded one 16% — **and the crowded version comes out pale and steamed.** As cooked, 1010 g went on a single ceramic tray (tare 655 g), which was over a single layer; **split it across two.** Browning is the whole point and a heaped tray gives the weight loss without it.
-   > ⚠ **Deep golden, not black.** Burnt brassica goes acrid and there is no sauce here to hide it.
+1. **Break into florets, peel and dice the stalk.** ~1 g 🥑 oil per 100 g. **220 °C, convection with fan, ~35 min**, until deep golden at the edges. ⚠⚠ **Do not crowd the tray — 1010 g wants two trays, not one.** ⚠ **Deep golden, not black**: burnt brassica goes acrid and there is no sauce here to hide it.
 
 ### 2. Onions — small wok, pale
 
-2. **🧅 Onion into the small wok and sweat soft with no colour**, ~25 minutes.
-   > ⚠ **Pale, not caramelised.** At 875 g the onion is the largest thing in the pot, and caramelised onion is markedly sweet — which would fight the savoury direction the 🧀 nooch and 🥣 miso are there to build. ✅ **As cooked it needed no oil at all**: 875 g of onion releases enough water to sweat on its own.
-3. **🧄 Garlic in for the last 2–3 minutes only.**
-   > ⚠ 60 g of garlic will scorch bitter over a 25-minute pale sweat, and bitterness cannot be pulled back out of a blended soup.
+2. **🧅 Onion into the small wok and sweat soft with no colour**, ~25 minutes. ⚠ **Pale, not caramelised.** ✅ As cooked it needed no oil at all.
+3. **🧄 Garlic in for the last 2–3 minutes only** — 60 g of garlic will scorch bitter over a 25-minute sweat.
 
 ### 3. Assemble and blend — off the heat
 
 4. **Dissolve the 🍥 dashi powder in a little hot 💧 water.**
-5. **Everything into the pot off the heat**: roasted 🥦 cauliflower, 🧅 onions and 🧄 garlic, 🫘 silken tofu, the 🍥 dashi, 🥣 miso, 🧀 nooch, 🧂 salt, and the 🥛 soya milk **cold**.
-   > ⚠⚠ **The 🥛 soya milk is never heated.** Soy milk scorches on a direct base — on file from the Tom Yum Broccoli design. Adding it cold at this point also drops the pot's temperature, which is what lets the next step happen safely.
-   > ⚠ **🥣 Miso goes in off the heat.** Boiling it strips the aroma that is the reason to use it.
-6. **Blend smooth. Do not reboil.**
-   > ⚠⚠ The Fortune silken is GDL-set with tapioca starch; **reheating it after blending is what turns it grainy.** Serve from here.
-   > ✅ Blending smooth also satisfies the standing rule for Lara — silken tofu is fine blended and a problem in recognisable pieces.
+5. **Everything into the pot off the heat**: roasted 🥦 cauliflower, 🧅 onions and 🧄 garlic, 🫘 silken tofu, the 🍥 dashi, 🥣 miso, 🧀 nooch, 🧂 salt, and the 🥛 soya milk **cold**. ⚠⚠ **The 🥛 soya milk is never heated, and the 🥣 miso goes in off the heat.**
+6. **Blend smooth. Do not reboil.** ⚠⚠ Reheating it after blending is what turns the 🫘 silken tofu grainy — serve from here.
 
 ---
 
@@ -155,6 +145,16 @@ tickInterval 15minute
 - ⚠ **Jannes cooked it, and it broke his ceiling.** Three candidate causes and one meal cannot separate them: the mild aromatic profile, the smooth creamy register that remark 66 already had as his best, and cooking it himself. **The aromatic one was predicted two days in advance** (observation 61, from the Tuesday bowls) and so carries the most weight — but the ownership effect is untested and worth watching.
 - **Considered and rejected on the day:** 🥬 **daikon** (95% water, will not brown, a second brassica adding sulfur rather than balance, and nothing about it points at cheesy — better in a dashi broth or hotpot); 🫚 **galangal paste** (pine and camphor against a lactic-umami target, and squarely the aromatic register observation 61 says costs Jannes — it went to Thursday's yellow curry instead).
 - ✅ **The acid question is answered, two days late.** Lime was specced for the table and was not used on the night, which made this the only dish that week where table-side acid was not reached for — and the note here said it was worth trying once. **It was, as lemon juice, and it improved the dish** (see **Serving** above). The soup does want acid; it wanted it at the bowl, not in the pot.
+
+### Why the method says what it says
+
+- ⚠⚠ **Roasting is the entire reason this tastes of anything.** Steamed cauliflower is bland and faintly sulfurous; roasted is nutty and sweet, and those Maillard notes are what the "cheesy" reading is built on top of. Microwaving would have been right for broccoli, for colour reasons that do not exist here.
+- ⚠⚠ **Convection with fan, not a roast mode.** Moving air strips the humid boundary layer off a vegetable that is 92% water and has to shed a third of its weight. A top-element roast browns the upper surface while the florets beneath sit in their own steam.
+- ⚠⚠ **Why the tray must not be crowded.** On 2026-11-10 a spread tray of roots lost 22% and a crowded one 16% — **and the crowded version comes out pale and steamed.** As cooked, 1010 g went on a single ceramic tray (tare 655 g), which was over a single layer; **split it across two.** Browning is the whole point and a heaped tray gives the weight loss without it.
+- ⚠ **Pale onions, not caramelised.** At 875 g the onion is the largest thing in the pot, and caramelised onion is markedly sweet — which would fight the savoury direction the 🧀 nooch and 🥣 miso are there to build. ✅ **As cooked it needed no oil at all**: 875 g of onion releases enough water to sweat on its own.
+- ⚠ **Garlic goes in late** because 60 g of it will scorch bitter over a 25-minute pale sweat, and bitterness cannot be pulled back out of a blended soup.
+- ⚠⚠ **The 🥛 soya milk is never heated.** Soy milk scorches on a direct base — on file from the Tom Yum Broccoli design. Adding it cold also drops the pot's temperature, which is what lets the blend happen safely. ⚠ **🥣 Miso off the heat** because boiling it strips the aroma that is the reason to use it.
+- ⚠⚠ **No reboil after blending.** The Fortune silken is GDL-set with tapioca starch, and reheating it after blending is what turns it grainy. ✅ Blending smooth also satisfies the standing rule for Lara — silken tofu is fine blended and a problem in recognisable pieces.
 
 ### Weigh-ins still outstanding
 

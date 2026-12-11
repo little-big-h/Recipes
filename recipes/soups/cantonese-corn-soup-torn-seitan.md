@@ -83,20 +83,14 @@ tickInterval 15minute
 
 ### 3. Broccoli — into the pot, as cooked
 
-8. ⚠⚠ **AS COOKED 09-11-2026 the 🥦 broccoli went into the pot**, not into the bowls — the design below says the opposite and the design lost. The notes under it are kept because they are the argument for the next version, not a description of this cook.
+8. ⚠⚠ **As cooked 09-11-2026 the 🥦 broccoli went into the pot**, not into the bowls.
 
-8. *(As designed, not as cooked)* **🥦 Microwave-steam the broccoli, covered, with a tablespoon of water**, and pull it **firmly under-done.**
-   > ✅ **~1.4% loss** — the lowest figure in the project's table, against ~20% stir-fried from raw. ⚠ **It never goes in the pot.** Simmered, it greys and turns sulfurous; 538 g is a tenth of the bowl, not a garnish, so that would be a real loss.
-   > ✅ **Peel and dice the stalk and use it.** It is the crunchiest part of the plant and the texture this was added for.
-   > ✅ **No acid in the pot means it stays bright green.** Acid converts chlorophyll to pheophytin — the constraint the Tom Yum Broccoli soup had to design around, and the reason the 🥭 amchur is at the table.
-   > ⚠ **Cut the florets to 1.5–2 cm**, smaller than for a side, so a spoonful carries corn, broccoli and seitan together. And expect residual heat in the soup to keep cooking them.
+8. *(As designed, not as cooked)* **🥦 Microwave-steam the broccoli, covered, with a tablespoon of water**, and pull it **firmly under-done.** **Cut the florets to 1.5–2 cm** and **peel and dice the stalk** and use it. ⚠ **It never goes in the pot** — simmered, it greys and turns sulfurous.
 
 ### 4. Seitan and assembly
 
 9. **🥩 Brown the torn seitan hard** in 🥑 3 g oil until the ragged edges catch.
-   > ⚠ Torn surfaces have an enormous area. Searing builds a skin that resists waterlogging, and **skipping it is the main way seitan goes spongy in soup.**
-10. ⚠⚠ **AS COOKED 09-11-2026 the 🥩 seitan was served SEPARATELY — a dish of its own on the table, not in the bowls and not in the soup.** People took as much or as little as they wanted, so **how much of the 716 g was eaten with the soup is not known** and the two cannot be summed into one dish. *(The 🥦 broccoli, by contrast, was in the pot — see step 8.)*
-    > ⚠ **Nothing holds the solids in suspension**, since there is no starch — kernels and seitan settle. Stir before each ladle, and again when reheating.
+10. **🥩 Serve the seitan separately at the table** — a dish of its own, as cooked 09-11-2026, not in the bowls and not in the soup. ⚠ **Nothing holds the solids in suspension**, since there is no starch — stir before each ladle, and again when reheating.
 11. **🥭 Amchur at the table.** Stir 10–12 g into a few spoons of the hot soup to make a loose slurry first — dry powder clumps on liquid — and let people spoon it in.
 
 ---
@@ -143,6 +137,18 @@ tickInterval 15minute
 - **Anja is the rater this design is really aimed at.** Remark 66's working hypothesis is that she rewards savoury, umami-forward and texturally varied dishes and marks down sweet one-note purées. 1.5 kg of corn is a sweet one-note purée by default. The charring, the three umami sources, and **four textures against a smooth base** — whole kernels, charred kernels, seitan strands, broccoli and stalk — are all aimed at the same reading.
 - **🥭 Amchur ended at the table rather than in the pot, and the argument moved twice.** Four objections were raised against putting it in: it greys the 🥦 broccoli, it hydrolyses starch and thins the soup, it tightens 🥚 egg ribbons, and it breaks observation 1 — acid off the main pot. **Three of those then dissolved**: the egg was dropped, the starch was dropped, and Holger overruled the Lara constraint. Only the broccoli survived, and since the broccoli is bowl-side anyway it would have been survivable. It is at the table because that is where it ends up being more useful, not because the pot could not take it.
 - **Considered and not used:** 🥚 egg ribbons, the traditional Cantonese finish — dropped because ~5 kg is a two-meal pot and egg ribbons go rubbery on reheating; 🥔 potato starch, dropped because the blended corn carries enough body and a bound soup coats the strands; ❓ white pepper, the defining seasoning of this soup and genuinely missed, but not in the kitchen.
+
+### Why the method says what it says
+
+- ⚠⚠ **The char in step 1 is the step that decides whether the soup is one-note.** 1.5 kg of corn plus 390 g of onion is a sweet pot, and Maillard on the kernels is the only thing in the dish that supplies savoury depth in the opposite direction. ⚠ **Frozen kernels mean there are no cobs**, so there is no corn stock to build on either — the body comes from blending and the depth comes from browning. Nothing else can stand in for it.
+- **2 g of oil for the aromatics and 3 g later for the seitan — 5 g in the entire dish.** The charring uses none at all, and the aromatics only need enough not to catch.
+- **The wok is deglazed because the charring left fond, and that fond is the rest of the savoury depth.**
+- ⚠ **The base is left pourable.** The body has to be light enough that a seitan strand sits in it rather than being coated by it. There is no 🥔 starch in this soup and that is deliberate — which is also why **nothing holds the kernels and seitan in suspension** and the pot needs stirring before each ladle.
+- ⚠ **The char only survives if it never meets the blender.** That is the whole reason the 🌽 corn is split three ways — 400 g charred, 700 g blended, 400 g whole.
+- **Three umami sources that multiply rather than add**: shiitake guanylate in the 🍥 dashi, mushroom guanylate in the 🦪 LKK sauce, and 🧀 glutamate. ⚠ The 🦪 sauce is roughly **30% sugar**, so the 15 g increase over the plan pushes the same direction the charring is pulling against.
+- **🥦 The broccoli design, kept as the argument for the next version rather than as a description of this cook.** Microwave-steaming it loses **~1.4%** — the lowest figure in the project's table, against ~20% stir-fried from raw. ⚠ **It was never meant to go in the pot**: simmered, it greys and turns sulfurous, and 538 g is a tenth of the bowl, not a garnish, so that is a real loss. ✅ **Peel and dice the stalk** — it is the crunchiest part of the plant and the texture this was added for. ✅ **No acid in the pot keeps it bright green**, because acid converts chlorophyll to pheophytin — the constraint the Tom Yum Broccoli soup had to design around, and part of the reason the 🥭 amchur is at the table. ⚠ **Florets at 1.5–2 cm**, smaller than for a side, so a spoonful carries corn, broccoli and seitan together — and residual heat in the soup keeps cooking them, which is why they are pulled under-done.
+- **🥩 The seitan is browned because torn surfaces have an enormous area.** Searing builds a skin that resists waterlogging, and **skipping it is the main way seitan goes spongy in soup.**
+- ⚠⚠ **Serving the 🥩 seitan separately means the two cannot be summed into one dish.** People took as much or as little as they wanted, so **how much of the 716 g was eaten with the soup is not known.** *(The 🥦 broccoli, by contrast, was in the pot.)*
 
 ### Weigh-ins for the first cook
 

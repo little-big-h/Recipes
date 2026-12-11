@@ -62,8 +62,8 @@ tickInterval 15minute
 ## Method
 
 > ⚠ **Two rules govern this recipe, and both are about keeping things *out* of the pot.**
-> **(1) Soy curdles in acid.** Soy protein flocculates around pH 4.5 — far less tolerant than dairy — and tom yum paste is built on citric acid. The 🥛 soy milk therefore goes in **off the heat, by tempering**, and nothing boils afterwards.
-> **(2) Acid greys broccoli.** Chlorophyll in an acidic broth converts to pheophytin and the florets turn olive-drab within minutes. The 🥦 broccoli is steamed separately and meets the soup in the bowl.
+> **(1) Soy curdles in acid.** The 🥛 soy milk goes in **off the heat, by tempering**, and nothing boils afterwards.
+> **(2) Acid greys broccoli.** The 🥦 broccoli is steamed separately and meets the soup in the bowl.
 
 1. **Cook the 🫘 chickpeas.** Rinse 250 g dried chickpeas — **no soaking needed** — into the pressure cooker with ~900 ml water. **No salt, and above all no acid**: acid keeps legume pectin from solubilising and the skins stay stubbornly tough, so the tom yum paste must not go anywhere near this step. **35 minutes at high pressure, natural release** (Nussinow: 30–40 min unsoaked). ⚠ **Natural release only** — the Ninja rule, and correct for legumes anyway, since a fast release blows the skins off and foams starchy water through the valve. Drain, **reserving 400 ml of the cooking liquid.**
 2. **Prep while it runs.** Dice the 🧅 onion, mince the 🧄 garlic, cut the 🥕 carrots into **2 cm** coins — thicker than usual, because with the 🥦 broccoli short they are now carrying some of the texture — break the 🥦 broccoli into florets and peel and slice the stem — the stem is the best part and most of its weight is usually thrown away.
@@ -141,6 +141,10 @@ totals = N[Total[Table[n100[k] * amounts[k] / 100.0, {k, Keys[amounts]}]], 5];
 - **⚠ Family flags.** **Lara** — no in-pot lime; the paste's own acid is the only acid, which is the same arrangement she scored 7.5 and 7.6 on across the two tom yum dishes, and observation 55 has her preferring broccoli to asparagus, so the green here is in her favour. A **split or curdled** soup is squarely her stated failure mode, which raises the stakes on step 8. **Jannes** — heat-sensitive, so no chilli in the pot; 45 g of paste across 3.2 kg is mild. ⚠ He dislikes cauliflower, and broccoli is close enough that this is a genuine risk rather than a formality. **Anja** rewards savoury and textured over sweet and smooth — the chickpeas and the broccoli bite are both for her.
 - **⚠ What's missing versus the good tom yum cooks.** No 🍄 mushroom powder and no 🍃 makrut lime leaves. Both are unconfirmed in the Singapore kitchen (`docs/PANTRY.md`). **Mushroom powder is the bigger loss** — it supplies guanylate, which multiplies against the paste's glutamate, and it's the project's standard way to fix an under-seasoned dish without adding salt. If there's any in a box, 6–8 g whisked in off heat at step 9 is the single largest upgrade available here.
 - **⚠ Pantry assumptions.** This is written against the **HollyFarms** jar because that's the tom yum paste confirmed in Singapore. 🧅 onion, 🧄 garlic and 🥑 oil are all unconfirmed. The oil no longer matters — the recipe was rewritten around the coconut cream doing that job, so there is nothing to substitute.
+
+### Why the method says what it says
+
+- **The two keep-it-out-of-the-pot rules, with the mechanism.** **(1)** Soy protein flocculates around **pH 4.5** — far less tolerant than dairy — and tom yum paste is built on citric acid, which is why the 🥛 soy milk is tempered off the heat and nothing boils afterwards. **(2)** Chlorophyll in an acidic broth converts to **pheophytin** and the florets turn olive-drab within minutes, which is why the 🥦 broccoli is steamed separately and meets the soup in the bowl.
 
 ---
 
