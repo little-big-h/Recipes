@@ -54,17 +54,17 @@ tickInterval 15minute
 ## Method
 
 1. **Instant Pot, pot A.** 🌽 Corn, 🍄 dried shiitake caps and the 🧊 stock cube in the base with ~1400 ml water. 🫘 Beans in a bowl **pot-in-pot, in plain water**. **8–10 min high pressure, natural release.**
-   - ⚠⚠ **Plain water for the beans — no stock, no salt, no acid.** Acid and salt stop legume pectin solubilising, so a bean cooked in stock stays tough however long it runs.
-   - ⚠⚠ **8–10 min, not Nussinow's 12–15, because the release keeps cooking them.** Her times already include natural release, and on a pot this size that is a long time above 100 °C — the float valve had not dropped at 10 minutes on a **709 g** load (2026-12-05). ⚠ **Never vent early**: the standing rule, and the beans would seize.
+   - ⚠⚠ **Plain water for the beans.** Acid and salt stop legume pectin solubilising, so a bean cooked in stock stays tough however long it runs.
+   - ⚠⚠ **8–10 min at pressure, because the release keeps cooking them.** Nussinow's 12–15 already includes natural release, and on a pot this size that is a long time above 100 °C — the float valve had not dropped at 10 minutes on a **709 g** load (2026-12-05). ⚠⚠ **Natural release, all the way down** — the valve drops on its own, and the beans stay tender for it.
    - ✅ **The 🍄 shiitake go in dry.** The cycle rehydrates them completely, which is what a stick blender needs before it can do anything with them.
 
 2. **Oven, from ~t=18.** 🥦 Broccoli in florets, 220 °C, ~20 min, until browned at the edges.
 
-3. **Wok, from ~t=15.** 🧅 Onion **dry, no oil**, 15 min to a real deep gold. 🧄 Garlic in the last minute only — it burns.
-   - ✅ **Dry browning works here and costs almost nothing**, because there is nothing fat-soluble to extract — no whole spices, no chilli. Onion browning is Maillard, and Maillard does not need fat. ⚠ **It will stick**: medium heat, and a splash of water whenever it catches, scraped up. That builds fond faster than oil does.
+3. **Wok, from ~t=15.** 🧅 Onion **in a dry pan**, 15 min to a real deep gold. 🧄 Garlic in the last minute only — it burns.
+   - ✅ **Dry browning works here and costs almost nothing**, because this pot has nothing fat-soluble to extract — it carries neither whole spices nor chilli. Onion browning is Maillard, and Maillard works in a dry pan. ⚠ **It will stick**: medium heat, and a splash of water whenever it catches, scraped up. That builds fond faster than oil does.
 
 4. **Open the pot.** Lift the bean bowl out and set it aside. **Deglaze the wok with a ladle of the hot soup**, scrape, and tip the onions and all of it into the base.
-   - ⚠⚠ **Skipping the deglaze throws away the reason for browning the onions.**
+   - ⚠⚠ **The deglaze is what carries the browning into the soup** — it is the whole return on browning the onions.
 
 5. **Stick blender, in the pot.** Blend the base smooth — 🌽 corn, 🍄 shiitake, 🧅 onions and all.
 
@@ -127,7 +127,7 @@ tickInterval 15minute
 
 **✅ The umami is the observation-62 pair and nothing more.** Guanylate from the 🍄 shiitake, glutamate from the 🍶 miso. **The LKK mushroom powder was dropped once the dried shiitake went in** — it was standing in for exactly the nucleotide the shiitake supplies properly, and dropping it takes one of three salted sources out of the stack. ⚠ The 🧊 stock cube is at **half** the usual dose for the same reason.
 
-⚠ **Phytohaemagglutinin, because undercooking kidney beans is deliberate here:** it is destroyed at pressure **long before the bean turns tender**, so a firm bean out of a pressure cycle is firm, not dangerous. ⚠⚠ **The hazard belongs only to the low-temperature route** — around 80 °C the lectin becomes several times more toxic than raw, which is the known slow-cooker case. **Never give these a long gentle simmer instead.**
+⚠ **Phytohaemagglutinin, because undercooking kidney beans is deliberate here:** it is destroyed at pressure **long before the bean turns tender**, so a firm bean out of a pressure cycle is firm, not dangerous. ⚠⚠ **The hazard belongs only to the low-temperature route** — around 80 °C the lectin becomes several times more toxic than raw, which is the known slow-cooker case. **Never give these a long gentle simmer instead.** ⚠ Separately from the lectin question, venting early seizes the skins — which is the second reason the release is natural, beyond the standing rule.
 
 ⚠ **This is a ninth profile and has no flavour identity of its own.** It was assembled from what was fast on a Monday rather than designed to a cuisine, and the matrix's seven are untouched by it.
 

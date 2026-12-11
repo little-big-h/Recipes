@@ -26,12 +26,12 @@
 
 ## Method
 
-> **No soak.** Unsoaked chickpeas go straight in — they get the full pressure cook.
+> **🫘 Chickpeas go in dry**, straight from the packet — they get the full pressure cook.
 
 1. **Bloom.** Melt the 🧈 ghee in the Ninja on sauté. Add the 🌶️ tikka masala powder and bloom ~30 sec until fragrant — ground spices scorch fast, so keep it moving and have the next thing to hand.
-2. **Pressure-cook the chickpeas.** Add the 🫘 chickpeas and 💧 water — **no 🍅 passata yet** (tomato acid stops chickpeas softening). Seal — **high pressure, 40 min, natural release** (unsoaked chickpeas; 40 min is the upper end of Nussinow's range, for fully tender). Don't drain.
+2. **Pressure-cook the chickpeas.** Add the 🫘 chickpeas and 💧 water — **the 🍅 passata joins at step 4** (tomato acid stops chickpeas softening). Seal — **high pressure, 40 min, natural release** (dry chickpeas; 40 min is the upper end of Nussinow's range, for fully tender). **Keep them in their liquid.**
 3. **Reserve a scoop.** Lift out ~3–4 tbsp of 🫘 chickpeas with a little liquid and set aside — a thickening reserve for step 6.
-4. **Build the sauce.** On sauté at **medium** (not max sear), stir the 🍅 passata (a full 1000 g — saucy on purpose, to coat the heavy 324 g pasta load) into the chickpeas and their liquid and bring to a simmer. Keep it loose and soupy — the pasta needs that to cook — and **stir**: thick tomato over the base scorches.
+4. **Build the sauce.** On sauté at **medium**, stir the 🍅 passata (a full 1000 g — saucy on purpose, to coat the heavy 324 g pasta load) into the chickpeas and their liquid and bring to a simmer. Keep it loose and soupy — the pasta needs that to cook — and **stir**: thick tomato over the base scorches.
 5. **Cauliflower, then pasta.** Add the 🥦 cauliflower and simmer ~5 min head-start (the tomato acid holds it firm — which here helps it keep its shape). Stir in the 🌀 penne and simmer **~13–15 min, stirring often**, until pasta and cauliflower are both tender and it's a clinging sauce. With 324 g of penne it'll drink a lot of liquid — splash in water if it tightens before the pasta is done.
 6. **Thicken if needed.** If it's still thin, mash the reserved 🫘 chickpeas and stir them back in; otherwise just tip them in whole.
 7. **Finish.** Stir the 🥬 spinach through for the last 2–3 min to wilt. Serve (over rice/pasta is already built in).

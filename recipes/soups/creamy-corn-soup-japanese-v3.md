@@ -56,9 +56,9 @@ tickInterval 30minute
 
 ## Method
 
-> **The night before — make the dashi (mizudashi, cold brew):** Wipe the 🌊 kombu with a damp cloth — do **not** rinse off the white surface bloom (that's mannitol, umami). Submerge it in the 💧 1800 ml cold water along with the 🍄 shiitake powder. Cover and refrigerate overnight. Before cooking, **lift out the kombu** and reserve it (slice into tsukudani with a splash of mirin + soy, or drop a strip in with the soybeans). **Never boil the kombu itself** — only the finished, kombu-free dashi gets heated.
+> **The night before — make the dashi (mizudashi, cold brew):** Wipe the 🌊 kombu with a damp cloth, **leaving the white surface bloom on it** (that's mannitol, umami). Submerge it in the 💧 1800 ml cold water along with the 🍄 shiitake powder. Cover and refrigerate overnight. Before cooking, **lift out the kombu** and reserve it (slice into tsukudani with a splash of mirin + soy, or drop a strip in with the soybeans). **Only the finished dashi gets heated**, once the 🌊 kombu is out of it.
 >
-> **On the day:** Allow 🌽 corn to partially thaw before loading. No soaking needed for 🫘 soybeans. Shred 🥬 bok choi finely (chiffonade the leaves, fine julienne the stems) during the long pressure cook — set aside.
+> **On the day:** Allow 🌽 corn to partially thaw before loading. The 🫘 soybeans go in dry. Shred 🥬 bok choi finely (chiffonade the leaves, fine julienne the stems) during the long pressure cook — set aside.
 
 1. Place rack in Ninja. Put 🫘 soybeans in steaming basket and set on rack. Add 🌽 corn, the **kombu-shiitake dashi** (the 1800 ml brew, 🌊 kombu removed), 🍶 Tsuyu and 🫚 dried ginger powder. Seal — high pressure, 35 min, natural release.
 
@@ -66,7 +66,7 @@ tickInterval 30minute
 
 3. At about 123 minutes (Ninja fully released): lift out basket of 🫘 soybeans and set aside. Blend 🌽 corn completely smooth. Adjust consistency with a splash of cooking liquid if needed.
 
-4. Return blended corn to Ninja on low heat. Add 🍯 hon-mirin and bring to a brief simmer for 20–30 sec to cook off the alcohol. Pull back to the lowest heat — **no boiling from here on.** Whisk in 🫗 dashi-soy and 🫙 white miso, **tasting as you go**. Stir in sautéed 🌱 spring onion white parts and drained 🫘 soybeans. Finally, fold in shredded 🥬 bok choi — residual heat wilts it in 30–60 seconds.
+4. Return blended corn to Ninja on low heat. Add 🍯 hon-mirin and bring to a brief simmer for 20–30 sec to cook off the alcohol. Pull back to **the lowest heat, below a boil, from here on.** Whisk in 🫗 dashi-soy and 🫙 white miso, **tasting as you go**. Stir in sautéed 🌱 spring onion white parts and drained 🫘 soybeans. Finally, fold in shredded 🥬 bok choi — residual heat wilts it in 30–60 seconds.
 
 5. Serve in bowls. Scatter 🌱 spring onion green parts, 🌰 sesame seeds and 🌿 nori flakes. Drizzle 🌻 sesame oil at the table.
 

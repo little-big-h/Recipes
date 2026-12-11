@@ -55,7 +55,7 @@ tickInterval 30minute
 
 ## Method
 
-> **Note:** Allow 🌽 corn to partially thaw before loading. No soaking needed for 🫘 soybeans. Shred 🥬 bok choi finely (chiffonade the leaves, fine julienne the stems) during the long pressure cook — set aside.
+> **Note:** Allow 🌽 corn to partially thaw before loading. The 🫘 soybeans go in dry. Shred 🥬 bok choi finely (chiffonade the leaves, fine julienne the stems) during the long pressure cook — set aside.
 
 1. Place rack in Ninja. Put 🫘 soybeans in steaming basket and set on rack. Add 🌽 corn, 🍶 Tsuyu, 💧 1800 ml water, 🍄 shiitake powder and 🫚 dried ginger powder. Seal — high pressure, 35 min, natural release.
 
@@ -63,7 +63,7 @@ tickInterval 30minute
 
 3. At about 123 minutes (Ninja fully released): lift out basket of 🫘 soybeans and set aside. Blend 🌽 corn completely smooth. Adjust consistency with a splash of cooking liquid if needed.
 
-4. Return blended corn to Ninja on lowest heat. Whisk in 🫗 dashi-soy and 🫙 white miso — taste as you go. Tsuyu has loaded plenty of salt, so add the white miso gradually and taste. Add 🍯 mirin. Do not allow to boil after this point. Stir in sautéed 🌱 spring onion white parts and drained 🫘 soybeans. Finally, fold in shredded 🥬 bok choi — residual heat wilts it in 30–60 seconds; stems retain slight crunch.
+4. Return blended corn to Ninja on lowest heat. Whisk in 🫗 dashi-soy and 🫙 white miso — taste as you go. Tsuyu has loaded plenty of salt, so add the white miso gradually and taste. Add 🍯 mirin. **Hold it below a boil from here.** Stir in sautéed 🌱 spring onion white parts and drained 🫘 soybeans. Finally, fold in shredded 🥬 bok choi — residual heat wilts it in 30–60 seconds; stems retain slight crunch.
 
 5. Serve in bowls. Scatter 🌱 spring onion green parts, 🌰 sesame seeds and 🌿 nori flakes. Drizzle 🌻 sesame oil at the table.
 

@@ -53,7 +53,7 @@ tickInterval 30minute
 ## Method
 
 1. **Blend the onion.** Blitz the 🧅 onion to a smooth puree — ~1-2 min.
-2. **Mix and knead hard.** Combine the 🌾 seitan flour, the onion puree, 60 g of the 🍶 tamari, and the ~90 ml 💧 water in a bowl. Bring together into a shaggy mass, then **knead hard for 5-8 min** until it tightens and resists. ⚠ **The resistance is not a sign to stop.**
+2. **Mix and knead hard.** Combine the 🌾 seitan flour, the onion puree, 60 g of the 🍶 tamari, and the ~90 ml 💧 water in a bowl. Bring together into a shaggy mass, then **knead hard for 5-8 min** until it tightens and resists. ⚠ **The resistance is the gluten network forming — keep kneading through it.**
 3. **Shape and wrap.** Roll into a tight log (~20 cm). Wrap firmly in foil, twisting both ends hard like a sweet-wrapper.
 4. **Pressure-steam.** Add ~500 ml water to the Ninja's base and set the trivet in. The log sits **on the trivet, above the water.** Seal — **high pressure, 30 min, delayed release** (~10 min). ⚠ **Delayed release — the valve stays shut and the pressure comes down on its own.**
 5. **Cool before slicing.** Leave the log wrapped and resting until cool enough to handle, about 15 min. ⚠ **Slicing it warm tears the crumb.**

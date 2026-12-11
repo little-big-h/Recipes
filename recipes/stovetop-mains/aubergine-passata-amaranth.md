@@ -71,7 +71,7 @@ tickInterval 30minute
 
 3. (~30 min) Stir 🧄 garlic powder, 🌶️ chili flakes, 🥘 smoked paprika and 🌿 dried oregano into 🍅 passata.
 
-4. (~30 min) Layer into Ninja: 💧 splash of water first, then 🍆 aubergine, then 🥕 carrots and 🫑 peppers, then spiced 🍅 passata on top. **Do not stir before sealing** (tomato-acid scorch protection). Seal — high pressure, 12 min, delayed release (10 min). Heat-up for ~3.4 kg load: ~45 min.
+4. (~30 min) Layer into Ninja: 💧 splash of water first, then 🍆 aubergine, then 🥕 carrots and 🫑 peppers, then spiced 🍅 passata on top. **Seal it exactly as layered, with the 🍅 passata still sitting on top** (tomato-acid scorch protection). Seal — high pressure, 12 min, delayed release (10 min). Heat-up for ~3.4 kg load: ~45 min.
 
 5. (~32 min, as soon as Ninja is sealed and into heat-up) Bring 🌾 amaranth to a simmer in 🥛 500 ml water or light stock in a separate pot. Cook 25 minutes until tender and liquid absorbed. Set aside warm — it will sit a while waiting for the Ninja. *(Optional: delay the amaranth start to about minute 70 if you want them ready simultaneously.)*
 
