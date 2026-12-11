@@ -56,7 +56,7 @@ tickInterval 15minute
 1. **Simmer the couscous.** 🌾 Pearl couscous into ~250 ml just-boiled 💧 water (a couple of drops of 🫗 aminos in it to season the base), lid on, **simmer ~8–10 min** until al dente, stirring occasionally; drain any excess. *(Pearl couscous is toasted pasta — it needs a proper simmer, not the 5-min soak fine semolina couscous takes.)*
 2. **Air-fry the tofu** (if not already done): cube the 🧊 firm tofu, air-fry **200 °C, ~12 min**, until golden and firm. *(Often already made — just warm through.)*
 3. **Build the broth.** In a small pan, warm ~350 ml 💧 water with the 🥣 tsuyu, 🫗 aminos, 🍄 shiitake powder and a pinch of 🫚 dried ginger. Add the 🍯 hon-mirin and let it simmer ~30 sec to cook off the alcohol (nikiri).
-4. **Miso off heat.** Take the pan off the heat, then whisk in the 🍶 white miso until smooth — **never boil miso**. Finish with a few drops of 🫙 rice vinegar to lift it.
+4. **Miso off heat.** **Take the pan off the heat**, then whisk in the 🍶 white miso until smooth. Finish with a few drops of 🫙 rice vinegar to lift it.
 5. **Assemble.** 🌾 Couscous and 🧊 tofu in the bowl, pour the hot broth over, scatter 🍙 nori flakes on top.
 6. **At the table:** 🌶️ shichimi to taste.
 

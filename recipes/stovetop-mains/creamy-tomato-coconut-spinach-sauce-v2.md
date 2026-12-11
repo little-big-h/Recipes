@@ -55,10 +55,10 @@ tickInterval 15minute
 > **Blend the tofu first.** Blitz the 🍮 silken tofu smooth in the standalone blender before starting the pan.
 
 1. **Bhuna the tomato paste.** Heat the 🥑 oil in the wok/pan, add the 🍅 tomato paste, and fry **~2 min**, stirring constantly so it cooks against the hot base and darkens.
-2. **Bloom the aromatics, including the cinnamon.** Stir in the 🧄 garlic powder, 🌰 ground cumin, 🌿 ground coriander, and (**new**) a pinch of 🟤 ground cinnamon; bloom **~30 sec-1 min**, keeping it moving so the powders don't scorch. Go easy on the cinnamon — this is a savoury sauce, not a spiced one; it should read as warmth, not as "cinnamon."
+2. **Bloom the aromatics, including the cinnamon.** Stir in the 🧄 garlic powder, 🌰 ground cumin, 🌿 ground coriander, and (**new**) a pinch of 🟤 ground cinnamon; bloom **~30 sec-1 min**, keeping it moving — ground spices catch in seconds on a hot base. Go easy on the cinnamon — this is a savoury sauce, not a spiced one; it should read as warmth, not as "cinnamon."
 3. **Loosen with coconut milk, simmer gently.** Pour in the 🥥 light coconut milk, stir to loosen the darkened paste into a sauce, and **simmer gently ~5 min**.
 4. **Wilt the spinach.** Add the 🥬 fresh spinach and stir through **~2 min**, just until it collapses down into the sauce.
-5. **Off heat: fold in the tofu, shiitake powder and nutmeg.** Pull the pan **off the heat** (or to the barest simmer) and stir in the blended 🍮 silken tofu, the 🧀 nutritional yeast, (**new**) a pinch of 🍄 shiitake powder, and (**new**) a pinch of 🌶️‍🟫 grated nutmeg — all four are finishing touches that don't want hard heat (shiitake powder loses its lift if boiled, nutmeg's aroma fades fast). 🧂 Salt to taste.
+5. **Off heat: fold in the tofu, shiitake powder and nutmeg.** Pull the pan **off the heat** (or to the barest simmer) and stir in the blended 🍮 silken tofu, the 🧀 nutritional yeast, (**new**) a pinch of 🍄 shiitake powder, and (**new**) a pinch of 🌶️‍🟫 grated nutmeg — all four are finishing touches that want gentle heat only (shiitake powder loses its lift if boiled, nutmeg's aroma fades fast). 🧂 Salt to taste.
 6. **Serve.** Spoon generously over the fanned hasselback potatoes, or — per Holger's idea — over air-fried cauliflower. 🌶️ Chilli flakes at the table for the adults.
 
 ---

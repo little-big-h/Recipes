@@ -52,13 +52,13 @@ tickInterval 15minute
 
 ## Method
 
-> **No soak.** Black-eyed peas cook tender unsoaked in minutes.
+> **The black-eyed peas go in dry.** They cook tender unsoaked in minutes.
 
-1. **Pressure-cook the peas.** 🫛 peas + ~1200 ml 💧 water in the Ninja — **no 🥫 passata** (tomato acid stalls bean softening). High pressure **5–6 min, natural release** (Holger's firmer preference; Nussinow's 6–7 came out a touch mushy). Don't drain — keep the liquid.
+1. **Pressure-cook the peas.** 🫛 peas + ~1200 ml 💧 water in the Ninja — **the 🥫 passata goes in later, at step 3** (tomato acid stalls bean softening). High pressure **5–6 min, natural release** (Holger's firmer preference; Nussinow's 6–7 came out a touch mushy). **Keep the peas in their liquid** — a splash of it goes into the sauce at step 4.
 2. **Air-fry the squash.** Toss 🎃 butternut cubes with the 🥑 oil + a pinch of salt; **200 °C, ~20 min**, shaking once, until caramelised. Single layer — do it in **two batches** rather than crowding (crowding steams instead of browns).
 3. **Build the sauce.** Bloom 🧄 garlic powder + 🌰 cumin + 🌿 coriander + 🌼 turmeric + 🍛 tikka in a little oil, then **bhuna the 🍅 tomato paste ~1 min** until it darkens (the umami anchor). Add the 🥫 passata; simmer 5–8 min.
 4. **Combine.** Stir the cooked 🫛 peas + a splash of their liquid into the sauce; simmer to meld and thicken.
-5. **Finish off heat:** whisk in the 🍶 white miso (never boil) and the 🍋 lemon — the brightness that's normally held at the table for Lara, in the pot tonight since she's away.
+5. **Finish off heat:** whisk in the 🍶 white miso with the pan off the heat, and the 🍋 lemon — the brightness that's normally held at the table for Lara, in the pot tonight since she's away.
 6. **Top with the air-fried 🎃 butternut** at the very end so it keeps its roasted edges. Coriander over; chilli at the table for Jannes.
 
 ---

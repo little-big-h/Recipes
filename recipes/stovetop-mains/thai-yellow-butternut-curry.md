@@ -69,7 +69,7 @@ tickInterval 15minute
 
 3. While squash cooks (at about 8 minutes): heat oil in wok over low-medium heat. Bruise 🌿 makrut lime leaves lightly in your palm. Bloom 🍛 yellow curry paste, 🫚 galangal paste, 🌾 lemongrass paste and 🌿 makrut lime leaves for 1–2 minutes until fragrant.
 
-4. At about 10 minutes: pour tofu-coconut blend into wok with paste. Bring to gentle simmer. Keep heat low — do not let it boil hard.
+4. At about 10 minutes: pour tofu-coconut blend into wok with paste. Bring to a gentle simmer. **Keep the heat low and the bubble gentle.**
 
 5. At about 15 minutes (🎃 squash done): transfer squash to wok, off-heat or lowest setting. Load 🥕 carrot batons into Ninja. Run steam+air-fry until tender and caramelized — about 12–15 minutes.
 

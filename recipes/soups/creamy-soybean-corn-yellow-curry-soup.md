@@ -58,7 +58,7 @@ tickInterval 30minute
 
 1. **Air-fry the cauliflower.** Toss the 🌼 florets in the 🥑 avocado oil and air-fry at 200C for 18-20 min, shaking halfway, until golden and tender. Set aside — it goes back in near the end just to heat through.
 
-2. **Pressure-cook the soybeans.** Load the 🫘 dry soybeans and **1300 ml** of the 💧 water into the Ninja (reserve the rest — ~1028 ml — for later; a smaller pot means less liquid to wrangle when it's time to lift beans out and empty the pot for blooming/blending). Seal — high pressure, 40 min, natural release. No soak needed; this runs unattended while you're out picking up Jannes.
+2. **Pressure-cook the soybeans.** Load the 🫘 dry soybeans and **1300 ml** of the 💧 water into the Ninja (reserve the rest — ~1028 ml — for later; a smaller pot means less liquid to wrangle when it's time to lift beans out and empty the pot for blooming/blending). Seal — high pressure, 40 min, natural release. The 🫘 beans go in dry; this runs unattended while you're out picking up Jannes.
 
 3. **Bloom the curry paste.** Once the beans are done, ladle a little of the hot cooking liquid into a pan with the 🍛 yellow curry paste and fry 1-2 min until fragrant, splashing in more liquid if it catches.
 
@@ -70,9 +70,9 @@ tickInterval 30minute
 
 7. **Wilt the spinach.** Stir in the 🥬 spinach and cook just until it collapses, about 2 min.
 
-8. **Finish off heat.** Pull off the heat and whisk in the 🍶 white miso (never boil). Taste and adjust.
+8. **Finish off heat.** Pull off the heat and whisk in the 🍶 white miso. Taste and adjust.
 
-9. **Serve.** Ladle into bowls. 🫙 Tamarind paste, diluted in a splash of hot water, at the table for those who want acidity — kept off the main pot per the family's acid-at-the-table convention.
+9. **Serve.** Ladle into bowls. 🫙 Tamarind paste, diluted in a splash of hot water, at the table for those who want acidity — the acid lives at the table, per the family's acid-at-the-table convention.
 
 ---
 

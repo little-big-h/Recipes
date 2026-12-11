@@ -80,7 +80,7 @@ tickInterval 15minute
 
 5. At about 20 min: switch Ninja to pressure cook mode. Add 150 ml water, 🎃 squash on top. Seal — high pressure, 3 min, delayed release (10 min). Heat-up scales for ~1.1 kg load: 18–21 min before pressure begins.
 
-6. At about 30 min: once 🧅 onions and 🍎 apple are deeply caramelised, add 🥄 vegetable stock, 🍷 balsamic and 🌿 thyme. Simmer 8 minutes until slightly reduced. Dissolve 🫙 white miso in a ladle of gravy and stir back in. **Do not boil after adding miso.**
+6. At about 30 min: once 🧅 onions and 🍎 apple are deeply caramelised, add 🥄 vegetable stock, 🍷 balsamic and 🌿 thyme. Simmer 8 minutes until slightly reduced. Dissolve 🫙 white miso in a ladle of gravy and stir back in. **Hold the gravy at a gentle steam from here, below a boil** (miso).
 
 7. At about 52 min: heat 🫘 Lara's beans on the hob (done by about 59 min).
 

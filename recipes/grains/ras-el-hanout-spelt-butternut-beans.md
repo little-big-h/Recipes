@@ -57,14 +57,14 @@ tickInterval 30minute
 
 ## Method
 
-> **No soak.** Beans and spelt both go in dried. The grain is cooked **in the reserved bean stock** — drain the beans but keep every drop of the liquor.
+> **Beans and spelt both go in dry.** The grain is cooked **in the reserved bean stock** — drain the beans but keep every drop of the liquor.
 
 1. **Air-fry the squash.** Toss 🎃 butternut cubes with ~5 g 🥑 oil + a pinch of salt (a touch more than the usual 3 g, to coat the bigger squash load evenly); **200 °C, ~20 min**, shaking once, until caramelised. Single layer — do it in **two batches** rather than crowding (crowding steams instead of browns). Set aside; it rewarms when folded in.
-2. **Pressure-cook the beans.** 🫘 kidney + 🫛 pinto + 1 🧂 stock cube + ~1200 ml 💧 water in the Ninja — **no 🥫 passata** (tomato acid stalls the beans). **High pressure 25 min, natural release** — this fully cooks the kidney beans (essential — never run them short). **Drain, but keep the liquor.**
+2. **Pressure-cook the beans.** 🫘 kidney + 🫛 pinto + 1 🧂 stock cube + ~1200 ml 💧 water in the Ninja — **the 🥫 passata goes in later, at step 4** (tomato acid stalls the beans). **High pressure 25 min, natural release** — this fully cooks the kidney beans (essential — give them the full 25 minutes). **Drain, but keep the liquor.**
 3. **Cook the spelt in the bean liquor.** Return the reserved liquor to the pot, top up with 💧 water to ~750 ml, add the 🌾 spelt. **High pressure ~30–35 min (unsoaked), natural release**, or simmer covered ~50 min until tender-chewy. Cooking the grain in the bean stock carries the salt, flavour and leached minerals into the spelt. *(Soaked spelt → ~22 min HP.)*
 4. **Build the sauce.** In the wok, bloom 🧄 garlic powder + 🌰 cumin + 🍛 ras el hanout in ~3 g 🥑 oil ~30 sec, then **bhuna the 🍅 tomato paste ~1 min** until it darkens (the umami anchor). Add the 🥫 passata; simmer 5–8 min.
 5. **Combine.** Fold the cooked 🫘🫛 beans + 🌾 spelt into the sauce with a splash of any leftover liquor; simmer 3–5 min to meld, loosening to a moist pilaf (not soupy). The pinto breaks down and thickens it.
-6. **Finish off heat.** Whisk in the 🍶 white miso (never boil). Taste and adjust salt — the stock cube already seasoned the base.
+6. **Finish off heat.** Whisk in the 🍶 white miso with the pot off the heat. Taste and adjust salt — the stock cube already seasoned the base.
 7. **Top & serve.** Pile the air-fried 🎃 butternut over the top so it keeps its roasted edges. 🌿 parsley over. 🌶️ harissa + 🍋 lemon **at the table** for the adults; keep Lara's portion acid-free.
 
 ---

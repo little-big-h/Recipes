@@ -54,16 +54,16 @@ tickInterval 15minute
 
 ## Method
 
-> **Prep.** **Hand-crush** the 🥫 whole tomatoes (or they break up unevenly in the simmer).
+> **Prep.** **Hand-crush** the 🥫 whole tomatoes (hand-crushing is what gives an even break-up in the simmer).
 
 1. **Microwave the onions.** Chopped 🧅 onion in a bowl, microwave **~5–6 min** until soft and translucent — this collapses the cells so they caramelise in about half the pan time, with less oil.
 2. **Sauté.** Heat the 🥑 oil in the wok, add the microwaved 🧅 onion, and sauté **~8–10 min** to deep golden.
-3. **Bhuna the paste.** Stir the 🍅 tomato paste straight into the golden onions and fry **~2 min**, stirring constantly so it cooks against the hot base and darkens — no pushing aside needed in a pot. *(You can instead fry the paste in the oil first and add the onions to it, but the wet microwaved onions then steam and brown less; onions-first gives the more golden base.)*
-4. **Aromatics + spices.** Add 🧄 garlic powder + 🫚 ground ginger along with the 🌰 cumin, 🌿 coriander, 🍛 garam masala, 🫑 paprika; bloom **~1 min** — the powders bloom in the oil like the other spices, so keep it moving to stop them scorching.
+3. **Bhuna the paste.** Stir the 🍅 tomato paste straight into the golden onions and fry **~2 min**, stirring constantly so it cooks against the hot base and darkens — in a pot it goes straight in among the onions, where a flat pan would want them pushed aside. *(You can instead fry the paste in the oil first and add the onions to it, but the wet microwaved onions then steam and brown less; onions-first gives the more golden base.)*
+4. **Aromatics + spices.** Add 🧄 garlic powder + 🫚 ground ginger along with the 🌰 cumin, 🌿 coriander, 🍛 garam masala, 🫑 paprika; bloom **~1 min** — the powders bloom in the oil like the other spices, so **keep it moving the whole minute**; ground spice scorches where it sits still.
 5. **Tomatoes + simmer.** Add the hand-crushed 🥫 canned tomatoes; simmer **15–20 min**, reducing to a **thick, jammy** gravy — whole tomatoes are juicy, so reduce them down properly. Salt to taste.
 6. **Blend smooth.** Cool slightly, then blend until silky in the standalone blender (vent the lid for hot liquid). **That's the sauce.**
 
-> **Optional umami finish** (off heat, never boil after): whisk in **a pinch (~2–3 g) shiitake powder**.
+> **Optional umami finish** (off the heat, and it stays off): whisk in **a pinch (~2–3 g) shiitake powder**.
 
 **To use it:** fold in a protein/veg and simmer to meld — tinned chickpeas, air-fried tofu, paneer, butternut, or kofta — loosening with water to a pourable gravy; finish with cream/cottage cheese/coconut for makhani-style richness. Or reduce thicker for a **shakshuka base** (streak eggs through it). 🍃 coriander over; 🌶️ chilli + 🍋 lemon at the table.
 

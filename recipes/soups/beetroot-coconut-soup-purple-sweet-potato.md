@@ -82,24 +82,24 @@ tickInterval 30minute
 ### 1. Oven — two trays
 
 1. 🟣 **Scrub and cut the beetroot into 2–3 cm pieces, skin on.** Roast at **200 °C fan, about 70 minutes**, until a knife goes through without resistance. Oil is optional. ⚠ **Weigh the tray loaded, in and out.**
-2. 🍠 **Purple sweet potato on the second tray, skin on, 2–3 cm**, in about 20 minutes later so the two come out together. **Spread, not crowded.** Weigh this tray in and out too.
+2. 🍠 **Purple sweet potato on the second tray, skin on, 2–3 cm**, in about 20 minutes later so the two come out together. **Spread in a single layer**, two trays if it piles. Weigh this tray in and out too.
 
 ### 2. Pot — aromatics
 
 3. 🥥 **Skim the thick top layer off the coconut cream and fry the aromatics in it** rather than adding oil.
 4. 🫚 **Ginger, 🧄 garlic and 🪵 20 g galangal paste into the skimmed coconut fat.** **Thirty to sixty seconds**, until they smell cooked and the fat takes colour. ⚠ **The 🌾 lemongrass waits for the simmer at step 6** — the 🧄 garlic burns long before a leathery stalk gives anything up.
-5. 🧅 **Onion in, sweat soft with no colour**, about 15 minutes.
+5. 🧅 **Onion in, sweat it soft and pale**, about 15 minutes.
 
 ### 3. Pot — the base
 
-6. 🟣 Roasted beetroot in, 🫘 **taucheo**, 🧈 **silken tofu**, the 💧 water and 🌾 **the lemongrass — cut into 6–8 cm lengths and bruised hard** with the back of a knife. **Simmer gently, 10–12 minutes** — long enough to melt the taucheo, short enough that the colour holds. ⚠ **Keep the lemongrass pieces big enough to find again**, and ⚠ **time this simmer to run straight into serving** — the colour holds when the pot comes off the heat as soon as the 10–12 minutes are up.
+6. 🟣 Roasted beetroot in, 🫘 **taucheo**, 🧈 **silken tofu**, the 💧 water and 🌾 **the lemongrass — cut into 6–8 cm lengths and bruised hard** with the back of a knife. **Simmer gently, 10–12 minutes** — long enough to melt the taucheo, short enough that the colour holds. ⚠ **Keep the lemongrass pieces big enough to find again**, and ⚠ **time this simmer to run straight into serving** — the colour holds when the pot moves on to step 7 the moment the 10–12 minutes are up.
 7. **Pull the lemongrass out. Immersion-blend smooth in the pot.** ⚠ **Then take it OFF the heat** and stir in the 🥥 coconut cream. **Taste for body**: if it is genuinely thin, **a cornflour slurry** goes in here — cornflour holds under prolonged heat.
 
 ### 4. Table
 
 8. 🍃 **Sweet potato leaves: separate the stems from the leaves** — as cooked, **200 g leaf and 180 g stem.** Stems get a few minutes in the hot soup or a pan, **leaves about thirty seconds**. 🥬 Spinach wilts in the hot bowl on its own.
-9. 🟩 **Edamame straight from the freezer** — 30 seconds of heat, not cooking.
-10. 🍠 Roasted chunks, 🦪 mock abalone, 🍋 lime wedges and 🍄‍🟫 mushroom seasoning all go on the table, not in the pot. ⚠ **Check the 🦪 abalone braise before it goes in a bowl** — an anise-forward one belongs beside the soup, not in it. ⚠ 🍄‍🟫 **A light hand with the mushroom seasoning.**
+9. 🟩 **Edamame straight from the freezer** — 30 seconds of heat, just to warm them through.
+10. 🍠 Roasted chunks, 🦪 mock abalone, 🍋 lime wedges and 🍄‍🟫 mushroom seasoning all go on the table, for people to add to their own bowls. ⚠ **Check the 🦪 abalone braise before it goes in a bowl** — a plain soy braise sits happily in the soup, an anise-forward one belongs beside it in its own dish. ⚠ 🍄‍🟫 **A light hand with the mushroom seasoning.**
 
 ---
 

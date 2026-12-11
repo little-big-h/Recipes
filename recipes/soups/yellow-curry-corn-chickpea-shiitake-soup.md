@@ -73,7 +73,7 @@ tickInterval 15minute
 
 > **Prep:** Dice the 🧅 onion, mince the 🧄 garlic. Break the 🥦 broccoli into florets, then **peel the stems and slice them 3–4 mm** — the stem is the best part and most of its weight usually gets thrown away, and it carries more of the bitterness this soup is after than the florets do. Keep the two piles separate; they go in at different times.
 >
-> ⚠ **None of the 🥦 broccoli is blended.** It all goes in whole, late, and none of it feeds the base — see the design notes.
+> ⚠ **All the 🥦 broccoli goes in whole and late.** The base is built from the corn and aromatics on their own — see the design notes.
 
 1. **Toast and cook the 🌾 millet, in its own pan — the IKEA 2 L (tare 743 g).** Toast the dry grains over medium heat, stirring, 2–3 minutes until they smell nutty. Add **750 ml water, 5 g of the 🌰 shiitake powder and 2 g of the 🧂 salt**, bring to a boil, cover, and simmer on low **25 minutes**. ⚠ That is about **1.1 L of contents in a 2 L pot** — comfortable at a simmer, but millet foams as it comes to the boil, so leave the lid ajar until it settles. Pull it off the heat and leave it covered to steam until serving. Toasting is the single biggest quality difference with millet — it keeps the grains distinct instead of pasty.
 
@@ -81,21 +81,21 @@ tickInterval 15minute
 
 2. **Fry the 🧅 onion.** Heat the 🥑 avocado oil in the soup pot and cook the onion about 6 minutes, until soft and just colouring. 🧄 Garlic for the last 30 seconds.
 
-3. **Bloom the 🍛 paste — gently, and stop early.** Stir the 🍛 yellow curry paste and 🌿 lemongrass paste into the onions off the fiercest heat, **60–90 seconds on medium**, until it smells cooked and the oil takes colour. ⚠ Do **not** fry it hard until it darkens — that cue scorches a sweetened paste. This jar is only 2.9 g sugars per 100 g so it is far more forgiving than the Hollyfarms tom yum, but the window is still narrower than it feels. **Wet it immediately** with a splash of the 💧 water the moment it smells right.
+3. **Bloom the 🍛 paste — gently, and stop early.** Stir the 🍛 yellow curry paste and 🌿 lemongrass paste into the onions off the fiercest heat, **60–90 seconds on medium**, until it smells cooked and the oil takes colour. ⚠ **Stop at the smell, while it is still light** — the fry-until-it-darkens cue belongs to unsweetened pastes and scorches a sweetened one. This jar is only 2.9 g sugars per 100 g so it is far more forgiving than the Hollyfarms tom yum, but the window is still narrower than it feels. **Wet it immediately** with a splash of the 💧 water the moment it smells right.
 
 4. **💧 Water and 🌽 corn in.** Add the rest of the water and the frozen sweetcorn and simmer about 10 minutes. The pot can start hot and be run at whatever pace suits; nothing here needs coaxing.
 
-5. **Blend the base — corn and aromatics only.** Transfer most of the pot to the blender and run it until smooth. ⚠ **No 🥦 broccoli and no 🌾 millet goes anywhere near the blender.** Blended broccoli would tint the soup olive and dissolve its bitterness into the background instead of delivering it in bites; cooked millet under blender shear releases amylose and turns gluey. Both stay out.
+5. **Blend the base — corn and aromatics only.** Transfer most of the pot to the blender and run it until smooth. ⚠ **Only the corn and aromatics go in the blender** — the 🥦 broccoli and the 🌾 millet stay in their own pans. Blended broccoli would tint the soup olive and dissolve its bitterness into the background instead of delivering it in bites; cooked millet under blender shear releases amylose and turns gluey.
 
-6. **Back to the pot, then 🥥 coconut milk.** Return the purée, stir in the coconut milk and warm 4 minutes. ⚠ **The 🫘 chickpeas do not go in here.** They were reheated and served alongside, like the 🌾 millet, for people to spoon into their own bowls — which is how the dish was actually eaten and how its three `.foodnoms` files are split.
+6. **Back to the pot, then 🥥 coconut milk.** Return the purée, stir in the coconut milk and warm 4 minutes. ⚠ **The 🫘 chickpeas are a table dish.** They were reheated and served alongside, like the 🌾 millet, for people to spoon into their own bowls — which is how the dish was actually eaten and how its three `.foodnoms` files are split.
 
 7. **🥦 Broccoli in, stems first and florets after.** Sliced stems for **5–6 minutes**, then the florets for a further **3–4**, so both finish together. Pull them while a floret stem still resists a knife tip — fresh broccoli carries on cooking in a hot pot, so stop early. ⚠ Longer and brassica glucosinolates break down into sulphur compounds; you want the bitterness, not the cabbage.
 
-8. **🌰 Shiitake powder off the heat.** Stir the remaining 25 g in and let it sit a minute. No special timing and no temperature to steer: the guanylate in a dried powder was made during drying and its enzymes are long dead — which is the whole reason the powder replaces whole mushroom here rather than supplementing it.
+8. **🌰 Shiitake powder off the heat.** Stir the remaining 25 g in and let it sit a minute. Timing and temperature are both free here: the guanylate in a dried powder was made during drying and its enzymes are long dead — which is the whole reason the powder replaces whole mushroom here rather than supplementing it.
 
 9. **🧂 Salt — the remaining 11 g — and taste properly.** See the design notes: the paste alone leaves this pot far below the salt level of the dishes that have scored well here, and this is the step that fixes it.
 
-10. **Serve** with the 🌾 millet and the 🫘 chickpeas on the table, spooned into each bowl, and the soup ladled over. 🫙 Tamarind, diluted in a splash of hot water, and 🍋 lime wedges at the table for anyone who wants acidity — kept off the main pot per the family's acid-at-the-table convention, and see the design notes for why lemongrass does not cover this.
+10. **Serve** with the 🌾 millet and the 🫘 chickpeas on the table, spooned into each bowl, and the soup ladled over. 🫙 Tamarind, diluted in a splash of hot water, and 🍋 lime wedges at the table for anyone who wants acidity — the acid lives at the table, per the family's acid-at-the-table convention, and see the design notes for why lemongrass does not cover this.
 
 ---
 

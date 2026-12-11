@@ -56,14 +56,14 @@ tickInterval 15minute
 
 ## Method
 
-> **Make ahead — the chickpeas.** Pressure-cook ~250 g dried 🫘 chickpeas in plain water (~800 ml–1 L; **no tomato** — acid stalls bean softening) in the Ninja, natural release: **unsoaked 30–40 min, or soaked 12–14 min** (Nussinow). Drain (reserve a little liquid). Yields ~660 g cooked. *(A tin of pre-cooked chickpeas, ~660 g drained, skips this.)*
+> **Make ahead — the chickpeas.** Pressure-cook ~250 g dried 🫘 chickpeas in **plain water** (~800 ml–1 L — the 🍅 tomato comes in later, at step 4; acid stalls bean softening) in the Ninja, natural release: **dry 30–40 min, or soaked 12–14 min** (Nussinow). Drain (reserve a little liquid). Yields ~660 g cooked. *(A tin of pre-cooked chickpeas, ~660 g drained, skips this.)*
 
 1. **Air-fry the cauliflower ahead.** Toss the 🌼 cauliflower in a little oil + salt (a pinch of the curry powder, optional). **200 °C, ~18–20 min**, shaking once, until browned at the edges. Single layer — two batches beats crowding. Set aside; it folds in at the very end.
-2. **Par-cook the potatoes.** Cube the 🥔 potatoes into a covered microwave bowl with a splash of water; **high ~6–8 min, stir once**, to *firm-tender* (not fully soft — they finish in the sauce). Drain.
+2. **Par-cook the potatoes.** Cube the 🥔 potatoes into a covered microwave bowl with a splash of water; **high ~6–8 min, stir once**, to *firm-tender* — they finish in the sauce. Drain.
 3. **Onion base (the shortcut).** Microwave the 🧅 onion to soften, then **blend to a purée**. Bhuna the purée in the 🥑 oil on the Ninja sauté — fry → it catches → splash water → scrape the fond up → repeat — until **deep gold** (it's *prep*, not the browning; the frying is what builds the umami). See `../../docs/TECHNIQUES.md` → Bhuna.
-4. **Spices.** Add 🧄 garlic + 🫚 ginger, fry off the raw smell; add the 🍛 curry powder, bloom ~30 sec; add the 🍅 tomato purée (concentrate — *not* a passata-volume) and **bhuna ~1–2 min** until darkened, splashing water as it catches.
-5. **Sauce + potatoes — no pressure.** Add the par-cooked 🥔 potatoes + 💧 water to a loose sauce; **simmer on sauté 5–10 min** (stir, no pressure → no scorch from the sweet base) to finish the potatoes and infuse them. Stir the 🫘 chickpeas in to warm.
-6. **Cream, off the heat.** Stir in the 🥥 light coconut milk and the **blended** 🍮 silken tofu; **don't boil after** (both split). 🧂 Salt to taste.
+4. **Spices.** Add 🧄 garlic + 🫚 ginger, fry off the raw smell; add the 🍛 curry powder, bloom ~30 sec; add the 🍅 tomato purée (**60 g of double concentrate**, a few tbsp) and **bhuna ~1–2 min** until darkened, splashing water as it catches.
+5. **Sauce + potatoes — open-pot simmer.** Add the par-cooked 🥔 potatoes + 💧 water to a loose sauce; **simmer on sauté 5–10 min, stirring** — an open pot you can stir is what keeps the sweet base clear of the scorch point — to finish the potatoes and infuse them. Stir the 🫘 chickpeas in to warm.
+6. **Cream, off the heat.** Stir in the 🥥 light coconut milk and the **blended** 🍮 silken tofu **with the heat off** (both split above a simmer). 🧂 Salt to taste.
 7. **Finish.** Fold in the air-fried 🌼 cauliflower last so it keeps its edges. 🌿 Coriander, a squeeze of 🍋 lemon. **At the table for the adults: a generous squeeze of 🍋 lemon + 🌶️ chillies in white-wine vinegar** (acid *and* heat — Holger's proven finish, took his cook to 8.8).
 
 ---

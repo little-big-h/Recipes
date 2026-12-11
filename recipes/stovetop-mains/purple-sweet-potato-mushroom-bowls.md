@@ -85,7 +85,7 @@ tickInterval 15minute
 
 ### 3. Buckwheat — Instant Pot
 
-3. **Steep the 🍄‍🟫 frozen shiitake stems first, in the water the 🌰 buckwheat will absorb.** 600 g water into the inner pot, lid on and **locked**, **Sous Vide → Chicken, 60 °C** — ⚠ **Chicken at 60 °C, never Egg at 70 °C.** ⚠ **Only once the bath is at temperature, drop the frozen stems in** — never from cold. Hold **30 minutes**, stirring at the start and once midway.
+3. **Steep the 🍄‍🟫 frozen shiitake stems first, in the water the 🌰 buckwheat will absorb.** 600 g water into the inner pot, lid on and **locked**, **Sous Vide → Chicken, 60 °C** — ⚠ **Chicken, 60 °C — that preset, at that temperature.** ⚠ **Drop the frozen stems in only once the bath has reached temperature.** Hold **30 minutes**, stirring at the start and once midway.
 4. **Take the stems out before the grain goes in** — they stay woody through any cook. ⚠ **Weigh the strained liquid and correct it back to 600 g**; a sealed absorption cook cannot be topped up mid-cycle, and dry leaves hard grains.
 5. **🌰 Kasha into the steeped liquor at 1.5 : 1** — as cooked, **247 g of kasha into 370 g of liquor**. Absorption cook: **0 minutes at low pressure**, then **wait ten minutes by the clock and vent by hand** — ⚠ **there is no automatic timed release.** ⚠ **The ~230 g of surplus liquor goes into the sauce, not down the sink.** ⚠ If raw green groats rather than pre-toasted kasha, **dry-toast them first.**
 
@@ -98,7 +98,7 @@ tickInterval 15minute
 
 ### 5. Leaves, then assemble
 
-10. ⚠ **Stems and leaves are two ingredients and do not go in together.** **Thin stems first**, cut 2–3 cm, **60–90 seconds over heat**; **then the 🌿 leaves, off the heat**, folded through until just collapsed. ⚠ **Snap test the stems first** — one that bends and pulls a string is woody, so discard or peel it; expect the base of each to fail. ⚠ They go slippery if they sit in a hot pan: in, folded, out.
+10. ⚠ **Stems and leaves are two ingredients, and they go in separately.** **Thin stems first**, cut 2–3 cm, **60–90 seconds over heat**; **then the 🌿 leaves, off the heat**, folded through until just collapsed. ⚠ **Snap test the stems first** — one that bends and pulls a string is woody, so discard or peel it; expect the base of each to fail. ⚠ They go slippery if they sit in a hot pan: in, folded, out.
 11. **Bowls: 🌰 buckwheat, then the roots and 🍄‍🟫 shiitake, then 🫛 edamame, sauce over, 🫑 raw baby peppers and 🌱 coriander leaves on top.** 🍋‍🟩 Lime wedges on the table. ⚠ **The 🫑 peppers stay raw**, and the acid stays on the table.
 
 ---

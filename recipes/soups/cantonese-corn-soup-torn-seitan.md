@@ -76,12 +76,12 @@ tickInterval 15minute
 3. **Deglaze the wok into the Instant Pot.**
 4. **🌽 700 g corn, 🍥 dashi powder and 1800 ml 💧 water into the pot.** Simmer **18 minutes**.
 5. **Blend smooth, then stop.** ⚠ **Leave it pourable** — light enough that a seitan strand sits in it rather than being coated by it.
-6. **🌽 the remaining 400 g whole corn and the 400 g charred corn go in after the blend.** Simmer 8 minutes. ⚠ **The charred corn must never meet the blender.**
+6. **🌽 the remaining 400 g whole corn and the 400 g charred corn go in after the blend.** Simmer 8 minutes. ⚠ **The charred corn goes in whole and stays whole** — keeping it clear of the blender is why the 🌽 corn splits three ways.
 7. **🧀 nooch, 🦪 oyster sauce and 🧂 salt in**, then hold off the boil.
 
 ### 3. Broccoli — into the pot, as cooked
 
-8. *(As designed, not as cooked)* **🥦 Microwave-steam the broccoli, covered, with a tablespoon of water**, and pull it **firmly under-done.** **Cut the florets to 1.5–2 cm** and **peel and dice the stalk** and use it. ⚠ **It never goes in the pot** — simmered, it greys and turns sulfurous.
+8. *(As designed, not as cooked)* **🥦 Microwave-steam the broccoli, covered, with a tablespoon of water**, and pull it **firmly under-done.** **Cut the florets to 1.5–2 cm** and **peel and dice the stalk** and use it. ⚠ **It goes in at the bowl** — simmered in the pot it greys and turns sulfurous.
 
 ### 4. Seitan and assembly
 

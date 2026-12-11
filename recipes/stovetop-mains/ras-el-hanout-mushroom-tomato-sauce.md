@@ -50,15 +50,15 @@ tickInterval 15minute
 
 ## Method
 
-> **No oil on the mushrooms.** Dry heat only.
+> **The 🍄 mushrooms roast dry.** Dry heat only, straight onto the bare tray.
 
-1. **Slice the 🍄 mushrooms flat.** ~4–6 mm slices, not quarters — more surface area means more of each piece actually browns rather than steaming on the inside. Especially matters if using grill mode: a flat slice lies flush against the element, a quarter only touches at a few points.
-2. **Dry-air-roast the mushrooms.** No oil, no salt needed yet. **High heat** — 220–240 °C air-fry, or grill mode if your unit has it (expect to flip partway on grill, since it's mostly one-directional radiant heat). **~10–12 min**, checking more often than you would at 200 °C — thin slices swing from browned to dried out fast at this heat. Some char on the edges is good here, not a flaw; it's headed into a sauce.
-3. **Bloom the spice.** In the wok, 🧄 garlic powder + 🍛 ras el hanout in the 🥑 oil, ~30 sec — ras el hanout is warm-spiced, not chilli-hot, so it doesn't reintroduce the heat you're holding back.
+1. **Slice the 🍄 mushrooms flat.** ~4–6 mm flat slices — more surface area means more of each piece actually browns rather than steaming on the inside. Especially matters if using grill mode: a flat slice lies flush against the element, a quarter only touches at a few points.
+2. **Dry-air-roast the mushrooms.** **The tray stays bare** — the 🥑 oil goes in the wok at step 3, and salt arrives with the sauce. **High heat** — 220–240 °C air-fry, or grill mode if your unit has it (expect to flip partway on grill, since it's mostly one-directional radiant heat). **~10–12 min**, checking more often than you would at 200 °C — thin slices swing from browned to dried out fast at this heat. Some char on the edges is good here; it's headed into a sauce.
+3. **Bloom the spice.** In the wok, 🧄 garlic powder + 🍛 ras el hanout in the 🥑 oil, ~30 sec — ras el hanout is warm-spiced rather than chilli-hot, so the pot stays mild.
 4. **Simmer the sauce.** Add the 🥫 canned tomatoes, breaking up any large pieces; simmer **~10 min** while the mushrooms roast alongside.
 5. **Combine.** Fold the roasted 🍄 mushrooms into the sauce; simmer together **~5 min** to marry.
-6. **Finish off heat.** Whisk in the 🍶 red miso (never returns to heat — more heat-sensitive than white, turns harsh if boiled). Stir through the 🫒 capers.
-7. **Serve.** Over/alongside the 🧊 tofu and 🌾 barley (reheated separately). 🪻 Pickled onions and 🌶️ chipotle paste go out **at the table** — everyone adds their own, none of it goes in the pot or gets stirred through beforehand.
+6. **Finish off heat.** Whisk in the 🍶 red miso — **off the heat is where it stays** (more heat-sensitive than white, turns harsh if boiled). Stir through the 🫒 capers.
+7. **Serve.** Over/alongside the 🧊 tofu and 🌾 barley (reheated separately). 🪻 Pickled onions and 🌶️ chipotle paste go out **at the table** — everyone adds their own, straight into their own bowl.
 
 ---
 
