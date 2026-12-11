@@ -16,15 +16,15 @@
 | 🟠 | 🍃 Bay leaf *(ONE, removed before serving)* | 1 leaf | — | |
 | 🔵 | 🪵 Dried shiitake, **caps only** *(stems trimmed off; blended into the bean water)* | 30 g | 89 | **30 g** |
 | 🟢 | 🫑 Red bell peppers *(charred and peeled)* | 450 g | 141 | **450 g** |
-| 🟣 | 🫒 Olive oil | 25 g | 221 | |
+| 🟣 | 🫒 Olive oil | 25 g | 221 | **10 g** |
 | 🟡 | 🧅 Onion *(diced)* | 500 g | 190 | **541 g** |
 | 🟡 | 🧄 Garlic *(crushed)* | 40 g | 57 | **42 g** |
-| 🟠 | 🌰 Cumin seed *(toasted whole, then ground)* | 8 g | 30 | |
+| 🟠 | 🌰 Cumin seed *(toasted whole, then ground)* | 8 g | 30 | **8 g** |
 | 🟠 | 🌶️ Gochugaru *(bloomed in fat)* | 25 g | 80 | **26 g GOCHUJANG — a paste, not flakes; 59 kcal** |
 | 🟠 | 🥫 Tomato paste | 60 g | 63 | **60 g** |
 | 🟢 | 🍅 Whole peeled tomatoes, canned *(hand-crushed)* | 800 g | 200 | **800 g** |
 | 🟢 | 🍄‍🟫 King oyster caps *(sliced)* | 240 g | 111 | **130 g** |
-| 🟠 | 🌿 Oregano, dried | 4 g | 11 | |
+| 🟠 | 🌿 Oregano, dried | 4 g | 11 | **none — not in the kitchen** |
 | 🟢 | 🍄 King oyster stems *(cut into batons ~1 × 1 × 3 cm, lengthwise)* | 560 g | 260 | **566 g** |
 | 🟣 | 🍶 White miso *(stir in off heat)* | 40 g | 76 | |
 | 🟣 | 🧂 Salt | 4 g | 0 | |
