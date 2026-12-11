@@ -30,7 +30,29 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Ninja+%28beans%29%22%3a%7b%22color%22%3a%22%235A8CD1%22%2c%22steps%22%3a%5b%5b0%2c28%2c%22Heat+up+~2kg+load%22%5d%2c%5b28%2c58%2c%22HP+30min%22%5d%2c%5b58%2c76%2c%22Natural+release%22%5d%5d%7d%2c%22Air+fryer+%28sweet+potato%29%22%3a%7b%22color%22%3a%22%233AB5B5%22%2c%22steps%22%3a%5b%5b20%2c50%2c%22Roast+200C+in+batches%22%5d%5d%7d%2c%22Pan+%28aromatics%29%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b50%2c61%2c%22Saute+onion%2bgarlic%22%5d%2c%5b61%2c63%2c%22Bloom+sage%2boregano%22%5d%5d%7d%2c%22Pan+%28asparagus%29%22%3a%7b%22color%22%3a%22%23D17A3A%22%2c%22steps%22%3a%5b%5b64%2c72%2c%22Sear+asparagus+chunks%22%5d%5d%7d%2c%22Blender%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b76%2c80%2c%22Blend+base+%2b+miso%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a28%2c%22color%22%3a%22%233F6EAE%22%2c%22label%22%3a%22Beans+at+pressure%22%7d%2c%7b%22t%22%3a76%2c%22color%22%3a%22%233F6EAE%22%2c%22label%22%3a%22Beans+ready%22%7d%2c%7b%22t%22%3a82%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Serve%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Ninja (beans)
+    Heat up ~2kg load :ninja-beans-heat-up-2kg-load, 0:00, 28m
+    HP 30min :ninja-beans-hp-30min, 0:28, 30m
+    Natural release :ninja-beans-natural-release, 0:58, 18m
+    section Air fryer (sweet potato)
+    Roast 200C in batches :air-fryer-sweet-potato-roast-200c-in-batches, 0:20, 30m
+    section Pan (aromatics)
+    Saute onion+garlic :pan-aromatics-saute-onion-garlic, 0:50, 11m
+    Bloom sage+oregano :pan-aromatics-bloom-sage-oregano, 1:01, 2m
+    section Pan (asparagus)
+    Sear asparagus chunks :pan-asparagus-sear-asparagus-chunks, 1:04, 8m
+    section Blender
+    Blend base + miso :blender-blend-base-miso, 1:16, 4m
+    section Milestones
+    Beans at pressure :milestone, sync-beans-at-pressure, 0:28, 0m
+    Beans ready :milestone, sync-beans-ready, 1:16, 0m
+    Serve :milestone, sync-serve, 1:22, 0m
+```
 
 *~82 min, mostly parallel. The 🫘 white beans set the clock — the ~2 kg load takes ~28 min to come up, then 30 min at high pressure (white beans are denser than butter beans, so a longer cook to blend smooth), then a natural release. Everything else fits inside that window: 🍠 sweet potato roasts in the air fryer (in batches — 1200 g won't fit one load), the 🧅 onion and 🧄 garlic sauté and the 🌿 sage + 🌱 oregano bloom in the oil, and the 🎋 asparagus sears in a second pan. Once the beans release, blend the base with the miso off-heat and fold the asparagus through.*
 

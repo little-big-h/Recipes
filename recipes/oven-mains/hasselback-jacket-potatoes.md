@@ -23,7 +23,27 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Knife%22%3a%7b%22color%22%3a%22%23A0895A%22%2c%22steps%22%3a%5b%5b0%2c3%2c%22Cut+all+4%22%5d%2c%5b9%2c10%2c%22Spray%2bsalt+pair+1%22%5d%2c%5b15%2c16%2c%22Spray%2bsalt+pair+2%22%5d%5d%7d%2c%22Microwave%22%3a%7b%22color%22%3a%22%238C8C8C%22%2c%22steps%22%3a%5b%5b3%2c9%2c%22Pair+1+full+pwr%22%5d%2c%5b9%2c15%2c%22Pair+2+full+pwr%22%5d%5d%7d%2c%22Air+fryer%22%3a%7b%22color%22%3a%22%233AB5B5%22%2c%22steps%22%3a%5b%5b10%2c16%2c%22Preheat+240C%22%5d%2c%5b16%2c23%2c%22All+4+crisp+together%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a9%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Pair+1+done%22%7d%2c%7b%22t%22%3a15%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Pair+2+done%22%7d%2c%7b%22t%22%3a16%2c%22color%22%3a%22%232E8B8B%22%2c%22label%22%3a%22All+4+in%22%7d%2c%7b%22t%22%3a23%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Ready%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Knife
+    Cut all 4 :knife-cut-all-4, 0:00, 3m
+    Spray+salt pair 1 :knife-spray-salt-pair-1, 0:09, 1m
+    Spray+salt pair 2 :knife-spray-salt-pair-2, 0:15, 1m
+    section Microwave
+    Pair 1 full pwr :microwave-pair-1-full-pwr, 0:03, 6m
+    Pair 2 full pwr :microwave-pair-2-full-pwr, 0:09, 6m
+    section Air fryer
+    Preheat 240C :air-fryer-preheat-240c, 0:10, 6m
+    All 4 crisp together :air-fryer-all-4-crisp-together, 0:16, 7m
+    section Milestones
+    Pair 1 done :milestone, sync-pair-1-done, 0:09, 0m
+    Pair 2 done :milestone, sync-pair-2-done, 0:15, 0m
+    All 4 in :milestone, sync-all-4-in, 0:16, 0m
+    Ready :milestone, sync-ready, 0:23, 0m
+```
 
 *Cut all four, then two microwave pairs run back-to-back (grey, ~6 min each — pair 1 rests, sprayed and salted, while pair 2 cooks). The fryer preheats during pair 2 so it's hot exactly when both pairs are ready, then **all four go in together** for one ~7 min crisping batch (teal). Total ~23 min — a couple of minutes slower than the fully pipelined version, in exchange for every potato hitting the table at the same moment. **Needs a basket check:** this assumes four hasselbacked potatoes fit one uncrowded air-fryer layer; if they don't, crowding will steam rather than crisp (see Design notes).*
 

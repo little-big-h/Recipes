@@ -54,7 +54,27 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Oven%22%3A%7B%22color%22%3A%22%23D17A3A%22%2C%22steps%22%3A%5B%5B0%2C70%2C%22Roast%20beetroot%20200C%20fan%22%5D%2C%5B20%2C70%2C%22Roast%20sweet%20potato%2C%20second%20tray%22%5D%5D%7D%2C%22Pot%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B60%2C72%2C%22Fry%20ginger%2C%20garlic%2C%20galangal%20in%20coconut%20fat%22%5D%2C%5B72%2C88%2C%22Sweat%20onion%22%5D%2C%5B88%2C100%2C%22Lemongrass%2C%20water%2C%20taucheo%2C%20tofu%22%5D%2C%5B100%2C106%2C%22Pull%20lemongrass%2C%20immersion%20blend%22%5D%2C%5B106%2C110%2C%22Coconut%20cream%2C%20off%20heat%22%5D%5D%7D%2C%22Table%22%3A%7B%22color%22%3A%22%237FB069%22%2C%22steps%22%3A%5B%5B95%2C105%2C%22Wilt%20greens%2C%20thaw%20edamame%22%5D%2C%5B110%2C118%2C%22Assemble%20bowls%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A70%2C%22color%22%3A%22%23B5651D%22%2C%22label%22%3A%22Trays%20out%22%7D%2C%7B%22t%22%3A113%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Serve%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Oven
+    Roast beetroot 200C fan :oven-roast-beetroot-200c-fan, 0:00, 70m
+    Roast sweet potato, second tray :oven-roast-sweet-potato-second-tr, 0:20, 50m
+    section Pot
+    Fry ginger, garlic, galangal in coconut fat :pot-fry-ginger-garlic-galangal-i, 1:00, 12m
+    Sweat onion :pot-sweat-onion, 1:12, 16m
+    Lemongrass, water, taucheo, tofu :pot-lemongrass-water-taucheo-tof, 1:28, 12m
+    Pull lemongrass, immersion blend :pot-pull-lemongrass-immersion-bl, 1:40, 6m
+    Coconut cream, off heat :pot-coconut-cream-off-heat, 1:46, 4m
+    section Table
+    Wilt greens, thaw edamame :table-wilt-greens-thaw-edamame, 1:35, 10m
+    Assemble bowls :table-assemble-bowls, 1:50, 8m
+    section Milestones
+    Trays out :milestone, sync-trays-out, 1:10, 0m
+    Serve :milestone, sync-serve, 1:53, 0m
+```
 
 ---
 

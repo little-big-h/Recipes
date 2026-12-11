@@ -29,7 +29,28 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Ninja%22%3a%7b%22color%22%3a%22%235A8CD1%22%2c%22steps%22%3a%5b%5b0%2c40%2c%22Air-fry+cauliflower+2+batches+200C%22%5d%2c%5b40%2c45%2c%22Load+soybeans+%2b+1300ml+water%22%5d%2c%5b45%2c137%2c%22HP+40+min+%2b+natural+release%22%5d%5d%7d%2c%22Wok%2fPan%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b137%2c139%2c%22Bloom+curry+paste%22%5d%2c%5b146%2c152%2c%22Warm+corn%2c+coconut-peanut%2c+beans%2c+cauliflower%22%5d%2c%5b152%2c155%2c%22Wilt+spinach%22%5d%2c%5b155%2c158%2c%22Off+heat%3a+whisk+in+miso%22%5d%5d%7d%2c%22Blender%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b139%2c146%2c%22Blend+base+%2b+reserved+water+smooth%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a40%2c%22color%22%3a%22%231F4D7A%22%2c%22label%22%3a%22Cauliflower+done%22%7d%2c%7b%22t%22%3a137%2c%22color%22%3a%22%231F4D7A%22%2c%22label%22%3a%22Ninja+done%22%7d%2c%7b%22t%22%3a146%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Blend+done%22%7d%2c%7b%22t%22%3a158%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Ready%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Ninja
+    Air-fry cauliflower 2 batches 200C :ninja-air-fry-cauliflower-2-batche, 0:00, 40m
+    Load soybeans + 1300ml water :ninja-load-soybeans-1300ml-water, 0:40, 5m
+    HP 40 min + natural release :ninja-hp-40-min-natural-release, 0:45, 92m
+    section Wok/Pan
+    Bloom curry paste :wok-pan-bloom-curry-paste, 2:17, 2m
+    Warm corn, coconut-peanut, beans, cauliflower :wok-pan-warm-corn-coconut-peanut-bea, 2:26, 6m
+    Wilt spinach :wok-pan-wilt-spinach, 2:32, 3m
+    Off heat - whisk in miso :wok-pan-off-heat-whisk-in-miso, 2:35, 3m
+    section Blender
+    Blend base + reserved water smooth :blender-blend-base-reserved-water-sm, 2:19, 7m
+    section Milestones
+    Cauliflower done :milestone, sync-cauliflower-done, 0:40, 0m
+    Ninja done :milestone, sync-ninja-done, 2:17, 0m
+    Blend done :milestone, sync-blend-done, 2:26, 0m
+    Ready :milestone, sync-ready, 2:38, 0m
+```
 
 *~2h38m total, mostly unattended. The 665 g cauliflower likely needs **2 air-fry batches** rather than one (assumption — not basket-capacity-tested). The bean+water pressure-cook load is now only ~1.7 kg (416 g beans + 1300 ml water, water held back rather than the full 2328 ml), which keeps heat-up in the ~28 min bracket instead of ~40 — the reserved ~1028 ml goes in later at the blend, once the pot doesn't need to carry it through the pressure cook. The Ninja ML750 is a combined pressure cooker/air fryer, so it can't run both jobs at once — cauliflower goes first, then the same pot is loaded with beans and sealed for the long unattended pressure-cook while you're out.*
 

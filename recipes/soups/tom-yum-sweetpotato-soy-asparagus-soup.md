@@ -29,7 +29,31 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Hands%22%3a%7b%22color%22%3a%22%23A0895A%22%2c%22steps%22%3a%5b%5b0%2c10%2c%22Prep+sweet+potato%22%5d%2c%5b60%2c64%2c%22Fold+in%2c+serve%22%5d%5d%7d%2c%22Oven%22%3a%7b%22color%22%3a%22%23D1A83A%22%2c%22steps%22%3a%5b%5b3%2c10%2c%22Preheat+200C%22%5d%2c%5b10%2c45%2c%22Roast+sweet+potato%22%5d%2c%5b30%2c45%2c%22Roast+cherry+tomatoes%22%5d%5d%7d%2c%22Wok+%2f+Pan%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b36%2c42%2c%22Fry+onion%22%5d%2c%5b42%2c46%2c%22Fry+the+tom+yum+paste%22%5d%2c%5b54%2c60%2c%22Warm+gently+-+never+boil%22%5d%5d%7d%2c%22Steamer%22%3a%7b%22color%22%3a%22%23D17A3A%22%2c%22steps%22%3a%5b%5b48%2c53%2c%22Steam+asparagus%22%5d%5d%7d%2c%22Blender%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b46%2c54%2c%22Blend+with+tofu+and+soy+milk%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a45%2c%22color%22%3a%22%23A8842E%22%2c%22label%22%3a%22Oven+out%22%7d%2c%7b%22t%22%3a54%2c%22color%22%3a%22%238C568C%22%2c%22label%22%3a%22Blended%22%7d%2c%7b%22t%22%3a64%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Ready%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Hands
+    Prep sweet potato :hands-prep-sweet-potato, 0:00, 10m
+    Fold in, serve :hands-fold-in-serve, 1:00, 4m
+    section Oven
+    Preheat 200C :oven-preheat-200c, 0:03, 7m
+    Roast sweet potato :oven-roast-sweet-potato, 0:10, 35m
+    Roast cherry tomatoes :oven-roast-cherry-tomatoes, 0:30, 15m
+    section Wok / Pan
+    Fry onion :wok-pan-fry-onion, 0:36, 6m
+    Fry the tom yum paste :wok-pan-fry-the-tom-yum-paste, 0:42, 4m
+    Warm gently - never boil :wok-pan-warm-gently-never-boil, 0:54, 6m
+    section Steamer
+    Steam asparagus :steamer-steam-asparagus, 0:48, 5m
+    section Blender
+    Blend with tofu and soy milk :blender-blend-with-tofu-and-soy-milk, 0:46, 8m
+    section Milestones
+    Oven out :milestone, sync-oven-out, 0:45, 0m
+    Blended :milestone, sync-blended, 0:54, 0m
+    Ready :milestone, sync-ready, 1:04, 0m
+```
 
 *The oven carries the whole first half — 🍠 sweet potato from 10 to 45 minutes with the 🍅 tomatoes joining at 30, since they need only 15. The pan starts at 36 for the 🧅 onion and 🍲 paste fry, so the paste is ready the moment the trays come out. The steamer and the blender overlap between 46 and 54, then everything meets in the pan for a **gentle** warm-through that never reaches a simmer. **~64 minutes end to end**, of which about 35 is unattended oven time.*
 

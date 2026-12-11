@@ -35,7 +35,33 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Ninja%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B0%2C10%2C%22Prep%22%5D%2C%5B10%2C18%2C%22Saute%22%5D%2C%5B18%2C20%2C%22Bloom%20spices%22%5D%2C%5B20%2C50%2C%22Phase%201%20heat-up%22%5D%2C%5B50%2C85%2C%22Phase%201%20pressure%2035%20min%22%5D%2C%5B85%2C110%2C%22Phase%201%20release%22%5D%2C%5B110%2C120%2C%22Phase%202%20heat-up%22%5D%2C%5B120%2C135%2C%22Phase%202%20pressure%2015%20min%22%5D%2C%5B135%2C160%2C%22Phase%202%20release%22%5D%2C%5B170%2C173%2C%22Warm%20kidney%20beans%22%5D%2C%5B173%2C175%2C%22Spinach%20%2B%20acid%22%5D%5D%7D%2C%22Steamer%22%3A%7B%22color%22%3A%22%23D17A3A%22%2C%22steps%22%3A%5B%5B140%2C150%2C%22Steam%20asparagus%22%5D%5D%7D%2C%22Blender%22%3A%7B%22color%22%3A%22%23B772B7%22%2C%22steps%22%3A%5B%5B160%2C170%2C%22Lift%20basket%20%2B%20blend%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A110%2C%22color%22%3A%22%231E3A5F%22%2C%22label%22%3A%22Add%20kidney%20bean%20basket%22%7D%2C%7B%22t%22%3A160%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Ninja%20done%22%7D%2C%7B%22t%22%3A170%2C%22color%22%3A%22%238C2E8C%22%2C%22label%22%3A%22Blend%20done%22%7D%2C%7B%22t%22%3A175%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Ninja
+    Prep :ninja-prep, 0:00, 10m
+    Saute :ninja-saute, 0:10, 8m
+    Bloom spices :ninja-bloom-spices, 0:18, 2m
+    Phase 1 heat-up :ninja-phase-1-heat-up, 0:20, 30m
+    Phase 1 pressure 35 min :ninja-phase-1-pressure-35-min, 0:50, 35m
+    Phase 1 release :ninja-phase-1-release, 1:25, 25m
+    Phase 2 heat-up :ninja-phase-2-heat-up, 1:50, 10m
+    Phase 2 pressure 15 min :ninja-phase-2-pressure-15-min, 2:00, 15m
+    Phase 2 release :ninja-phase-2-release, 2:15, 25m
+    Warm kidney beans :ninja-warm-kidney-beans, 2:50, 3m
+    Spinach + acid :ninja-spinach-acid, 2:53, 2m
+    section Steamer
+    Steam asparagus :steamer-steam-asparagus, 2:20, 10m
+    section Blender
+    Lift basket + blend :blender-lift-basket-blend, 2:40, 10m
+    section Milestones
+    Add kidney bean basket :milestone, sync-add-kidney-bean-basket, 1:50, 0m
+    Ninja done :milestone, sync-ninja-done, 2:40, 0m
+    Blend done :milestone, sync-blend-done, 2:50, 0m
+    Ready :milestone, sync-ready, 2:55, 0m
+```
 
 ---
 

@@ -33,7 +33,32 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Oven%22%3a%7b%22color%22%3a%22%23D1A83A%22%2c%22steps%22%3a%5b%5b0%2c10%2c%22Preheat+200C%22%5d%2c%5b10%2c35%2c%22Roast+squash%22%5d%2c%5b40%2c58%2c%22Blind+bake+crust+180C%22%5d%2c%5b58%2c61%2c%22Egg-wash+seal%22%5d%2c%5b65%2c125%2c%22Bake+quiche+170C+-+deep+tin%22%5d%5d%7d%2c%22Hob+%28onion%29%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b12%2c20%2c%22Microwave+onion%22%5d%2c%5b20%2c34%2c%22Reduce+liquor+then+caramelise%22%5d%5d%7d%2c%22Prep+%28crust%29%22%3a%7b%22color%22%3a%22%238C8C8C%22%2c%22steps%22%3a%5b%5b0%2c8%2c%22Toast+oat+flour%22%5d%2c%5b8%2c12%2c%22Rice-flour+paste+-+cool%22%5d%2c%5b28%2c38%2c%22Rub+oil+in+-+paste+-+milk+-+press+-+rest%22%5d%5d%7d%2c%22Blender%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b58%2c63%2c%22Blend+custard+smooth%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a38%2c%22color%22%3a%22%23B8902E%22%2c%22label%22%3a%22Crust+in%22%7d%2c%7b%22t%22%3a61%2c%22color%22%3a%22%23B8902E%22%2c%22label%22%3a%22Sealed%22%7d%2c%7b%22t%22%3a65%2c%22color%22%3a%22%23B8902E%22%2c%22label%22%3a%22Filling+in%22%7d%2c%7b%22t%22%3a135%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Rest+then+serve%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Oven
+    Preheat 200C :oven-preheat-200c, 0:00, 10m
+    Roast squash :oven-roast-squash, 0:10, 25m
+    Blind bake crust 180C :oven-blind-bake-crust-180c, 0:40, 18m
+    Egg-wash seal :oven-egg-wash-seal, 0:58, 3m
+    Bake quiche 170C - deep tin :oven-bake-quiche-170c-deep-tin, 1:05, 60m
+    section Hob (onion)
+    Microwave onion :hob-onion-microwave-onion, 0:12, 8m
+    Reduce liquor then caramelise :hob-onion-reduce-liquor-then-caramelis, 0:20, 14m
+    section Prep (crust)
+    Toast oat flour :prep-crust-toast-oat-flour, 0:00, 8m
+    Rice-flour paste - cool :prep-crust-rice-flour-paste-cool, 0:08, 4m
+    Rub oil in - paste - milk - press - rest :prep-crust-rub-oil-in-paste-milk-press, 0:28, 10m
+    section Blender
+    Blend custard smooth :blender-blend-custard-smooth, 0:58, 5m
+    section Milestones
+    Crust in :milestone, sync-crust-in, 0:38, 0m
+    Sealed :milestone, sync-sealed, 1:01, 0m
+    Filling in :milestone, sync-filling-in, 1:05, 0m
+    Rest then serve :milestone, sync-rest-then-serve, 2:15, 0m
+```
 
 *~135 min including a rest, in the deep springform. The oven does four jobs back to back: roast the 🎃 squash, blind bake the crust, set the 🥚 egg-wash seal, bake the quiche. The 🧅 onion caramelises on the hob in parallel — its liquor reduced to a glaze first — and the 🌾 oat flour gets toasted (plus the 🍚 rice-flour paste made and cooled) at the very start while the oven comes up. In a shallow tart tin the final bake is ~40 min rather than 60, so the whole thing lands nearer 115 min.*
 

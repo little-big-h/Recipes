@@ -25,7 +25,30 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Blender%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b0%2c2%2c%22Blend+onion%22%5d%5d%7d%2c%22Hands%22%3a%7b%22color%22%3a%22%23A0895A%22%2c%22steps%22%3a%5b%5b2%2c10%2c%22Knead+dough+hard%22%5d%2c%5b10%2c13%2c%22Shape%2bwrap+log%22%5d%2c%5b92%2c98%2c%22Dip%2bdredge%22%5d%5d%7d%2c%22Ninja%22%3a%7b%22color%22%3a%22%235A8CD1%22%2c%22steps%22%3a%5b%5b13%2c73%2c%2230min+HP+%2b+delayed+release%22%5d%5d%7d%2c%22Air+fryer%22%3a%7b%22color%22%3a%22%233AB5B5%22%2c%22steps%22%3a%5b%5b78%2c83%2c%22Preheat+210C%22%5d%2c%5b98%2c108%2c%22Crisp+finish%22%5d%5d%7d%2c%22Knife%22%3a%7b%22color%22%3a%22%238C6239%22%2c%22steps%22%3a%5b%5b88%2c92%2c%22Slice+cooled+log%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a13%2c%22color%22%3a%22%238C6239%22%2c%22label%22%3a%22Log+wrapped%22%7d%2c%7b%22t%22%3a73%2c%22color%22%3a%22%233A6F9D%22%2c%22label%22%3a%22Pressure+done%22%7d%2c%7b%22t%22%3a88%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Cool+enough+to+slice%22%7d%2c%7b%22t%22%3a108%2c%22color%22%3a%22%232E8B8B%22%2c%22label%22%3a%22Ready%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Blender
+    Blend onion :blender-blend-onion, 0:00, 2m
+    section Hands
+    Knead dough hard :hands-knead-dough-hard, 0:02, 8m
+    Shape+wrap log :hands-shape-wrap-log, 0:10, 3m
+    Dip+dredge :hands-dip-dredge, 1:32, 6m
+    section Ninja
+    30min HP + delayed release :ninja-30min-hp-delayed-release, 0:13, 60m
+    section Air fryer
+    Preheat 210C :air-fryer-preheat-210c, 1:18, 5m
+    Crisp finish :air-fryer-crisp-finish, 1:38, 10m
+    section Knife
+    Slice cooled log :knife-slice-cooled-log, 1:28, 4m
+    section Milestones
+    Log wrapped :milestone, sync-log-wrapped, 0:13, 0m
+    Pressure done :milestone, sync-pressure-done, 1:13, 0m
+    Cool enough to slice :milestone, sync-cool-enough-to-slice, 1:28, 0m
+    Ready :milestone, sync-ready, 1:48, 0m
+```
 
 *Blend, knead and wrap (purple/tan) run first, ~13 min. The Ninja (blue) then holds the log for a combined ~60 min block — heat-up, 30 min at pressure, delayed release — the longest single stage. A ~15 min passive cool follows (nothing on any track) before slicing; the air fryer preheats during that idle gap so it's hot the moment the dip-and-dredge step finishes. ~108 min end to end, most of it unattended.*
 

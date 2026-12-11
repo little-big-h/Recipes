@@ -94,7 +94,7 @@ No-bake running fuel — a **pantry run-down** for the quinoa flakes *and* the c
 ## Conventions for this file
 
 - One section per recipe. Keep them short.
-- Skip the colour-coded ingredient table and Wolfram timeline — overkill for single-serving recipes.
+- Skip the colour-coded ingredient table and the timeline chart — overkill for single-serving recipes.
 - If a solo recipe ever gets promoted to a family meal, *then* move it to a full `recipe-name.md` file with the standard format.
 
 **📄 Promoted out of this file:** the **Squash, Carrot, Cinnamon & Ginger Soup** moved to [`../recipes/soups/squash-carrot-cinnamon-ginger-soup.md`](../recipes/soups/squash-carrot-cinnamon-ginger-soup.md) on 2026-12-09, under the convention directly above — it is a full recipe in the standard format and is rated normally from its first cook. ⚠ It was promoted because **a design-file entry cannot appear in the recipes app**: `webapp/scripts/build-index.mjs` scans `recipes/` and `anjas-cooking/`, so the fix was to put the file where the indexer already looks.

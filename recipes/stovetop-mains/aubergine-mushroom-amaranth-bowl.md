@@ -27,7 +27,29 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Prep%22%3a%7b%22color%22%3a%22%23D17A3A%22%2c%22steps%22%3a%5b%5b0%2c3%2c%22Cut%2bsalt+aubergine%22%5d%2c%5b3%2c20%2c%22Salt+rest%22%5d%2c%5b20%2c22%2c%22Pat+dry%2boil%22%5d%2c%5b38%2c39%2c%22Whisk+miso%22%5d%2c%5b40%2c41%2c%22Toss+all%2bcapers%22%5d%5d%7d%2c%22Air+fryer%22%3a%7b%22color%22%3a%22%233AB5B5%22%2c%22steps%22%3a%5b%5b3%2c13%2c%22Mushrooms+200C%22%5d%2c%5b22%2c40%2c%22Aubergine+200C%22%5d%5d%7d%2c%22Pan%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b31%2c36%2c%22Dry-fry+amaranth%22%5d%2c%5b36%2c38%2c%22Warm+tofu%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a13%2c%22color%22%3a%22%232E8B8B%22%2c%22label%22%3a%22Mushrooms+done%22%7d%2c%7b%22t%22%3a20%2c%22color%22%3a%22%23A85A2E%22%2c%22label%22%3a%22Rest+done%22%7d%2c%7b%22t%22%3a40%2c%22color%22%3a%22%232E8B8B%22%2c%22label%22%3a%22Aubergine+done%22%7d%2c%7b%22t%22%3a41%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Ready%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Prep
+    Cut+salt aubergine :prep-cut-salt-aubergine, 0:00, 3m
+    Salt rest :prep-salt-rest, 0:03, 17m
+    Pat dry+oil :prep-pat-dry-oil, 0:20, 2m
+    Whisk miso :prep-whisk-miso, 0:38, 1m
+    Toss all+capers :prep-toss-all-capers, 0:40, 1m
+    section Air fryer
+    Mushrooms 200C :air-fryer-mushrooms-200c, 0:03, 10m
+    Aubergine 200C :air-fryer-aubergine-200c, 0:22, 18m
+    section Pan
+    Dry-fry amaranth :pan-dry-fry-amaranth, 0:31, 5m
+    Warm tofu :pan-warm-tofu, 0:36, 2m
+    section Milestones
+    Mushrooms done :milestone, sync-mushrooms-done, 0:13, 0m
+    Rest done :milestone, sync-rest-done, 0:20, 0m
+    Aubergine done :milestone, sync-aubergine-done, 0:40, 0m
+    Ready :milestone, sync-ready, 0:41, 0m
+```
 
 *The salt rest (17 min) is dead time for the air fryer, so the mushrooms go in during it — a quick 10 min batch, well clear of the aubergine's t=22 start. On the stovetop: amaranth dry-fried first (undisturbed, to build a crust — not just reheated wet), then the tofu warmed through in the same pan, both timed to finish just as the aubergine does. Same ~41 min end to end as before.*
 

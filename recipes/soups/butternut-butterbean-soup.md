@@ -34,7 +34,27 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Prep%22%3A%7B%22color%22%3A%22%23D17A3A%22%2C%22steps%22%3A%5B%5B0%2C10%2C%22Chop%20squash%22%5D%2C%5B0%2C8%2C%22Onion%20%2B%20garlic%20%2B%20ginger%22%5D%5D%7D%2C%22Ninja%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B5%2C11%2C%22Saute%20onion%20%2B%20garlic%22%5D%2C%5B11%2C12%2C%22Bloom%20ginger%20%2B%20paprika%22%5D%2C%5B12%2C57%2C%22Heat-up%20%2B%20pressure%2010%20min%22%5D%2C%5B57%2C67%2C%22Delayed%20release%22%5D%2C%5B67%2C73%2C%22Stir%20in%20beans%2C%20warm%22%5D%2C%5B73%2C75%2C%22Miso%20%2B%20tamarind%22%5D%5D%7D%2C%22Blender%22%3A%7B%22color%22%3A%22%23B772B7%22%2C%22steps%22%3A%5B%5B57%2C63%2C%22Blend%202%20tins%20%2B%20liquid%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A57%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Release%20%2B%20blend%22%7D%2C%7B%22t%22%3A75%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Prep
+    Chop squash :prep-chop-squash, 0:00, 10m
+    Onion + garlic + ginger :prep-onion-garlic-ginger, 0:00, 8m
+    section Ninja
+    Saute onion + garlic :ninja-saute-onion-garlic, 0:05, 6m
+    Bloom ginger + paprika :ninja-bloom-ginger-paprika, 0:11, 1m
+    Heat-up + pressure 10 min :ninja-heat-up-pressure-10-min, 0:12, 45m
+    Delayed release :ninja-delayed-release, 0:57, 10m
+    Stir in beans, warm :ninja-stir-in-beans-warm, 1:07, 6m
+    Miso + tamarind :ninja-miso-tamarind, 1:13, 2m
+    section Blender
+    Blend 2 tins + liquid :blender-blend-2-tins-liquid, 0:57, 6m
+    section Milestones
+    Release + blend :milestone, sync-release-blend, 0:57, 0m
+    Ready :milestone, sync-ready, 1:15, 0m
+```
 
 ---
 

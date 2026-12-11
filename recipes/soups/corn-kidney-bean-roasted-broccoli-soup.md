@@ -31,7 +31,25 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Instant+Pot%22%3a%5b%5b0%2c40%2c%22Corn+and+beans+10+min+HP%22%5d%5d%2c%22Wok%22%3a%5b%5b15%2c32%2c%22Onion+to+deep+gold%22%5d%5d%2c%22Oven%22%3a%5b%5b18%2c42%2c%22Roast+broccoli+220C%22%5d%5d%2c%22Blend%22%3a%5b%5b42%2c48%2c%22Stick+blender+in+pot%22%5d%5d%7d&syncs=%5b%7b%22t%22%3a40%2c%22color%22%3a%22%231E3A5F%22%2c%22label%22%3a%22Pot+open%22%7d%2c%7b%22t%22%3a42%2c%22color%22%3a%22%238C5A2B%22%2c%22label%22%3a%22Onions+and+shiitake+in%22%7d%2c%7b%22t%22%3a48%2c%22color%22%3a%22%231F4D7A%22%2c%22label%22%3a%22Miso+off+heat%22%7d%2c%7b%22t%22%3a50%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Ready%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Instant Pot
+    Corn and beans 10 min HP :instant-pot-corn-and-beans-10-min-hp, 0:00, 40m
+    section Wok
+    Onion to deep gold :wok-onion-to-deep-gold, 0:15, 17m
+    section Oven
+    Roast broccoli 220C :oven-roast-broccoli-220c, 0:18, 24m
+    section Blend
+    Stick blender in pot :blend-stick-blender-in-pot, 0:42, 6m
+    section Milestones
+    Pot open :milestone, sync-pot-open, 0:40, 0m
+    Onions and shiitake in :milestone, sync-onions-and-shiitake-in, 0:42, 0m
+    Miso off heat :milestone, sync-miso-off-heat, 0:48, 0m
+    Ready :milestone, sync-ready, 0:50, 0m
+```
 
 **~50 minutes, three vessels in parallel.** ⚠ **Start the Instant Pot first.** The onions take 15 minutes and the pot takes 40 — if the pot waits for the wok you have added a quarter of an hour to a weeknight for nothing.
 

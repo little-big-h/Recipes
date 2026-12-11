@@ -34,7 +34,24 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Prep%22%3A%7B%22color%22%3A%22%23D17A3A%22%2C%22steps%22%3A%5B%5B0%2C12%2C%22Chop%20wave%201%22%5D%2C%5B12%2C22%2C%22Chop%20broccoli%20%2B%20bloom%20curry%22%5D%5D%7D%2C%22Oven%22%3A%7B%22color%22%3A%22%23D1A83A%22%2C%22steps%22%3A%5B%5B12%2C32%2C%22Wave%201%20roast%22%5D%2C%5B32%2C44%2C%22%2B%20Broccoli%20%2B%20sauce%22%5D%2C%5B44%2C54%2C%22%2B%20Cherry%20tomatoes%22%5D%2C%5B54%2C57%2C%22Rest%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A32%2C%22color%22%3A%22%23A88B30%22%2C%22label%22%3A%22Add%20broccoli%20%2B%20sauce%22%7D%2C%7B%22t%22%3A44%2C%22color%22%3A%22%23A88B30%22%2C%22label%22%3A%22Add%20tomatoes%22%7D%2C%7B%22t%22%3A57%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Prep
+    Chop wave 1 :prep-chop-wave-1, 0:00, 12m
+    Chop broccoli + bloom curry :prep-chop-broccoli-bloom-curry, 0:12, 10m
+    section Oven
+    Wave 1 roast :oven-wave-1-roast, 0:12, 20m
+    + Broccoli + sauce :oven-broccoli-sauce, 0:32, 12m
+    + Cherry tomatoes :oven-cherry-tomatoes, 0:44, 10m
+    Rest :oven-rest, 0:54, 3m
+    section Milestones
+    Add broccoli + sauce :milestone, sync-add-broccoli-sauce, 0:32, 0m
+    Add tomatoes :milestone, sync-add-tomatoes, 0:44, 0m
+    Ready :milestone, sync-ready, 0:57, 0m
+```
 
 ---
 

@@ -41,7 +41,25 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Grain%22%3A%7B%22color%22%3A%22%23D17A3A%22%2C%22steps%22%3A%5B%5B0%2C20%2C%22Cook%20buckwheat%22%5D%5D%7D%2C%22Wok%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B20%2C26%2C%22Dry-roast%20the%20besan%22%5D%2C%5B26%2C52%2C%22Shred%20and%20dry-cook%20king%20oyster%22%5D%2C%5B52%2C68%2C%22Brown%20onion%20and%20garlic%22%5D%5D%7D%2C%22Mix%22%3A%7B%22color%22%3A%22%237FB069%22%2C%22steps%22%3A%5B%5B70%2C80%2C%22Mash%20a%20third%2C%20fold%2C%20form%22%5D%2C%5B80%2C140%2C%22Chill%2C%20overnight%20is%20better%22%5D%2C%5B142%2C162%2C%22Fry%2C%20one%20flip%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A68%2C%22color%22%3A%22%23B5651D%22%2C%22label%22%3A%22Components%20ready%22%7D%2C%7B%22t%22%3A141%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Into%20the%20pan%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Grain
+    Cook buckwheat :grain-cook-buckwheat, 0:00, 20m
+    section Wok
+    Dry-roast the besan :wok-dry-roast-the-besan, 0:20, 6m
+    Shred and dry-cook king oyster :wok-shred-and-dry-cook-king-oyst, 0:26, 26m
+    Brown onion and garlic :wok-brown-onion-and-garlic, 0:52, 16m
+    section Mix
+    Mash a third, fold, form :mix-mash-a-third-fold-form, 1:10, 10m
+    Chill, overnight is better :mix-chill-overnight-is-better, 1:20, 60m
+    Fry, one flip :mix-fry-one-flip, 2:22, 20m
+    section Milestones
+    Components ready :milestone, sync-components-ready, 1:08, 0m
+    Into the pan :milestone, sync-into-the-pan, 2:21, 0m
+```
 
 ---
 

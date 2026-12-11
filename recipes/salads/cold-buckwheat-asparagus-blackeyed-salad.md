@@ -35,7 +35,25 @@
 
 *Make-ahead phase — start at lunchtime; everything chills all afternoon.*
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Ninja%20%28beans%29%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B0%2C10%2C%22Come%20to%20pressure%22%5D%2C%5B10%2C14%2C%22Beans%204%20min%20HP%22%5D%2C%5B14%2C30%2C%22Natural%20release%22%5D%2C%5B30%2C32%2C%22Drain%20%2B%20spread%20to%20cool%22%5D%5D%7D%2C%22Pan%20%28kasha%29%22%3A%7B%22color%22%3A%22%23C0552B%22%2C%22steps%22%3A%5B%5B0%2C10%2C%22Kasha%20simmer%20%28pre-toasted%29%22%5D%2C%5B10%2C12%2C%22Drain%2C%20spread%20to%20cool%22%5D%5D%7D%2C%22Pan%20%28eggs%29%22%3A%7B%22color%22%3A%22%23D9A441%22%2C%22steps%22%3A%5B%5B0%2C10%2C%22Eggs%20hard-boil%22%5D%2C%5B10%2C12%2C%22Ice%20bath%20%2B%20peel%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A32%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22All%20cooked%3A%20chill%20all%20afternoon%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Ninja (beans)
+    Come to pressure :ninja-beans-come-to-pressure, 0:00, 10m
+    Beans 4 min HP :ninja-beans-beans-4-min-hp, 0:10, 4m
+    Natural release :ninja-beans-natural-release, 0:14, 16m
+    Drain + spread to cool :ninja-beans-drain-spread-to-cool, 0:30, 2m
+    section Pan (kasha)
+    Kasha simmer (pre-toasted) :pan-kasha-kasha-simmer-pre-toasted, 0:00, 10m
+    Drain, spread to cool :pan-kasha-drain-spread-to-cool, 0:10, 2m
+    section Pan (eggs)
+    Eggs hard-boil :pan-eggs-eggs-hard-boil, 0:00, 10m
+    Ice bath + peel :pan-eggs-ice-bath-peel, 0:10, 2m
+    section Milestones
+    All cooked - chill all afternoon :milestone, sync-all-cooked-chill-all-afterno, 0:32, 0m
+```
 
 *Then, just before dinner (~15 min): blanch + chill 🫛 asparagus, char the 🌽 corn, dice raw 🫑 peppers, whisk the dressing, assemble.*
 

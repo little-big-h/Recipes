@@ -37,7 +37,30 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Pan%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b0%2c20%2c%22Besan%22%5d%5d%7d%2c%22Hands%22%3a%7b%22color%22%3a%22%238C6D46%22%2c%22steps%22%3a%5b%5b20%2c25%2c%22Mix%22%5d%2c%5b45%2c47%2c%22Stretch%22%5d%2c%5b57%2c59%2c%22Stretch%22%5d%2c%5b67%2c69%2c%22Stretch%22%5d%2c%5b79%2c87%2c%22Twist+and+wrap%22%5d%5d%7d%2c%22Log%22%3a%7b%22color%22%3a%22%239B8CC4%22%2c%22steps%22%3a%5b%5b25%2c45%2c%22Rest+20+min%22%5d%2c%5b87%2c147%2c%22Proof+in+basket%22%5d%2c%5b237%2c315%2c%22Cool+wrapped%22%5d%5d%7d%2c%22Steamer%22%3a%7b%22color%22%3a%22%23D17A3A%22%2c%22steps%22%3a%5b%5b137%2c147%2c%22Boil+wok%22%5d%2c%5b147%2c237%2c%22Steam+90+min%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a147%2c%22color%22%3a%22%23A85F22%22%2c%22label%22%3a%22Basket+on%22%7d%2c%7b%22t%22%3a237%2c%22color%22%3a%22%23A85F22%22%2c%22label%22%3a%22Steam+done%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 60minute
+    section Pan
+    Besan :pan-besan, 0:00, 20m
+    section Hands
+    Mix :hands-mix, 0:20, 5m
+    Stretch :hands-stretch, 0:45, 2m
+    Stretch :hands-stretch-2, 0:57, 2m
+    Stretch :hands-stretch-3, 1:07, 2m
+    Twist and wrap :hands-twist-and-wrap, 1:19, 8m
+    section Log
+    Rest 20 min :log-rest-20-min, 0:25, 20m
+    Proof in basket :log-proof-in-basket, 1:27, 60m
+    Cool wrapped :log-cool-wrapped, 3:57, 78m
+    section Steamer
+    Boil wok :steamer-boil-wok, 2:17, 10m
+    Steam 90 min :steamer-steam-90-min, 2:27, 90m
+    section Milestones
+    Basket on :milestone, sync-basket-on, 2:27, 0m
+    Steam done :milestone, sync-steam-done, 3:57, 0m
+```
 
 **About five and a half hours to tearable, and roughly 25 minutes of it is hands-on.** The three stretches are spaced ten minutes apart and take two minutes each — the rests between them are not idle time, they are what lets the next stretch go further. **The log proofs in the bamboo basket it will be steamed in**, so there is no transfer between the proof and the heat.
 

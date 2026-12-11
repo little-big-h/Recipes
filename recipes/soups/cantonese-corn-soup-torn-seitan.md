@@ -41,7 +41,27 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Wok%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b0%2c12%2c%22Char+corn%22%5d%2c%5b12%2c24%2c%22Sweat+aromatics%22%5d%5d%7d%2c%22Pot%22%3a%7b%22color%22%3a%22%235A8CD1%22%2c%22steps%22%3a%5b%5b24%2c42%2c%22Simmer+corn%22%5d%2c%5b50%2c58%2c%22Corn+back+in%22%5d%2c%5b58%2c66%2c%22Season+and+hold%22%5d%5d%7d%2c%22Blender%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b42%2c50%2c%22Blend+base%22%5d%5d%7d%2c%22Microwave%22%3a%7b%22color%22%3a%22%23D17A3A%22%2c%22steps%22%3a%5b%5b44%2c50%2c%22Steam+broccoli%22%5d%5d%7d%2c%22Skillet%22%3a%7b%22color%22%3a%22%233AB5B5%22%2c%22steps%22%3a%5b%5b50%2c60%2c%22Brown+seitan%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a60%2c%22color%22%3a%22%233A5F8C%22%2c%22label%22%3a%22Assemble%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Wok
+    Char corn :wok-char-corn, 0:00, 12m
+    Sweat aromatics :wok-sweat-aromatics, 0:12, 12m
+    section Pot
+    Simmer corn :pot-simmer-corn, 0:24, 18m
+    Corn back in :pot-corn-back-in, 0:50, 8m
+    Season and hold :pot-season-and-hold, 0:58, 8m
+    section Blender
+    Blend base :blender-blend-base, 0:42, 8m
+    section Microwave
+    Steam broccoli :microwave-steam-broccoli, 0:44, 6m
+    section Skillet
+    Brown seitan :skillet-brown-seitan, 0:50, 10m
+    section Milestones
+    Assemble :milestone, sync-assemble, 1:00, 0m
+```
 
 **About an hour, and the 🥦 broccoli and 🥩 seitan both run in parallel with the blender.** The standing two-vessel workflow applies — base in the Instant Pot, aromatics in the small wok — with the addition that the **wok does the charring first** and is then deglazed into the pot.
 

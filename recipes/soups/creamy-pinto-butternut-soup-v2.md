@@ -36,7 +36,29 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Ninja%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B0%2C5%2C%22Load%20squash%2C%20onion%2C%20shiitake%2C%20kombu%22%5D%2C%5B5%2C100%2C%22Phase%201%3A%20LP%2030%20min%20%2B%20release%22%5D%2C%5B100%2C135%2C%22Phase%202%3A%20add%20beans%2C%20HP%2020%20min%22%5D%2C%5B135%2C155%2C%22Phase%202%20release%22%5D%2C%5B160%2C167%2C%22Season%3A%20miso%20%2B%20whole%20beans%22%5D%5D%7D%2C%22Wok%22%3A%7B%22color%22%3A%22%235AAD5A%22%2C%22steps%22%3A%5B%5B140%2C150%2C%22Bloom%20spices%20%2B%20tomato%20paste%22%5D%5D%7D%2C%22Steamer%22%3A%7B%22color%22%3A%22%23D17A3A%22%2C%22steps%22%3A%5B%5B143%2C153%2C%22Steam%20cauliflower%22%5D%5D%7D%2C%22Blender%22%3A%7B%22color%22%3A%22%23B772B7%22%2C%22steps%22%3A%5B%5B155%2C160%2C%22Blend%20base%20%2B%202%2F3%20beans%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A100%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Phase%201%20done%22%7D%2C%7B%22t%22%3A155%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Ninja%20done%22%7D%2C%7B%22t%22%3A160%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Blend%20done%22%7D%2C%7B%22t%22%3A167%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Ninja
+    Load squash, onion, shiitake, kombu :ninja-load-squash-onion-shiitake-k, 0:00, 5m
+    Phase 1 - LP 30 min + release :ninja-phase-1-lp-30-min-release, 0:05, 95m
+    Phase 2 - add beans, HP 20 min :ninja-phase-2-add-beans-hp-20-min, 1:40, 35m
+    Phase 2 release :ninja-phase-2-release, 2:15, 20m
+    Season - miso + whole beans :ninja-season-miso-whole-beans, 2:40, 7m
+    section Wok
+    Bloom spices + tomato paste :wok-bloom-spices-tomato-paste, 2:20, 10m
+    section Steamer
+    Steam cauliflower :steamer-steam-cauliflower, 2:23, 10m
+    section Blender
+    Blend base + 2/3 beans :blender-blend-base-2-3-beans, 2:35, 5m
+    section Milestones
+    Phase 1 done :milestone, sync-phase-1-done, 1:40, 0m
+    Ninja done :milestone, sync-ninja-done, 2:35, 0m
+    Blend done :milestone, sync-blend-done, 2:40, 0m
+    Ready :milestone, sync-ready, 2:47, 0m
+```
 
 ---
 

@@ -40,7 +40,27 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Prep%22%3A%7B%22color%22%3A%22%23D17A3A%22%2C%22steps%22%3A%5B%5B0%2C15%2C%22Chop%20veg%22%5D%2C%5B15%2C20%2C%22Toss%20%2B%20season%22%5D%5D%7D%2C%22Oven%22%3A%7B%22color%22%3A%22%23D1A83A%22%2C%22steps%22%3A%5B%5B20%2C35%2C%22Squash%20%2B%20onions%22%5D%2C%5B35%2C45%2C%22%2B%20Cauli%20%2B%20peppers%22%5D%2C%5B45%2C55%2C%22%2B%20Tomatoes%22%5D%2C%5B55%2C57%2C%22Capers%20%2B%20remove%20rosemary%22%5D%5D%7D%2C%22Ninja%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B15%2C19%2C%22Toast%20kasha%22%5D%2C%5B19%2C40%2C%22Heat-up%20%2B%200%20min%20PC%20%2B%20release%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A35%2C%22color%22%3A%22%23A88B30%22%2C%22label%22%3A%22Add%20cauli%20%2B%20peppers%22%7D%2C%7B%22t%22%3A45%2C%22color%22%3A%22%23A88B30%22%2C%22label%22%3A%22Add%20tomatoes%22%7D%2C%7B%22t%22%3A57%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Prep
+    Chop veg :prep-chop-veg, 0:00, 15m
+    Toss + season :prep-toss-season, 0:15, 5m
+    section Oven
+    Squash + onions :oven-squash-onions, 0:20, 15m
+    + Cauli + peppers :oven-cauli-peppers, 0:35, 10m
+    + Tomatoes :oven-tomatoes, 0:45, 10m
+    Capers + remove rosemary :oven-capers-remove-rosemary, 0:55, 2m
+    section Ninja
+    Toast kasha :ninja-toast-kasha, 0:15, 4m
+    Heat-up + 0 min PC + release :ninja-heat-up-0-min-pc-release, 0:19, 21m
+    section Milestones
+    Add cauli + peppers :milestone, sync-add-cauli-peppers, 0:35, 0m
+    Add tomatoes :milestone, sync-add-tomatoes, 0:45, 0m
+    Ready :milestone, sync-ready, 0:57, 0m
+```
 
 ---
 

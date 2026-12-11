@@ -31,7 +31,27 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Ninja+%28chickpeas+%2b+squash%29%22%3a%7b%22color%22%3a%22%235A8CD1%22%2c%22steps%22%3a%5b%5b0%2c28%2c%22Heat+up+~2kg+load%22%5d%2c%5b28%2c66%2c%22HP+38min%22%5d%2c%5b66%2c84%2c%22Natural+release%22%5d%5d%7d%2c%22Pan+%28bhuna%29%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b50%2c60%2c%22Fry+onion%2bgarlic%2bginger+in+coconut+cream%22%5d%2c%5b60%2c68%2c%22Bhuna+tomato%2bcurry%2bturmeric%22%5d%5d%7d%2c%22Steamer+%28cauliflower%29%22%3a%7b%22color%22%3a%22%23D17A3A%22%2c%22steps%22%3a%5b%5b60%2c72%2c%22Steam+cauliflower+-+served+separate%22%5d%5d%7d%2c%22Blender%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b84%2c90%2c%22Blend+base+smooth+%2b+salt%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a28%2c%22color%22%3a%22%233F6EAE%22%2c%22label%22%3a%22At+pressure%22%7d%2c%7b%22t%22%3a84%2c%22color%22%3a%22%233F6EAE%22%2c%22label%22%3a%22Ninja+done%22%7d%2c%7b%22t%22%3a92%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Serve%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Ninja (chickpeas + squash)
+    Heat up ~2kg load :ninja-chickpeas-squash-heat-up-2kg-load, 0:00, 28m
+    HP 38min :ninja-chickpeas-squash-hp-38min, 0:28, 38m
+    Natural release :ninja-chickpeas-squash-natural-release, 1:06, 18m
+    section Pan (bhuna)
+    Fry onion+garlic+ginger in coconut cream :pan-bhuna-fry-onion-garlic-ginger-in-c, 0:50, 10m
+    Bhuna tomato+curry+turmeric :pan-bhuna-bhuna-tomato-curry-turmeric, 1:00, 8m
+    section Steamer (cauliflower)
+    Steam cauliflower - served separate :steamer-cauliflower-steam-cauliflower-served-sep, 1:00, 12m
+    section Blender
+    Blend base smooth + salt :blender-blend-base-smooth-salt, 1:24, 6m
+    section Milestones
+    At pressure :milestone, sync-at-pressure, 0:28, 0m
+    Ninja done :milestone, sync-ninja-done, 1:24, 0m
+    Serve :milestone, sync-serve, 1:32, 0m
+```
 
 *~92 min, mostly the pressure cook. The 🫘 chickpeas set the clock — a ~2 kg load takes ~28 min to come up, then 38 min at high pressure (chickpeas are one of the longest-cooking legumes unsoaked), then a natural release. The 🎃 squash steams in the basket above the whole time — it collapses to purée-soft, which is exactly what you want. While that runs, build the 🥥 bhuna in a pan and steam the 🥦 cauliflower separately. Once the Ninja releases, blend and salt.*
 

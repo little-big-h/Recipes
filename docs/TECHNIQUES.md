@@ -1745,7 +1745,17 @@ dishes that want its umami.
 
 ---
 
-## Wolfram Cloud timeline rendering
+## Wolfram Cloud timeline rendering — RETIRED 2026-12-11
+
+> **⚠ Not how timelines work any more.** Recipe timelines are **Mermaid gantt
+> blocks written into the recipe file**, rendered natively by GitHub and
+> Obsidian. See `RECIPE_FORMAT.md` → Timeline for the current format, and
+> `tools/js/lib/timeline.js` for the converter (`cli.js timeline <url>`).
+>
+> This endpoint regressed to returning blank charts — HTTP 200 with a valid SVG
+> containing only text glyphs, no bars — which is what prompted the move. All 58
+> timelines were converted. The reference below is kept only so an old URL
+> found in history can still be read.
 
 Recipes include a Gantt-style cooking timeline visualizing device usage over time. Rendered at markdown render-time via a Wolfram Cloud endpoint.
 
@@ -1822,7 +1832,7 @@ Sync line colours: use a darkened version of the triggering device's colour, or 
 > shapes and the design rationale.
 
 Turning a list of USDA ingredients into a `.foodnoms` recipe is deployed as **two**
-Cloud Objects, parallel to the timeline endpoint above. They are split on purpose:
+Cloud Objects, parallel to the retired timeline endpoint above. They are split on purpose:
 **resolution** (fuzzy name → candidates, to be judged) is a different operation from
 **construction** (resolved ids → file, deterministic). Source of truth:
 `../tools/foodnoms-cloud.wl`; full playbook: `RECIPE_NUTRITION_GENERATOR.md`.

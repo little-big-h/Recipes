@@ -51,7 +51,26 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Prep%22%3A%7B%22color%22%3A%22%23D17A3A%22%2C%22steps%22%3A%5B%5B0%2C10%2C%22Chop%20veg%20%2B%20chickpeas%22%5D%2C%5B0%2C15%2C%22Chop%20broccoli%22%5D%2C%5B5%2C20%2C%22Bloom%20curry%20%2B%20blend%20sauce%22%5D%5D%7D%2C%22Ninja%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B10%2C30%2C%22Air%20fry%20carrots%2C%20onions%2C%20garlic%2C%20chickpeas%22%5D%5D%7D%2C%22Oven%22%3A%7B%22color%22%3A%22%23D1A83A%22%2C%22steps%22%3A%5B%5B32%2C45%2C%22Bake%20with%20broccoli-sauce%22%5D%2C%5B45%2C55%2C%22%2B%20Cherry%20tomatoes%22%5D%2C%5B55%2C58%2C%22Lemon%20%2B%20rest%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A30%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Air%20fry%20done%22%7D%2C%7B%22t%22%3A45%2C%22color%22%3A%22%23A88B30%22%2C%22label%22%3A%22Add%20tomatoes%22%7D%2C%7B%22t%22%3A58%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Prep
+    Chop veg + chickpeas :prep-chop-veg-chickpeas, 0:00, 10m
+    Chop broccoli :prep-chop-broccoli, 0:00, 15m
+    Bloom curry + blend sauce :prep-bloom-curry-blend-sauce, 0:05, 15m
+    section Ninja
+    Air fry carrots, onions, garlic, chickpeas :ninja-air-fry-carrots-onions-garli, 0:10, 20m
+    section Oven
+    Bake with broccoli-sauce :oven-bake-with-broccoli-sauce, 0:32, 13m
+    + Cherry tomatoes :oven-cherry-tomatoes, 0:45, 10m
+    Lemon + rest :oven-lemon-rest, 0:55, 3m
+    section Milestones
+    Air fry done :milestone, sync-air-fry-done, 0:30, 0m
+    Add tomatoes :milestone, sync-add-tomatoes, 0:45, 0m
+    Ready :milestone, sync-ready, 0:58, 0m
+```
 
 ---
 

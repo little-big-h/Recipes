@@ -67,7 +67,30 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Dough%22%3a%7b%22color%22%3a%22%235A8CD1%22%2c%22steps%22%3a%5b%5b0%2c30%2c%22Autolyse%22%5d%2c%5b30%2c42%2c%22Add+yeast%2c+salt%2c+oil%2c+knead%22%5d%2c%5b42%2c120%2c%22Rise%22%5d%5d%7d%2c%22Wok%22%3a%7b%22color%22%3a%22%237FB069%22%2c%22steps%22%3a%5b%5b55%2c95%2c%22Tadka%2c+then+sweat+onions+pale%22%5d%2c%5b95%2c100%2c%22Amchur+in+late%22%5d%5d%7d%2c%22Oven%22%3a%7b%22color%22%3a%22%23D17A3A%22%2c%22steps%22%3a%5b%5b60%2c100%2c%22Tofu+%2b+king+oyster%2c+dry+then+brown%22%5d%2c%5b128%2c140%2c%22Pre-bake+base+220+C+fan%22%5d%2c%5b150%2c190%2c%22Bake+200+C+fan%22%5d%5d%7d%2c%22Assembly%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b120%2c128%2c%22Press+base%2c+2+cm+rim%22%5d%2c%5b140%2c150%2c%22Layer%2c+pour+custard%2c+cumin+on+top%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a100%2c%22color%22%3a%22%23B5651D%22%2c%22label%22%3a%22Toppings+ready%22%7d%2c%7b%22t%22%3a140%2c%22color%22%3a%22%231F4D7A%22%2c%22label%22%3a%22Base+pre-baked%22%7d%2c%7b%22t%22%3a190%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Serve%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Dough
+    Autolyse :dough-autolyse, 0:00, 30m
+    Add yeast, salt, oil, knead :dough-add-yeast-salt-oil-knead, 0:30, 12m
+    Rise :dough-rise, 0:42, 78m
+    section Wok
+    Tadka, then sweat onions pale :wok-tadka-then-sweat-onions-pale, 0:55, 40m
+    Amchur in late :wok-amchur-in-late, 1:35, 5m
+    section Oven
+    Tofu + king oyster, dry then brown :oven-tofu-king-oyster-dry-then-br, 1:00, 40m
+    Pre-bake base 220 C fan :oven-pre-bake-base-220-c-fan, 2:08, 12m
+    Bake 200 C fan :oven-bake-200-c-fan, 2:30, 40m
+    section Assembly
+    Press base, 2 cm rim :assembly-press-base-2-cm-rim, 2:00, 8m
+    Layer, pour custard, cumin on top :assembly-layer-pour-custard-cumin-on, 2:20, 10m
+    section Milestones
+    Toppings ready :milestone, sync-toppings-ready, 1:40, 0m
+    Base pre-baked :milestone, sync-base-pre-baked, 2:20, 0m
+    Serve :milestone, sync-serve, 3:10, 0m
+```
 
 **Four tracks, and the schedule only works because they overlap.** The dough's 78-minute rise is when the onions sweat and the tofu and mushroom brown. Run as a sequence this is over four hours; run as four tracks it is **190 minutes, about 80 of them active**.
 

@@ -34,7 +34,30 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Ninja%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B0%2C15%2C%22Squash%20steam%2Bair-fry%22%5D%2C%5B15%2C28%2C%22Carrot%20steam%2Bair-fry%22%5D%2C%5B28%2C36%2C%22Cauliflower%20steam%2Bair-fry%22%5D%5D%7D%2C%22Blender%22%3A%7B%22color%22%3A%22%23B772B7%22%2C%22steps%22%3A%5B%5B5%2C10%2C%22Tofu%20%2B%20coconut%20blend%22%5D%5D%7D%2C%22Wok%22%3A%7B%22color%22%3A%22%235AAD5A%22%2C%22steps%22%3A%5B%5B8%2C10%2C%22Bloom%20paste%22%5D%2C%5B10%2C15%2C%22Sauce%20simmer%22%5D%2C%5B15%2C28%2C%22%2B%20Squash%22%5D%2C%5B28%2C36%2C%22%2B%20Carrot%22%5D%2C%5B36%2C41%2C%22%2B%20Cauliflower%20%2B%20cabbage%22%5D%2C%5B41%2C43%2C%22Finish%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A15%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Squash%20to%20wok%22%7D%2C%7B%22t%22%3A28%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Carrot%20done%22%7D%2C%7B%22t%22%3A36%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Cauliflower%20done%22%7D%2C%7B%22t%22%3A43%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Ninja
+    Squash steam+air-fry :ninja-squash-steam-air-fry, 0:00, 15m
+    Carrot steam+air-fry :ninja-carrot-steam-air-fry, 0:15, 13m
+    Cauliflower steam+air-fry :ninja-cauliflower-steam-air-fry, 0:28, 8m
+    section Blender
+    Tofu + coconut blend :blender-tofu-coconut-blend, 0:05, 5m
+    section Wok
+    Bloom paste :wok-bloom-paste, 0:08, 2m
+    Sauce simmer :wok-sauce-simmer, 0:10, 5m
+    + Squash :wok-squash, 0:15, 13m
+    + Carrot :wok-carrot, 0:28, 8m
+    + Cauliflower + cabbage :wok-cauliflower-cabbage, 0:36, 5m
+    Finish :wok-finish, 0:41, 2m
+    section Milestones
+    Squash to wok :milestone, sync-squash-to-wok, 0:15, 0m
+    Carrot done :milestone, sync-carrot-done, 0:28, 0m
+    Cauliflower done :milestone, sync-cauliflower-done, 0:36, 0m
+    Ready :milestone, sync-ready, 0:43, 0m
+```
 
 ---
 

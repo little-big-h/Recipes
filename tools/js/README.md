@@ -25,8 +25,19 @@ node cli.js compute examples/butternut-soup.json
 node cli.js build   examples/butternut-soup.json   # writes the .foodnoms file
 node cli.js url     examples/butternut-soup.json
 node cli.js cache-clear                     # drop cached USDA records
-npm test                                    # 69 tests, fully offline
+node cli.js timeline "<RenderTimeline-url>" # legacy Wolfram timeline URL -> Mermaid gantt
+npm test                                    # 96 tests, fully offline
 ```
+
+### `timeline` — the retired Wolfram timeline converter
+
+Recipe timelines are Mermaid gantt blocks held in the recipe files
+(`docs/RECIPE_FORMAT.md` → Timeline). `lib/timeline.js` decodes an old
+`RenderTimeline` URL into one, and is kept for any such URL that turns up in
+history. Two silent Mermaid traps are handled there and documented in the module
+header: **a colon in a task label truncates it** (`Label :metadata` splits on the
+first colon, no error), and **an invalid duration token yields a zero-duration
+bar**. Non-ASCII is safe, unlike the Wolfram endpoint.
 
 ## Generating the file, and checking it
 
