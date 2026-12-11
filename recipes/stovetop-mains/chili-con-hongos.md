@@ -45,27 +45,32 @@ gantt
 dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
-    section Hands
-    Rehydrate and blend shiitake :hands-rehydrate-and-blend-shiitake, 0:00, 20m
+    section Prep
+    Rehydrate shiitake :prep-rehydrate-shiitake, 0:00, 20m
+    Cut batons, caps, onion, garlic :prep-cut-batons-caps-onion-garlic, 0:00, 25m
+    Blend shiitake :prep-blend-shiitake, 0:25, 3m
     section Grill
-    Char peppers :grill-char-peppers, 0:00, 20m
-    Steam and peel :grill-steam-and-peel, 0:20, 15m
-    section Oven
-    Brown mushroom batons 220C :oven-brown-mushroom-batons-220c, 0:00, 40m
-    Batons and miso in :milestone, sync-batons-and-miso-in, 1:55, 0m
+    Char peppers :grill-char-peppers, 0:28, 20m
+    Steam and peel peppers :grill-steam-and-peel-peppers, 0:48, 15m
+    Peppers peeled :milestone, sync-peppers-peeled, 1:03, 0m
     section Instant Pot
-    Beans 10 min HP :instant-pot-beans-10-min-hp, 0:18, 32m
-    Beans done :milestone, sync-beans-done, 0:50, 0m
-    Simmer lid off :instant-pot-simmer-lid-off, 0:55, 60m
+    Beans 10 min HP :instant-pot-beans-10-min-hp, 0:28, 32m
+    Beans done :milestone, sync-beans-done, 1:00, 0m
+    Simmer lid off :instant-pot-simmer-lid-off, 1:08, 57m
     section Wok
-    Onion to deep gold :wok-onion-to-deep-gold, 0:35, 15m
-    Bloom spices and paste :wok-bloom-spices-and-paste, 0:50, 3m
-    Deglaze into pot :milestone, sync-deglaze-into-pot, 0:55, 0m
+    Onion to deep gold :wok-onion-to-deep-gold, 0:48, 15m
+    Bloom spices and paste :wok-bloom-spices-and-paste, 1:03, 3m
+    Deglaze into pot :milestone, sync-deglaze-into-pot, 1:06, 0m
+    section Oven
+    Brown batons 220C :oven-brown-batons-220c, 1:25, 40m
+    Batons and miso in :milestone, sync-batons-and-miso-in, 2:05, 0m
 ```
 
-**~2 hours, and the oven and the Instant Pot carry it.** ✅ **Regenerated 2026-12-11 with `cli.js timeline`**, after the project moved from the Wolfram endpoint to Mermaid — **the auto-converted chart was a faithful copy of a schedule that four changes had already invalidated**: the 60 °C 🪵 steep is gone, the 🍄 stems are cut rather than pulled and brown in the oven rather than a second wok, the simmer moved to the Instant Pot, and there is no overnight soak.
+**About 2 h 10, and the knife work is now ON the chart.** ✅ **Two corrections from Holger, 2026-12-11.**
 
-✅ **ONE Instant Pot, not two**, and **one wok, not two.** ⚠ **The 🍄 oven tray runs alongside the 🫑 peppers, which assumes the oven will grill and roast at once** — if it will not, brown the batons in the carbon-steel wok after the onions come out, and the day runs about 20 minutes longer.
+- ⚠⚠ **Prep was missing entirely.** The old chart began with the 🍄 batons already in the oven, which quietly assumed 560 g of stems, 240 g of caps, 650 g of 🧅 onion, the 🧄 garlic and 800 g of hand-crushed 🍅 tomatoes had been dealt with before the clock started. **That is about 25 minutes and it is now the first section.** ✅ The 🪵 shiitake steeps through it, so the rehydration costs nothing.
+- ✅✅ **The 🍄 batons now brown DURING the simmer rather than at the start, and that fixes two things at once.** They used to finish at 0:40 and sit **75 minutes** before being folded in — the exact cost flagged when the oven route was adopted. **Browned from 1:25 they go in hot.** The simmer needs occasional stirring rather than attention, so the capacity is free.
+- ✅✅✅ **It also makes the oven question moot.** The old schedule needed the oven to grill and roast at the same time, which no one had confirmed. **The 🫑 peppers now finish under the grill at 0:48 and the oven does not start until 1:25** — nothing runs simultaneously, and the wok fallback is no longer needed.
 
 ---
 
@@ -84,7 +89,7 @@ tickInterval 30minute
    > ⚠ **Caps, not stems.** Dried stems stay woody even after blending — the corn soup trimmed them off for the same reason.
    > ⚠ **30 g of dried is MORE mushroom than the old steep extracted, not less.** Dried shiitake is roughly a tenth of fresh weight, so 150 g of frozen stems was on the order of 15 g of dry matter, and only the soluble fraction of that ever reached the pot.
 
-2. **🫑 Char the peppers — and run the 🍄 mushroom tray at the same time if the oven allows it (step 8).** Under a hot grill until blackened in patches, ~20 min, turning. **Into a covered bowl for 15 min**, then peel. ⚠⚠ **The skin is the part that survives a long simmer and curls into tough strips — peeling is not cosmetic.**
+2. **🫑 Char the peppers.** Under a hot grill until blackened in patches, ~20 min, turning. **Into a covered bowl for 15 min**, then peel. ⚠⚠ **The skin is the part that survives a long simmer and curls into tough strips — peeling is not cosmetic.**
 
 3. **🫘 Beans (Instant Pot) — in the blended 🪵 shiitake, with aromatics, not in bare water.** **Unsoaked** beans, the **blended shiitake from step 1**, more water to cover, plus a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves** and **ONE 🍃 bay leaf**. **10 min high pressure, natural release.** ⚠ Never quick release. ✅ **Up from 8 because they go in dry** — the corn soup's unsoaked beans ran 8–10 min and were wanted with bite, where these should be cooked through.
    > ✅✅ **Cooking the beans IN the mushroom is better than adding liquor to the pot later, and sealed is the reason.** An open 40-minute simmer loses volatiles; a sealed vessel cannot. The beans also take the umami up from the inside over 8 minutes at 115 °C instead of meeting it at the end. ✅ **Nothing is lost to the swap** — step 7 already puts the beans in *with their water*, so all of it reaches the dish.
@@ -117,12 +122,12 @@ tickInterval 30minute
 
 8. **🍄 Brown the batons separately, hard — OVEN by default, wok as the fallback.**
 
-   **✅ Oven route (Holger, 2026-12-10): 220 °C, single layer, alongside the 🫑 peppers in step 2.** 560 g of batons sits well inside the **700–800 g single-layer limit** for a 40 × 30 cm tray, so there is no crowding and nothing steams. **Turn once.**
-   > ⚠⚠⚠ **THE BLOCKING QUESTION: can the oven grill and roast at once?** Most domestic ovens run **the grill element OR the fan oven, not both.** If this one is one-or-the-other, the tray would sit in a cavity heated only by radiant grill from above — uneven and uncontrolled — and **the wok fallback below is the right call instead.**
+   **✅ Oven route: 220 °C, single layer, started about 20 minutes into the simmer.** 560 g of batons sits well inside the **700–800 g single-layer limit** for a 40 × 30 cm tray, so there is no crowding and nothing steams. **Turn once.**
+   > ✅✅ **The old blocking question is gone.** This step used to run alongside the 🫑 peppers, which needed the oven to grill and roast at once — something most domestic ovens cannot do and nobody had checked. **Moving the tray into the simmer window (Holger, 2026-12-11) removes the overlap entirely**: the grill finishes at 0:48 and the oven does not start until 1:25.
    > ✅ **220 °C, not the book's 200.** `../../docs/TECHNIQUES.md` already carries an oven mushroom method at 220, and the hotter setting is the mitigation for what the oven route costs in crust.
    > ⚠⚠ **Keep the late-oil rule, which oven roasting normally breaks.** The book tosses mushrooms in oil *before* roasting; this project oils *after* the water has gone, because dry mushroom drinks oil like a sponge. **One intervention gets both: start them DRY on the tray, and toss with the oil at about two-thirds through**, once the released water has evaporated.
    > ⚠⚠ **What the oven route costs is crust intensity.** It browns evenly on all sides where a hard pan sear builds a harder crust on the contact faces — **a real cost against a bacon target**, and the reason for 220 rather than 200.
-   > ⚠ **And they will sit.** Done near minute 30, folded in near 115 — about **80 minutes on a tray**. They stay dry so nothing is ruined, but **they will not be as crisp as if browned last.** That is the price of running them in parallel, and for chunks going into sauce it is probably the right trade.
+   > ✅✅ **And they no longer sit.** The first version of this step had them finishing at 0:40 and waiting **80 minutes** before being folded in. **Browning them during the simmer means they go in hot**, which matters because the crust is the only thing carrying the bacon impression.
 
    **Fallback — wok, a dry sauté.** Second wok, dry at first. ⚠⚠ **Oil goes in LATE** — dry mushroom drinks oil like a sponge and it is gone before you need it. Run dry until the released water has evaporated, **push the strands to the SIDES and put the oil into the cleared centre**, stir to coat, then brown. ⚠⚠ **This warning INVERTED when the stems went from strands to batons (2026-12-10).** Strands carry several times the surface of dice, so the dry phase used to pass fast and matte went to scorched sooner than expected. **Batons have less surface per gram, so the dry phase takes LONGER and there is more margin before scorching. Expect to stand there longer than the pulled version needed.** ⚠ **Do not be stingy with the oil at the browning stage**: rendered fat is half of what makes bacon read as bacon and the mushroom brings none, so this target wants more fat on the surface than the shredded one did.
    > ✅✅ **This is the book's dry sauté exactly** (*The Mushroom Hunter's Kitchen*, pp. 42–45), which this project had arrived at independently. **Two refinements taken from it:** oil goes into the **cleared centre** so it heats on bare metal rather than landing on cold mushroom; and **if no liquid appears within about 15 seconds, skip straight to the oil** — that is the test for whether a dry sauté suited this batch at all.
