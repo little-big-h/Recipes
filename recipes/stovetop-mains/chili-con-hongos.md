@@ -16,7 +16,7 @@
 | 🟠 | 🍃 Bay leaf *(ONE, removed before serving)* | 1 leaf | — | |
 | 🔵 | 🪵 Dried shiitake, **caps only** *(stems trimmed off; blended into the bean water)* | 30 g | 89 | **30 g** |
 | 🟢 | 🫑 Red bell peppers *(charred and peeled)* | 450 g | 141 | **450 g** |
-| 🟣 | 🫒 Olive oil | 25 g | 221 | **10 g** |
+| 🟣 | 🫒 Olive oil | 25 g | 221 | **10 g TOTAL — all in the wok; batons roasted dry** |
 | 🟡 | 🧅 Onion *(diced)* | 500 g | 190 | **541 g** |
 | 🟡 | 🧄 Garlic *(crushed)* | 40 g | 57 | **42 g** |
 | 🟠 | 🌰 Cumin seed *(toasted whole, then ground)* | 8 g | 30 | **8 g** |
