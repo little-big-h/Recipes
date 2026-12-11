@@ -45,37 +45,38 @@ gantt
 dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
-    section Prep
+section Prep
     Rehydrate shiitake :done, prep-rehydrate-shiitake, 0:00, 20m
-    Cut onion and garlic :active, prep-cut-onion-and-garlic, 0:00, 15m
     Blend shiitake :active, prep-blend-shiitake, 0:20, 3m
-    Crush tomatoes :active, prep-crush-tomatoes, 0:35, 5m
-    Cut batons and caps :active, prep-cut-batons-and-caps, 1:00, 20m
-    section Grill
+    Cut onion and garlic :active, prep-cut-onion-and-garlic, 0:23, 15m
+    Crush tomatoes :active, prep-crush-tomatoes, 0:38, 5m
+    Cut batons and caps :active, prep-cut-batons-and-caps, 1:09, 19m
+section Grill
     Char peppers :done, grill-char-peppers, 0:00, 20m
-    Steam and peel peppers :active, grill-steam-and-peel-peppers, 0:20, 15m
-    Peppers peeled :milestone, sync-peppers-peeled, 0:35, 0m
-    section Instant Pot
+    Steam covered :done, grill-steam-covered, 0:20, 15m
+    Peel peppers :active, grill-peel-peppers, 0:43, 8m
+    Peppers peeled :milestone, sync-peppers-peeled, 0:51, 0m
+section Instant Pot
     Beans 10 min HP :done, instant-pot-beans-10-min-hp, 0:23, 32m
     Beans done :milestone, sync-beans-done, 0:55, 0m
-    Simmer lid off :done, instant-pot-simmer-lid-off, 1:00, 57m
-    section Wok
-    Onion to deep gold :active, wok-onion-to-deep-gold, 0:40, 15m
-    Bloom spices and paste :active, wok-bloom-spices-and-paste, 0:55, 3m
-    Deglaze into pot :milestone, sync-deglaze-into-pot, 0:58, 0m
-    section Oven
-    Brown batons 220C :done, oven-brown-batons-220c, 1:20, 37m
-    Batons and miso in :milestone, sync-batons-and-miso-in, 1:57, 0m
+    Simmer lid off :done, instant-pot-simmer-lid-off, 1:09, 57m
+section Wok
+    Onion to deep gold :active, wok-onion-to-deep-gold, 0:51, 15m
+    Bloom spices and paste :active, wok-bloom-spices-and-paste, 1:06, 3m
+    Deglaze into pot :milestone, sync-deglaze-into-pot, 1:09, 0m
+section Oven
+    Brown batons 220C :done, oven-brown-batons-220c, 1:28, 38m
+    Batons and miso in :milestone, sync-batons-and-miso-in, 2:06, 0m
 ```
 
-**About 2 hours, with the knife work on the chart and overlapped.** ✅ **Three corrections from Holger, 2026-12-11.**
+**About 2 hours — and the hands-on work is scheduled AS LATE AS POSSIBLE.** ✅ **Holger's heuristic, 2026-12-11: “have me do hands-on tasks as late as possible.”**
 
-- ⚠⚠ **Prep was missing entirely.** The old chart began with the 🍄 batons already in the oven, which quietly assumed 560 g of stems, 240 g of caps, 650 g of 🧅 onion, the 🧄 garlic and 800 g of hand-crushed 🍅 tomatoes had been dealt with before the clock started.
-- ✅✅ **The cutting overlaps the charring and the pressure cook**, rather than preceding them. The 🫑 peppers only need turning and the 🫘 beans need nothing at all, so the knife work fits inside both.
-- ✅✅ **And it is SPLIT by when each thing is needed, which is what makes the overlap safe.** 🧅 **Onion and garlic must be cut before the wok at 0:40**, so they go first. 🍄 **The batons are not needed until the oven at 1:20**, so they are cut during the simmer — **and then browned during the same simmer.**
-- ✅✅✅ **The oven question is moot.** The old schedule needed the oven to grill and roast at once, which nobody had confirmed. **The grill finishes at 0:35 and the oven does not start until 1:20.**
+- ✅✅ **Hands-off starts as early as it can; hands-on starts as late as it can.** The 🪵 shiitake and the 🫑 peppers go at 0:00 because they are on the critical path, **and nothing needs doing by hand until 0:20.** The 🧅 **onion is cut at 0:23 and hits the wok at 0:51**, instead of being cut at 0:00 and sitting for three quarters of an hour.
+- ⚠ **The cost of as-late-as-possible is that there is no slack.** The hands-on bars run back to back from 0:20 to 1:28 with no gap, so a step that overruns pushes everything after it. **Nothing is lost by starting a cut early if you prefer the buffer** — it is the onion that suffers, not the schedule.
+- ✅ **“Steam and peel” is split**, because steaming the charred 🫑 peppers in a covered bowl is waiting and peeling them is work. Splitting it let the peeling slide to 0:43.
+- ✅ **The 🍄 batons are cut at 1:09 and browned from 1:28**, both inside the simmer.
 
-✅ **`:active` marks the hands-on steps, and everything untagged runs without you** — the 🪵 shiitake steeping, the 🫑 peppers charring (two turns in twenty minutes), the 🫘 beans under pressure, the simmer and the oven. **That is where the knife work goes.**
+✅ **Grey bars run without you.** Reading the chart, the free time is the grey.
 
 ---
 
