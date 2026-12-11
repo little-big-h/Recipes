@@ -26,8 +26,8 @@
 | 🟢 | 🍄‍🟫 King oyster caps *(sliced)* | 240 g | 111 | **130 g** |
 | 🟠 | 🌿 Oregano, dried | 4 g | 11 | **none — not in the kitchen** |
 | 🟢 | 🍄 King oyster stems *(cut into batons ~1 × 1 × 3 cm, lengthwise)* | 560 g | 260 | **566 g** |
-| 🟣 | 🍶 White miso *(stir in off heat)* | 40 g | 76 | |
-| 🟣 | 🧂 Salt | 4 g | 0 | |
+| 🟣 | 🍶 White miso *(stir in off heat)* | 40 g | 76 | **40 g** |
+| 🟣 | 🧂 Salt | 4 g | 0 | **4 g** |
 | ⚪ | 🍋 Lime *(at table)* | — | — | |
 | 🟢 | 🌱 Coriander *(at table)* | — | — | |
 | | **Total** | **~3.2 kg** | **~2787** | |
