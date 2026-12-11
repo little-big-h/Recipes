@@ -64,7 +64,11 @@ export async function renderMermaidCharts(root = document) {
 
   mermaid.initialize({
     startOnLoad: false,
-    securityLevel: 'strict',
+    // Holger's call, 2026-12-11.
+    // NOTE: this is not what makes %%{init}%% themeVariables work. Those are
+    // honoured under 'strict' too - measured, see docs/RECIPE_FORMAT.md ->
+    // Timeline. securityLevel governs HTML in labels and click/href handlers.
+    securityLevel: 'loose',
     suppressErrorRendering: true,
     theme: darkQuery?.matches ? 'dark' : 'default',
   });
