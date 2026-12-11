@@ -34,7 +34,22 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Ninja%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B0%2C5%2C%22Load%20corn%20%2B%20stock%22%5D%2C%5B5%2C100%2C%22Low%20pressure%2030%20min%20%2B%20release%22%5D%2C%5B105%2C138%2C%22Low%20pressure%208%20min%20%2B%20release%22%5D%5D%7D%2C%22Blender%22%3A%7B%22color%22%3A%22%23B772B7%22%2C%22steps%22%3A%5B%5B138%2C148%2C%22Blend%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A100%2C%22color%22%3A%22%231E3A5F%22%2C%22label%22%3A%22Add%20beans%22%7D%2C%7B%22t%22%3A138%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Ninja%20done%22%7D%2C%7B%22t%22%3A148%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%20to%20chill%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Ninja
+    Load corn + stock :ninja-load-corn-stock, 0:00, 5m
+    Low pressure 30 min + release :ninja-low-pressure-30-min-release, 0:05, 95m
+    Low pressure 8 min + release :ninja-low-pressure-8-min-release, 1:45, 33m
+    section Blender
+    Blend :blender-blend, 2:18, 10m
+    section Milestones
+    Add beans :milestone, sync-add-beans, 1:40, 0m
+    Ninja done :milestone, sync-ninja-done, 2:18, 0m
+    Ready to chill :milestone, sync-ready-to-chill, 2:28, 0m
+```
 
 ---
 

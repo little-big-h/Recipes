@@ -39,7 +39,27 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Prep%22%3A%7B%22color%22%3A%22%23D17A3A%22%2C%22steps%22%3A%5B%5B0%2C5%2C%22Cut%20aubergine%22%5D%2C%5B5%2C20%2C%22Chop%20peppers%20%2B%20carrots%22%5D%2C%5B20%2C30%2C%22Salt%20rest%22%5D%2C%5B30%2C32%2C%22Layer%20Ninja%22%5D%5D%7D%2C%22Ninja%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B32%2C77%2C%22Heat-up%22%5D%2C%5B77%2C89%2C%22Pressure%2012%20min%22%5D%2C%5B89%2C99%2C%22Delayed%20release%22%5D%2C%5B99%2C101%2C%22Miso%20%2B%20capers%22%5D%5D%7D%2C%22Hob%22%3A%7B%22color%22%3A%22%235AAD5A%22%2C%22steps%22%3A%5B%5B70%2C95%2C%22Cook%20amaranth%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A77%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Heat-up%20to%20pressure%22%7D%2C%7B%22t%22%3A101%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Prep
+    Cut aubergine :prep-cut-aubergine, 0:00, 5m
+    Chop peppers + carrots :prep-chop-peppers-carrots, 0:05, 15m
+    Salt rest :prep-salt-rest, 0:20, 10m
+    Layer Ninja :prep-layer-ninja, 0:30, 2m
+    section Ninja
+    Heat-up :ninja-heat-up, 0:32, 45m
+    Pressure 12 min :ninja-pressure-12-min, 1:17, 12m
+    Delayed release :ninja-delayed-release, 1:29, 10m
+    Miso + capers :ninja-miso-capers, 1:39, 2m
+    section Hob
+    Cook amaranth :hob-cook-amaranth, 1:10, 25m
+    section Milestones
+    Heat-up to pressure :milestone, sync-heat-up-to-pressure, 1:17, 0m
+    Ready :milestone, sync-ready, 1:41, 0m
+```
 
 ---
 

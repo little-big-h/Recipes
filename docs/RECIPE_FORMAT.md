@@ -233,70 +233,56 @@ shorthand. Use "at about 85 minutes" or "once stage 2 is underway
 
 ## Timeline
 
-> ⚠⚠⚠ **ENDPOINT BROKEN — checked 2026-12-09. `RenderTimeline` currently returns a BLANK chart.**
-> It answers **HTTP 200 with a valid ~35 KB SVG**, but the file contains **only black text glyphs**: title, legend entries, axis label. **There are no bars, no sync labels and no device colours in it at all** — no `rect` elements, none of the palette hexes below, and the only fill in the whole document is `rgb(0%,0%,0%)`.
->
-> **It is not a parameter problem.** The repo's existing timeline URLs, including ones spot-checked as working on 2026-06-28, render identically blank today. **The endpoint changed, not the URLs.**
->
-> **Until it is fixed: still embed the image** (the rule below stands, and the embed costs nothing), **but put a textual schedule table directly beneath it**, which this file already permits as a caption. The Squash, Carrot, Cinnamon & Ginger Soup shows the pattern.
->
-> **To re-test:** fetch the SVG with `curl`, then check it for bars rather than trusting the HTTP status — `grep -c '<rect' file.svg` and `grep -oE 'fill="#[0-9A-Fa-f]{6}"' file.svg`. A blank chart and a good one are both HTTP 200 and both about 35 KB, so **size and status prove nothing.** To see it, render it in the pre-installed Chromium via an HTML wrapper with an `<img>` tag; a `fullPage` screenshot of the bare SVG times out, and `convert` has no `rsvg-convert` delegate in this container.
+**Every recipe's Timeline section holds a Mermaid gantt chart — always, not a textual-only table.** It is a fenced ` ```mermaid ` block written into the recipe file, which GitHub's markdown view and Obsidian both render natively. Nothing is fetched at view time and there is no host that can go down. A textual schedule may sit *beneath* the chart as a caption, and is worth adding when it carries detail the bars cannot (temperatures, pressure settings, per-ingredient emoji), but never *instead* of the chart.
 
-**Every recipe's Timeline section embeds the rendered `RenderTimeline` image — always, not a textual-only table.** It renders at markdown view-time (the URL is the whole artifact; nothing is fetched or stored when you write it), so it costs essentially nothing to include. A textual schedule may sit *beneath* the image as a caption, but never *instead* of it.
+*(Superseded 2026-12-11: timelines used to be `RenderTimeline` image embeds served by Wolfram Cloud. That endpoint regressed to rendering blank charts and the dependency was removed. `tools/js/lib/timeline.js` holds the converter if an old URL ever turns up.)*
 
-Rendered at markdown render-time via the Wolfram Cloud endpoint.
-No local SVG files. Embed as a markdown image:
+### Shape
 
-```markdown
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=<encoded>&syncs=<encoded>)
+````markdown
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Instant Pot
+    Kombu in, Sous Vide 60 C :instant-pot-kombu-in, 0:05, 74m
+    Pull kombu, stems in :instant-pot-pull-kombu, 1:19, 5m
+    section Oven
+    Preheat 220 °C fan :oven-preheat, 0:14, 12m
+    Mushrooms dry, no oil :oven-mushrooms-dry, 0:26, 23m
+    section Milestones
+    Dashi ready :milestone, sync-dashi-ready, 2:02, 0m
+    Serve :milestone, sync-serve, 2:38, 0m
 ```
+````
 
-Build the encoded URL with `curl -sG '<endpoint>' --data-urlencode "steps=<json>" --data-urlencode "syncs=<json>" -w '%{url_effective}\n' -o /dev/null` (lets curl percent-encode it), then paste the `url_effective` into the image embed. (`wolframcloud.com` is allowlisted, so a quick `curl` round-trip also lets you spot-check the render — ASCII-only labels, per the warning below.)
+- **Times are clock offsets from the start of the cook**, in `H:mm` — `0:00`, `0:05`, `2:38`. Not minute counts.
+- **A task is `Label :id, start, duration`.** The duration carries a unit: `74m`. Minutes (`m`) and hours (`h`) are both fine.
+- **`section` is a device or workstation**, and section order is **order of first use**, top to bottom — the same rule the old format used.
+- **Ids must be unique across the whole chart.** `<section>-<step>` is the convention; two sections often share a step name. Nothing references them yet, but they are what lets you switch a task to `after <other-id>` by hand later.
+- **Sync points become milestones in a trailing `Milestones` section**, with duration `0m`. Mermaid places a milestone at *start + duration/2*, so any other duration moves the marker off its time.
+- **`tickInterval`** — `15minute` up to about 90 min of cooking, `30minute` to about 4 h, `60minute` beyond. The unit is singular and takes no plural: `15minute`, never `15minutes`.
 
-### Endpoint
+### Traps
 
-`https://www.wolframcloud.com/obj/pirk0/RenderTimeline`
+These were established by rendering mermaid 11.4.1 in Chromium, not read off the docs.
 
-### Parameters
+> ⚠⚠ **A colon in a label silently truncates it.** Mermaid splits `Label :metadata` on the **first** colon, so `Off heat: coconut + tofu` renders as just **`Off heat`** — and `parse()` returns true, a bar is drawn, and nothing errors. **Write `Off heat - coconut + tofu`.** This is the one character that must never appear in a label.
 
-**`steps`** — JSON object. Keys are track names (shown in legend).
-Track order = top-to-bottom row order = **order of first device use**.
+> ⚠ **An invalid duration token yields a zero-duration task, also silently.** `3dX` draws nothing. Durations must be a number followed by one of `ms s m h d w M y`.
 
-**`syncs`** — JSON array of vertical dashed milestone lines.
+**Safe in labels:** commas, semicolons, parentheses, `&`, `#`, `%`, `+`, `<`, `>`.
 
-```json
-[
-  {"t": 85,  "color": "#1E3A5F", "label": "Add beans"},
-  {"t": 125, "color": "#1F4D7A", "label": "Ninja done"},
-  {"t": 142, "color": "#595959", "label": "Ready"}
-]
-```
+**Non-ASCII is safe** — `220 °C`, `sauté`, `–`, `×` and emoji all render correctly. The old ASCII-only rule was a Wolfram limitation and no longer applies, so write temperatures and French terms properly.
 
-URL-encode each JSON value before inserting into the query string.
+### Checking a chart
 
-> ⚠ **Labels must be ASCII-only.** A non-ASCII character in any track/step/sync
-> label (`°`, `é`, `–` en-dash, `×`, curly quotes, emoji) makes the endpoint
-> return a **valid-but-empty SVG** — title and axis render, but every bar/label
-> silently vanishes, with **HTTP 200 and no error**. Write `200C` not `200°C`,
-> `saute` not `sauté`, `-` not `–`. (Verified 2026-06-28: this was the cause
-> behind the previously-unchecked endpoint render — the endpoint itself is fine,
-> the failure mode is non-ASCII input. To spot-check a render without a browser:
-> `curl -sG <endpoint> --data-urlencode "steps=…" --data-urlencode "syncs=…"`,
-> then convert the SVG to PNG and view it; an empty body = a non-ASCII label.)
+Mermaid fails silently in several ways, so a chart that "parses" is not proven. To verify one, render it in the pre-installed Chromium and assert that **every declared task drew a bar** and **every label reached the SVG text** — truncation at a colon shows up as a label that is present in the source but absent from the render. All 58 charts in the repo were checked this way (621 bars) when they were converted.
 
-### Device colour palette
+### Colour
 
-| Device | Hex |
-|:-------|:----|
-| Ninja | `#5A8CD1` |
-| Blender | `#B772B7` |
-| Wok / Pan | `#5AAD5A` |
-| Steamer | `#D17A3A` |
-| Oven | `#D1A83A` |
-| Air fryer | `#3AB5B5` |
-
-Sync line colors: use a darkened version of the triggering device's color,
-or `#595959` (neutral grey) for the final "Ready" marker.
+Charts use Mermaid's default palette; sections alternate background shading automatically. **There is no per-device colour any more.** Mermaid gantt has no per-section colour option — only per-task CSS via a `themeCSS` block keyed on task id — and the device name sits in the row label, which identifies the track more directly than a legend colour did. The retired palette (Ninja `#5A8CD1`, Blender `#B772B7`, Wok/Pan `#5AAD5A`, Steamer `#D17A3A`, Oven `#D1A83A`, Air fryer `#3AB5B5`) is recorded here only so the old URLs stay readable.
 
 ---
 

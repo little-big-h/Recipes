@@ -30,7 +30,25 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Kettle%22%3a%7b%22color%22%3a%22%238C8C8C%22%2c%22steps%22%3a%5b%5b0%2c2%2c%22Boil+water%22%5d%5d%7d%2c%22Pan+%28couscous%29%22%3a%7b%22color%22%3a%22%23D1A83A%22%2c%22steps%22%3a%5b%5b2%2c12%2c%22Simmer+pearl+couscous+8-10min%22%5d%5d%7d%2c%22Air+fryer%22%3a%7b%22color%22%3a%22%233AB5B5%22%2c%22steps%22%3a%5b%5b2%2c14%2c%22Tofu+crisp%22%5d%5d%7d%2c%22Pan+%28broth%29%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b5%2c8%2c%22Warm+dashi+%2b+mirin+nikiri%22%5d%2c%5b8%2c9%2c%22Whisk+miso+off+heat%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a12%2c%22color%22%3a%22%23B8902E%22%2c%22label%22%3a%22Couscous+ready%22%7d%2c%7b%22t%22%3a9%2c%22color%22%3a%22%233A6F3A%22%2c%22label%22%3a%22Broth+ready%22%7d%2c%7b%22t%22%3a14%2c%22color%22%3a%22%232E8B8B%22%2c%22label%22%3a%22Assemble%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Kettle
+    Boil water :kettle-boil-water, 0:00, 2m
+    section Pan (couscous)
+    Simmer pearl couscous 8-10min :pan-couscous-simmer-pearl-couscous-8-10mi, 0:02, 10m
+    section Air fryer
+    Tofu crisp :air-fryer-tofu-crisp, 0:02, 12m
+    section Pan (broth)
+    Warm dashi + mirin nikiri :pan-broth-warm-dashi-mirin-nikiri, 0:05, 3m
+    Whisk miso off heat :pan-broth-whisk-miso-off-heat, 0:08, 1m
+    section Milestones
+    Couscous ready :milestone, sync-couscous-ready, 0:12, 0m
+    Broth ready :milestone, sync-broth-ready, 0:09, 0m
+    Assemble :milestone, sync-assemble, 0:14, 0m
+```
 
 *~14 min, mostly parallel. Boil the water; the pearl couscous simmers ~8–10 min in one pan (it's toasted pasta — it needs a real simmer, not just a soak) while the tofu crisps in the air fryer (if not already made) and the broth comes together in a small pan — dashi warmed, mirin's alcohol cooked off, then miso whisked in off the heat. Everything lands together for assembly.*
 

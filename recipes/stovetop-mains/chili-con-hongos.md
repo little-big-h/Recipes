@@ -40,7 +40,31 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Instant+Pot%22%3a%5b%5b0%2c30%2c%22Shiitake+60C+steep%22%5d%2c%5b32%2c75%2c%22Kidney+beans+HP%22%5d%5d%2c%22Grill%22%3a%5b%5b0%2c20%2c%22Char+peppers%22%5d%2c%5b20%2c35%2c%22Steam+and+peel%22%5d%5d%2c%22Hands%22%3a%5b%5b35%2c55%2c%22Pull+stems+raw%22%5d%5d%2c%22Wok%22%3a%5b%5b55%2c70%2c%22Onion+to+deep+gold%22%5d%2c%5b70%2c73%2c%22Bloom+gochugaru%22%5d%2c%5b73%2c115%2c%22Simmer%22%5d%5d%2c%22Second+wok%22%3a%5b%5b100%2c115%2c%22Brown+pulled+stems%22%5d%5d%7d&syncs=%5b%7b%22t%22%3a30%2c%22color%22%3a%22%231E3A5F%22%2c%22label%22%3a%22Liquor+strained%22%7d%2c%7b%22t%22%3a75%2c%22color%22%3a%22%231F4D7A%22%2c%22label%22%3a%22Beans+in%22%7d%2c%7b%22t%22%3a115%2c%22color%22%3a%22%238C5A2B%22%2c%22label%22%3a%22Stems+folded+in%22%7d%2c%7b%22t%22%3a120%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Ready%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Instant Pot
+    Shiitake 60C steep :instant-pot-shiitake-60c-steep, 0:00, 30m
+    Kidney beans HP :instant-pot-kidney-beans-hp, 0:32, 43m
+    section Grill
+    Char peppers :grill-char-peppers, 0:00, 20m
+    Steam and peel :grill-steam-and-peel, 0:20, 15m
+    section Hands
+    Pull stems raw :hands-pull-stems-raw, 0:35, 20m
+    section Wok
+    Onion to deep gold :wok-onion-to-deep-gold, 0:55, 15m
+    Bloom gochugaru :wok-bloom-gochugaru, 1:10, 3m
+    Simmer :wok-simmer, 1:13, 42m
+    section Second wok
+    Brown pulled stems :second-wok-brown-pulled-stems, 1:40, 15m
+    section Milestones
+    Liquor strained :milestone, sync-liquor-strained, 0:30, 0m
+    Beans in :milestone, sync-beans-in, 1:15, 0m
+    Stems folded in :milestone, sync-stems-folded-in, 1:55, 0m
+    Ready :milestone, sync-ready, 2:00, 0m
+```
 
 **~120 minutes active-day**, plus the overnight 🫘 soak. ✅ **ONE Instant Pot now, not two** — dropping the 60 °C 🪵 steep removed a 30-minute stage and a whole vessel. ⚠ The timeline image above is **stale on two counts**: it still shows the old two-pot schedule, and the 🍄 mushrooms now brown in the oven alongside the 🫑 peppers rather than in a second wok at minute 100.
 

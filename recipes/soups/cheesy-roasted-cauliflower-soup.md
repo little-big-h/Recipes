@@ -36,7 +36,25 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Hands%22%3a%7b%22color%22%3a%22%238C6D46%22%2c%22steps%22%3a%5b%5b0%2c12%2c%22Break+down+cauli%22%5d%2c%5b55%2c65%2c%22Assemble%22%5d%5d%7d%2c%22Oven%22%3a%7b%22color%22%3a%22%23D1A83A%22%2c%22steps%22%3a%5b%5b12%2c20%2c%22Preheat%22%5d%2c%5b20%2c55%2c%22Roast+cauliflower%22%5d%5d%7d%2c%22Small+wok%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b12%2c40%2c%22Sweat+onions%22%5d%2c%5b40%2c43%2c%22Garlic%22%5d%5d%7d%2c%22Blender%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b65%2c78%2c%22Blend+off+heat%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a55%2c%22color%22%3a%22%23A8862E%22%2c%22label%22%3a%22Cauliflower+out%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Hands
+    Break down cauli :hands-break-down-cauli, 0:00, 12m
+    Assemble :hands-assemble, 0:55, 10m
+    section Oven
+    Preheat :oven-preheat, 0:12, 8m
+    Roast cauliflower :oven-roast-cauliflower, 0:20, 35m
+    section Small wok
+    Sweat onions :small-wok-sweat-onions, 0:12, 28m
+    Garlic :small-wok-garlic, 0:40, 3m
+    section Blender
+    Blend off heat :blender-blend-off-heat, 1:05, 13m
+    section Milestones
+    Cauliflower out :milestone, sync-cauliflower-out, 0:55, 0m
+```
 
 **About 80 minutes, and the oven and the wok run in parallel the whole way.** Nothing has to be timed tightly — the roasted cauliflower and the sweated onion both hold happily while the other finishes.
 

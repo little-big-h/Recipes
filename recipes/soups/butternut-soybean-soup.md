@@ -30,7 +30,21 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Ninja%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B0%2C5%2C%22Load%20soaked%20beans%20%2B%20brine%20%2B%20squash%22%5D%2C%5B5%2C78%2C%22HP%2035%20min%20%2B%20natural%20release%22%5D%5D%7D%2C%22Blender%22%3A%7B%22color%22%3A%22%23B772B7%22%2C%22steps%22%3A%5B%5B78%2C84%2C%22Blend%20squash%20to%20puree%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A78%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Ninja%20done%22%7D%2C%7B%22t%22%3A84%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Blend%20done%22%7D%2C%7B%22t%22%3A88%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Ninja
+    Load soaked beans + brine + squash :ninja-load-soaked-beans-brine-squa, 0:00, 5m
+    HP 35 min + natural release :ninja-hp-35-min-natural-release, 0:05, 73m
+    section Blender
+    Blend squash to puree :blender-blend-squash-to-puree, 1:18, 6m
+    section Milestones
+    Ninja done :milestone, sync-ninja-done, 1:18, 0m
+    Blend done :milestone, sync-blend-done, 1:24, 0m
+    Ready :milestone, sync-ready, 1:28, 0m
+```
 
 ---
 

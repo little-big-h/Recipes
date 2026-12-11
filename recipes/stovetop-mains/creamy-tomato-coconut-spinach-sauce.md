@@ -30,7 +30,22 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Wok%2fPan%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b0%2c2%2c%22Bhuna+tomato+paste%22%5d%2c%5b2%2c3%2c%22Bloom+spices%22%5d%2c%5b3%2c8%2c%22Coconut+milk+simmer%22%5d%2c%5b8%2c10%2c%22Wilt+spinach%22%5d%2c%5b10%2c11%2c%22Off+heat+stir+tofu%22%5d%5d%7d%2c%22Blender%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b0%2c1%2c%22Blend+tofu+smooth%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a11%2c%22color%22%3a%22%232E7D32%22%2c%22label%22%3a%22Sauce+ready%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Wok/Pan
+    Bhuna tomato paste :wok-pan-bhuna-tomato-paste, 0:00, 2m
+    Bloom spices :wok-pan-bloom-spices, 0:02, 1m
+    Coconut milk simmer :wok-pan-coconut-milk-simmer, 0:03, 5m
+    Wilt spinach :wok-pan-wilt-spinach, 0:08, 2m
+    Off heat stir tofu :wok-pan-off-heat-stir-tofu, 0:10, 1m
+    section Blender
+    Blend tofu smooth :blender-blend-tofu-smooth, 0:00, 1m
+    section Milestones
+    Sauce ready :milestone, sync-sauce-ready, 0:11, 0m
+```
 
 *One pan, ~11 min active: bhuna the paste, bloom the powdered aromatics, loosen with coconut milk and simmer gently, wilt the spinach, then pull off the heat and fold in the blended tofu. Short enough to run entirely inside the hasselback potatoes' ~23 min window — start it once the potatoes are cut and the first microwave pair is running, and it's done well before the potatoes are.*
 

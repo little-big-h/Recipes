@@ -40,7 +40,22 @@
 
 > ⚠ Timeline below reflects Ninja-only saute (pre-wok-first revision). Needs regeneration before the v2 cook to show the wok stage (0–10 min Wok track) and the wok→Ninja transfer at ~10 min.
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Ninja%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B0%2C10%2C%22Saute%20onions%20%2B%20garlic%22%5D%2C%5B10%2C13%2C%22Bloom%20pastes%22%5D%2C%5B13%2C60%2C%22Pressure%20cook%22%5D%2C%5B68%2C73%2C%22Add%20coconut%20%2B%20season%22%5D%5D%7D%2C%22Blender%22%3A%7B%22color%22%3A%22%23B772B7%22%2C%22steps%22%3A%5B%5B60%2C68%2C%22Blend%20with%20tofu%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A60%2C%22color%22%3A%22%238C2E8C%22%2C%22label%22%3A%22Ninja%20done%22%7D%2C%7B%22t%22%3A73%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Ninja
+    Saute onions + garlic :ninja-saute-onions-garlic, 0:00, 10m
+    Bloom pastes :ninja-bloom-pastes, 0:10, 3m
+    Pressure cook :ninja-pressure-cook, 0:13, 47m
+    Add coconut + season :ninja-add-coconut-season, 1:08, 5m
+    section Blender
+    Blend with tofu :blender-blend-with-tofu, 1:00, 8m
+    section Milestones
+    Ninja done :milestone, sync-ninja-done, 1:00, 0m
+    Ready :milestone, sync-ready, 1:13, 0m
+```
 
 ---
 

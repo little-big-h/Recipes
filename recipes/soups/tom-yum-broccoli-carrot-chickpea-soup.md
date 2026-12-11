@@ -29,7 +29,33 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Hands%22%3A%7B%22color%22%3A%22%23A0895A%22%2C%22steps%22%3A%5B%5B1%2C8%2C%22Rinse%22%5D%2C%5B10%2C25%2C%22Prep%20veg%22%5D%2C%5B82%2C85%2C%22Serve%22%5D%5D%7D%2C%22Pressure%20cooker%22%3A%7B%22color%22%3A%22%234A8FD1%22%2C%22steps%22%3A%5B%5B5%2C15%2C%22Come%20to%20pressure%22%5D%2C%5B15%2C50%2C%22Chickpeas%2035%20min%20HP%22%5D%2C%5B50%2C68%2C%22Natural%20release%22%5D%5D%7D%2C%22Pan%22%3A%7B%22color%22%3A%22%235AAD5A%22%2C%22steps%22%3A%5B%5B52%2C58%2C%22Crack%20cream%2C%20fry%20onion%22%5D%2C%5B58%2C61%2C%22Fry%20the%20paste%20hard%22%5D%2C%5B61%2C73%2C%22Simmer%20carrots%22%5D%2C%5B73%2C75%2C%22Coconut%20cream%20in%22%5D%2C%5B79%2C82%2C%22Warm%20gently%2C%20never%20boil%22%5D%5D%7D%2C%22Steamer%22%3A%7B%22color%22%3A%22%23D17A3A%22%2C%22steps%22%3A%5B%5B66%2C71%2C%22Steam%20broccoli%22%5D%5D%7D%2C%22Jug%22%3A%7B%22color%22%3A%22%23B772B7%22%2C%22steps%22%3A%5B%5B75%2C79%2C%22Temper%20broth%20into%20soy%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A68%2C%22color%22%3A%22%232F6FA8%22%2C%22label%22%3A%22Beans%20out%22%7D%2C%7B%22t%22%3A85%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Hands
+    Rinse :hands-rinse, 0:01, 7m
+    Prep veg :hands-prep-veg, 0:10, 15m
+    Serve :hands-serve, 1:22, 3m
+    section Pressure cooker
+    Come to pressure :pressure-cooker-come-to-pressure, 0:05, 10m
+    Chickpeas 35 min HP :pressure-cooker-chickpeas-35-min-hp, 0:15, 35m
+    Natural release :pressure-cooker-natural-release, 0:50, 18m
+    section Pan
+    Crack cream, fry onion :pan-crack-cream-fry-onion, 0:52, 6m
+    Fry the paste hard :pan-fry-the-paste-hard, 0:58, 3m
+    Simmer carrots :pan-simmer-carrots, 1:01, 12m
+    Coconut cream in :pan-coconut-cream-in, 1:13, 2m
+    Warm gently, never boil :pan-warm-gently-never-boil, 1:19, 3m
+    section Steamer
+    Steam broccoli :steamer-steam-broccoli, 1:06, 5m
+    section Jug
+    Temper broth into soy :jug-temper-broth-into-soy, 1:15, 4m
+    section Milestones
+    Beans out :milestone, sync-beans-out, 1:08, 0m
+    Ready :milestone, sync-ready, 1:25, 0m
+```
 
 *The 🫘 chickpeas are the long pole and everything else fits inside them — ~10 minutes up to pressure, 35 at high pressure, then a natural release that runs to about minute 68. Veg prep happens during that dead time. The pan doesn't start until minute 52, so the 🍲 paste is fried and the 🥕 carrots are already softening when the beans come out. The pan opens by cracking the thick 🥥 cream off the top of the can, which is why no oil appears anywhere. The last ten minutes are the delicate part: the rest of the cream in, then off heat for the 🥛 soy temper, then a warm-through that never reaches a simmer. **~85 minutes end to end**, of which about 45 is unattended.*
 

@@ -47,7 +47,30 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Big+wok%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b12%2c32%2c%22Brown+shiitake%22%5d%5d%7d%2c%22Hands%22%3a%7b%22color%22%3a%22%238C6D46%22%2c%22steps%22%3a%5b%5b0%2c10%2c%22Dice+roots%22%5d%2c%5b32%2c44%2c%22Pound+paste%22%5d%2c%5b68%2c76%2c%22Assemble%22%5d%5d%7d%2c%22Oven%22%3a%7b%22color%22%3a%22%23D1A83A%22%2c%22steps%22%3a%5b%5b28%2c34%2c%22Preheat%22%5d%2c%5b34%2c64%2c%22Roast+roots%22%5d%5d%7d%2c%22Instant+Pot%22%3a%7b%22color%22%3a%22%235A8CD1%22%2c%22steps%22%3a%5b%5b0%2c12%2c%22Heat+bath+to+60C%22%5d%2c%5b12%2c42%2c%22Steep+stems%22%5d%2c%5b42%2c64%2c%22Buckwheat%22%5d%5d%7d%2c%22Small+wok%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b52%2c68%2c%22Sauce+and+leaves%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a42%2c%22color%22%3a%22%233A5F8C%22%2c%22label%22%3a%22Stems+out%22%7d%2c%7b%22t%22%3a64%2c%22color%22%3a%22%23A8862E%22%2c%22label%22%3a%22Roots+out%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Big wok
+    Brown shiitake :big-wok-brown-shiitake, 0:12, 20m
+    section Hands
+    Dice roots :hands-dice-roots, 0:00, 10m
+    Pound paste :hands-pound-paste, 0:32, 12m
+    Assemble :hands-assemble, 1:08, 8m
+    section Oven
+    Preheat :oven-preheat, 0:28, 6m
+    Roast roots :oven-roast-roots, 0:34, 30m
+    section Instant Pot
+    Heat bath to 60C :instant-pot-heat-bath-to-60c, 0:00, 12m
+    Steep stems :instant-pot-steep-stems, 0:12, 30m
+    Buckwheat :instant-pot-buckwheat, 0:42, 22m
+    section Small wok
+    Sauce and leaves :small-wok-sauce-and-leaves, 0:52, 16m
+    section Milestones
+    Stems out :milestone, sync-stems-out, 0:42, 0m
+    Roots out :milestone, sync-roots-out, 1:04, 0m
+```
 
 **About 75 minutes, five stations, and the Instant Pot is now the long pole.** The sous-vide steep has to finish before the 🌰 buckwheat can start, so the pot runs from minute zero; the roots, the buckwheat and the sauce still land within four minutes of each other. The 🍄‍🟫 shiitake can be done well ahead and held, and **only the sauce has to be hot and fresh at the end.**
 

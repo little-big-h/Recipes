@@ -26,7 +26,28 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Microwave%22%3a%7b%22color%22%3a%22%238C8C8C%22%2c%22steps%22%3a%5b%5b0%2c3%2c%22Jumpstart+onion%22%5d%5d%7d%2c%22Air+fryer%22%3a%7b%22color%22%3a%22%233AB5B5%22%2c%22steps%22%3a%5b%5b3%2c23%2c%22Potato+batch%22%5d%2c%5b23%2c38%2c%22Tofu+batch%22%5d%5d%7d%2c%22Wok%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b3%2c9%2c%22Bhuna+onion%22%5d%2c%5b9%2c10%2c%22Curry+powder+bloom%22%5d%2c%5b10%2c11%2c%22Tomato+puree+bhuna%22%5d%2c%5b11%2c23%2c%22Coconut+milk+simmer%22%5d%2c%5b23%2c38%2c%22Simmer+with+potato%22%5d%2c%5b38%2c40%2c%22Add+spinach%2c+wilt%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a23%2c%22color%22%3a%22%232E8B5A%22%2c%22label%22%3a%22Potato+in%22%7d%2c%7b%22t%22%3a38%2c%22color%22%3a%22%232E8B8B%22%2c%22label%22%3a%22Tofu+ready%22%7d%2c%7b%22t%22%3a40%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Curry+ready%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Microwave
+    Jumpstart onion :microwave-jumpstart-onion, 0:00, 3m
+    section Air fryer
+    Potato batch :air-fryer-potato-batch, 0:03, 20m
+    Tofu batch :air-fryer-tofu-batch, 0:23, 15m
+    section Wok
+    Bhuna onion :wok-bhuna-onion, 0:03, 6m
+    Curry powder bloom :wok-curry-powder-bloom, 0:09, 1m
+    Tomato puree bhuna :wok-tomato-puree-bhuna, 0:10, 1m
+    Coconut milk simmer :wok-coconut-milk-simmer, 0:11, 12m
+    Simmer with potato :wok-simmer-with-potato, 0:23, 15m
+    Add spinach, wilt :wok-add-spinach-wilt, 0:38, 2m
+    section Milestones
+    Potato in :milestone, sync-potato-in, 0:23, 0m
+    Tofu ready :milestone, sync-tofu-ready, 0:38, 0m
+    Curry ready :milestone, sync-curry-ready, 0:40, 0m
+```
 
 *Onion jumpstarts in the microwave (grey, 3 min) while the potato goes into the air fryer (teal, ~20 min). The bhuna, curry-powder bloom, a 1-min tomato-purée bhuna and the coconut-milk simmer (green) all happen in the wok alongside — by the time the potato's done, the sauce is ready to receive it. Tofu takes the air fryer's second batch (~15 min) while the sauce simmers with the potato; spinach folds in and wilts right at the end. ~40 min end to end, mostly unattended — shorter now that cauliflower's out of this dish's critical path.*
 

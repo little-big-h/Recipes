@@ -46,9 +46,32 @@ Not an ingredient of the soup and not counted in its nutrition. Spooned into bow
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Hands%22%3a%7b%22color%22%3a%22%23A0895A%22%2c%22steps%22%3a%5b%5b0%2c8%2c%22Prep+onion+garlic+broccoli%22%5d%2c%5b33%2c35%2c%22Serve%22%5d%5d%7d%2c%22Soup+pot%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b8%2c14%2c%22Fry+onion+and+garlic%22%5d%2c%5b14%2c16%2c%22Bloom+pastes+60-90s+medium%22%5d%2c%5b16%2c20%2c%22Add+cooked+corn+and+liquid%22%5d%2c%5b26%2c28%2c%22Bamboo+shoots%22%5d%2c%5b28%2c31%2c%22Broccoli+2-3+min%22%5d%2c%5b31%2c33%2c%22Off+heat+coconut+powders+salt%22%5d%5d%7d%2c%22Bean+pan%22%3a%7b%22color%22%3a%22%23D17A3A%22%2c%22steps%22%3a%5b%5b0%2c3%2c%22Rinse+peas%22%5d%2c%5b3%2c28%2c%22Bare+simmer+taste+from+18%22%5d%2c%5b28%2c30%2c%22Drain+and+spread%22%5d%5d%7d%2c%22Blender%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b20%2c26%2c%22Blend+base+corn+and+aromatics%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a26%2c%22color%22%3a%22%237A4A7A%22%2c%22label%22%3a%22Base+blended%22%7d%2c%7b%22t%22%3a28%2c%22color%22%3a%22%232F6FA8%22%2c%22label%22%3a%22Broccoli+in%22%7d%2c%7b%22t%22%3a35%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Ready%22%7d%5d)
-
-> ⚠ **The image will not render.** The `RenderTimeline` endpoint returns **HTTP 302** to a Spring OAuth check for anonymous requests, as it has since 2026-09-24 — every timeline in the repo is affected, and this is the object's permissions rather than this URL. Re-publish the Wolfram Cloud object with public permissions and it renders with no edit here.
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Hands
+    Prep onion garlic broccoli :hands-prep-onion-garlic-broccoli, 0:00, 8m
+    Serve :hands-serve, 0:33, 2m
+    section Soup pot
+    Fry onion and garlic :soup-pot-fry-onion-and-garlic, 0:08, 6m
+    Bloom pastes 60-90s medium :soup-pot-bloom-pastes-60-90s-medium, 0:14, 2m
+    Add cooked corn and liquid :soup-pot-add-cooked-corn-and-liquid, 0:16, 4m
+    Bamboo shoots :soup-pot-bamboo-shoots, 0:26, 2m
+    Broccoli 2-3 min :soup-pot-broccoli-2-3-min, 0:28, 3m
+    Off heat coconut powders salt :soup-pot-off-heat-coconut-powders-sal, 0:31, 2m
+    section Bean pan
+    Rinse peas :bean-pan-rinse-peas, 0:00, 3m
+    Bare simmer taste from 18 :bean-pan-bare-simmer-taste-from-18, 0:03, 25m
+    Drain and spread :bean-pan-drain-and-spread, 0:28, 2m
+    section Blender
+    Blend base corn and aromatics :blender-blend-base-corn-and-aromatic, 0:20, 6m
+    section Milestones
+    Base blended :milestone, sync-base-blended, 0:26, 0m
+    Broccoli in :milestone, sync-broccoli-in, 0:28, 0m
+    Ready :milestone, sync-ready, 0:35, 0m
+```
 
 *About **35 minutes**, two burners, no pressure cooker and **no air fryer** (it did not move to Singapore). The 🫛 bean pan and the soup pot start together; the beans want tasting from minute 18 and the soup needs nothing coaxed. The only narrow window is the 🥦 broccoli at minute 28 — two to three minutes, not more.*
 

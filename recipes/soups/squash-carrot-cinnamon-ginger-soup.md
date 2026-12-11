@@ -40,9 +40,22 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Oven%22%3A%5B%5B10%2C50%2C%22Roast%20roots%20220C%22%5D%5D%2C%22Instant%20Pot%22%3A%5B%5B22%2C48%2C%22Lentils%206%20min%20HP%22%5D%5D%2C%22Blend%22%3A%5B%5B50%2C55%2C%22Stick%20blender%20in%20pot%22%5D%5D%7D&syncs=%5B%7B%22t%22%3A48%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Cassia%20out%22%7D%2C%7B%22t%22%3A50%2C%22color%22%3A%22%238C7320%22%2C%22label%22%3A%22Roast%20veg%20in%22%7D%2C%7B%22t%22%3A58%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
-
-> ⚠⚠ **The image above is currently blank, and it is not this recipe's fault.** Checked 2026-12-09: the `RenderTimeline` endpoint returns **HTTP 200 and a valid 35 KB SVG containing only black text glyphs** — title, legend and axis label — **with no bars, no sync labels and no device colours anywhere in the file.** The repo's own previously-verified URLs render identically blank, so **the endpoint has regressed since the 2026-06-28 spot-check** and every timeline in the project is affected. The textual schedule below is doing the work until it is fixed.
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Oven
+    Roast roots 220C :oven-roast-roots-220c, 0:10, 40m
+    section Instant Pot
+    Lentils 6 min HP :instant-pot-lentils-6-min-hp, 0:22, 26m
+    section Blend
+    Stick blender in pot :blend-stick-blender-in-pot, 0:50, 5m
+    section Milestones
+    Cassia out :milestone, sync-cassia-out, 0:48, 0m
+    Roast veg in :milestone, sync-roast-veg-in, 0:50, 0m
+    Ready :milestone, sync-ready, 0:58, 0m
+```
 
 **~58 minutes, two devices in parallel.** The oven run and the pressure cycle are deliberately concurrent — that is the whole shape of this cook.
 

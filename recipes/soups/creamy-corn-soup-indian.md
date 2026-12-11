@@ -40,7 +40,27 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Ninja%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B0%2C5%2C%22Load%20corn%20%2B%20chickpeas%22%5D%2C%5B5%2C95%2C%22Heat-up%20%2B%20pressure%20%2B%20release%22%5D%2C%5B105%2C110%2C%22Combine%20%2B%20warm%22%5D%2C%5B110%2C112%2C%22Spinach%20%2B%20tamarind%22%5D%5D%7D%2C%22Wok%22%3A%7B%22color%22%3A%22%235AAD5A%22%2C%22steps%22%3A%5B%5B60%2C68%2C%22Saute%20onion%20%2B%20garlic%20%2B%20ginger%22%5D%2C%5B68%2C70%2C%22Bloom%20spices%22%5D%5D%7D%2C%22Steamer%22%3A%7B%22color%22%3A%22%23D17A3A%22%2C%22steps%22%3A%5B%5B60%2C70%2C%22Steam%20asparagus%22%5D%5D%7D%2C%22Blender%22%3A%7B%22color%22%3A%22%23B772B7%22%2C%22steps%22%3A%5B%5B95%2C105%2C%22Blend%20corn%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A95%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Ninja%20done%22%7D%2C%7B%22t%22%3A112%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Ninja
+    Load corn + chickpeas :ninja-load-corn-chickpeas, 0:00, 5m
+    Heat-up + pressure + release :ninja-heat-up-pressure-release, 0:05, 90m
+    Combine + warm :ninja-combine-warm, 1:45, 5m
+    Spinach + tamarind :ninja-spinach-tamarind, 1:50, 2m
+    section Wok
+    Saute onion + garlic + ginger :wok-saute-onion-garlic-ginger, 1:00, 8m
+    Bloom spices :wok-bloom-spices, 1:08, 2m
+    section Steamer
+    Steam asparagus :steamer-steam-asparagus, 1:00, 10m
+    section Blender
+    Blend corn :blender-blend-corn, 1:35, 10m
+    section Milestones
+    Ninja done :milestone, sync-ninja-done, 1:35, 0m
+    Ready :milestone, sync-ready, 1:52, 0m
+```
 
 ---
 

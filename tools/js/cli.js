@@ -16,6 +16,7 @@ import { computeRecipe, incompleteNutrients } from './lib/recipe.js';
 import { buildFoodNomsUrl } from './lib/foodnoms-url.js';
 import { buildFoodNomsJson, foodnomsBytes, cleanFilename, foodnomsDecode, foodnomsTotals } from './lib/foodnoms-file.js';
 import { verifyAgainstEndpoint } from './lib/verify.js';
+import { renderTimelineUrlToMermaid } from './lib/timeline.js';
 
 const USAGE = `Usage:
   cli.js search <query> [n]     rank FDC candidates (judge them, then pin the fdcId)
@@ -30,6 +31,9 @@ const USAGE = `Usage:
                                 (for auditing a file this repo didn't just write —
                                 e.g. one attached by another session/routine)
   cli.js cache-clear            drop cached USDA records
+  cli.js timeline <RenderTimeline-url>
+                                convert a legacy Wolfram timeline URL into the
+                                Mermaid gantt block that replaces it
 `;
 
 const readSpec = async (path) => JSON.parse(await readFile(path, 'utf8'));
@@ -160,6 +164,11 @@ async function main() {
     case 'cache-clear':
       console.log(`dropped ${await clearCache()} cached records`);
       break;
+    case 'timeline': {
+      if (!args[0]) throw new Error('usage: cli.js timeline <RenderTimeline-url>');
+      console.log(renderTimelineUrlToMermaid(args[0]));
+      break;
+    }
     default:
       console.log(USAGE);
       process.exitCode = cmd ? 1 : 0;

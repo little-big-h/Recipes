@@ -32,7 +32,32 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Instant+Pot%22%3a%7b%22color%22%3a%22%235A8CD1%22%2c%22steps%22%3a%5b%5b5%2c79%2c%22Kombu+in%2c+Sous+Vide+60+C%22%5d%2c%5b79%2c84%2c%22Pull+kombu%2c+stems+in%22%5d%2c%5b84%2c114%2c%22Stems+30+min+at+60+C%22%5d%2c%5b114%2c122%2c%22Strain+%2b+deglazed+wok+in%22%5d%2c%5b122%2c144%2c%22Saute+95+C%3a+potato+%2b+mushrooms%22%5d%5d%7d%2c%22Oven%22%3a%7b%22color%22%3a%22%23D17A3A%22%2c%22steps%22%3a%5b%5b14%2c26%2c%22Preheat+220+C+fan%22%5d%2c%5b26%2c49%2c%22Mushrooms+dry%2c+no+oil%22%5d%2c%5b49%2c62%2c%22Oil%2c+then+brown%22%5d%5d%7d%2c%22Wok%22%3a%7b%22color%22%3a%22%237FB069%22%2c%22steps%22%3a%5b%5b64%2c92%2c%22Brown+onions%22%5d%2c%5b92%2c99%2c%22Deglaze+with+dashi%22%5d%5d%7d%2c%22Finish%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b144%2c152%2c%22Blend+base%22%5d%2c%5b152%2c158%2c%22Per+bowl%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a62%2c%22color%22%3a%22%23B5651D%22%2c%22label%22%3a%22Mushrooms+roasted%22%7d%2c%7b%22t%22%3a122%2c%22color%22%3a%22%231F4D7A%22%2c%22label%22%3a%22Dashi+ready%22%7d%2c%7b%22t%22%3a158%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Serve%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Instant Pot
+    Kombu in, Sous Vide 60 C :instant-pot-kombu-in-sous-vide-60-c, 0:05, 74m
+    Pull kombu, stems in :instant-pot-pull-kombu-stems-in, 1:19, 5m
+    Stems 30 min at 60 C :instant-pot-stems-30-min-at-60-c, 1:24, 30m
+    Strain + deglazed wok in :instant-pot-strain-deglazed-wok-in, 1:54, 8m
+    Saute 95 C - potato + mushrooms :instant-pot-saute-95-c-potato-mushrooms, 2:02, 22m
+    section Oven
+    Preheat 220 C fan :oven-preheat-220-c-fan, 0:14, 12m
+    Mushrooms dry, no oil :oven-mushrooms-dry-no-oil, 0:26, 23m
+    Oil, then brown :oven-oil-then-brown, 0:49, 13m
+    section Wok
+    Brown onions :wok-brown-onions, 1:04, 28m
+    Deglaze with dashi :wok-deglaze-with-dashi, 1:32, 7m
+    section Finish
+    Blend base :finish-blend-base, 2:24, 8m
+    Per bowl :finish-per-bowl, 2:32, 6m
+    section Milestones
+    Mushrooms roasted :milestone, sync-mushrooms-roasted, 1:02, 0m
+    Dashi ready :milestone, sync-dashi-ready, 2:02, 0m
+    Serve :milestone, sync-serve, 2:38, 0m
+```
 
 **Three tracks run in parallel, which is the whole point of the schedule.** The dashi occupies the Instant Pot unattended for 110 minutes, and that is exactly when the oven and the wok do their work. Written as a sequence this recipe looks like three hours; run as three tracks it is about 160 minutes with roughly 50 of them active.
 

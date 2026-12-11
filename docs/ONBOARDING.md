@@ -51,10 +51,12 @@ won't guess) and the **current state**. Read this first if you're joining mid-st
   `.foodnoms` assembly, all local (Node ≥ 20, zero dependencies). `cd tools/js &&
   npm test` to check it. Retries and an on-disk USDA cache are built in; don't
   hand-roll either.
-- **Wolfram is for charts and the timeline endpoint only** (MCP
-  `…WolframLanguageEvaluator`), per CLAUDE.md. It is no longer in the nutrition
-  path. `BuildFoodNomsRecipe` still hosts the download link and serves as an
-  independent cross-check — `cli.js build` diffs against it automatically.
+- **Wolfram is for charts and diagrams only** (MCP `…WolframLanguageEvaluator`),
+  per CLAUDE.md. It is no longer in the nutrition path, and **no longer in the
+  timeline path either** — timelines became Mermaid gantt blocks on 2026-12-11
+  (`RECIPE_FORMAT.md` → Timeline). `BuildFoodNomsRecipe` still hosts the download
+  link and serves as an independent cross-check — `cli.js build` diffs against it
+  automatically.
 - **The `foodnoms-nutrition` skill runs as an unattended cloud routine with NO
   conversation history** (2026-09 regime change) — every run is a fresh clone that
   knows only what's committed to the repo. Two consequences: (1) **any context
@@ -238,7 +240,7 @@ Books/README.md           reference-book index (cite by page, like Nussinow)
 
 - **`wolframcloud.com` is allowlisted now.** The older note below ("container egress
   blocks wolframcloud, can't test the endpoint") is **obsolete** — you can `curl` the
-  `BuildFoodNomsRecipe` / `ResolveFDC` / `RenderTimeline` endpoints directly from the
+  `BuildFoodNomsRecipe` / `ResolveFDC` endpoints directly from the
   container (use `dangerouslyDisableSandbox: true` on the Bash call). Verify every
   generated file/link yourself: request the same URL with `-H 'Accept: application/json'`
   (totals/warnings view), and decode the actual bytes with the `lzfse` Python one-liner

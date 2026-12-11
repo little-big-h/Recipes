@@ -29,7 +29,24 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Prep%22%3a%7b%22color%22%3a%22%23D17A3A%22%2c%22steps%22%3a%5b%5b0%2c2%2c%22Slice+mushrooms%22%5d%2c%5b19%2c20%2c%22Miso%2bcapers+off+heat%22%5d%5d%7d%2c%22Air+fryer%22%3a%7b%22color%22%3a%22%233AB5B5%22%2c%22steps%22%3a%5b%5b2%2c14%2c%22Mushrooms+dry-roast+220C%2b%22%5d%5d%7d%2c%22Wok%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b2%2c3%2c%22Bloom+garlic%2bras+el+hanout%22%5d%2c%5b3%2c14%2c%22Simmer+tomato+sauce%22%5d%2c%5b14%2c19%2c%22Add+mushrooms%2c+simmer+together%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a14%2c%22color%22%3a%22%232E8B8B%22%2c%22label%22%3a%22Mushrooms+into+sauce%22%7d%2c%7b%22t%22%3a20%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Ready%22%7d%5d)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Prep
+    Slice mushrooms :prep-slice-mushrooms, 0:00, 2m
+    Miso+capers off heat :prep-miso-capers-off-heat, 0:19, 1m
+    section Air fryer
+    Mushrooms dry-roast 220C+ :air-fryer-mushrooms-dry-roast-220c, 0:02, 12m
+    section Wok
+    Bloom garlic+ras el hanout :wok-bloom-garlic-ras-el-hanout, 0:02, 1m
+    Simmer tomato sauce :wok-simmer-tomato-sauce, 0:03, 11m
+    Add mushrooms, simmer together :wok-add-mushrooms-simmer-togethe, 0:14, 5m
+    section Milestones
+    Mushrooms into sauce :milestone, sync-mushrooms-into-sauce, 0:14, 0m
+    Ready :milestone, sync-ready, 0:20, 0m
+```
 
 *Mushrooms dry-roast in the air fryer (~12 min, high heat or grill mode) while the tomato sauce blooms and simmers in the wok — two devices running in parallel, not sequential. They meet at minute 14 and simmer together briefly to marry, then off heat for the miso and capers. ~20 min for the sauce; tofu and barley reheat separately, timed to be ready alongside.*
 

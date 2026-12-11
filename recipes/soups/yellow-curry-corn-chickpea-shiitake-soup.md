@@ -42,9 +42,32 @@ The 🌾 millet and the 🫘 chickpeas are **cooked in their own pots and set on
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7b%22Hands%22%3a%7b%22color%22%3a%22%23A0895A%22%2c%22steps%22%3a%5b%5b0%2c10%2c%22Prep+onion+and+garlic%22%5d%2c%5b47%2c50%2c%22Serve%22%5d%5d%7d%2c%22Soup+pot%22%3a%7b%22color%22%3a%22%235AAD5A%22%2c%22steps%22%3a%5b%5b10%2c16%2c%22Fry+onion+and+garlic%22%5d%2c%5b16%2c18%2c%22Bloom+paste+60-90s+medium%22%5d%2c%5b18%2c30%2c%22Water+and+corn%2c+simmer+10+min%22%5d%2c%5b38%2c42%2c%22Chickpeas+and+coconut+milk%22%5d%2c%5b42%2c45%2c%22Broccoli+from+frozen%2c+2-3+min%22%5d%2c%5b45%2c47%2c%22Off+heat%3a+powder%2c+salt%2c+tamarind%22%5d%5d%7d%2c%22Millet+pan%22%3a%7b%22color%22%3a%22%23D17A3A%22%2c%22steps%22%3a%5b%5b10%2c13%2c%22Toast+millet+dry%22%5d%2c%5b13%2c38%2c%22Simmer+covered+25+min%22%5d%2c%5b38%2c47%2c%22Rest+off+heat%22%5d%5d%7d%2c%22Blender%22%3a%7b%22color%22%3a%22%23B772B7%22%2c%22steps%22%3a%5b%5b30%2c38%2c%22Blend+base%3a+corn+and+aromatics+only%22%5d%5d%7d%7d&syncs=%5b%7b%22t%22%3a38%2c%22color%22%3a%22%237A4A7A%22%2c%22label%22%3a%22Base+blended%2c+millet+done%22%7d%2c%7b%22t%22%3a45%2c%22color%22%3a%22%232F6FA8%22%2c%22label%22%3a%22Broccoli+in%22%7d%2c%7b%22t%22%3a50%2c%22color%22%3a%22%23595959%22%2c%22label%22%3a%22Ready%22%7d%5d)
-
-> ⚠ **The image will not render right now.** As of 2026-09-24 the `RenderTimeline` endpoint returns **HTTP 302 → `j_spring_oauth_security_check?statusCode=401`** for anonymous requests — a minimal request and a known-good URL from an older recipe both fail identically, so it is the object's permissions, not this URL. Every timeline in the repo is affected. Re-publish the Wolfram Cloud object with public permissions and this renders again with no edit here. The schedule below is a caption, not a replacement.
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Hands
+    Prep onion and garlic :hands-prep-onion-and-garlic, 0:00, 10m
+    Serve :hands-serve, 0:47, 3m
+    section Soup pot
+    Fry onion and garlic :soup-pot-fry-onion-and-garlic, 0:10, 6m
+    Bloom paste 60-90s medium :soup-pot-bloom-paste-60-90s-medium, 0:16, 2m
+    Water and corn, simmer 10 min :soup-pot-water-and-corn-simmer-10-min, 0:18, 12m
+    Chickpeas and coconut milk :soup-pot-chickpeas-and-coconut-milk, 0:38, 4m
+    Broccoli from frozen, 2-3 min :soup-pot-broccoli-from-frozen-2-3-min, 0:42, 3m
+    Off heat - powder, salt, tamarind :soup-pot-off-heat-powder-salt-tamarin, 0:45, 2m
+    section Millet pan
+    Toast millet dry :millet-pan-toast-millet-dry, 0:10, 3m
+    Simmer covered 25 min :millet-pan-simmer-covered-25-min, 0:13, 25m
+    Rest off heat :millet-pan-rest-off-heat, 0:38, 9m
+    section Blender
+    Blend base - corn and aromatics only :blender-blend-base-corn-and-aromatic, 0:30, 8m
+    section Milestones
+    Base blended, millet done :milestone, sync-base-blended-millet-done, 0:38, 0m
+    Broccoli in :milestone, sync-broccoli-in, 0:45, 0m
+    Ready :milestone, sync-ready, 0:50, 0m
+```
 
 *About **50 minutes**, no pressure cooker, two burners. The 🌾 millet pan and the soup pot both start at minute 10 and the millet finishes just as the base comes out of the blender. Nothing in the soup pot needs coaxing — no temperature to steer, no ingredient that has to go in cold — so it can be run at whatever pace suits. The only step with a narrow window is the 🥦 broccoli at minute 42: it is already blanched and wants 2–3 minutes, not more.*
 

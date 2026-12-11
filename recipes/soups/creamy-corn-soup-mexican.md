@@ -43,7 +43,29 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Ninja%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B0%2C10%2C%22Prep%20onions%20%2B%20garlic%22%5D%2C%5B10%2C18%2C%22Saute%22%5D%2C%5B18%2C20%2C%22Bloom%20spices%22%5D%2C%5B20%2C50%2C%22Heat-up%22%5D%2C%5B50%2C60%2C%22Pressure%2010%20min%22%5D%2C%5B60%2C70%2C%22Delayed%20release%22%5D%2C%5B77%2C80%2C%22Warm%20beans%22%5D%2C%5B80%2C82%2C%22Spinach%20%2B%20acid%22%5D%5D%7D%2C%22Steamer%22%3A%7B%22color%22%3A%22%23D17A3A%22%2C%22steps%22%3A%5B%5B50%2C60%2C%22Steam%20asparagus%22%5D%5D%7D%2C%22Blender%22%3A%7B%22color%22%3A%22%23B772B7%22%2C%22steps%22%3A%5B%5B70%2C77%2C%22Remove%20chipotle%20%2B%20blend%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A50%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Pressure%20reached%22%7D%2C%7B%22t%22%3A70%2C%22color%22%3A%22%238C2E8C%22%2C%22label%22%3A%22Blend%22%7D%2C%7B%22t%22%3A82%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Ninja
+    Prep onions + garlic :ninja-prep-onions-garlic, 0:00, 10m
+    Saute :ninja-saute, 0:10, 8m
+    Bloom spices :ninja-bloom-spices, 0:18, 2m
+    Heat-up :ninja-heat-up, 0:20, 30m
+    Pressure 10 min :ninja-pressure-10-min, 0:50, 10m
+    Delayed release :ninja-delayed-release, 1:00, 10m
+    Warm beans :ninja-warm-beans, 1:17, 3m
+    Spinach + acid :ninja-spinach-acid, 1:20, 2m
+    section Steamer
+    Steam asparagus :steamer-steam-asparagus, 0:50, 10m
+    section Blender
+    Remove chipotle + blend :blender-remove-chipotle-blend, 1:10, 7m
+    section Milestones
+    Pressure reached :milestone, sync-pressure-reached, 0:50, 0m
+    Blend :milestone, sync-blend, 1:10, 0m
+    Ready :milestone, sync-ready, 1:22, 0m
+```
 
 ---
 

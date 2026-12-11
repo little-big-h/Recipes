@@ -34,7 +34,24 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Ninja%22%3A%7B%22color%22%3A%22%235A8CD1%22%2C%22steps%22%3A%5B%5B0%2C5%2C%22Load%20corn%20%2B%20soybeans%22%5D%2C%5B5%2C123%2C%22High%20pressure%2035%20min%20%2B%20release%22%5D%2C%5B131%2C138%2C%22Finish%3A%20miso%20%2B%20soybeans%20%2B%20bok%20choi%22%5D%5D%7D%2C%22Wok%22%3A%7B%22color%22%3A%22%235AAD5A%22%2C%22steps%22%3A%5B%5B100%2C110%2C%22Saute%20spring%20onion%22%5D%5D%7D%2C%22Blender%22%3A%7B%22color%22%3A%22%23B772B7%22%2C%22steps%22%3A%5B%5B125%2C131%2C%22Blend%20corn%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A123%2C%22color%22%3A%22%231F4D7A%22%2C%22label%22%3A%22Ninja%20done%22%7D%2C%7B%22t%22%3A131%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Blend%20done%22%7D%2C%7B%22t%22%3A138%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 30minute
+    section Ninja
+    Load corn + soybeans :ninja-load-corn-soybeans, 0:00, 5m
+    High pressure 35 min + release :ninja-high-pressure-35-min-release, 0:05, 118m
+    Finish - miso + soybeans + bok choi :ninja-finish-miso-soybeans-bok-cho, 2:11, 7m
+    section Wok
+    Saute spring onion :wok-saute-spring-onion, 1:40, 10m
+    section Blender
+    Blend corn :blender-blend-corn, 2:05, 6m
+    section Milestones
+    Ninja done :milestone, sync-ninja-done, 2:03, 0m
+    Blend done :milestone, sync-blend-done, 2:11, 0m
+    Ready :milestone, sync-ready, 2:18, 0m
+```
 
 ---
 

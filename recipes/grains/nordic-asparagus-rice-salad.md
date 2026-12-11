@@ -39,7 +39,24 @@
 
 ## Timeline
 
-![Cooking Timeline](https://www.wolframcloud.com/obj/pirk0/RenderTimeline?steps=%7B%22Hob%22%3A%7B%22color%22%3A%22%235AAD5A%22%2C%22steps%22%3A%5B%5B0%2C10%2C%22Hard-boil%20eggs%22%5D%5D%7D%2C%22Air%20fryer%22%3A%7B%22color%22%3A%22%233AB5B5%22%2C%22steps%22%3A%5B%5B20%2C28%2C%22Air%20fry%20tofu%22%5D%5D%7D%2C%22Prep%22%3A%7B%22color%22%3A%22%23D17A3A%22%2C%22steps%22%3A%5B%5B0%2C5%2C%22Dress%20rice%22%5D%2C%5B5%2C10%2C%22Microwave%20%2B%20slice%20tofu%22%5D%2C%5B10%2C15%2C%22Marinate%20tofu%22%5D%2C%5B10%2C15%2C%22Make%20dressing%22%5D%2C%5B28%2C35%2C%22Plate%22%5D%5D%7D%7D&syncs=%5B%7B%22t%22%3A35%2C%22color%22%3A%22%23595959%22%2C%22label%22%3A%22Ready%22%7D%5D)
+```mermaid
+gantt
+    dateFormat H:mm
+    axisFormat %H:%M
+    tickInterval 15minute
+    section Hob
+    Hard-boil eggs :hob-hard-boil-eggs, 0:00, 10m
+    section Air fryer
+    Air fry tofu :air-fryer-air-fry-tofu, 0:20, 8m
+    section Prep
+    Dress rice :prep-dress-rice, 0:00, 5m
+    Microwave + slice tofu :prep-microwave-slice-tofu, 0:05, 5m
+    Marinate tofu :prep-marinate-tofu, 0:10, 5m
+    Make dressing :prep-make-dressing, 0:10, 5m
+    Plate :prep-plate, 0:28, 7m
+    section Milestones
+    Ready :milestone, sync-ready, 0:35, 0m
+```
 
 ---
 
