@@ -81,8 +81,6 @@ tickInterval 15minute
 
 ### 3. Broccoli — into the pot, as cooked
 
-8. ⚠⚠ **As cooked 09-11-2026 the 🥦 broccoli went into the pot**, not into the bowls.
-
 8. *(As designed, not as cooked)* **🥦 Microwave-steam the broccoli, covered, with a tablespoon of water**, and pull it **firmly under-done.** **Cut the florets to 1.5–2 cm** and **peel and dice the stalk** and use it. ⚠ **It never goes in the pot** — simmered, it greys and turns sulfurous.
 
 ### 4. Seitan and assembly
@@ -127,6 +125,9 @@ tickInterval 15minute
 ⚠ **Not cross-checked** — the endpoint rejects the request under the sparse-column rule, since the label-derived rows cannot carry the same nutrient set as the USDA rows.
 
 ---
+
+
+⚠ **2026-11-09, as cooked:** the 🥦 broccoli went into the pot rather than into the bowls. **The designed route is step 8** — microwave-steamed, pulled firmly under-done, meeting the soup in the bowl.
 
 ## Design notes
 
