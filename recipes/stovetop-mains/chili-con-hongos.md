@@ -20,7 +20,7 @@
 | 🟡 | 🧅 Onion *(diced)* | 500 g | 190 | **541 g** |
 | 🟡 | 🧄 Garlic *(crushed)* | 40 g | 57 | **42 g** |
 | 🟠 | 🌰 Cumin seed *(toasted whole, then ground)* | 8 g | 30 | |
-| 🟠 | 🌶️ Gochugaru *(bloom in fat — never dry-toast)* | 25 g | 80 | |
+| 🟠 | 🌶️ Gochugaru *(bloomed in fat)* | 25 g | 80 | **26 g GOCHUJANG — a paste, not flakes; 59 kcal** |
 | 🟠 | 🥫 Tomato paste | 60 g | 63 | |
 | 🟢 | 🍅 Whole peeled tomatoes, canned *(hand-crushed)* | 800 g | 200 | |
 | 🟢 | 🍄‍🟫 King oyster caps *(sliced)* | 240 g | 111 | **130 g** |
