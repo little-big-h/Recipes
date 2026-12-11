@@ -16,6 +16,12 @@ import {
   renderTimelineUrlToMermaid,
 } from '../lib/timeline.js';
 
+/**
+ * Warnings about where a milestone went, with the per-chart `:active` tag
+ * warning (which every chart with an off-appliance bar raises) filtered out.
+ */
+const placement = (warnings) => warnings.filter((w) => !w.startsWith('tagged') && !w.startsWith('dropped'));
+
 const ENDPOINT = 'https://www.wolframcloud.com/obj/pirk0/RenderTimeline';
 
 const url = (steps, syncs) => {
@@ -107,7 +113,7 @@ test('toMermaidGantt emits absolute start + duration per track', () => {
       { name: 'Ninja', steps: [{ start: 5, end: 25, label: 'Saute onions' }] },
       { name: 'Oven', steps: [{ start: 0, end: 12, label: 'Preheat 220 C' }] },
     ],
-    syncs: [{ t: 25, label: 'Serve' }],
+    syncs: [{ t: 12, label: 'Oven up to temp' }],
   });
 
   assert.equal(chart, [
@@ -116,12 +122,128 @@ test('toMermaidGantt emits absolute start + duration per track', () => {
     '    axisFormat %H:%M',
     '    tickInterval 15minute',
     '    section Ninja',
-    '    Saute onions :ninja-saute-onions, 0:05, 20m',
+    '    Saute onions :active, ninja-saute-onions, 0:05, 20m',
     '    section Oven',
-    '    Preheat 220 C :oven-preheat-220-c, 0:00, 12m',
-    '    section Milestones',
-    '    Serve :milestone, sync-serve, 0:25, 0m',
+    '    Preheat 220 C :done, oven-preheat-220-c, 0:00, 12m',
+    '    Oven up to temp :milestone, sync-oven-up-to-temp, 0:12, 0m',
   ].join('\n'));
+});
+
+test('toMermaidGantt puts a milestone in the section whose step ends at its time', () => {
+  const warnings = [];
+  const chart = toMermaidGantt({
+    tracks: [
+      { name: 'Wok', steps: [{ start: 0, end: 10, label: 'Fry mushrooms' }] },
+      { name: 'Pot', steps: [{ start: 0, end: 40, label: 'Simmer' }] },
+    ],
+    // The label names the destination (the pot), but the step it completes is
+    // the wok's, so it belongs to Wok.
+    syncs: [{ t: 10, label: 'Deglaze into pot' }],
+    onWarning: (m) => warnings.push(m),
+  });
+
+  const wok = chart.slice(chart.indexOf('section Wok'), chart.indexOf('section Pot'));
+  assert.match(wok, /Deglaze into pot :milestone, sync-deglaze-into-pot, 0:10, 0m/);
+  assert.ok(!chart.slice(chart.indexOf('section Pot')).includes('milestone'));
+  assert.deepEqual(placement(warnings), []);
+});
+
+test('toMermaidGantt orders a milestone by time among its track\'s bars', () => {
+  const chart = toMermaidGantt({
+    tracks: [{
+      name: 'Ninja',
+      steps: [
+        { start: 0, end: 15, label: 'Squash' },
+        { start: 15, end: 28, label: 'Carrot' },
+        { start: 28, end: 36, label: 'Cauliflower' },
+      ],
+    }],
+    syncs: [{ t: 28, label: 'Carrot done' }, { t: 15, label: 'Squash to wok' }],
+  });
+
+  // The bar sharing a milestone's time comes first, so the marker reads as the
+  // completion of the step above it.
+  assert.deepEqual(chart.split('\n').slice(5), [
+    '    Squash :active, ninja-squash, 0:00, 15m',
+    '    Carrot :active, ninja-carrot, 0:15, 13m',
+    '    Squash to wok :milestone, sync-squash-to-wok, 0:15, 0m',
+    '    Cauliflower :active, ninja-cauliflower, 0:28, 8m',
+    '    Carrot done :milestone, sync-carrot-done, 0:28, 0m',
+  ]);
+});
+
+test('toMermaidGantt drops a Ready milestone and says so', () => {
+  const warnings = [];
+  const chart = toMermaidGantt({
+    tracks: [{ name: 'Pot', steps: [{ start: 0, end: 30, label: 'Simmer' }] }],
+    syncs: [{ t: 30, label: 'Ready' }],
+    onWarning: (m) => warnings.push(m),
+  });
+
+  assert.ok(!chart.includes('milestone'));
+  assert.deepEqual(placement(warnings), [], 'no milestone should need a judgement call here');
+  const dropped = warnings.filter((w) => w.startsWith('dropped'));
+  assert.equal(dropped.length, 1);
+  assert.match(dropped[0], /dropped milestone "Ready" at 0:30/);
+});
+
+test('toMermaidGantt keeps a milestone at the end of the cook that is not just "Ready"', () => {
+  const warnings = [];
+  const chart = toMermaidGantt({
+    tracks: [
+      { name: 'Pot', steps: [{ start: 0, end: 30, label: 'Simmer' }] },
+      { name: 'Blender', steps: [{ start: 30, end: 35, label: 'Blend' }] },
+    ],
+    // "Ready to chill" is not "Ready": it names what happens next, so it stays.
+    syncs: [{ t: 35, label: 'Ready to chill' }],
+    onWarning: (m) => warnings.push(m),
+  });
+
+  assert.match(chart.slice(chart.indexOf('section Blender')), /Ready to chill :milestone, sync-ready-to-chill, 0:35, 0m/);
+  assert.deepEqual(placement(warnings), []);
+});
+
+test('toMermaidGantt warns when several tracks end at a milestone\'s time', () => {
+  const warnings = [];
+  const chart = toMermaidGantt({
+    tracks: [
+      { name: 'Air fryer', steps: [{ start: 0, end: 23, label: 'Potato' }] },
+      { name: 'Wok', steps: [{ start: 10, end: 23, label: 'Onions' }] },
+      { name: 'Pan', steps: [{ start: 23, end: 40, label: 'Curry' }] },
+    ],
+    syncs: [{ t: 23, label: 'Potato in' }],
+    onWarning: (m) => warnings.push(m),
+  });
+
+  // First track in order wins, because nothing in the data distinguishes them.
+  const airFryer = chart.slice(chart.indexOf('section Air fryer'), chart.indexOf('section Wok'));
+  assert.match(airFryer, /Potato in :milestone/);
+  const placed = placement(warnings);
+  assert.equal(placed.length, 1);
+  assert.match(placed[0], /"Potato in" at 0:23 put under "Air fryer"/);
+  assert.match(placed[0], /Air fryer, Wok/);
+  assert.match(placed[0], /judgement call/);
+});
+
+test('toMermaidGantt falls back to the last step finishing before an unmatched milestone', () => {
+  const warnings = [];
+  const chart = toMermaidGantt({
+    tracks: [
+      { name: 'Grain', steps: [{ start: 0, end: 60, label: 'Buckwheat' }] },
+      { name: 'Wok', steps: [{ start: 60, end: 100, label: 'Mushrooms' }] },
+      { name: 'Mix', steps: [{ start: 100, end: 160, label: 'Chill' }] },
+    ],
+    syncs: [{ t: 141, label: 'Into the pan' }],
+    onWarning: (m) => warnings.push(m),
+  });
+
+  // No step ends at 141. The last one to finish before it is the wok's, at 100.
+  const wok = chart.slice(chart.indexOf('section Wok'), chart.indexOf('section Mix'));
+  assert.match(wok, /Into the pan :milestone, sync-into-the-pan, 2:21, 0m/);
+  const placed = placement(warnings);
+  assert.equal(placed.length, 1);
+  assert.match(placed[0], /"Into the pan" at 2:21 put under "Wok"/);
+  assert.match(placed[0], /no step ends at that time.*1:40.*check it/);
 });
 
 test('toMermaidGantt gives clashing labels distinct ids', () => {
@@ -131,8 +253,8 @@ test('toMermaidGantt gives clashing labels distinct ids', () => {
       { name: 'Wok', steps: [{ start: 5, end: 15, label: 'Broccoli' }] },
     ],
   });
-  assert.match(chart, /:microwave-broccoli,/);
-  assert.match(chart, /:wok-broccoli,/);
+  assert.match(chart, /:done, microwave-broccoli,/);
+  assert.match(chart, /:active, wok-broccoli,/);
 });
 
 test('toMermaidGantt dedupes ids repeated within one track', () => {
@@ -145,15 +267,69 @@ test('toMermaidGantt dedupes ids repeated within one track', () => {
       ],
     }],
   });
-  // Ids start with a letter; the `0:05` clock times start with a digit.
-  const ids = [...chart.matchAll(/ :([a-z][a-z0-9-]*),/g)].map((m) => m[1]);
+  const ids = [...chart.matchAll(/ :(?:active|done), ([a-z][a-z0-9-]*),/g)].map((m) => m[1]);
   assert.deepEqual(ids, ['pan-stir', 'pan-stir-2']);
   assert.equal(new Set(ids).size, ids.length);
 });
 
-test('toMermaidGantt omits the milestone section when there are no syncs', () => {
-  const chart = toMermaidGantt({ tracks: [{ name: 'Pan', steps: [{ start: 0, end: 5, label: 'Fry' }] }] });
+test('toMermaidGantt tags an unattended appliance :done and everything else :active', () => {
+  const warnings = [];
+  const chart = toMermaidGantt({
+    tracks: [
+      { name: 'Oven', steps: [{ start: 0, end: 40, label: 'Roast' }] },
+      { name: 'Air fryer', steps: [{ start: 0, end: 20, label: 'Potato' }] },
+      { name: 'Microwave', steps: [{ start: 0, end: 5, label: 'Broccoli' }] },
+      { name: 'Steamer', steps: [{ start: 0, end: 30, label: 'Seitan' }] },
+      { name: 'Grill', steps: [{ start: 0, end: 20, label: 'Char peppers' }] },
+      // Both have a saute mode, so the track name does not settle it.
+      { name: 'Ninja', steps: [{ start: 0, end: 35, label: 'Pressure cook' }] },
+      { name: 'Instant Pot', steps: [{ start: 0, end: 50, label: 'Beans' }] },
+      { name: 'Wok', steps: [{ start: 30, end: 40, label: 'Fry' }] },
+    ],
+    onWarning: (m) => warnings.push(m),
+  });
+
+  for (const label of ['Roast', 'Potato', 'Broccoli', 'Seitan', 'Char peppers']) {
+    assert.match(chart, new RegExp(`${label} :done,`), `${label} should be hands-off`);
+  }
+  for (const label of ['Pressure cook', 'Beans', 'Fry']) {
+    assert.match(chart, new RegExp(`${label} :active,`), `${label} should default to hands-on`);
+  }
+
+  // The three off-appliance bars are guesses, and the converter says so once.
+  const tagged = warnings.filter((w) => w.startsWith('tagged'));
+  assert.equal(tagged.length, 1);
+  assert.match(tagged[0], /tagged 3 bars `:active` by default/);
+  assert.match(tagged[0], /Oven, Grill, Air fryer, Microwave, Steamer/);
+  // The warning names the bars, so it is a checklist rather than a count.
+  assert.match(tagged[0], /Ninja: Pressure cook; Instant Pot: Beans; Wok: Fry/);
+});
+
+test('toMermaidGantt raises no tag warning when every bar is on an unattended appliance', () => {
+  const warnings = [];
+  toMermaidGantt({
+    tracks: [{ name: 'Oven', steps: [{ start: 0, end: 40, label: 'Roast' }] }],
+    onWarning: (m) => warnings.push(m),
+  });
+  assert.deepEqual(warnings, []);
+});
+
+test('toMermaidGantt never emits a Milestones section', () => {
+  const chart = toMermaidGantt({
+    tracks: [
+      { name: 'Pan', steps: [{ start: 0, end: 5, label: 'Fry' }] },
+      { name: 'Pot', steps: [{ start: 5, end: 20, label: 'Simmer' }] },
+    ],
+    syncs: [{ t: 5, label: 'Into the pot' }],
+  });
   assert.ok(!chart.includes('section Milestones'));
+  // Every section is a track that has bars.
+  const sections = [...chart.matchAll(/^    section (.+)$/gm)].map((m) => m[1]);
+  assert.deepEqual(sections, ['Pan', 'Pot']);
+});
+
+test('toMermaidGantt emits no milestone at all when there are no syncs', () => {
+  const chart = toMermaidGantt({ tracks: [{ name: 'Pan', steps: [{ start: 0, end: 5, label: 'Fry' }] }] });
   assert.ok(!chart.includes('milestone'));
 });
 
@@ -175,7 +351,10 @@ test('toMermaidGantt rejects a timeline with no steps at all', () => {
 
 test('toMermaidGantt sanitizes colons in track, step and sync labels', () => {
   const chart = toMermaidGantt({
-    tracks: [{ name: 'Ninja', steps: [{ start: 0, end: 30, label: 'Phase 1: LP 30 min' }] }],
+    tracks: [
+      { name: 'Ninja', steps: [{ start: 0, end: 30, label: 'Phase 1: LP 30 min' }] },
+      { name: 'Fridge', steps: [{ start: 30, end: 240, label: 'Chill' }] },
+    ],
     syncs: [{ t: 30, label: 'All cooked: chill' }],
   });
   // The label — everything before the ` :` separator — must hold no colon, or

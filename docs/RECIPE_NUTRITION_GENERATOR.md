@@ -37,7 +37,7 @@ recipe.md ─▶ parse ingredients+amounts        (Step 1, by hand)
 
 ## Prerequisites
 
-- Node ≥ 20. `cd tools/js && npm test` should pass (69 tests, offline).
+- Node ≥ 20. `cd tools/js && npm test` should pass (106 tests, offline).
 - The recipe `.md` to process.
 
 That is the whole list. There is no Wolfram kernel step, and nothing to paste

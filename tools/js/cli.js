@@ -130,7 +130,8 @@ async function main() {
       break;
     case 'timeline': {
       if (!args[0]) throw new Error('usage: cli.js timeline <RenderTimeline-url>');
-      console.log(renderTimelineUrlToMermaid(args[0]));
+      // Warnings go to stderr so the chart on stdout stays pipeable.
+      console.log(renderTimelineUrlToMermaid(args[0], (message) => console.error(`warning: ${message}`)));
       break;
     }
     default:
