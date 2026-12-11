@@ -113,6 +113,7 @@ export function renderMarkdown(md, opts = {}) {
 
     // fenced code block
     if (line.trim().startsWith('```')) {
+      const lang = line.trim().slice(3).trim().toLowerCase();
       const codeLines = [];
       i++;
       while (i < lines.length && !lines[i].trim().startsWith('```')) {
@@ -120,7 +121,13 @@ export function renderMarkdown(md, opts = {}) {
         i++;
       }
       i++; // skip closing fence
-      out.push(`<pre><code>${escapeHtml(codeLines.join('\n'))}</code></pre>`);
+      const code = escapeHtml(codeLines.join('\n'));
+      // A mermaid block is a diagram (recipe timelines are gantt charts), so it
+      // is wrapped for mermaid-charts.js to draw into. The <pre> stays as the
+      // content: it is what the reader sees if the drawing never happens.
+      out.push(lang === 'mermaid'
+        ? `<div class="mermaid-chart"><pre><code>${code}</code></pre></div>`
+        : `<pre><code>${code}</code></pre>`);
       continue;
     }
 

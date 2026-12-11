@@ -5,12 +5,22 @@ search, category filters, favorites, recently-viewed, offline support, and a
 password lock screen. No build tooling beyond a small Node script that
 indexes the recipe `.md` files — everything else is plain HTML/CSS/JS.
 
+Recipe timelines are Mermaid gantt charts in the markdown. Mermaid is vendored
+at `vendor/mermaid.min.js` (v11.4.1, MIT) rather than loaded from a CDN, so the
+charts still draw with no network. It is 2.5 MB, so `js/mermaid-charts.js`
+fetches it only when a recipe actually has a chart; the service worker precaches
+it so that first fetch also works offline. If it cannot load, the chart source
+stays on screen as text rather than leaving a blank space.
+
 ## Local testing
 
 ```sh
 node scripts/build-index.mjs   # generates data/recipes-index.json + content/
-python3 -m http.server 8080    # or any static file server, from webapp/
+node scripts/serve.mjs 8080    # static server (the repo is a no-Python zone)
 ```
+
+A real server is required, not `file://` — the service worker only registers
+over http/https, so offline support cannot be tested from disk.
 
 Then open `http://localhost:8080` in Safari (or Chrome dev tools' device
 emulation). Re-run the build script whenever recipe files change.

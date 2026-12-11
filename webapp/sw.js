@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'recipes-v5';
+const CACHE_VERSION = 'recipes-v7';
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const CONTENT_CACHE = `${CACHE_VERSION}-content`;
 const IMAGE_CACHE = `${CACHE_VERSION}-images`;
@@ -11,7 +11,11 @@ const SHELL_FILES = [
   'js/auth.js',
   'js/config.js',
   'js/markdown.js',
+  'js/mermaid-charts.js',
   'js/pull-to-refresh.js',
+  // 2.5 MB, and only recipes with a timeline need it — but it is precached
+  // rather than fetched on demand so the charts still draw with no network.
+  'vendor/mermaid.min.js',
   'manifest.webmanifest',
   'icons/icon-192.png',
   'icons/icon-512.png',
@@ -28,9 +32,12 @@ self.addEventListener('install', (event) => {
       try {
         const res = await fetch('data/recipes-index.json', { cache: 'no-cache' });
         if (res.ok) {
-          const index = await res.json();
           const contentCache = await caches.open(CONTENT_CACHE);
+          // Clone BEFORE reading the body. res.json() consumes it, and
+          // res.clone() on a used body throws — which the catch below then
+          // swallowed, leaving every recipe uncached and the app blank offline.
           await contentCache.put('data/recipes-index.json', res.clone());
+          const index = await res.json();
           await Promise.all(
             index.recipes.map(async (r) => {
               try {
@@ -42,8 +49,11 @@ self.addEventListener('install', (event) => {
             })
           );
         }
-      } catch {
-        // offline install or index missing — app shell still works
+      } catch (err) {
+        // Offline install or index missing — the app shell still works. Logged
+        // rather than silently dropped: a failure here means no recipe is
+        // available offline, which is otherwise invisible until the network goes.
+        console.warn('[sw] recipe precache failed:', err);
       }
 
       try {
@@ -103,7 +113,8 @@ self.addEventListener('fetch', (event) => {
       event.respondWith(networkFirst(request, SHELL_CACHE));
     }
   } else {
-    // Timeline images etc. hosted on wolframcloud.com — cache opportunistically
+    // Cross-origin assets — cache opportunistically. Timelines no longer come
+    // from here: they are mermaid gantt charts drawn from the markdown itself.
     event.respondWith(networkFirst(request, IMAGE_CACHE));
   }
 });

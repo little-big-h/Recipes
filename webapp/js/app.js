@@ -1,5 +1,6 @@
 import { isUnlocked, mountLockScreen } from './auth.js';
 import { renderMarkdown, renderInline } from './markdown.js';
+import { renderMermaidCharts } from './mermaid-charts.js';
 import { initPullToRefresh } from './pull-to-refresh.js';
 
 const root = document.getElementById('app');
@@ -295,6 +296,10 @@ async function showDetail(id) {
     contentEl.innerHTML = renderMarkdown(md, {
       resolveLink: (href) => resolveRecipeLink(href, recipe, state.index),
     });
+    // Timelines are mermaid gantt charts; drawing them pulls in the vendored
+    // library on demand. It must not block the recipe, which is already on
+    // screen, and a failure leaves the chart source readable as text.
+    renderMermaidCharts(contentEl).catch(() => { /* fallback text stays */ });
     pushRecent(recipe.id);
   } catch (err) {
     contentEl.innerHTML = `<p class="load-error">Couldn't load this recipe (${err.message}). Check your connection and try again.</p>`;

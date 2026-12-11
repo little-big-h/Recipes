@@ -547,6 +547,21 @@ button {
   font-size: 13px;
 }
 
+/* Mermaid gantt timelines. Before the chart is drawn this holds the <pre>
+   fallback and needs no styling of its own; once drawn it holds an SVG that is
+   wider than a phone, so it scrolls sideways rather than squashing the bars. */
+.recipe-content .mermaid-chart.is-drawn {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 10px 0;
+  padding-bottom: 4px;
+}
+
+.recipe-content .mermaid-chart.is-drawn svg {
+  display: block;
+  height: auto;
+}
+
 .recipe-content p code {
   background: var(--chip-bg);
   padding: 2px 5px;
