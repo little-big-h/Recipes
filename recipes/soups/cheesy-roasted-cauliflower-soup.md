@@ -45,8 +45,8 @@ tickInterval 15minute
     Break down cauli :active, hands-break-down-cauli, 0:00, 12m
     Assemble :active, hands-assemble, 0:55, 10m
     section Oven
-    Preheat :oven-preheat, 0:12, 8m
-    Roast cauliflower :oven-roast-cauliflower, 0:20, 35m
+    Preheat :done, oven-preheat, 0:12, 8m
+    Roast cauliflower :done, oven-roast-cauliflower, 0:20, 35m
     Cauliflower out :milestone, sync-cauliflower-out, 0:55, 0m
     section Small wok
     Sweat onions :active, small-wok-sweat-onions, 0:12, 28m

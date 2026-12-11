@@ -49,14 +49,14 @@ tickInterval 15minute
     Onion + garlic :active, prep-onion-garlic, 0:00, 10m
     section Hob
     Toast kasha :active, hob-toast-kasha, 0:00, 4m
-    Simmer kasha :hob-simmer-kasha, 0:04, 21m
+    Simmer kasha :done, hob-simmer-kasha, 0:04, 21m
     section Ninja
     Saute onion + garlic :active, ninja-saute-onion-garlic, 0:05, 8m
     Bloom spices :active, ninja-bloom-spices, 0:13, 1m
-    Heat-up + pressure 5 min :ninja-heat-up-pressure-5-min, 0:14, 40m
-    Delayed release :ninja-delayed-release, 0:54, 10m
+    Heat-up + pressure 5 min :done, ninja-heat-up-pressure-5-min, 0:14, 40m
+    Delayed release :done, ninja-delayed-release, 0:54, 10m
     Release + blend :milestone, sync-release-blend, 0:54, 0m
-    Warm + miso :ninja-warm-miso, 1:04, 6m
+    Warm + miso :done, ninja-warm-miso, 1:04, 6m
     section Blender
     Blend tofu + beans :active, blender-blend-tofu-beans, 0:54, 6m
 ```

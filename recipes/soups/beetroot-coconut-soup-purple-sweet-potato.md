@@ -60,8 +60,8 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Oven
-    Roast beetroot 200C fan :oven-roast-beetroot-200c-fan, 0:00, 70m
-    Roast sweet potato, second tray :oven-roast-sweet-potato-second-tr, 0:20, 50m
+    Roast beetroot 200C fan :done, oven-roast-beetroot-200c-fan, 0:00, 70m
+    Roast sweet potato, second tray :done, oven-roast-sweet-potato-second-tr, 0:20, 50m
     Trays out :milestone, sync-trays-out, 1:10, 0m
     section Pot
     Fry ginger, garlic, galangal in coconut fat :active, pot-fry-ginger-garlic-galangal-i, 1:00, 12m
@@ -71,7 +71,7 @@ tickInterval 30minute
     Coconut cream, off heat :active, pot-coconut-cream-off-heat, 1:46, 4m
     Serve :milestone, sync-serve, 1:53, 0m
     section Table
-    Wilt greens, thaw edamame :table-wilt-greens-thaw-edamame, 1:35, 10m
+    Wilt greens, thaw edamame :done, table-wilt-greens-thaw-edamame, 1:35, 10m
     Assemble bowls :active, table-assemble-bowls, 1:50, 8m
 ```
 

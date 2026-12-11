@@ -47,15 +47,15 @@ axisFormat %H:%M
 tickInterval 30minute
     section Ninja
     Load corn + chickpeas :active, ninja-load-corn-chickpeas, 0:00, 5m
-    Heat-up + pressure + release :ninja-heat-up-pressure-release, 0:05, 90m
+    Heat-up + pressure + release :done, ninja-heat-up-pressure-release, 0:05, 90m
     Ninja done :milestone, sync-ninja-done, 1:35, 0m
     Combine + warm :active, ninja-combine-warm, 1:45, 5m
-    Spinach + tamarind :ninja-spinach-tamarind, 1:50, 2m
+    Spinach + tamarind :done, ninja-spinach-tamarind, 1:50, 2m
     section Wok
     Saute onion + garlic + ginger :active, wok-saute-onion-garlic-ginger, 1:00, 8m
     Bloom spices :active, wok-bloom-spices, 1:08, 2m
     section Steamer
-    Steam asparagus :steamer-steam-asparagus, 1:00, 10m
+    Steam asparagus :done, steamer-steam-asparagus, 1:00, 10m
     section Blender
     Blend corn :active, blender-blend-corn, 1:35, 10m
 ```

@@ -36,15 +36,15 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Kettle
-    Boil water :kettle-boil-water, 0:00, 2m
+    Boil water :done, kettle-boil-water, 0:00, 2m
     section Pan (couscous)
-    Simmer pearl couscous 8-10min :pan-couscous-simmer-pearl-couscous-8-10mi, 0:02, 10m
+    Simmer pearl couscous 8-10min :done, pan-couscous-simmer-pearl-couscous-8-10mi, 0:02, 10m
     Couscous ready :milestone, sync-couscous-ready, 0:12, 0m
     section Air fryer
-    Tofu crisp :air-fryer-tofu-crisp, 0:02, 12m
+    Tofu crisp :done, air-fryer-tofu-crisp, 0:02, 12m
     Assemble :milestone, sync-assemble, 0:14, 0m
     section Pan (broth)
-    Warm dashi + mirin nikiri :pan-broth-warm-dashi-mirin-nikiri, 0:05, 3m
+    Warm dashi + mirin nikiri :done, pan-broth-warm-dashi-mirin-nikiri, 0:05, 3m
     Whisk miso off heat :active, pan-broth-whisk-miso-off-heat, 0:08, 1m
     Broth ready :milestone, sync-broth-ready, 0:09, 0m
 ```

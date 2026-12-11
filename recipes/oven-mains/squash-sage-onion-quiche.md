@@ -39,19 +39,19 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Oven
-    Preheat 200C :oven-preheat-200c, 0:00, 10m
-    Roast squash :oven-roast-squash, 0:10, 25m
-    Blind bake crust 180C :oven-blind-bake-crust-180c, 0:40, 18m
-    Egg-wash seal :oven-egg-wash-seal, 0:58, 3m
+    Preheat 200C :done, oven-preheat-200c, 0:00, 10m
+    Roast squash :done, oven-roast-squash, 0:10, 25m
+    Blind bake crust 180C :done, oven-blind-bake-crust-180c, 0:40, 18m
+    Egg-wash seal :done, oven-egg-wash-seal, 0:58, 3m
     Sealed :milestone, sync-sealed, 1:01, 0m
-    Bake quiche 170C - deep tin :oven-bake-quiche-170c-deep-tin, 1:05, 60m
+    Bake quiche 170C - deep tin :done, oven-bake-quiche-170c-deep-tin, 1:05, 60m
     Rest then serve :milestone, sync-rest-then-serve, 2:15, 0m
     section Hob (onion)
-    Microwave onion :hob-onion-microwave-onion, 0:12, 8m
+    Microwave onion :done, hob-onion-microwave-onion, 0:12, 8m
     Reduce liquor then caramelise :active, hob-onion-reduce-liquor-then-caramelis, 0:20, 14m
     section Prep (crust)
     Toast oat flour :active, prep-crust-toast-oat-flour, 0:00, 8m
-    Rice-flour paste - cool :prep-crust-rice-flour-paste-cool, 0:08, 4m
+    Rice-flour paste - cool :done, prep-crust-rice-flour-paste-cool, 0:08, 4m
     Rub oil in - paste - milk - press - rest :active, prep-crust-rub-oil-in-paste-milk-press, 0:28, 10m
     Crust in :milestone, sync-crust-in, 0:38, 0m
     section Blender

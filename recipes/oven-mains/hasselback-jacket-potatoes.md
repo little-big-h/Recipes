@@ -33,13 +33,13 @@ tickInterval 15minute
     Spray+salt pair 1 :active, knife-spray-salt-pair-1, 0:09, 1m
     Spray+salt pair 2 :active, knife-spray-salt-pair-2, 0:15, 1m
     section Microwave
-    Pair 1 full pwr :microwave-pair-1-full-pwr, 0:03, 6m
-    Pair 2 full pwr :microwave-pair-2-full-pwr, 0:09, 6m
+    Pair 1 full pwr :done, microwave-pair-1-full-pwr, 0:03, 6m
+    Pair 2 full pwr :done, microwave-pair-2-full-pwr, 0:09, 6m
     Pair 1 done :milestone, sync-pair-1-done, 0:09, 0m
     Pair 2 done :milestone, sync-pair-2-done, 0:15, 0m
     section Air fryer
-    Preheat 240C :air-fryer-preheat-240c, 0:10, 6m
-    All 4 crisp together :air-fryer-all-4-crisp-together, 0:16, 7m
+    Preheat 240C :done, air-fryer-preheat-240c, 0:10, 6m
+    All 4 crisp together :done, air-fryer-all-4-crisp-together, 0:16, 7m
     All 4 in :milestone, sync-all-4-in, 0:16, 0m
 ```
 

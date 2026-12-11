@@ -36,13 +36,13 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Ninja (beans)
-    Heat up ~2kg load :ninja-beans-heat-up-2kg-load, 0:00, 28m
-    HP 30min :ninja-beans-hp-30min, 0:28, 30m
+    Heat up ~2kg load :done, ninja-beans-heat-up-2kg-load, 0:00, 28m
+    HP 30min :done, ninja-beans-hp-30min, 0:28, 30m
     Beans at pressure :milestone, sync-beans-at-pressure, 0:28, 0m
-    Natural release :ninja-beans-natural-release, 0:58, 18m
+    Natural release :done, ninja-beans-natural-release, 0:58, 18m
     Beans ready :milestone, sync-beans-ready, 1:16, 0m
     section Air fryer (sweet potato)
-    Roast 200C in batches :air-fryer-sweet-potato-roast-200c-in-batches, 0:20, 30m
+    Roast 200C in batches :done, air-fryer-sweet-potato-roast-200c-in-batches, 0:20, 30m
     section Pan (aromatics)
     Saute onion+garlic :active, pan-aromatics-saute-onion-garlic, 0:50, 11m
     Bloom sage+oregano :active, pan-aromatics-bloom-sage-oregano, 1:01, 2m

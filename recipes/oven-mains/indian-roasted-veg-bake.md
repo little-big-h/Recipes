@@ -43,12 +43,12 @@ tickInterval 15minute
     Chop wave 1 :active, prep-chop-wave-1, 0:00, 12m
     Chop broccoli + bloom curry :active, prep-chop-broccoli-bloom-curry, 0:12, 10m
     section Oven
-    Wave 1 roast :oven-wave-1-roast, 0:12, 20m
-    + Broccoli + sauce :oven-broccoli-sauce, 0:32, 12m
+    Wave 1 roast :done, oven-wave-1-roast, 0:12, 20m
+    + Broccoli + sauce :done, oven-broccoli-sauce, 0:32, 12m
     Add broccoli + sauce :milestone, sync-add-broccoli-sauce, 0:32, 0m
-    + Cherry tomatoes :oven-cherry-tomatoes, 0:44, 10m
+    + Cherry tomatoes :done, oven-cherry-tomatoes, 0:44, 10m
     Add tomatoes :milestone, sync-add-tomatoes, 0:44, 0m
-    Rest :oven-rest, 0:54, 3m
+    Rest :done, oven-rest, 0:54, 3m
 ```
 
 ---

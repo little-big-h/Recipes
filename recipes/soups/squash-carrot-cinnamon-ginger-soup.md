@@ -46,10 +46,10 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Oven
-    Roast roots 220C :oven-roast-roots-220c, 0:10, 40m
+    Roast roots 220C :done, oven-roast-roots-220c, 0:10, 40m
     Roast veg in :milestone, sync-roast-veg-in, 0:50, 0m
     section Instant Pot
-    Lentils 6 min HP :instant-pot-lentils-6-min-hp, 0:22, 26m
+    Lentils 6 min HP :done, instant-pot-lentils-6-min-hp, 0:22, 26m
     Cassia out :milestone, sync-cassia-out, 0:48, 0m
     section Blend
     Stick blender in pot :active, blend-stick-blender-in-pot, 0:50, 5m

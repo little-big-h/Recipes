@@ -46,7 +46,7 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Pan-tofu
-    Microwave :pan-tofu-microwave, 0:00, 5m
+    Microwave :done, pan-tofu-microwave, 0:00, 5m
     Pan-fry tofu :active, pan-tofu-pan-fry-tofu, 0:05, 13m
     section Pan-risotto
     Saute :active, pan-risotto-saute, 0:05, 5m
@@ -54,7 +54,7 @@ tickInterval 15minute
     Ladle stock :active, pan-risotto-ladle-stock, 0:10, 30m
     Add peas :active, pan-risotto-add-peas, 0:37, 3m
     Mantecatura :active, pan-risotto-mantecatura, 0:40, 4m
-    Rest :pan-risotto-rest, 0:44, 2m
+    Rest :done, pan-risotto-rest, 0:44, 2m
     section Prep
     Dice veg :active, prep-dice-veg, 0:00, 15m
     Dress salad :active, prep-dress-salad, 0:38, 4m

@@ -46,25 +46,25 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Prep
-    Rehydrate shiitake :prep-rehydrate-shiitake, 0:00, 20m
+    Rehydrate shiitake :done, prep-rehydrate-shiitake, 0:00, 20m
     Cut onion and garlic :active, prep-cut-onion-and-garlic, 0:00, 15m
     Blend shiitake :active, prep-blend-shiitake, 0:20, 3m
     Crush tomatoes :active, prep-crush-tomatoes, 0:35, 5m
     Cut batons and caps :active, prep-cut-batons-and-caps, 1:00, 20m
     section Grill
-    Char peppers :grill-char-peppers, 0:00, 20m
+    Char peppers :done, grill-char-peppers, 0:00, 20m
     Steam and peel peppers :active, grill-steam-and-peel-peppers, 0:20, 15m
     Peppers peeled :milestone, sync-peppers-peeled, 0:35, 0m
     section Instant Pot
-    Beans 10 min HP :instant-pot-beans-10-min-hp, 0:23, 32m
+    Beans 10 min HP :done, instant-pot-beans-10-min-hp, 0:23, 32m
     Beans done :milestone, sync-beans-done, 0:55, 0m
-    Simmer lid off :instant-pot-simmer-lid-off, 1:00, 57m
+    Simmer lid off :done, instant-pot-simmer-lid-off, 1:00, 57m
     section Wok
     Onion to deep gold :active, wok-onion-to-deep-gold, 0:40, 15m
     Bloom spices and paste :active, wok-bloom-spices-and-paste, 0:55, 3m
     Deglaze into pot :milestone, sync-deglaze-into-pot, 0:58, 0m
     section Oven
-    Brown batons 220C :oven-brown-batons-220c, 1:20, 37m
+    Brown batons 220C :done, oven-brown-batons-220c, 1:20, 37m
     Batons and miso in :milestone, sync-batons-and-miso-in, 1:57, 0m
 ```
 

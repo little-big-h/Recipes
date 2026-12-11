@@ -50,13 +50,13 @@ tickInterval 15minute
     Char corn :active, wok-char-corn, 0:00, 12m
     Sweat aromatics :active, wok-sweat-aromatics, 0:12, 12m
     section Pot
-    Simmer corn :pot-simmer-corn, 0:24, 18m
+    Simmer corn :done, pot-simmer-corn, 0:24, 18m
     Corn back in :active, pot-corn-back-in, 0:50, 8m
     Season and hold :active, pot-season-and-hold, 0:58, 8m
     section Blender
     Blend base :active, blender-blend-base, 0:42, 8m
     section Microwave
-    Steam broccoli :microwave-steam-broccoli, 0:44, 6m
+    Steam broccoli :done, microwave-steam-broccoli, 0:44, 6m
     section Skillet
     Brown seitan :active, skillet-brown-seitan, 0:50, 10m
     Assemble :milestone, sync-assemble, 1:00, 0m

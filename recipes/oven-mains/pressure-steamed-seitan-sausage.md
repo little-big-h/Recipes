@@ -38,11 +38,11 @@ tickInterval 30minute
     Log wrapped :milestone, sync-log-wrapped, 0:13, 0m
     Dip+dredge :active, hands-dip-dredge, 1:32, 6m
     section Ninja
-    30min HP + delayed release :ninja-30min-hp-delayed-release, 0:13, 60m
+    30min HP + delayed release :done, ninja-30min-hp-delayed-release, 0:13, 60m
     Pressure done :milestone, sync-pressure-done, 1:13, 0m
     section Air fryer
-    Preheat 210C :air-fryer-preheat-210c, 1:18, 5m
-    Crisp finish :air-fryer-crisp-finish, 1:38, 10m
+    Preheat 210C :done, air-fryer-preheat-210c, 1:18, 5m
+    Crisp finish :done, air-fryer-crisp-finish, 1:38, 10m
     section Knife
     Slice cooled log :active, knife-slice-cooled-log, 1:28, 4m
     Cool enough to slice :milestone, sync-cool-enough-to-slice, 1:28, 0m

@@ -42,15 +42,15 @@ axisFormat %H:%M
 tickInterval 15minute
     section Ninja (beans)
     Come to pressure :active, ninja-beans-come-to-pressure, 0:00, 10m
-    Beans 4 min HP :ninja-beans-beans-4-min-hp, 0:10, 4m
-    Natural release :ninja-beans-natural-release, 0:14, 16m
+    Beans 4 min HP :done, ninja-beans-beans-4-min-hp, 0:10, 4m
+    Natural release :done, ninja-beans-natural-release, 0:14, 16m
     Drain + spread to cool :active, ninja-beans-drain-spread-to-cool, 0:30, 2m
     All cooked - chill all afternoon :milestone, sync-all-cooked-chill-all-afterno, 0:32, 0m
     section Pan (kasha)
     Kasha simmer (pre-toasted) :active, pan-kasha-kasha-simmer-pre-toasted, 0:00, 10m
     Drain, spread to cool :active, pan-kasha-drain-spread-to-cool, 0:10, 2m
     section Pan (eggs)
-    Eggs hard-boil :pan-eggs-eggs-hard-boil, 0:00, 10m
+    Eggs hard-boil :done, pan-eggs-eggs-hard-boil, 0:00, 10m
     Ice bath + peel :active, pan-eggs-ice-bath-peel, 0:10, 2m
 ```
 

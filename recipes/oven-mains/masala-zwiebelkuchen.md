@@ -73,18 +73,18 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Dough
-    Autolyse :dough-autolyse, 0:00, 30m
+    Autolyse :done, dough-autolyse, 0:00, 30m
     Add yeast, salt, oil, knead :active, dough-add-yeast-salt-oil-knead, 0:30, 12m
-    Rise :dough-rise, 0:42, 78m
+    Rise :done, dough-rise, 0:42, 78m
     section Wok
     Tadka, then sweat onions pale :active, wok-tadka-then-sweat-onions-pale, 0:55, 40m
     Amchur in late :active, wok-amchur-in-late, 1:35, 5m
     section Oven
-    Tofu + king oyster, dry then brown :oven-tofu-king-oyster-dry-then-br, 1:00, 40m
+    Tofu + king oyster, dry then brown :done, oven-tofu-king-oyster-dry-then-br, 1:00, 40m
     Toppings ready :milestone, sync-toppings-ready, 1:40, 0m
-    Pre-bake base 220 C fan :oven-pre-bake-base-220-c-fan, 2:08, 12m
+    Pre-bake base 220 C fan :done, oven-pre-bake-base-220-c-fan, 2:08, 12m
     Base pre-baked :milestone, sync-base-pre-baked, 2:20, 0m
-    Bake 200 C fan :oven-bake-200-c-fan, 2:30, 40m
+    Bake 200 C fan :done, oven-bake-200-c-fan, 2:30, 40m
     Serve :milestone, sync-serve, 3:10, 0m
     section Assembly
     Press base, 2 cm rim :active, assembly-press-base-2-cm-rim, 2:00, 8m

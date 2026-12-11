@@ -37,11 +37,11 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Ninja
-    Peas 5-6min HP + release :ninja-peas-5-6min-hp-release, 0:00, 46m
+    Peas 5-6min HP + release :done, ninja-peas-5-6min-hp-release, 0:00, 46m
     Peas done :milestone, sync-peas-done, 0:46, 0m
     section Air fryer
-    Squash batch 1 :air-fryer-squash-batch-1, 0:46, 20m
-    Squash batch 2 :air-fryer-squash-batch-2, 1:06, 20m
+    Squash batch 1 :done, air-fryer-squash-batch-1, 0:46, 20m
+    Squash batch 2 :done, air-fryer-squash-batch-2, 1:06, 20m
     section Wok
     Sauce - bloom, bhuna, simmer :active, wok-sauce-bloom-bhuna-simmer, 0:50, 12m
     Fold in peas :active, wok-fold-in-peas, 1:02, 6m

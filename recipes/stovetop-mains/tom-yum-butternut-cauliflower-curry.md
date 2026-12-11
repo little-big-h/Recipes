@@ -41,17 +41,17 @@ tickInterval 15minute
     Prep veg :active, hands-prep-veg, 0:00, 10m
     Fold cauliflower, serve :active, hands-fold-cauliflower-serve, 1:03, 3m
     section Oven
-    Preheat 200C :oven-preheat-200c, 0:03, 7m
-    Roast squash :oven-roast-squash, 0:10, 35m
+    Preheat 200C :done, oven-preheat-200c, 0:03, 7m
+    Roast squash :done, oven-roast-squash, 0:10, 35m
     Squash out :milestone, sync-squash-out, 0:45, 0m
     section Air fryer
-    Preheat 200C :air-fryer-preheat-200c, 0:28, 5m
-    Air-fry cauliflower :air-fryer-air-fry-cauliflower, 0:33, 20m
+    Preheat 200C :done, air-fryer-preheat-200c, 0:28, 5m
+    Air-fry cauliflower :done, air-fryer-air-fry-cauliflower, 0:33, 20m
     Cauli crisp :milestone, sync-cauli-crisp, 0:53, 0m
     section Wok / Pan
     Fry onion :active, wok-pan-fry-onion, 0:38, 4m
     Fry the tom yum paste :active, wok-pan-fry-the-tom-yum-paste, 0:42, 4m
-    Simmer with coconut milk :wok-pan-simmer-with-coconut-milk, 0:46, 6m
+    Simmer with coconut milk :done, wok-pan-simmer-with-coconut-milk, 0:46, 6m
     Wilt spinach, finish off heat :active, wok-pan-wilt-spinach-finish-off-heat, 0:58, 5m
     section Blender
     Blend base with silken tofu :active, blender-blend-base-with-silken-tofu, 0:52, 6m

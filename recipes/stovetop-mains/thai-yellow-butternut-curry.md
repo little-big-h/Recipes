@@ -50,7 +50,7 @@ tickInterval 15minute
     Tofu + coconut blend :active, blender-tofu-coconut-blend, 0:05, 5m
     section Wok
     Bloom paste :active, wok-bloom-paste, 0:08, 2m
-    Sauce simmer :wok-sauce-simmer, 0:10, 5m
+    Sauce simmer :done, wok-sauce-simmer, 0:10, 5m
     + Squash :active, wok-squash, 0:15, 13m
     + Carrot :active, wok-carrot, 0:28, 8m
     + Cauliflower + cabbage :active, wok-cauliflower-cabbage, 0:36, 5m
