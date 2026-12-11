@@ -57,7 +57,7 @@ section Grill
     Peel peppers :active, grill-peel-peppers, 0:43, 8m
     Peppers peeled :milestone, sync-peppers-peeled, 0:51, 0m
 section Instant Pot
-    Beans 10 min HP :instant-pot-beans-10-min-hp, 0:23, 32m
+    Beans 6 min HP :instant-pot-beans-6-min-hp, 0:23, 32m
     Beans done :milestone, sync-beans-done, 0:55, 0m
     Simmer lid off :instant-pot-simmer-lid-off, 1:14, 57m
 section Wok
@@ -75,7 +75,7 @@ section Oven
 
 1. **🪵 Shiitake.** Cover **30 g dried caps** with hot water, 15–20 min, then **blend caps and soaking water together.**
 2. **🫑 Peppers.** Char under a hot grill until blackened in patches, **~20 min, turning**. Into a covered bowl 15 min, then peel. ⚠ **The skin survives a long simmer and curls into tough strips — peeling is not cosmetic.**
-3. **🫘 Beans — Instant Pot.** Beans **straight from the packet, dry**, the blended 🪵 shiitake, water to cover, a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves**, **1 🍃 bay leaf**. **10 min high pressure, natural release.** ⚠ **Stir before sealing** — solids settle on the base and scorch.
+3. **🫘 Beans — Instant Pot.** Beans **straight from the packet, dry**, the blended 🪵 shiitake, water to cover, a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves**, **1 🍃 bay leaf**. **6 min high pressure, natural release.** ⚠ **Stir before sealing** — solids settle on the base and scorch.
 4. **🍄 Lardons.** Cut the stems **lengthwise into batons ~1 × 1 × 3 cm**. Slice the 🍄‍🟫 caps.
 5. **🧅 Onion — small STAINLESS wok.** 🫒 Oil, onion **15 min to a real deep gold**. 🧄 Garlic the last minute only.
 6. **Spices.** 🌰 Ground toasted cumin, then **🌶️ gochugaru 20–30 seconds on lowered heat** — ⚠ **have the 🍅 tomatoes open first, it burns in fifteen**. 🥫 Tomato paste in, fried until **it catches and a brown film forms on the wok**. **Splash in a spoon of the 🍅 crushed tomatoes, scrape the film up, let it catch again — 3 cycles, ~6 min.** Each cycle comes out darker. **Deglaze and tip the lot into the Instant Pot.**
@@ -113,7 +113,7 @@ section Oven
 
 ### Why the method says what it says
 
-**🫘 No soak.** Not for safety — phytohaemagglutinin is destroyed at pressure long before tenderness, and the soak-and-hard-boil advice belongs to stovetop and slow cookers that can sit near 80 °C. Barely for time either: this project has cooked kidney beans **8 min HP soaked** against **8–10 min HP unsoaked**. What the soak bought was oligosaccharide removal — **half defeated here, since the beans go in with all their cooking liquid** — and even hydration, which is the accepted loss. It also threw away water-soluble minerals in a dish otherwise designed so nothing is discarded. **10 min rather than 8 because they go in dry.**
+**🫘 No soak.** Not for safety — phytohaemagglutinin is destroyed at pressure long before tenderness, and the soak-and-hard-boil advice belongs to stovetop and slow cookers that can sit near 80 °C. Barely for time either. What the soak bought was oligosaccharide removal — **half defeated here, since the beans go in with all their cooking liquid** — and even hydration, which is the accepted loss. It also threw away water-soluble minerals in a dish otherwise designed so nothing is discarded. ⚠⚠ **The time is 6 min, and the earlier figure of 10 was unsourced.** It was reached by adding 2 min to the project’s **soaked** 8-min figure and presenting the result as an unsoaked one; `../../recipes/soups/corn-kidney-bean-roasted-broccoli-soup.md` states plainly that **no unsoaked kidney figure existed**. `../../docs/Nussinow_Cooking_Times.md` gives red kidney **5–8 min soaked, 12–15 min unsoaked**, both with natural release. ✅ **Holger chose 6 on 2026-12-11, deliberately below the band, for beans with bite** — consistent with his standing correction to Nussinow on the black-eyed peas (*“5–6 for firmer — 6–7 came out mushy”*) and with the one kidney figure on file, which was also pulled for chew. ✅✅ **The acid holds the texture where the release leaves it**: the beans then simmer an hour in 800 g of tomatoes, and acid stalls pectin solubilising, so they will not soften further. **For a firm bean that is the mechanism working in favour of the design, not against it.**
 
 **🪵 Dried shiitake, blended in, no 60 °C steep.** The design steeped **frozen stems** at Sous Vide 60 °C for thirty minutes, because phosphomonoesterase destroys 5′-GMP at 40–50 °C and ribonuclease makes it at 60–70, so a pot climbing from cold spends the climb in the destructive band. ⚠⚠ **That argument applies to frozen mushroom only. Drying IS the enzymatic step, so dried shiitake already carries its GMP** — which `../../docs/TECHNIQUES.md` already recorded. **Dried needs no hold, no Sous Vide and no second pot.** ✅ **And nothing is discarded**: the old step strained the liquor and threw the stems away, which is why they were not in the nutrition at all. ⚠ **Caps only** — dried stems stay woody even blended. **30 g of dried is MORE mushroom than the old steep delivered**, since dried is roughly a tenth of fresh weight and only the soluble fraction ever reached the pot.
 
