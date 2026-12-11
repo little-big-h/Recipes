@@ -40,21 +40,21 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Ninja
-    Squash steam+air-fry :ninja-squash-steam-air-fry, 0:00, 15m
-    Carrot steam+air-fry :ninja-carrot-steam-air-fry, 0:15, 13m
+    Squash steam+air-fry :active, ninja-squash-steam-air-fry, 0:00, 15m
+    Carrot steam+air-fry :active, ninja-carrot-steam-air-fry, 0:15, 13m
     Squash to wok :milestone, sync-squash-to-wok, 0:15, 0m
-    Cauliflower steam+air-fry :ninja-cauliflower-steam-air-fry, 0:28, 8m
+    Cauliflower steam+air-fry :active, ninja-cauliflower-steam-air-fry, 0:28, 8m
     Carrot done :milestone, sync-carrot-done, 0:28, 0m
     Cauliflower done :milestone, sync-cauliflower-done, 0:36, 0m
     section Blender
-    Tofu + coconut blend :blender-tofu-coconut-blend, 0:05, 5m
+    Tofu + coconut blend :active, blender-tofu-coconut-blend, 0:05, 5m
     section Wok
-    Bloom paste :wok-bloom-paste, 0:08, 2m
-    Sauce simmer :wok-sauce-simmer, 0:10, 5m
-    + Squash :wok-squash, 0:15, 13m
-    + Carrot :wok-carrot, 0:28, 8m
-    + Cauliflower + cabbage :wok-cauliflower-cabbage, 0:36, 5m
-    Finish :wok-finish, 0:41, 2m
+    Bloom paste :active, wok-bloom-paste, 0:08, 2m
+    Sauce simmer :done, wok-sauce-simmer, 0:10, 5m
+    + Squash :active, wok-squash, 0:15, 13m
+    + Carrot :active, wok-carrot, 0:28, 8m
+    + Cauliflower + cabbage :active, wok-cauliflower-cabbage, 0:36, 5m
+    Finish :active, wok-finish, 0:41, 2m
 ```
 
 ---

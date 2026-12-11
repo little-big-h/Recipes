@@ -39,26 +39,22 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Air fryer
-    Cauliflower 200C :air-fryer-cauliflower-200c, 0:00, 20m
+    Cauliflower 200C :done, air-fryer-cauliflower-200c, 0:00, 20m
     Air-fryer done :milestone, sync-air-fryer-done, 0:20, 0m
     section Microwave
-    Onion (soften) :microwave-onion-soften, 0:00, 3m
-    Potatoes par-cook :microwave-potatoes-par-cook, 0:04, 8m
+    Onion (soften) :done, microwave-onion-soften, 0:00, 3m
+    Potatoes par-cook :done, microwave-potatoes-par-cook, 0:04, 8m
     section Ninja (hob)
-    Bhuna onion puree :ninja-hob-bhuna-onion-puree, 0:03, 8m
-    Spices + tomato bhuna :ninja-hob-spices-tomato-bhuna, 0:11, 3m
-    Potatoes + water simmer :ninja-hob-potatoes-water-simmer, 0:14, 8m
-    Chickpeas warm :ninja-hob-chickpeas-warm, 0:22, 3m
-    Off heat - coconut + tofu; fold cauli :ninja-hob-off-heat-coconut-tofu-fold-c, 0:25, 5m
+    Bhuna onion puree :active, ninja-hob-bhuna-onion-puree, 0:03, 8m
+    Spices + tomato bhuna :active, ninja-hob-spices-tomato-bhuna, 0:11, 3m
+    Potatoes + water simmer :done, ninja-hob-potatoes-water-simmer, 0:14, 8m
+    Chickpeas warm :done, ninja-hob-chickpeas-warm, 0:22, 3m
+    Off heat - coconut + tofu; fold cauli :active, ninja-hob-off-heat-coconut-tofu-fold-c, 0:25, 5m
 ```
-
-*Active assembly ~30 min, three streams in parallel (air fryer · microwave · hob). The 🫘 dried chickpeas are a separate ~40-min pressure-cook **make-ahead** (see below) — not on this clock.*
 
 ---
 
 ## Method
-
-> **Three things de-risk this cook:** the potatoes are par-cooked *out* of the pot (no scorch), the cauliflower is air-fried *ahead* (caramelised, holds shape), and the coconut + tofu go in *off the heat* (no split).
 
 > **Make ahead — the chickpeas.** Pressure-cook ~250 g dried 🫘 chickpeas in plain water (~800 ml–1 L; **no tomato** — acid stalls bean softening) in the Ninja, natural release: **unsoaked 30–40 min, or soaked 12–14 min** (Nussinow). Drain (reserve a little liquid). Yields ~660 g cooked. *(A tin of pre-cooked chickpeas, ~660 g drained, skips this.)*
 

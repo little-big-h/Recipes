@@ -36,24 +36,22 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Ninja (beans)
-    Heat up ~2kg load :ninja-beans-heat-up-2kg-load, 0:00, 28m
-    HP 30min :ninja-beans-hp-30min, 0:28, 30m
+    Heat up ~2kg load :done, ninja-beans-heat-up-2kg-load, 0:00, 28m
+    HP 30min :done, ninja-beans-hp-30min, 0:28, 30m
     Beans at pressure :milestone, sync-beans-at-pressure, 0:28, 0m
-    Natural release :ninja-beans-natural-release, 0:58, 18m
+    Natural release :done, ninja-beans-natural-release, 0:58, 18m
     Beans ready :milestone, sync-beans-ready, 1:16, 0m
     section Air fryer (sweet potato)
-    Roast 200C in batches :air-fryer-sweet-potato-roast-200c-in-batches, 0:20, 30m
+    Roast 200C in batches :done, air-fryer-sweet-potato-roast-200c-in-batches, 0:20, 30m
     section Pan (aromatics)
-    Saute onion+garlic :pan-aromatics-saute-onion-garlic, 0:50, 11m
-    Bloom sage+oregano :pan-aromatics-bloom-sage-oregano, 1:01, 2m
+    Saute onion+garlic :active, pan-aromatics-saute-onion-garlic, 0:50, 11m
+    Bloom sage+oregano :active, pan-aromatics-bloom-sage-oregano, 1:01, 2m
     section Pan (asparagus)
-    Sear asparagus chunks :pan-asparagus-sear-asparagus-chunks, 1:04, 8m
+    Sear asparagus chunks :active, pan-asparagus-sear-asparagus-chunks, 1:04, 8m
     section Blender
-    Blend base + miso :blender-blend-base-miso, 1:16, 4m
+    Blend base + miso :active, blender-blend-base-miso, 1:16, 4m
     Serve :milestone, sync-serve, 1:22, 0m
 ```
-
-*~82 min, mostly parallel. The 🫘 white beans set the clock — the ~2 kg load takes ~28 min to come up, then 30 min at high pressure (white beans are denser than butter beans, so a longer cook to blend smooth), then a natural release. Everything else fits inside that window: 🍠 sweet potato roasts in the air fryer (in batches — 1200 g won't fit one load), the 🧅 onion and 🧄 garlic sauté and the 🌿 sage + 🌱 oregano bloom in the oil, and the 🎋 asparagus sears in a second pan. Once the beans release, blend the base with the miso off-heat and fold the asparagus through.*
 
 ---
 

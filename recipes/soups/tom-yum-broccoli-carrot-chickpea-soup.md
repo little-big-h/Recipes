@@ -35,35 +35,33 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Hands
-    Rinse :hands-rinse, 0:01, 7m
-    Prep veg :hands-prep-veg, 0:10, 15m
-    Serve :hands-serve, 1:22, 3m
+    Rinse :active, hands-rinse, 0:01, 7m
+    Prep veg :active, hands-prep-veg, 0:10, 15m
+    Serve :active, hands-serve, 1:22, 3m
     section Pressure cooker
-    Come to pressure :pressure-cooker-come-to-pressure, 0:05, 10m
-    Chickpeas 35 min HP :pressure-cooker-chickpeas-35-min-hp, 0:15, 35m
-    Natural release :pressure-cooker-natural-release, 0:50, 18m
+    Come to pressure :active, pressure-cooker-come-to-pressure, 0:05, 10m
+    Chickpeas 35 min HP :done, pressure-cooker-chickpeas-35-min-hp, 0:15, 35m
+    Natural release :done, pressure-cooker-natural-release, 0:50, 18m
     Beans out :milestone, sync-beans-out, 1:08, 0m
     section Pan
-    Crack cream, fry onion :pan-crack-cream-fry-onion, 0:52, 6m
-    Fry the paste hard :pan-fry-the-paste-hard, 0:58, 3m
-    Simmer carrots :pan-simmer-carrots, 1:01, 12m
-    Coconut cream in :pan-coconut-cream-in, 1:13, 2m
-    Warm gently, never boil :pan-warm-gently-never-boil, 1:19, 3m
+    Crack cream, fry onion :active, pan-crack-cream-fry-onion, 0:52, 6m
+    Fry the paste hard :active, pan-fry-the-paste-hard, 0:58, 3m
+    Simmer carrots :done, pan-simmer-carrots, 1:01, 12m
+    Coconut cream in :active, pan-coconut-cream-in, 1:13, 2m
+    Warm gently, never boil :done, pan-warm-gently-never-boil, 1:19, 3m
     section Steamer
-    Steam broccoli :steamer-steam-broccoli, 1:06, 5m
+    Steam broccoli :done, steamer-steam-broccoli, 1:06, 5m
     section Jug
-    Temper broth into soy :jug-temper-broth-into-soy, 1:15, 4m
+    Temper broth into soy :active, jug-temper-broth-into-soy, 1:15, 4m
 ```
-
-*The 🫘 chickpeas are the long pole and everything else fits inside them — ~10 minutes up to pressure, 35 at high pressure, then a natural release that runs to about minute 68. Veg prep happens during that dead time. The pan doesn't start until minute 52, so the 🍲 paste is fried and the 🥕 carrots are already softening when the beans come out. The pan opens by cracking the thick 🥥 cream off the top of the can, which is why no oil appears anywhere. The last ten minutes are the delicate part: the rest of the cream in, then off heat for the 🥛 soy temper, then a warm-through that never reaches a simmer. **~85 minutes end to end**, of which about 45 is unattended.*
 
 ---
 
 ## Method
 
 > ⚠ **Two rules govern this recipe, and both are about keeping things *out* of the pot.**
-> **(1) Soy curdles in acid.** Soy protein flocculates around pH 4.5 — far less tolerant than dairy — and tom yum paste is built on citric acid. The 🥛 soy milk therefore goes in **off the heat, by tempering**, and nothing boils afterwards.
-> **(2) Acid greys broccoli.** Chlorophyll in an acidic broth converts to pheophytin and the florets turn olive-drab within minutes. The 🥦 broccoli is steamed separately and meets the soup in the bowl.
+> **(1) Soy curdles in acid.** The 🥛 soy milk goes in **off the heat, by tempering**, and nothing boils afterwards.
+> **(2) Acid greys broccoli.** The 🥦 broccoli is steamed separately and meets the soup in the bowl.
 
 1. **Cook the 🫘 chickpeas.** Rinse 250 g dried chickpeas — **no soaking needed** — into the pressure cooker with ~900 ml water. **No salt, and above all no acid**: acid keeps legume pectin from solubilising and the skins stay stubbornly tough, so the tom yum paste must not go anywhere near this step. **35 minutes at high pressure, natural release** (Nussinow: 30–40 min unsoaked). ⚠ **Natural release only** — the Ninja rule, and correct for legumes anyway, since a fast release blows the skins off and foams starchy water through the valve. Drain, **reserving 400 ml of the cooking liquid.**
 2. **Prep while it runs.** Dice the 🧅 onion, mince the 🧄 garlic, cut the 🥕 carrots into **2 cm** coins — thicker than usual, because with the 🥦 broccoli short they are now carrying some of the texture — break the 🥦 broccoli into florets and peel and slice the stem — the stem is the best part and most of its weight is usually thrown away.
@@ -141,6 +139,10 @@ totals = N[Total[Table[n100[k] * amounts[k] / 100.0, {k, Keys[amounts]}]], 5];
 - **⚠ Family flags.** **Lara** — no in-pot lime; the paste's own acid is the only acid, which is the same arrangement she scored 7.5 and 7.6 on across the two tom yum dishes, and observation 55 has her preferring broccoli to asparagus, so the green here is in her favour. A **split or curdled** soup is squarely her stated failure mode, which raises the stakes on step 8. **Jannes** — heat-sensitive, so no chilli in the pot; 45 g of paste across 3.2 kg is mild. ⚠ He dislikes cauliflower, and broccoli is close enough that this is a genuine risk rather than a formality. **Anja** rewards savoury and textured over sweet and smooth — the chickpeas and the broccoli bite are both for her.
 - **⚠ What's missing versus the good tom yum cooks.** No 🍄 mushroom powder and no 🍃 makrut lime leaves. Both are unconfirmed in the Singapore kitchen (`docs/PANTRY.md`). **Mushroom powder is the bigger loss** — it supplies guanylate, which multiplies against the paste's glutamate, and it's the project's standard way to fix an under-seasoned dish without adding salt. If there's any in a box, 6–8 g whisked in off heat at step 9 is the single largest upgrade available here.
 - **⚠ Pantry assumptions.** This is written against the **HollyFarms** jar because that's the tom yum paste confirmed in Singapore. 🧅 onion, 🧄 garlic and 🥑 oil are all unconfirmed. The oil no longer matters — the recipe was rewritten around the coconut cream doing that job, so there is nothing to substitute.
+
+### Why the method says what it says
+
+- **The two keep-it-out-of-the-pot rules, with the mechanism.** **(1)** Soy protein flocculates around **pH 4.5** — far less tolerant than dairy — and tom yum paste is built on citric acid, which is why the 🥛 soy milk is tempered off the heat and nothing boils afterwards. **(2)** Chlorophyll in an acidic broth converts to **pheophytin** and the florets turn olive-drab within minutes, which is why the 🥦 broccoli is steamed separately and meets the soup in the bowl.
 
 ---
 

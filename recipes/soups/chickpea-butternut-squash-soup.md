@@ -37,22 +37,20 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Ninja (chickpeas + squash)
-    Heat up ~2kg load :ninja-chickpeas-squash-heat-up-2kg-load, 0:00, 28m
-    HP 38min :ninja-chickpeas-squash-hp-38min, 0:28, 38m
+    Heat up ~2kg load :done, ninja-chickpeas-squash-heat-up-2kg-load, 0:00, 28m
+    HP 38min :done, ninja-chickpeas-squash-hp-38min, 0:28, 38m
     At pressure :milestone, sync-at-pressure, 0:28, 0m
-    Natural release :ninja-chickpeas-squash-natural-release, 1:06, 18m
+    Natural release :done, ninja-chickpeas-squash-natural-release, 1:06, 18m
     Ninja done :milestone, sync-ninja-done, 1:24, 0m
     section Pan (bhuna)
-    Fry onion+garlic+ginger in coconut cream :pan-bhuna-fry-onion-garlic-ginger-in-c, 0:50, 10m
-    Bhuna tomato+curry+turmeric :pan-bhuna-bhuna-tomato-curry-turmeric, 1:00, 8m
+    Fry onion+garlic+ginger in coconut cream :active, pan-bhuna-fry-onion-garlic-ginger-in-c, 0:50, 10m
+    Bhuna tomato+curry+turmeric :active, pan-bhuna-bhuna-tomato-curry-turmeric, 1:00, 8m
     section Steamer (cauliflower)
-    Steam cauliflower - served separate :steamer-cauliflower-steam-cauliflower-served-sep, 1:00, 12m
+    Steam cauliflower - served separate :done, steamer-cauliflower-steam-cauliflower-served-sep, 1:00, 12m
     section Blender
-    Blend base smooth + salt :blender-blend-base-smooth-salt, 1:24, 6m
+    Blend base smooth + salt :active, blender-blend-base-smooth-salt, 1:24, 6m
     Serve :milestone, sync-serve, 1:32, 0m
 ```
-
-*~92 min, mostly the pressure cook. The 🫘 chickpeas set the clock — a ~2 kg load takes ~28 min to come up, then 38 min at high pressure (chickpeas are one of the longest-cooking legumes unsoaked), then a natural release. The 🎃 squash steams in the basket above the whole time — it collapses to purée-soft, which is exactly what you want. While that runs, build the 🥥 bhuna in a pan and steam the 🥦 cauliflower separately. Once the Ninja releases, blend and salt.*
 
 ---
 
@@ -60,9 +58,9 @@ tickInterval 30minute
 
 > **Note:** No soak for the 🫘 chickpeas. Halve the 🎃 squash, scoop the seeds and stringy cavity, cut into chunks but **leave the skin on** (it purées away and saves peeling) — scrub it first. Slice 🧅 onion, mince 🧄 garlic. Chill the 🥥 coconut milk can if you can, so the cream cap sets firm for skimming.
 
-1. **Pressure-cook the chickpeas + squash together.** Put the 🫘 chickpeas in the Ninja with ~1.2 L 💧 water (plain — **no salt, no acid**; both stall bean softening). Set the rack/basket above the water line and pile the 🎃 squash chunks in it — the second layer steams while the chickpeas boil. Seal — **high pressure, 38 min, natural release.** Reserve the chickpea liquor.
+1. **Pressure-cook the chickpeas + squash together.** Put the 🫘 chickpeas in the Ninja with ~1.2 L **plain** 💧 water — **all the seasoning comes later** (salt and acid both stall bean softening). Set the rack/basket above the water line and pile the 🎃 squash chunks in it — the second layer steams while the chickpeas boil. Seal — **high pressure, 38 min, natural release.** Reserve the chickpea liquor.
 
-2. **Build the coconut bhuna.** Skim the solid 🥥 cream cap off the can and melt it in a pan over **medium** (coconut fat has a lower smoke point than oil — don't rush it). Soften the 🧅 onion, 🧄 garlic and 🫚 ground ginger in it until sweet. Add the 🍅 tomato purée, 🍛 mild curry powder and 🌼 turmeric and **fry until the paste darkens from bright to brick-red** and smells deep-cooked — that bhuna is the umami anchor (the fat-soluble spice and curcumin bloom into the coconut fat). Splash in a little cooking liquor if it catches.
+2. **Build the coconut bhuna.** Skim the solid 🥥 cream cap off the can and melt it in a pan over **medium**, giving it time (coconut fat has a lower smoke point than oil). Soften the 🧅 onion, 🧄 garlic and 🫚 ground ginger in it until sweet. Add the 🍅 tomato purée, 🍛 mild curry powder and 🌼 turmeric and **fry until the paste darkens from bright to brick-red** and smells deep-cooked — that bhuna is the umami anchor (the fat-soluble spice and curcumin bloom into the coconut fat). Splash in a little cooking liquor if it catches.
 
 3. **Steam the cauliflower separately.** 🥦 Cauliflower to crisp-tender in a stovetop steamer (or air-fry for a roasted edge). Hold — it's served **alongside**, not in the soup.
 

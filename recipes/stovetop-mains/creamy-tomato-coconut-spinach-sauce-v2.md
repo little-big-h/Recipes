@@ -38,17 +38,15 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Wok/Pan
-    Bhuna tomato paste :wok-pan-bhuna-tomato-paste, 0:00, 2m
-    Bloom spices+cinnamon :wok-pan-bloom-spices-cinnamon, 0:02, 1m
-    Coconut milk simmer :wok-pan-coconut-milk-simmer, 0:03, 5m
-    Wilt spinach :wok-pan-wilt-spinach, 0:08, 2m
-    Off heat - tofu+shiitake+nutmeg :wok-pan-off-heat-tofu-shiitake-nutme, 0:10, 1m
+    Bhuna tomato paste :active, wok-pan-bhuna-tomato-paste, 0:00, 2m
+    Bloom spices+cinnamon :active, wok-pan-bloom-spices-cinnamon, 0:02, 1m
+    Coconut milk simmer :done, wok-pan-coconut-milk-simmer, 0:03, 5m
+    Wilt spinach :active, wok-pan-wilt-spinach, 0:08, 2m
+    Off heat - tofu+shiitake+nutmeg :active, wok-pan-off-heat-tofu-shiitake-nutme, 0:10, 1m
     Sauce ready :milestone, sync-sauce-ready, 0:11, 0m
     section Blender
-    Blend tofu smooth :blender-blend-tofu-smooth, 0:00, 1m
+    Blend tofu smooth :active, blender-blend-tofu-smooth, 0:00, 1m
 ```
-
-*Same ~11 min shape as v1 — the three additions slot into existing steps rather than adding new ones: cinnamon joins the spice bloom, shiitake powder and nutmeg join the off-heat tofu stir.*
 
 ---
 

@@ -39,27 +39,25 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Oven
-    Preheat 200C :oven-preheat-200c, 0:00, 10m
-    Roast squash :oven-roast-squash, 0:10, 25m
-    Blind bake crust 180C :oven-blind-bake-crust-180c, 0:40, 18m
-    Egg-wash seal :oven-egg-wash-seal, 0:58, 3m
+    Preheat 200C :done, oven-preheat-200c, 0:00, 10m
+    Roast squash :done, oven-roast-squash, 0:10, 25m
+    Blind bake crust 180C :done, oven-blind-bake-crust-180c, 0:40, 18m
+    Egg-wash seal :done, oven-egg-wash-seal, 0:58, 3m
     Sealed :milestone, sync-sealed, 1:01, 0m
-    Bake quiche 170C - deep tin :oven-bake-quiche-170c-deep-tin, 1:05, 60m
+    Bake quiche 170C - deep tin :done, oven-bake-quiche-170c-deep-tin, 1:05, 60m
     Rest then serve :milestone, sync-rest-then-serve, 2:15, 0m
     section Hob (onion)
-    Microwave onion :hob-onion-microwave-onion, 0:12, 8m
-    Reduce liquor then caramelise :hob-onion-reduce-liquor-then-caramelis, 0:20, 14m
+    Microwave onion :done, hob-onion-microwave-onion, 0:12, 8m
+    Reduce liquor then caramelise :active, hob-onion-reduce-liquor-then-caramelis, 0:20, 14m
     section Prep (crust)
-    Toast oat flour :prep-crust-toast-oat-flour, 0:00, 8m
-    Rice-flour paste - cool :prep-crust-rice-flour-paste-cool, 0:08, 4m
-    Rub oil in - paste - milk - press - rest :prep-crust-rub-oil-in-paste-milk-press, 0:28, 10m
+    Toast oat flour :active, prep-crust-toast-oat-flour, 0:00, 8m
+    Rice-flour paste - cool :done, prep-crust-rice-flour-paste-cool, 0:08, 4m
+    Rub oil in - paste - milk - press - rest :active, prep-crust-rub-oil-in-paste-milk-press, 0:28, 10m
     Crust in :milestone, sync-crust-in, 0:38, 0m
     section Blender
-    Blend custard smooth :blender-blend-custard-smooth, 0:58, 5m
+    Blend custard smooth :active, blender-blend-custard-smooth, 0:58, 5m
     Filling in :milestone, sync-filling-in, 1:05, 0m
 ```
-
-*~135 min including a rest, in the deep springform. The oven does four jobs back to back: roast the 🎃 squash, blind bake the crust, set the 🥚 egg-wash seal, bake the quiche. The 🧅 onion caramelises on the hob in parallel — its liquor reduced to a glaze first — and the 🌾 oat flour gets toasted (plus the 🍚 rice-flour paste made and cooled) at the very start while the oven comes up. In a shallow tart tin the final bake is ~40 min rather than 60, so the whole thing lands nearer 115 min.*
 
 ---
 
@@ -69,25 +67,23 @@ tickInterval 30minute
 >
 > ⚠ **Tin: 24 cm × 7 cm springform** (as cooked), or a 28 × 4 cm loose-bottomed tart tin. The filling comes to ~1660 ml once the squash has roasted down and the onion caramelised. A 24 × 7 cm springform holds ~2610 ml — only ~64 % full, no overflow risk. **A 25 × 4 cm tin (~1510 ml) will overflow**, and a 23 cm one badly so. **In the deep springform the filling stands ~4 cm rather than ~2.5 cm, so the bake is longer — see step 7.** Bring the crust up ~5 cm, just proud of the filling line, not the full 7. **Line the springform base with parchment and stand it on a tray**: the base is a press-fit, not a seal, and thin custard finds hairline cracks.
 
-1. **Toast the oat flour, and make the paste.** 🌾 Oat flour in a dry pan over medium, stirring, ~5 min until it smells nutty and darkens a shade — the single biggest flavour step; untoasted oat flour tastes pasty. Cool it. Then **whisk 35 g of the 🍚 glutinous rice flour into ~85 ml boiling 💧 water** until it thickens to a stiff, sticky paste, and leave it to cool. *(Pre-gelatinising the starch is what makes it adhesive — this paste is the crust's main binder, doing the job the missing fat would have done.)*
+1. **Toast the oat flour, and make the paste.** 🌾 Oat flour in a dry pan over medium, stirring, ~5 min until it smells nutty and darkens a shade. Cool it. Then **whisk 35 g of the 🍚 glutinous rice flour into ~85 ml boiling 💧 water** until it thickens to a stiff, sticky paste, and leave it to cool.
 
-2. **Roast the squash.** 🎃 Squash **spread over two trays** — 760 g crowded onto one will steam rather than roast, and you want the browned edges. **200 °C, ~25 min** until soft with caramelised edges. **Do not boil it** — boiled squash carries water into the custard and makes it weep.
+2. **Roast the squash.** 🎃 Squash **spread over two trays** — 760 g crowded onto one steams rather than roasts. **200 °C, ~25 min** until soft with caramelised edges.
 
-3. **Caramelise the onion.** 🧅 Onion in a covered bowl with a pinch of 🧂 salt, **microwave 8–10 min**, stirring once, until properly translucent. **Don't drain the liquor away — tip it into the pan on its own and boil it down to a syrup first, then add the onions.** That liquid is dissolved onion sugars and flavour; reducing it concentrates them into a glaze instead of binning them, while still driving off the water that would otherwise steam the onions. ⚠ Watch the last 30 seconds — while water remains the pan sits near 100 °C, but the moment it's gone the concentrated sugars catch fast, so drop the heat as it turns syrupy. Then oil lightly and brown the 🧅 onions in the glaze ~10 min until genuinely dark. *(Microwave softens, pan browns — the split that makes this fast.)*
+3. **Caramelise the onion.** 🧅 Onion in a covered bowl with a pinch of 🧂 salt, **microwave 8–10 min**, stirring once, until properly translucent. **Keep the liquor — tip it into the pan on its own and boil it down to a syrup first, then add the onions.** ⚠ Watch the last 30 seconds: the moment the water has gone the concentrated sugars catch fast, so drop the heat as it turns syrupy. Then oil lightly and brown the 🧅 onions in the glaze ~10 min until genuinely dark.
 
-4. **Make the crust — oil first, then paste, then milk.** Combine the toasted 🌾 oat flour, 🌱 quinoa flakes, 💪 vital wheat gluten, the remaining 20 g dry 🍚 glutinous rice flour and 2.5 g 🧂 salt. **Rub the 🥑 oil through the dry mix first**, until it looks like damp sand — coating the gluten in fat still matters, there's just less of it to go round. Work in the cooled 🍚 rice-flour paste, then add 🥛 milk (~60 ml) a splash at a time until it just comes together. Don't knead.
+4. **Make the crust — oil first, then paste, then milk.** Combine the toasted 🌾 oat flour, 🌱 quinoa flakes, 💪 vital wheat gluten, the remaining 20 g dry 🍚 glutinous rice flour and 2.5 g 🧂 salt. **Rub the 🥑 oil through the dry mix first**, until it looks like damp sand. Work in the cooled 🍚 rice-flour paste, then add 🥛 milk (~60 ml) a splash at a time until it just comes together. **Stop there** — it needs only enough working to hold.
 
-5. **Press, rest, blind bake with beans, then seal.** Press into the tin, up the sides. **Rest 10 min** — oat flour and 🌱 quinoa flakes both keep absorbing, and with less oil the dough is stiffer, so judge hydration *after* the rest and patch cracks then. Prick the base all over with a fork. Line with crumpled parchment and **fill with baking beans, banked right up the sides** — with 55 g of 💪 gluten in the dough the crust will otherwise **shrink down the walls** as the protein sets. **Blind bake 180 °C, 12 min → lift out beans and parchment → back in 6 min** so the base actually dries (leave the beans in throughout and it steams under them). Then **brush the hot shell with beaten 🥚 egg and return it for 3 min** until the film sets glossy. *(The seal is not optional in the low-fat version — fat was the waterproofing, and without it the wet custard soaks straight into the crust.)*
+5. **Press, rest, blind bake with beans, then seal.** Press into the tin, up the sides. **Rest 10 min**, then judge hydration and patch cracks. Prick the base all over with a fork. Line with crumpled parchment and **fill with baking beans, banked right up the sides**. **Blind bake 180 °C, 12 min → lift out beans and parchment → back in 6 min** — ⚠ the beans must come out, or the base steams under them. Then **brush the hot shell with beaten 🥚 egg and return it for 3 min** until the film sets glossy. ⚠ **Beans: this tin needs 900 g–1 kg** and retail packs are 500 g — ceramic ones against the sides, dried chickpeas, butter beans or rice bulking out the middle; jar them for baking afterwards, as they will not cook properly again.
 
 ![Blind-baking the shell](img/blind-bake.png)
 
-*Cross-section through the tin at each stage — grey = tin, gold band = crust. Panels 2→3 are the pair that matter: the beans hold the walls, then come **out** so the base can dry; panel 4's thin yellow line is the egg seal standing in for the fat that was removed.*
+*Cross-section through the tin at each stage — grey = tin, gold band = crust; panel 4's thin yellow line is the egg seal.*
 
-> 🫘 **Short of beans?** Almost certainly, in this tin. A shallow 25 cm tart tin wants ~700 g; a **24 × 7 cm springform with the crust up 5 cm needs nearer 900 g–1 kg** to bank the walls properly, and retail packs are 500 g. Ceramic beans have no magic — they're just dense, dry weight. **Put the ceramic ones against the sides where the shrinkage happens and bulk out the middle with dried chickpeas, butter beans or rice** from the pantry. Keep them in a jar marked for baking afterwards; they dry out and won't cook properly again.
+6. **Blend the custard.** Blend the 🥚 eggs, 🥛 milk, 🧊 cottage cheese, remaining 30 g 🍚 glutinous rice flour, 🍶 white miso, 🍄 mushroom powder, 🌿 sage, 3 g 🧂 salt and plenty of black pepper until completely smooth. **Blend the 🧊 cottage cheese right out — the curds have to disappear completely.**
 
-6. **Blend the custard.** Blend the 🥚 eggs, 🥛 milk, 🧊 cottage cheese, remaining 30 g 🍚 glutinous rice flour, 🍶 white miso, 🍄 mushroom powder, 🌿 sage, 3 g 🧂 salt and plenty of black pepper until completely smooth. **The 🧊 cottage cheese must be blended smooth — never leave visible curds** (the standing rule, same as for silken tofu).
-
-7. **Fill and bake.** Scatter the roasted 🎃 squash and caramelised 🧅 onion over the blind-baked crust, pour the custard over, and bake until just set with a faint wobble at the centre — a 5 cm circle that moves as a unit, not like liquid. **Shallow tart tin (~2.5 cm of filling): 180 °C, ~40 min. Deep 24 cm springform (~4 cm of filling): 170 °C, 55–65 min** — custard sets outside-in, so a deeper one needs longer, and the lower temperature stops the top colouring before the middle is done. It firms up further as it cools.
+7. **Fill and bake.** Scatter the roasted 🎃 squash and caramelised 🧅 onion over the blind-baked crust, pour the custard over, and bake until just set with a faint wobble at the centre — a 5 cm circle that moves as a unit, not like liquid. **Shallow tart tin (~2.5 cm of filling): 180 °C, ~40 min. Deep 24 cm springform (~4 cm of filling): 170 °C, 55–65 min.** It firms up further as it cools.
 
 8. **Rest 10 min before cutting** — a hot quiche slumps.
 
@@ -196,6 +192,19 @@ Export["blind-bake.pdf", plot]
 - **Roast the squash, never boil it.** Same rule as the chickpea–butternut soup: roasting concentrates the sugar and, critically here, keeps water out of a custard that would otherwise weep. Skin comes off for this one (unlike the soup) since nothing is blended and skin would read as tough flecks.
 - **Salt restrained on purpose.** Only 4 g is added; 🧊 cottage cheese (~1.5 g), 🍶 miso and 🥚 eggs bring the total to 7.6 g (~1.0 g/slice). Season the custard by taste before it goes in — you can't adjust once it's baked.
 - **Clears every family flag.** No chilli, no smoke, no cooked peppers, no in-pot acid; creamy, mild and sweet-leaning from the squash and caramelised onion — the register that put Jannes at the top of his range on the chickpea–butternut soup. 🌿 Sage + squash + onion is the same autumnal trio as the white bean soup.
+
+### Why the method says what it says
+
+- **Toasting the 🌾 oat flour is the single biggest flavour step** — untoasted oat flour tastes pasty.
+- **Pre-gelatinising the 🍚 rice-flour paste is what makes it adhesive**, and that paste is the crust's main binder, doing the job the missing fat would have done.
+- **Two trays for the 🎃 squash, and never boiled.** A crowded tray steams instead of browning, and the browned edges are wanted; boiled squash carries water into the custard and makes it weep.
+- **🧅 The onion liquor is reduced rather than drained.** That liquid is dissolved onion sugars and flavour, and reducing it concentrates them into a glaze instead of binning them, while still driving off the water that would otherwise steam the onions. ⚠ While water remains the pan sits near 100 °C, which is why the sugars only catch in the last 30 seconds. **Microwave softens, pan browns** — the split that makes this fast.
+- **🥑 Oil through the dry mix before any liquid.** Coating the gluten in fat still matters, there is just less of it to go round.
+- **The 10-minute rest before pressing** is because oat flour and 🌱 quinoa flakes both keep absorbing, and with less oil the dough is stiffer — so hydration is judged *after* the rest.
+- **The beans are banked up the sides** because with 55 g of 💪 gluten in the dough the crust otherwise **shrinks down the walls** as the protein sets. Ceramic beans have no magic — they are just dense, dry weight — so the ceramic ones go where the shrinkage is and cheap pulses fill the middle. A shallow 25 cm tart tin wants ~700 g; the 24 × 7 cm springform with the crust up 5 cm needs nearer 900 g–1 kg.
+- **The 🥚 egg-wash seal is not optional in the low-fat version** — fat was the waterproofing, and without it the wet custard soaks straight into the crust. In the diagram, panels 2→3 are the pair that matter: the beans hold the walls, then come **out** so the base can dry.
+- **Why a deep tin bakes longer and cooler.** Custard sets outside-in, so a deeper one needs longer, and the lower temperature stops the top colouring before the middle is done.
+- **The 10-minute rest before cutting** is because a hot quiche slumps.
 
 ---
 

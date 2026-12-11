@@ -40,18 +40,18 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Prep
-    Chop squash :prep-chop-squash, 0:00, 10m
-    Onion + garlic + ginger :prep-onion-garlic-ginger, 0:00, 8m
+    Chop squash :active, prep-chop-squash, 0:00, 10m
+    Onion + garlic + ginger :active, prep-onion-garlic-ginger, 0:00, 8m
     section Ninja
-    Saute onion + garlic :ninja-saute-onion-garlic, 0:05, 6m
-    Bloom ginger + paprika :ninja-bloom-ginger-paprika, 0:11, 1m
-    Heat-up + pressure 10 min :ninja-heat-up-pressure-10-min, 0:12, 45m
-    Delayed release :ninja-delayed-release, 0:57, 10m
+    Saute onion + garlic :active, ninja-saute-onion-garlic, 0:05, 6m
+    Bloom ginger + paprika :active, ninja-bloom-ginger-paprika, 0:11, 1m
+    Heat-up + pressure 10 min :done, ninja-heat-up-pressure-10-min, 0:12, 45m
+    Delayed release :done, ninja-delayed-release, 0:57, 10m
     Release + blend :milestone, sync-release-blend, 0:57, 0m
-    Stir in beans, warm :ninja-stir-in-beans-warm, 1:07, 6m
-    Miso + tamarind :ninja-miso-tamarind, 1:13, 2m
+    Stir in beans, warm :active, ninja-stir-in-beans-warm, 1:07, 6m
+    Miso + tamarind :done, ninja-miso-tamarind, 1:13, 2m
     section Blender
-    Blend 2 tins + liquid :blender-blend-2-tins-liquid, 0:57, 6m
+    Blend 2 tins + liquid :active, blender-blend-2-tins-liquid, 0:57, 6m
 ```
 
 ---
@@ -70,7 +70,7 @@ tickInterval 15minute
 
 5. (~67 min, after release) Stir blended 🫘 beans and whole drained 🫘 beans into the pot. Switch to sauté mode and warm through 5–6 minutes.
 
-6. (~73 min) Dissolve 🫙 white miso and 🥭 tamarind paste in a ladle of hot soup, stir back in. Taste and adjust — tamarind for acidity, 🧂 salt for seasoning. **Do not boil after this point** (miso).
+6. (~73 min) Dissolve 🫙 white miso and 🥭 tamarind paste in a ladle of hot soup, stir back in. Taste and adjust — tamarind for acidity, 🧂 salt for seasoning. **Hold it at a gentle steam from here, below a boil** (miso).
 
 ---
 

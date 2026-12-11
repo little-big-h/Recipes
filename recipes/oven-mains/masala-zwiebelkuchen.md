@@ -73,25 +73,23 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Dough
-    Autolyse :dough-autolyse, 0:00, 30m
-    Add yeast, salt, oil, knead :dough-add-yeast-salt-oil-knead, 0:30, 12m
-    Rise :dough-rise, 0:42, 78m
+    Autolyse :done, dough-autolyse, 0:00, 30m
+    Add yeast, salt, oil, knead :active, dough-add-yeast-salt-oil-knead, 0:30, 12m
+    Rise :done, dough-rise, 0:42, 78m
     section Wok
-    Tadka, then sweat onions pale :wok-tadka-then-sweat-onions-pale, 0:55, 40m
-    Amchur in late :wok-amchur-in-late, 1:35, 5m
+    Tadka, then sweat onions pale :active, wok-tadka-then-sweat-onions-pale, 0:55, 40m
+    Amchur in late :active, wok-amchur-in-late, 1:35, 5m
     section Oven
-    Tofu + king oyster, dry then brown :oven-tofu-king-oyster-dry-then-br, 1:00, 40m
+    Tofu + king oyster, dry then brown :done, oven-tofu-king-oyster-dry-then-br, 1:00, 40m
     Toppings ready :milestone, sync-toppings-ready, 1:40, 0m
-    Pre-bake base 220 C fan :oven-pre-bake-base-220-c-fan, 2:08, 12m
+    Pre-bake base 220 C fan :done, oven-pre-bake-base-220-c-fan, 2:08, 12m
     Base pre-baked :milestone, sync-base-pre-baked, 2:20, 0m
-    Bake 200 C fan :oven-bake-200-c-fan, 2:30, 40m
+    Bake 200 C fan :done, oven-bake-200-c-fan, 2:30, 40m
     Serve :milestone, sync-serve, 3:10, 0m
     section Assembly
-    Press base, 2 cm rim :assembly-press-base-2-cm-rim, 2:00, 8m
-    Layer, pour custard, cumin on top :assembly-layer-pour-custard-cumin-on, 2:20, 10m
+    Press base, 2 cm rim :active, assembly-press-base-2-cm-rim, 2:00, 8m
+    Layer, pour custard, cumin on top :active, assembly-layer-pour-custard-cumin-on, 2:20, 10m
 ```
-
-**Four tracks, and the schedule only works because they overlap.** The dough's 78-minute rise is when the onions sweat and the tofu and mushroom brown. Run as a sequence this is over four hours; run as four tracks it is **190 minutes, about 80 of them active**.
 
 ---
 
@@ -100,43 +98,29 @@ tickInterval 30minute
 ### 1. Dough — start first, it gates everything
 
 1. **Autolyse.** Mix the 🫓 atta and ~230 ml warm 💧 alone. Rest **30 minutes**. No yeast, no salt, no oil yet.
-   > The highest-value step in this dough and it costs only clock time. The bran hydrates and softens so its edges cut less gluten, and gluten develops without kneading.
-2. Add 🫧 yeast, 🧂 **6 g** salt, 💪 16 g vital wheat gluten and 🥑 32 g oil. Knead to a smooth, slightly tacky dough. **Judge the water by feel** — atta's chakki-damaged starch is unusually thirsty and 230 ml is a starting point, not a target.
+2. Add 🫧 yeast, 🧂 **6 g** salt, 💪 16 g vital wheat gluten and 🥑 32 g oil. Knead to a smooth, slightly tacky dough. **Judge the water by feel** — atta is unusually thirsty and 230 ml is a starting point, not a target.
 3. Rise until roughly doubled, about **80 minutes**.
 
 ### 2. Onions — small wok
 
 4. **Tadka:** bloom 🌰 4 g cumin, 🌼 mustard and 🌿 fennel in 🥑 15 g oil until the seeds pop. Then 🫚 ginger, then 🌻 turmeric.
-5. 🧅 Onions in on top of that, with 🧀 **15 g** nooch, 🍄‍🟫 shiitake powder and 🧂 **14 g** salt. **Sweat soft with no colour.**
-   > ⚠⚠ **14 g of salt on 1201 g of onion draws water out faster than v1 did.** The onions release liquid sooner and more of it. **Sweat until that liquid has gone again, not just until they are soft** — otherwise the extra water lands in the custard. Expect the yield slightly under v1's 1550 g, not over.
-   > ⚠⚠ **Taste the onion layer before the custard goes on.** 15 g of nooch beside 4 g of shiitake powder will read stronger than the 3× increase suggests — see **Before you start**. Pulling back is possible at this point and impossible after assembly.
-   > ⚠ **Pale, not caramelised.** Zwiebelkuchen onion is juicy and pale. Browning collapses 1201 g to a fraction and buries the spices under sweetness. This is the opposite of the 26-10 butter masala, where caramelising was right.
-6. 🥭 **12 g amchur in at the very end.** It is a dried fruit powder and long dry heat dulls it and pushes it bitter.
-   > ⚠⚠ **At 12 g the acid now matters to the custard, where 5 g did not.** Amchur is roughly 15% citric acid, so this is ~1.8 g of acid, and soy protein flocculates near pH 4.5. **The amchur stays on the onions and never goes into the custard — and the onion layer must be off the heat and no longer steaming when the custard is poured.** Hot acidic onion plus soya-milk custard is how this curdles.
+5. 🧅 Onions in on top of that, with 🧀 **15 g** nooch, 🍄‍🟫 shiitake powder and 🧂 **14 g** salt. **Sweat soft with no colour** — ⚠ **pale, not caramelised.** ⚠ **Sweat until the released liquid has gone again, not just until they are soft** — otherwise it lands in the custard. ⚠ **Taste the onion layer here**; pulling the 🧀 nooch back is impossible after assembly.
+6. 🥭 **12 g amchur in at the very end.** ⚠ **It stays on the onions and never goes into the custard**, and the onion layer must be **off the heat and no longer steaming** when the custard is poured.
 
 ### 3. Speck layer — oven
 
-7. 🍄 King oyster and 🍄‍🟫 shiitake caps in 8 mm dice, **browned hard and dry.** Oil (🥑 10 g) only once the surfaces have gone matte. The two can share a tray — both are mushroom and shed water similarly — but **shiitake caps are thinner and colour first, so pull them when they are done** rather than waiting for the king oyster.
-   > ⚠ **Shiitake caps only.** The stems stay woody through a bake. Bag them for the freezer, where they are the dashi ingredient.
-   > ⚠⚠ **This layer was 200 g tau kwa + 250 g king oyster until 07-11-2026.** Only silken tofu was in the house on the day, and silken cannot do this job at all — at roughly 90% water and set with GDL, 8 mm cubes collapse the moment they meet a hot pan. **Mushroom took the whole layer rather than tofu taking a larger share**, because the tofu was there for discrete pieces and the mushroom for chew, and a layer that is mostly pale wet cubes is the exact failure the two-component substitution existed to avoid.
-   > Bare preheated metal, **not paper and not a rack** — see `../../docs/TECHNIQUES.md`.
+7. 🍄 King oyster and 🍄‍🟫 **shiitake caps only** in 8 mm dice, **browned hard and dry** on **bare preheated metal — not paper and not a rack.** 🥑 10 g oil only once the surfaces have gone matte. The two can share a tray, but **shiitake caps colour first, so pull them when they are done** rather than waiting for the king oyster. ⚠ **The 🍄‍🟫 stems stay woody through a bake** — bag them for the freezer.
 
 ### 4. Base
 
 8. Press the dough thin into the tray with a **2 cm rim**. **The tray is 40 × 30 cm**, measured 2026-11-07.
-9. **Pre-bake 12 minutes at 220 °C, convection with fan.** Not traditional, and necessary: a thin base under a wet topping goes soggy underneath, and a square that cannot be picked up by hand is useless at a buffet. 12 rather than 10 because wholemeal is more porous and lets topping moisture through faster.
+9. **Pre-bake 12 minutes at 220 °C, convection with fan.**
 
 ### 5. Custard and assembly
 
-10. **Slake** 🥔 11 g potato starch into a little cold 🥛 soya milk, then whisk in the rest of the milk and the 🥚 eggs. Dropped in dry it lumps.
-    > ⚠ **11 g, not the 15 g the plan specified for corn flour.** Potato starch thickens roughly **1.3× as hard per gram**. It was the only starch in the house on 07-11-2026, and it satisfies the zero-white-flour rule the same way corn flour does — potato, not wheat.
-    > ⚠ Potato starch's weakness is that it peaks fast and then **thins under prolonged heat**, where corn starch holds. That barely matters here: the three 🥚 are the primary setting agent and the starch is a supporting binder. In a stovetop sauce held at a simmer it would matter a great deal.
-    > ⚠ Costed in the `.foodnoms` against the SR Legacy **cornstarch** record. Both are over 99% pure starch so the swap is nutritionally immaterial at 11 g, and the branded potato starch records are sparse and look label-rounded.
-    > ⚠ **No acid in the custard.** Soy protein flocculates near pH 4.5. The dish's acid is the 🥭 amchur in the onions, deliberately.
+10. **Slake** 🥔 11 g potato starch into a little cold 🥛 soya milk, then whisk in the rest of the milk and the 🥚 eggs. ⚠ **Dropped in dry it lumps.** ⚠ **No acid in the custard.**
 11. Onions over the base, then the browned 🍄 and 🍄‍🟫, then pour the custard over.
-12. 🌰 **10.5 g whole cumin scattered on top, and nothing else** *(the spec said 2 g — Holger went all out)*. This is the whole joke and it has to be seen.
-    > ⚠⚠ **This is the only raised seasoning that cannot be avoided on a plate.** Salt, nooch and amchur all live in the onion layer and could in principle be served around; the top scatter is uniform and visible. **Lara is flagged against assertive cumin** (2026-06-06 — she called a chilli-free pinto soup spicy, which Anja attributed to doubled cumin), and whole seeds on top are the most assertive form there is, bitten directly rather than met dispersed.
-    > **If repeating: scatter two-thirds of the tray and leave a corner plain.** It costs nothing and preserves the build-your-own escape that let Lara skip the squash and Jannes the sweet potato on 10-11, both still scoring in their band.
+12. 🌰 **10.5 g whole cumin scattered on top, and nothing else.** ⚠ **Scatter two-thirds of the tray and leave a corner plain.**
 
 ### 6. Bake
 
@@ -195,6 +179,22 @@ tickInterval 30minute
 - **1316 g of onion is not a typo.** The onion volume is the body of the dish, and a thin onion layer is the most common way this bake fails.
 - **Zero white flour is a rule.** If the base comes out crumbly the ladder is: more gluten (15 → 25 g), then less oil (fat shortens dough, so cutting it helps), then a thicker base, then an egg in the dough. Sifting out the bran is not on the ladder — that is making white flour by hand.
 - **Considered and rejected:** chestnuts, sumac, lemongrass and makrut lime leaves, and ordinary wholemeal in place of atta. Each with reasoning in the design doc, so none of them gets re-proposed.
+
+### Why the method says what it says
+
+**🫓 Step 1 — the autolyse is the highest-value step in this dough and it costs only clock time.** The bran hydrates and softens so its edges cut less gluten, and gluten develops without kneading. The thirst in step 2 is atta's **chakki-damaged starch**.
+
+**🧅 Step 5 — pale, and why the sweat has to be taken further than v1's.** Zwiebelkuchen onion is juicy and pale; browning collapses 1201 g to a fraction and buries the spices under sweetness. This is the opposite of the 26-10 butter masala, where caramelising was right. ⚠⚠ **14 g of salt on 1201 g of onion draws water out faster than v1's 5 g did** — the onions release liquid sooner and more of it, so stopping at *soft* rather than at *dry* leaves that water to land in the custard. The expectation written before the cook was a yield slightly **under** v1's 1550 g; it came out 505 g **over**, and the yield note under Nutrition is where that is argued out. The nooch taste-check is observation 62: **15 g of 🧀 nooch beside 4 g of 🍄‍🟫 shiitake powder reads stronger than the 3× increase suggests**, because glutamate and guanylate multiply — see **Before you start**.
+
+**🥭 Step 6 — amchur late, and kept out of the custard.** It is a dried fruit powder and long dry heat dulls it and pushes it bitter, which is why it goes in at the very end. ⚠⚠ **At 12 g the acid matters to the custard, where 5 g did not:** amchur is roughly 15% citric acid, so this is ~1.8 g of acid, and soy protein flocculates near pH 4.5. **Hot acidic onion plus soya-milk custard is how this curdles.**
+
+**🍄 Step 7 — why the Speck layer is all mushroom, and why bare metal.** ⚠⚠ **This layer was 200 g tau kwa + 250 g king oyster until 07-11-2026.** Only silken tofu was in the house on the day, and silken cannot do this job at all — at roughly 90% water and set with GDL, 8 mm cubes collapse the moment they meet a hot pan. **Mushroom took the whole layer rather than tofu taking a larger share**, because the tofu was there for discrete pieces and the mushroom for chew, and a layer that is mostly pale wet cubes is the exact failure the two-component substitution existed to avoid. The 🍄‍🟫 stems are the dashi ingredient in the freezer. Bare preheated metal rather than paper or a rack: see `../../docs/TECHNIQUES.md`.
+
+**Step 9 — the pre-bake is not traditional and is necessary.** A thin base under a wet topping goes soggy underneath, and a square that cannot be picked up by hand is useless at a buffet. **12 minutes rather than 10 because wholemeal is more porous** and lets topping moisture through faster.
+
+**🥔 Step 10 — the starch, and why there is no acid in the custard.** ⚠ **11 g, not the 15 g the plan specified for corn flour** — potato starch thickens roughly **1.3× as hard per gram**. It was the only starch in the house on 07-11-2026, and it satisfies the zero-white-flour rule the same way corn flour does: potato, not wheat. ⚠ Its weakness is that it peaks fast and then **thins under prolonged heat**, where corn starch holds; that barely matters here, because the three 🥚 are the primary setting agent and the starch is a supporting binder. In a stovetop sauce held at a simmer it would matter a great deal. ⚠ It is costed in the `.foodnoms` against the SR Legacy **cornstarch** record — both are over 99% pure starch, so the swap is nutritionally immaterial at 11 g, and the branded potato starch records are sparse and look label-rounded. ⚠ **No acid in the custard** because soy protein flocculates near pH 4.5; the dish's acid is the 🥭 amchur in the onions, deliberately.
+
+**🌰 Step 12 — the cumin scatter is the joke, and the plain corner is the escape.** *(The spec said 2 g; Holger went all out at 10.5 g.)* The Kümmel → Kreuzkümmel substitution has to be seen to read. ⚠⚠ **It is also the only raised seasoning that cannot be avoided on a plate** — salt, nooch and amchur all live in the onion layer and could in principle be served around, where the top scatter is uniform and visible. **Lara is flagged against assertive cumin** (2026-06-06 — she called a chilli-free pinto soup spicy, which Anja attributed to doubled cumin), and whole seeds on top are the most assertive form there is, bitten directly rather than met dispersed. Leaving a corner plain costs nothing and preserves the build-your-own escape that let Lara skip the squash and Jannes the sweet potato on 10-11, both still scoring in their band.
 
 ### Weigh-ins for the first cook
 

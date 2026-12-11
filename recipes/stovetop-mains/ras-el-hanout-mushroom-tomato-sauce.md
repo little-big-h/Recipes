@@ -35,24 +35,22 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Prep
-    Slice mushrooms :prep-slice-mushrooms, 0:00, 2m
-    Miso+capers off heat :prep-miso-capers-off-heat, 0:19, 1m
+    Slice mushrooms :active, prep-slice-mushrooms, 0:00, 2m
+    Miso+capers off heat :active, prep-miso-capers-off-heat, 0:19, 1m
     section Air fryer
-    Mushrooms dry-roast 220C+ :air-fryer-mushrooms-dry-roast-220c, 0:02, 12m
+    Mushrooms dry-roast 220C+ :done, air-fryer-mushrooms-dry-roast-220c, 0:02, 12m
     section Wok
-    Bloom garlic+ras el hanout :wok-bloom-garlic-ras-el-hanout, 0:02, 1m
-    Simmer tomato sauce :wok-simmer-tomato-sauce, 0:03, 11m
-    Add mushrooms, simmer together :wok-add-mushrooms-simmer-togethe, 0:14, 5m
+    Bloom garlic+ras el hanout :active, wok-bloom-garlic-ras-el-hanout, 0:02, 1m
+    Simmer tomato sauce :done, wok-simmer-tomato-sauce, 0:03, 11m
+    Add mushrooms, simmer together :done, wok-add-mushrooms-simmer-togethe, 0:14, 5m
     Mushrooms into sauce :milestone, sync-mushrooms-into-sauce, 0:14, 0m
 ```
-
-*Mushrooms dry-roast in the air fryer (~12 min, high heat or grill mode) while the tomato sauce blooms and simmers in the wok — two devices running in parallel, not sequential. They meet at minute 14 and simmer together briefly to marry, then off heat for the miso and capers. ~20 min for the sauce; tofu and barley reheat separately, timed to be ready alongside.*
 
 ---
 
 ## Method
 
-> **No oil on the mushrooms.** They're going into a soup-like sauce, not eaten crisp on their own — plain dry heat drives off their water and browns them just as well, and skips a step. See Design notes for why oil isn't doing much for browning here anyway.
+> **No oil on the mushrooms.** Dry heat only.
 
 1. **Slice the 🍄 mushrooms flat.** ~4–6 mm slices, not quarters — more surface area means more of each piece actually browns rather than steaming on the inside. Especially matters if using grill mode: a flat slice lies flush against the element, a quarter only touches at a few points.
 2. **Dry-air-roast the mushrooms.** No oil, no salt needed yet. **High heat** — 220–240 °C air-fry, or grill mode if your unit has it (expect to flip partway on grill, since it's mostly one-directional radiant heat). **~10–12 min**, checking more often than you would at 200 °C — thin slices swing from browned to dried out fast at this heat. Some char on the edges is good here, not a flaw; it's headed into a sauce.

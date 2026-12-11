@@ -57,17 +57,17 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Prep
-    Chop veg + chickpeas :prep-chop-veg-chickpeas, 0:00, 10m
-    Chop broccoli :prep-chop-broccoli, 0:00, 15m
-    Bloom curry + blend sauce :prep-bloom-curry-blend-sauce, 0:05, 15m
+    Chop veg + chickpeas :active, prep-chop-veg-chickpeas, 0:00, 10m
+    Chop broccoli :active, prep-chop-broccoli, 0:00, 15m
+    Bloom curry + blend sauce :active, prep-bloom-curry-blend-sauce, 0:05, 15m
     section Ninja
-    Air fry carrots, onions, garlic, chickpeas :ninja-air-fry-carrots-onions-garli, 0:10, 20m
+    Air fry carrots, onions, garlic, chickpeas :active, ninja-air-fry-carrots-onions-garli, 0:10, 20m
     Air fry done :milestone, sync-air-fry-done, 0:30, 0m
     section Oven
-    Bake with broccoli-sauce :oven-bake-with-broccoli-sauce, 0:32, 13m
-    + Cherry tomatoes :oven-cherry-tomatoes, 0:45, 10m
+    Bake with broccoli-sauce :done, oven-bake-with-broccoli-sauce, 0:32, 13m
+    + Cherry tomatoes :done, oven-cherry-tomatoes, 0:45, 10m
     Add tomatoes :milestone, sync-add-tomatoes, 0:45, 0m
-    Lemon + rest :oven-lemon-rest, 0:55, 3m
+    Lemon + rest :done, oven-lemon-rest, 0:55, 3m
 ```
 
 ---

@@ -47,17 +47,17 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Grain
-    Cook buckwheat :grain-cook-buckwheat, 0:00, 20m
+    Cook buckwheat :active, grain-cook-buckwheat, 0:00, 20m
     section Wok
-    Dry-roast the besan :wok-dry-roast-the-besan, 0:20, 6m
-    Shred and dry-cook king oyster :wok-shred-and-dry-cook-king-oyst, 0:26, 26m
-    Brown onion and garlic :wok-brown-onion-and-garlic, 0:52, 16m
+    Dry-roast the besan :done, wok-dry-roast-the-besan, 0:20, 6m
+    Shred and dry-cook king oyster :active, wok-shred-and-dry-cook-king-oyst, 0:26, 26m
+    Brown onion and garlic :active, wok-brown-onion-and-garlic, 0:52, 16m
     Components ready :milestone, sync-components-ready, 1:08, 0m
     section Mix
-    Mash a third, fold, form :mix-mash-a-third-fold-form, 1:10, 10m
-    Chill, overnight is better :mix-chill-overnight-is-better, 1:20, 60m
+    Mash a third, fold, form :active, mix-mash-a-third-fold-form, 1:10, 10m
+    Chill, overnight is better :done, mix-chill-overnight-is-better, 1:20, 60m
     Into the pan :milestone, sync-into-the-pan, 2:21, 0m
-    Fry, one flip :mix-fry-one-flip, 2:22, 20m
+    Fry, one flip :active, mix-fry-one-flip, 2:22, 20m
 ```
 
 ---
@@ -66,35 +66,23 @@ tickInterval 30minute
 
 ### 1. Grain
 
-1. 🌾 **Cook the 200 g of kasha** in ~350 ml water. **Mash a third of it while it is still steaming** (step 5), then **spread the lot out to cool.** Spreading matters twice over: it cools fast enough to be safe, and the retrogradation that firms it starts sooner.
-   > ⚠⚠ **Mash while hot — this is the one step order that matters.** Warm gelatinized starch smears readily; once it has cooled and begun to retrograde it resists, and a hand tool is not a blender. **Nothing is lost by mashing first**, because retrogradation then proceeds in the paste exactly as it does in the whole grains.
-   > ⚠ **Check whether your buckwheat is kasha or raw groats.** If raw, **dry-toast it before cooking** — that toasting is where most of the nutty flavour comes from, and it is the main thing the grain contributes besides bulk.
+1. 🌾 **Cook the 200 g of kasha** in ~350 ml water. ⚠ **Mash a third of it while it is still steaming** — potato masher or the back of a wooden spoon, in the mixing bowl; cooled grain resists. Then **spread the lot out to cool.** ⚠ If it is raw groats rather than kasha, **dry-toast it before cooking.**
 
 ### 2. Wok — three things in sequence, nothing washed between
 
 2. 🫘 **Dry-roast the besan first**, in the dry wok, until it smells nutty. Set aside and let it cool.
-   > It binds by **protein coagulation**, which is far more forgiving than gluten, and roasted it also tastes of something. **It is the only ingredient here doing structure and flavour at once**, which is why it is in the list rather than more gluten.
-3. 🍄 **Separate the stems from the caps.** **Shred the stems raw** — a fork dragged down the cut face, along the grain, working around the stem until it is all strands. **Slice the caps.** Then dry-cook the lot together: water released, water evaporated, browning. 🥑 **10 g of oil goes in only once the surfaces have gone matte.**
-   > ⚠⚠ **The stem is the pulling material, and it has to be shredded raw.** A king oyster stem is densely packed parallel hyphae, and that alignment is the grain a fork follows. **Cook it first and it softens and smears instead of separating** — the structure that makes the strands possible is the thing heat destroys.
-   > ⚠ **The caps have no grain.** They will not pull, so they are sliced and go in as a second texture. Nothing is wasted and nothing is forced. Full technique, and the table of which mushrooms pull and which do not: [`../../docs/TECHNIQUES.md`](../../docs/TECHNIQUES.md) → *King oyster — pulling*.
-   > ⚠ **Not dice, under any circumstances.** Strands give fibre and irregularity, which is what reads as texture in the finished patty. Dice gives recognisable mushroom pieces, which is the exact thing this design is built to avoid.
+3. 🍄 **Separate the stems from the caps.** ⚠ **Shred the stems RAW** — a fork dragged down the cut face, along the grain, working around the stem until it is all strands. ⚠ **Strands, never dice.** **Slice the caps.** Then dry-cook the lot together: water released, water evaporated, browning. 🥑 **10 g of oil only once the surfaces have gone matte.** ⚠ **Lower heat than for diced mushroom** — strands go from matte to scorched quickly.
 4. 🧅 🧄 **Onion and garlic into the same wok, browned**, picking up whatever the mushrooms left behind.
 
 ### 3. Mix
 
-5. **Fold the whole grains into the mashed third** — the mash itself was done hot in step 1, with a potato masher or the back of a wooden spoon, in the mixing bowl.
-   > ✅ **This is where most of the binding comes from.** Buckwheat is high in amylose and sets as *discrete grains* — it holds its own shape and not its neighbours'. Rupturing a fraction releases the gelatinized starch that makes the rest cohere. Same pattern as the corn soup's 400 charred / 700 blended / 400 whole.
-   > ✅ **A masher, not a blender, and this is a correction rather than a concession.** The binding starch is released by **compression** just as well as by shear — it is the same mechanism that makes gluey mashed potato, where it is the failure and here it is the goal. **A blender jug is actively the wrong tool for 170 g of sticky cooked grain**: it will not circulate, so it climbs the walls and spins under the blade, and the fix is either added water — the one thing this recipe is trying to keep out — or a food processor. ⚠ **A mortar and pestle works but is the worst of the three to clean**, since starch paste adheres to stone far harder than a spice paste, and its capacity means three or four batches. **Masher > mortar > blender.**
-   > ⚠ **Do not mash all of it.** The whole-grain fraction *is* the texture, and starch alone goes pasty. If the mix looks short of cohesion when you fold it, **mash more — up to about half — rather than mashing harder.**
-   > A hand tool leaves a **gradient** rather than two populations: some grains obliterated, some whole, plenty in between. For a patty that is fine, and arguably better than the clean two-way split a blender gives.
+5. **Fold the whole grains into the mashed third.** ⚠ **Do not mash all of it** — if the mix looks short of cohesion, **mash more, up to about half, rather than mashing harder.**
 6. **Fold in** the 🍄 mushrooms, 🧅 onion, 🫘 besan, 🌽 corn starch and 🍶 soy sauce. **Then the 💪 gluten last, and stop as soon as it is distributed.**
-   > ⚠ 🍶 The soy goes in here rather than into the wok because the wok stage is about removing liquid, not adding it.
-   > ⚠ 🌽 **The corn starch does nothing for raw handling** — it binds only once heated. It is there for the crust and the set, not to get the patties into the pan intact.
-7. **Form the patties and chill them.** Twelve of roughly 90 g.
+7. **Form the patties and chill them.** Twelve of roughly 90 g. **Overnight is better.**
 
 ### 4. Fry
 
-8. 🥑 **10 g of oil in a hot pan. One flip.** Leave them undisturbed until a crust forms — that crust is what releases them, and moving them early tears the face off.
+8. 🥑 **10 g of oil in a hot pan. One flip.** ⚠ **Leave them undisturbed until a crust forms** — that crust is what releases them, and moving them early tears the face off.
 
 ---
 
@@ -138,6 +126,20 @@ tickInterval 30minute
 - ✅ **This is the format most likely to work for Lara, and that is deliberate.** Observation 58 holds that her mushroom problem is **form, not flavour** — she complained about 8 mm dice in a visible layer on the Zwiebelkuchen and scores blended and powdered mushroom near her ceiling. **Torn fine and bound into a patty, mushroom is texture rather than identifiable pieces.** She has never scored the Zwiebelkuchen at all. If she scores these, that settles observation 58 from the other direction.
 - ⚠ **Jannes is the other one to watch, and the omens are good.** Remark 50 and observation 19 both say the sauce or coating matters more to him than the base ingredient. A fried crust is a coating. Serve them with something.
 - **Considered and rejected:** liquid smoke (Lara's smoke flag, and it cannot be moved to the table from inside a patty), egg (unnecessary once three binders are in, and it would make the mix wetter), and raising the gluten above 60 g (bouncy).
+
+### Why the method says what it says
+
+**🌾 Step 1 — mash while hot, and spread to cool.** This is the one step order that matters. **Warm gelatinized starch smears readily; once it has cooled and begun to retrograde it resists**, and a hand tool is not a blender. **Nothing is lost by mashing first**, because retrogradation then proceeds in the paste exactly as it does in the whole grains. Spreading matters twice over: it cools fast enough to be safe, and the retrogradation that firms it starts sooner. ⚠ Dry-toasting raw groats is where most of the nutty flavour comes from, and that flavour is the main thing the grain contributes besides bulk.
+
+**🫘 Step 2 — why besan is in the list rather than more gluten.** It binds by **protein coagulation**, which is far more forgiving than gluten, and roasted it also tastes of something. **It is the only ingredient here doing structure and flavour at once.**
+
+**🍄 Step 3 — raw shredding, and strands rather than dice.** **The stem is the pulling material.** A king oyster stem is densely packed parallel hyphae, and that alignment is the grain a fork follows; **cook it first and it softens and smears instead of separating** — the structure that makes the strands possible is the thing heat destroys. **The caps have no grain**, so they will not pull and go in sliced as a second texture; nothing is wasted and nothing is forced. Full technique, and the table of which mushrooms pull and which do not: [`../../docs/TECHNIQUES.md`](../../docs/TECHNIQUES.md) → *King oyster — pulling*. ⚠ **Not dice, under any circumstances:** strands give fibre and irregularity, which is what reads as texture in the finished patty, where dice gives recognisable mushroom pieces — the exact thing this design is built to avoid. The lower heat is because **shredded strands carry several times the surface of dice per gram**, so they go from matte to scorched quickly; judge it by the surfaces rather than by the clock.
+
+**🌾 Step 5 — the mashed third is where most of the binding comes from.** Buckwheat is high in amylose and sets as *discrete grains* — it holds its own shape and not its neighbours'. Rupturing a fraction releases the gelatinized starch that makes the rest cohere. Same pattern as the corn soup's 400 charred / 700 blended / 400 whole. ⚠ **Do not mash all of it:** the whole-grain fraction *is* the texture, and starch alone goes pasty.
+
+**A masher, not a blender, and that is a correction rather than a concession.** The binding starch is released by **compression** just as well as by shear — the same mechanism that makes gluey mashed potato, where it is the failure and here it is the goal. **A blender jug is actively the wrong tool for 170 g of sticky cooked grain**: it will not circulate, so it climbs the walls and spins under the blade, and the fix is either added water — the one thing this recipe is trying to keep out — or a food processor. ⚠ **A mortar and pestle works but is the worst of the three to clean**, since starch paste adheres to stone far harder than a spice paste, and its capacity means three or four batches. **Masher > mortar > blender.** A hand tool also leaves a **gradient** rather than two populations: some grains obliterated, some whole, plenty in between. For a patty that is fine, and arguably better than the clean two-way split a blender gives.
+
+**Step 6 — why the 🍶 soy and the 🌽 corn starch go in at the mix.** The soy goes in here rather than into the wok because the wok stage is about removing liquid, not adding it. ⚠ **The corn starch does nothing for raw handling** — it binds only once heated, so it is there for the crust and the set, not to get the patties into the pan intact.
 
 ### Weigh-ins for the first cook
 

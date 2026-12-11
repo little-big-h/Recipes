@@ -41,14 +41,14 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Ninja
-    Load corn + soybeans in dashi :ninja-load-corn-soybeans-in-dashi, 0:00, 5m
-    High pressure 35 min + release :ninja-high-pressure-35-min-release, 0:05, 118m
+    Load corn + soybeans in dashi :active, ninja-load-corn-soybeans-in-dashi, 0:00, 5m
+    High pressure 35 min + release :active, ninja-high-pressure-35-min-release, 0:05, 118m
     Ninja done :milestone, sync-ninja-done, 2:03, 0m
-    Finish - miso + soybeans + bok choi :ninja-finish-miso-soybeans-bok-cho, 2:11, 7m
+    Finish - miso + soybeans + bok choi :active, ninja-finish-miso-soybeans-bok-cho, 2:11, 7m
     section Wok
-    Saute spring onion :wok-saute-spring-onion, 1:40, 10m
+    Saute spring onion :active, wok-saute-spring-onion, 1:40, 10m
     section Blender
-    Blend corn :blender-blend-corn, 2:05, 6m
+    Blend corn :active, blender-blend-corn, 2:05, 6m
     Blend done :milestone, sync-blend-done, 2:11, 0m
 ```
 
@@ -66,7 +66,7 @@ tickInterval 30minute
 
 3. At about 123 minutes (Ninja fully released): lift out basket of 🫘 soybeans and set aside. Blend 🌽 corn completely smooth. Adjust consistency with a splash of cooking liquid if needed.
 
-4. Return blended corn to Ninja on low heat. Add 🍯 hon-mirin and bring to a brief simmer for 20–30 sec to cook off the alcohol. Pull back to the lowest heat — **no boiling from here on.** Whisk in 🫗 dashi-soy and 🫙 white miso, tasting as you go: Tsuyu is cut back hard this time so there's more salt headroom than in v1/v2, but dashi-soy and miso are still salty. Stir in sautéed 🌱 spring onion white parts and drained 🫘 soybeans. Finally, fold in shredded 🥬 bok choi — residual heat wilts it in 30–60 seconds; stems retain slight crunch.
+4. Return blended corn to Ninja on low heat. Add 🍯 hon-mirin and bring to a brief simmer for 20–30 sec to cook off the alcohol. Pull back to the lowest heat — **no boiling from here on.** Whisk in 🫗 dashi-soy and 🫙 white miso, **tasting as you go**. Stir in sautéed 🌱 spring onion white parts and drained 🫘 soybeans. Finally, fold in shredded 🥬 bok choi — residual heat wilts it in 30–60 seconds.
 
 5. Serve in bowls. Scatter 🌱 spring onion green parts, 🌰 sesame seeds and 🌿 nori flakes. Drizzle 🌻 sesame oil at the table.
 
@@ -112,3 +112,8 @@ They're coupled on purpose — the whole reason to add real dashi is that it let
 | Holger especially up | Real dashi depth is the adult-palate lever red miso used to provide, without the fermented edge Jannes disliked |
 
 **Vegetarian note:** confirm the Tsuyu and dashi-soy bottles are bonito-free (see the flag in `../../docs/archive/PANTRY-UK-TEDDINGTON.md`). The homemade kombu-shiitake dashi is guaranteed vegetarian regardless. **Post-move simplification:** the Singapore kitchen has **Nature's Glory / Muso Kombu Shiitake Dashi *No Bonito*** (`../../docs/PANTRY.md`), which removes the label check entirely — ⚠ but check the tub isn't the *Katsuo* version, which does contain bonito.
+
+### Why the method says what it says
+
+- **Taste as you season at step 4.** The 🍶 Tsuyu is cut 104 → 45 ml here, so there is more headroom at the finish than in v1/v2 — but the 🫗 dashi-soy and 🫙 white miso are both strong, so the dose is found by tasting rather than by measure.
+- **The 🥬 bok choi is folded in off the boil and nothing more is done to it.** Residual heat wilts the leaves in 30–60 seconds and the stems come out with a slight crunch, which is the texture it is in the dish for.

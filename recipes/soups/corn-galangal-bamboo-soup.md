@@ -52,26 +52,24 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Hands
-    Prep onion garlic broccoli :hands-prep-onion-garlic-broccoli, 0:00, 8m
-    Serve :hands-serve, 0:33, 2m
+    Prep onion garlic broccoli :active, hands-prep-onion-garlic-broccoli, 0:00, 8m
+    Serve :active, hands-serve, 0:33, 2m
     section Soup pot
-    Fry onion and garlic :soup-pot-fry-onion-and-garlic, 0:08, 6m
-    Bloom pastes 60-90s medium :soup-pot-bloom-pastes-60-90s-medium, 0:14, 2m
-    Add cooked corn and liquid :soup-pot-add-cooked-corn-and-liquid, 0:16, 4m
-    Bamboo shoots :soup-pot-bamboo-shoots, 0:26, 2m
-    Broccoli 2-3 min :soup-pot-broccoli-2-3-min, 0:28, 3m
+    Fry onion and garlic :active, soup-pot-fry-onion-and-garlic, 0:08, 6m
+    Bloom pastes 60-90s medium :active, soup-pot-bloom-pastes-60-90s-medium, 0:14, 2m
+    Add cooked corn and liquid :active, soup-pot-add-cooked-corn-and-liquid, 0:16, 4m
+    Bamboo shoots :active, soup-pot-bamboo-shoots, 0:26, 2m
+    Broccoli 2-3 min :active, soup-pot-broccoli-2-3-min, 0:28, 3m
     Broccoli in :milestone, sync-broccoli-in, 0:28, 0m
-    Off heat coconut powders salt :soup-pot-off-heat-coconut-powders-sal, 0:31, 2m
+    Off heat coconut powders salt :active, soup-pot-off-heat-coconut-powders-sal, 0:31, 2m
     section Bean pan
-    Rinse peas :bean-pan-rinse-peas, 0:00, 3m
-    Bare simmer taste from 18 :bean-pan-bare-simmer-taste-from-18, 0:03, 25m
-    Drain and spread :bean-pan-drain-and-spread, 0:28, 2m
+    Rinse peas :active, bean-pan-rinse-peas, 0:00, 3m
+    Bare simmer taste from 18 :active, bean-pan-bare-simmer-taste-from-18, 0:03, 25m
+    Drain and spread :active, bean-pan-drain-and-spread, 0:28, 2m
     section Blender
-    Blend base corn and aromatics :blender-blend-base-corn-and-aromatic, 0:20, 6m
+    Blend base corn and aromatics :active, blender-blend-base-corn-and-aromatic, 0:20, 6m
     Base blended :milestone, sync-base-blended, 0:26, 0m
 ```
-
-*About **35 minutes**, two burners, no pressure cooker and **no air fryer** (it did not move to Singapore). The 🫛 bean pan and the soup pot start together; the beans want tasting from minute 18 and the soup needs nothing coaxed. The only narrow window is the 🥦 broccoli at minute 28 — two to three minutes, not more.*
 
 ---
 

@@ -37,20 +37,18 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Microwave
-    Soften onions :microwave-soften-onions, 0:00, 6m
+    Soften onions :done, microwave-soften-onions, 0:00, 6m
     section Wok
-    Saute onions gold :wok-saute-onions-gold, 0:06, 10m
-    Bhuna paste :wok-bhuna-paste, 0:16, 2m
-    Bloom spices :wok-bloom-spices, 0:18, 1m
-    Simmer tomatoes :wok-simmer-tomatoes, 0:19, 20m
+    Saute onions gold :active, wok-saute-onions-gold, 0:06, 10m
+    Bhuna paste :active, wok-bhuna-paste, 0:16, 2m
+    Bloom spices :active, wok-bloom-spices, 0:18, 1m
+    Simmer tomatoes :done, wok-simmer-tomatoes, 0:19, 20m
     Tomatoes in :milestone, sync-tomatoes-in, 0:19, 0m
     Blend :milestone, sync-blend, 0:39, 0m
     section Blender
-    Blend smooth :blender-blend-smooth, 0:39, 4m
+    Blend smooth :active, blender-blend-smooth, 0:39, 4m
     Sauce ready :milestone, sync-sauce-ready, 0:43, 0m
 ```
-
-*Microwave-jumpstarted onions, then one wok (sauté → bhuna → bloom → simmer), then a quick blend. ~43 min to a finished sauce.*
 
 ---
 
@@ -65,7 +63,7 @@ tickInterval 15minute
 5. **Tomatoes + simmer.** Add the hand-crushed 🥫 canned tomatoes; simmer **15–20 min**, reducing to a **thick, jammy** gravy — whole tomatoes are juicy, so reduce them down properly. Salt to taste.
 6. **Blend smooth.** Cool slightly, then blend until silky in the standalone blender (vent the lid for hot liquid). **That's the sauce.**
 
-> **Optional umami finish** (off heat, never boil after): whisk in **a pinch (~2–3 g) shiitake powder**. This base is glutamate-only, so a little shiitake *multiplies* its umami without obvious mushroom — the highest-leverage add (see Design notes). *(White miso would do the same plus add body, but isn't in stock.)*
+> **Optional umami finish** (off heat, never boil after): whisk in **a pinch (~2–3 g) shiitake powder**.
 
 **To use it:** fold in a protein/veg and simmer to meld — tinned chickpeas, air-fried tofu, paneer, butternut, or kofta — loosening with water to a pourable gravy; finish with cream/cottage cheese/coconut for makhani-style richness. Or reduce thicker for a **shakshuka base** (streak eggs through it). 🍃 coriander over; 🌶️ chilli + 🍋 lemon at the table.
 

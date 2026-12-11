@@ -24,6 +24,8 @@ blocks** — so it renders identically in GitHub, Obsidian, Bear, etc.:
 
 ## Ingredients
 ## Timeline
+
+🚫🚫 **THE CHART AND NOTHING ELSE. No caption.** (Holger, 2026-12-11: *“all of the notes in the timeline section are pointless”*.) **Do not write a paragraph under the chart summarising the schedule, naming the long pole, explaining which tracks overlap or saying how long the day is.** The chart shows all of it, and `:active` / `:done` show where the attention goes. **2487 words were removed from 31 recipes on the day this was written.**
 ## Method
 ## Nutrition
 ## Design notes (optional)
@@ -207,6 +209,25 @@ gets it onto a device. See `RECIPE_NUTRITION_GENERATOR.md` → Appendix A.
 
 ## Method
 
+🚫🚫 **INSTRUCTIONS ONLY. The method tells the cook what to do, and nothing else.** (Holger, 2026-12-11, emphatic.)
+
+🚫🚫 **AND POSITIVELY. Never write what the cook is not supposed to do.** (Same day, same force.) **Say what the hands do.** ⚠ **Do not mention a path that was not taken** — the chili's method opened *“no overnight soak”*, which told the cook about a step he was never going to perform.
+
+| ❌ Negative | ✅ Positive |
+|:--|:--|
+| no overnight soak | **beans go in dry** |
+| never quick release | **natural release** |
+| don't put the broccoli in the pot | **steam the broccoli separately, add it in the bowl** |
+| never boil the miso | **whisk the miso in off the heat** |
+| do not crowd the tray | **single layer, two trays if it piles** |
+
+**The information is identical; only the framing changes.** Where a genuine hazard has no positive form, **state the safe action and leave the hazard to the notes.**
+
+- **One to three lines per step.** Quantities, temperatures, times, order.
+- **Keep only the warnings a cook acts on in the moment** — *never quick release*, *stir before sealing*, *it burns in fifteen seconds*, *peeling is not cosmetic*. If knowing it changes what the hands do in the next minute, it stays.
+- ⚠⚠ **Everything else goes to Design notes**: why a technique was chosen, what it replaced, what was measured, what a book said, what changed and when, what was rejected and on what grounds. **Moved, not deleted** — the reasoning is what stops the next version repeating a mistake, it just does not belong where someone is cooking.
+- ⚠ **Blockquotes under a numbered step are the symptom.** The Chili con Hongos had **37 of them and 2138 words** inside its method before this rule; the method is now ten steps and the file is 30% shorter overall, because moving the prose also exposed how much of it was duplicated.
+
 Numbered steps. Every ingredient mention is emoji-prefixed on every
 occurrence. Soak/prep notes go in a blockquote before step 1.
 
@@ -264,6 +285,19 @@ gantt
 - **A task is `Label :id, start, duration`.** The duration carries a unit: `74m`. Minutes (`m`) and hours (`h`) are both fine.
 - **`section` is a device or workstation**, and section order is **order of first use**, top to bottom — the same rule the old format used.
 - **Ids must be unique across the whole chart.** `<section>-<step>` is the convention; two sections often share a step name. Nothing references them yet, but they are what lets you switch a task to `after <other-id>` by hand later.
+- **✅✅ SCHEDULING: hands-off as EARLY as possible, hands-on as LATE as possible** (Holger, 2026-12-11). **Hands-off work is the critical path and should start at 0:00** — a steep, a pressure cook, a prove. **Hands-on work slides to just before the step that needs it**: an onion is cut to finish as the wok comes up to heat, not at the start of the cook, because a cut onion waiting forty minutes is a worse onion and the cook gained nothing.
+  - ⚠⚠ **Two hands-on bars must never overlap.** There is one cook. Schedule them backwards from their deadlines and check the result; the Chili con Hongos needed one task moved after the first attempt put cutting the batons across the spice bloom.
+  - ⚠ **As-late-as-possible leaves no slack by construction.** The hands-on bars end up back to back, so an overrun pushes everything after it. **Say so in the caption** rather than quietly padding the estimates — the cook can always start a cut early if they want the buffer.
+  - ✅ **Split a task when half of it is waiting.** “Steam and peel peppers” became `Steam covered` (hands-off) and `Peel peppers` (hands-on), which let the peeling slide twenty minutes later.
+- **✅✅ EVERY task carries one of two tags: `:active` for HANDS-ON, `:done` for HANDS-OFF** (Holger, 2026-12-11). The tag goes before the id: `Label :active, id, start, duration`.
+  - ⚠⚠ **`:done` does NOT mean the step is finished.** It is Mermaid's muted class and this project uses it for **grey**, so hands-off bars read as background and the hands-on ones stand out. **Measured in the renderer**: plain `rgb(138,144,221)`, `:active` `rgb(191,199,255)`, `:done` `rgb(211,211,211)`. ⚠ **Note `:active` is LIGHTER than an untagged bar, not darker** — which is why leaving hands-off steps untagged looked backwards and `:done` was needed.
+  - ⚠ **Styling has to live in the tag, not in a theme.** The webapp initialises Mermaid with `securityLevel: 'strict'`, which blocks `%%{init}%%` directives, and GitHub and Obsidian render the block with their own themes anyway. **A tag is the only thing all three honour.**
+  - **An untagged bar is a step that runs without the cook** — so the chart shows at a glance where the attention has to be, and where the time is free for something else.
+  - **The test is whether the cook is occupied for the step's DURATION**, not whether it begins with an action. Loading a pressure cooker takes hands, but the bar is the cook, so it is untagged.
+  - ⚠⚠ **An unattended appliance beats the verb.** `Brown batons 220C` in an **Oven** section is the oven browning them, so it is NOT active. **Ninja and Instant Pot are the exception** — both have a sauté mode where the cook stirs, so those go by the verb.
+  - ⚠⚠ **Occasional attention is hands-OFF.** Charring peppers under a grill needs turning twice in twenty minutes, so it is untagged — **the cook is free for almost all of it.** (Holger, 2026-12-11, applying the duration test more strictly than Claude first did.) ⚠ **Charring in a WOK is the opposite**: continuous movement, so `Char corn` is active while `Char peppers` is not. **The verb does not decide it; what the cook has to do for the duration does.**
+  - ✅✅ **The whole point of the tag is that hands-on work fits inside hands-off gaps.** On the chili the 🧅 onion is cut while the 🫑 peppers char and the 🫘 beans cook — both untagged — and the 🍄 batons are cut during the simmer. **Reading the chart, the free time is the untagged bars.**
+
 - **⚠⚠ Milestones go INSIDE the section whose step they complete — there is no `Milestones` section.** (Holger, 2026-12-11; all 58 charts converted.) Duration is `0m`, and the line sits in its section **in time order with that section's tasks**.
   - **The test is which step the milestone COMPLETES, not which one it feeds.** `Beans done` goes under *Instant Pot*, `Deglaze into pot` under **Wok** — not *Instant Pot* — and `Batons and miso in` under *Oven*, because that is where the batons came from.
   - ⚠⚠⚠ **The label routinely names the DESTINATION, and that must not decide it.** `Squash to wok` belongs to **Ninja**, which is the device that just finished the squash. **A task that merely STARTS at the milestone's time never wins.**

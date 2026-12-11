@@ -31,42 +31,36 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Blender
-    Blend onion :blender-blend-onion, 0:00, 2m
+    Blend onion :active, blender-blend-onion, 0:00, 2m
     section Hands
-    Knead dough hard :hands-knead-dough-hard, 0:02, 8m
-    Shape+wrap log :hands-shape-wrap-log, 0:10, 3m
+    Knead dough hard :active, hands-knead-dough-hard, 0:02, 8m
+    Shape+wrap log :active, hands-shape-wrap-log, 0:10, 3m
     Log wrapped :milestone, sync-log-wrapped, 0:13, 0m
-    Dip+dredge :hands-dip-dredge, 1:32, 6m
+    Dip+dredge :active, hands-dip-dredge, 1:32, 6m
     section Ninja
-    30min HP + delayed release :ninja-30min-hp-delayed-release, 0:13, 60m
+    30min HP + delayed release :done, ninja-30min-hp-delayed-release, 0:13, 60m
     Pressure done :milestone, sync-pressure-done, 1:13, 0m
     section Air fryer
-    Preheat 210C :air-fryer-preheat-210c, 1:18, 5m
-    Crisp finish :air-fryer-crisp-finish, 1:38, 10m
+    Preheat 210C :done, air-fryer-preheat-210c, 1:18, 5m
+    Crisp finish :done, air-fryer-crisp-finish, 1:38, 10m
     section Knife
-    Slice cooled log :knife-slice-cooled-log, 1:28, 4m
+    Slice cooled log :active, knife-slice-cooled-log, 1:28, 4m
     Cool enough to slice :milestone, sync-cool-enough-to-slice, 1:28, 0m
 ```
-
-*Blend, knead and wrap (purple/tan) run first, ~13 min. The Ninja (blue) then holds the log for a combined ~60 min block — heat-up, 30 min at pressure, delayed release — the longest single stage. A ~15 min passive cool follows (nothing on any track) before slicing; the air fryer preheats during that idle gap so it's hot the moment the dip-and-dredge step finishes. ~108 min end to end, most of it unattended.*
 
 ---
 
 ## Method
 
-> ⚠⚠ **There are now two seitan recipes in this repo and they give opposite instructions.** This one is built for a **dense, chewy** sausage: knead hard, no leavening, pressure-steamed. [`torn-seitan-for-soup.md`](./torn-seitan-for-soup.md) is built for **ragged strands that go into a broth**: it develops the gluten just as hard but **in one direction only**, by stretching rather than kneading, and it would be ruined by pressure. Check which one you meant before starting.
-
-> **Knead hard, not gently.** Unlike bread dough, you *want* aggressive gluten development here — the dough should fight back and tighten under your hands. **Never use immediate/quick release on the Ninja** — this recipe uses delayed release throughout.
-
-1. **Blend the onion.** Blitz the 🧅 onion to a smooth puree — ~1-2 min. The moisture and sweetness go straight into the dough.
-2. **Mix and knead hard.** Combine the 🌾 seitan flour, the onion puree, 60 g of the 🍶 tamari, and the ~90 ml 💧 water in a bowl. Bring together into a shaggy mass, then knead hard for 5-8 min until it tightens and resists — that resistance is the gluten network developing, not a sign to stop.
-3. **Shape and wrap.** Roll into a tight log (~20 cm). Wrap firmly in foil, twisting both ends hard like a sweet-wrapper — a tight wrap is what holds the cylindrical shape through pressure-cooking.
-4. **Pressure-steam.** Add ~500 ml water to the Ninja's base and set the trivet in — the log sits **on the trivet, above the water, not submerged**, so no broth flavour gets through the sealed foil (all the seasoning had to go into the dough at step 2). Seal — **high pressure, 30 min, delayed release** (~10 min).
-5. **Cool before slicing.** Leave the log wrapped and resting until cool enough to handle, about 15 min. Slicing it warm tears the crumb; cooled, it cuts clean.
+1. **Blend the onion.** Blitz the 🧅 onion to a smooth puree — ~1-2 min.
+2. **Mix and knead hard.** Combine the 🌾 seitan flour, the onion puree, 60 g of the 🍶 tamari, and the ~90 ml 💧 water in a bowl. Bring together into a shaggy mass, then **knead hard for 5-8 min** until it tightens and resists. ⚠ **The resistance is not a sign to stop.**
+3. **Shape and wrap.** Roll into a tight log (~20 cm). Wrap firmly in foil, twisting both ends hard like a sweet-wrapper.
+4. **Pressure-steam.** Add ~500 ml water to the Ninja's base and set the trivet in. The log sits **on the trivet, above the water.** Seal — **high pressure, 30 min, delayed release** (~10 min). ⚠ **Delayed release — the valve stays shut and the pressure comes down on its own.**
+5. **Cool before slicing.** Leave the log wrapped and resting until cool enough to handle, about 15 min. ⚠ **Slicing it warm tears the crumb.**
 6. **Slice.** Unwrap and cut into rounds, ~1.5 cm thick.
-7. **Dip and dredge.** Dip each round in the remaining 20 g 🍶 tamari, then dredge through a mixed 🌽 corn flour + 🍚 rice flour dish — the wet dip both seasons the crust and gives the dry coating something to cling to.
-8. **Air-fry to crisp.** Toss with the 🥑 oil (or a light spray), single layer, uncrowded. High heat, ~200-220C, ~8-12 min, flipping once — the interior is already fully cooked, so this stage is pure crisping, not doneness.
-9. **Serve** sliced, alongside rice/grain and vegetables — the crisp dredge crust is the point, so serve it straight from the basket rather than holding it.
+7. **Dip and dredge.** Dip each round in the remaining 20 g 🍶 tamari, then dredge through a mixed 🌽 corn flour + 🍚 rice flour dish.
+8. **Air-fry to crisp.** Toss with the 🥑 oil (or a light spray), single layer, two batches if it piles. High heat, ~200-220C, ~8-12 min, flipping once.
+9. **Serve** sliced, alongside rice/grain and vegetables — straight from the basket rather than held.
 
 ---
 
@@ -113,3 +107,11 @@ totals = N[Total[Table[n100[k] * amounts[k] / 100.0, {k, Keys[amounts]}]], 5];
 - **Wet-dip-then-dry-dredge is a coating technique, not a flavour delivery mechanism for the interior.** By the time the log is sliced, the inside is fully cooked and fully seasoned (from the dough); the tamari dip + flour dredge only builds the crust that the air fryer then crisps.
 - **Runs down four stocked items at once**, per the pantry rundown: 🌾 BWFO Seitan Flour, 🧅 onions, 🌽 corn flour, 🍚 rice flour — no new purchases.
 - **Salt is concentrated, not diluted like a soup or sauce.** ~11.2 g across ~655 g of dense protein reads very differently from the same salt spread through a 2+ kg pot — worth a small first slice to taste before committing to the full tamari quantity on a repeat cook.
+
+### Why the method says what it says
+
+- ⚠⚠ **There are now two seitan recipes in this repo and they give opposite instructions.** This one is built for a **dense, chewy** sausage: knead hard, no leavening, pressure-steamed. [`torn-seitan-for-soup.md`](./torn-seitan-for-soup.md) is built for **ragged strands that go into a broth**: it develops the gluten just as hard but **in one direction only**, by stretching rather than kneading, and it would be ruined by pressure. **Check which one you meant before starting.**
+- **Knead hard, not gently.** Unlike bread dough, aggressive gluten development is wanted here — the dough should fight back and tighten under your hands, so the resistance at 5-8 minutes is the network forming rather than a signal to stop.
+- **🧅 The onion goes in as a puree** so its moisture and sweetness end up in the dough itself.
+- **The wrap is twisted tight** because that is what holds the cylindrical shape through pressure-cooking.
+- **Nothing is judged for doneness at the air fryer.** The interior is already fully cooked out of the Ninja, so that stage is pure crisping — and the crisp dredge crust is the point of the dish, which is why it is served straight from the basket rather than held.
