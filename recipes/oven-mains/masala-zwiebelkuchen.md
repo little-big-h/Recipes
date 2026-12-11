@@ -111,27 +111,18 @@ tickInterval 30minute
 
 ### 3. Speck layer — oven
 
-7. 🍄 King oyster and 🍄‍🟫 shiitake caps in 8 mm dice, **browned hard and dry.** Oil (🥑 10 g) only once the surfaces have gone matte. The two can share a tray — both are mushroom and shed water similarly — but **shiitake caps are thinner and colour first, so pull them when they are done** rather than waiting for the king oyster.
-   > ⚠ **Shiitake caps only.** The stems stay woody through a bake. Bag them for the freezer, where they are the dashi ingredient.
-   > ⚠⚠ **This layer was 200 g tau kwa + 250 g king oyster until 07-11-2026.** Only silken tofu was in the house on the day, and silken cannot do this job at all — at roughly 90% water and set with GDL, 8 mm cubes collapse the moment they meet a hot pan. **Mushroom took the whole layer rather than tofu taking a larger share**, because the tofu was there for discrete pieces and the mushroom for chew, and a layer that is mostly pale wet cubes is the exact failure the two-component substitution existed to avoid.
-   > Bare preheated metal, **not paper and not a rack** — see `../../docs/TECHNIQUES.md`.
+7. 🍄 King oyster and 🍄‍🟫 **shiitake caps only** in 8 mm dice, **browned hard and dry** on **bare preheated metal — not paper and not a rack.** 🥑 10 g oil only once the surfaces have gone matte. The two can share a tray, but **shiitake caps colour first, so pull them when they are done** rather than waiting for the king oyster. ⚠ **The 🍄‍🟫 stems stay woody through a bake** — bag them for the freezer.
 
 ### 4. Base
 
 8. Press the dough thin into the tray with a **2 cm rim**. **The tray is 40 × 30 cm**, measured 2026-11-07.
-9. **Pre-bake 12 minutes at 220 °C, convection with fan.** Not traditional, and necessary: a thin base under a wet topping goes soggy underneath, and a square that cannot be picked up by hand is useless at a buffet. 12 rather than 10 because wholemeal is more porous and lets topping moisture through faster.
+9. **Pre-bake 12 minutes at 220 °C, convection with fan.**
 
 ### 5. Custard and assembly
 
-10. **Slake** 🥔 11 g potato starch into a little cold 🥛 soya milk, then whisk in the rest of the milk and the 🥚 eggs. Dropped in dry it lumps.
-    > ⚠ **11 g, not the 15 g the plan specified for corn flour.** Potato starch thickens roughly **1.3× as hard per gram**. It was the only starch in the house on 07-11-2026, and it satisfies the zero-white-flour rule the same way corn flour does — potato, not wheat.
-    > ⚠ Potato starch's weakness is that it peaks fast and then **thins under prolonged heat**, where corn starch holds. That barely matters here: the three 🥚 are the primary setting agent and the starch is a supporting binder. In a stovetop sauce held at a simmer it would matter a great deal.
-    > ⚠ Costed in the `.foodnoms` against the SR Legacy **cornstarch** record. Both are over 99% pure starch so the swap is nutritionally immaterial at 11 g, and the branded potato starch records are sparse and look label-rounded.
-    > ⚠ **No acid in the custard.** Soy protein flocculates near pH 4.5. The dish's acid is the 🥭 amchur in the onions, deliberately.
+10. **Slake** 🥔 11 g potato starch into a little cold 🥛 soya milk, then whisk in the rest of the milk and the 🥚 eggs. ⚠ **Dropped in dry it lumps.** ⚠ **No acid in the custard.**
 11. Onions over the base, then the browned 🍄 and 🍄‍🟫, then pour the custard over.
-12. 🌰 **10.5 g whole cumin scattered on top, and nothing else** *(the spec said 2 g — Holger went all out)*. This is the whole joke and it has to be seen.
-    > ⚠⚠ **This is the only raised seasoning that cannot be avoided on a plate.** Salt, nooch and amchur all live in the onion layer and could in principle be served around; the top scatter is uniform and visible. **Lara is flagged against assertive cumin** (2026-06-06 — she called a chilli-free pinto soup spicy, which Anja attributed to doubled cumin), and whole seeds on top are the most assertive form there is, bitten directly rather than met dispersed.
-    > **If repeating: scatter two-thirds of the tray and leave a corner plain.** It costs nothing and preserves the build-your-own escape that let Lara skip the squash and Jannes the sweet potato on 10-11, both still scoring in their band.
+12. 🌰 **10.5 g whole cumin scattered on top, and nothing else.** ⚠ **Scatter two-thirds of the tray and leave a corner plain.**
 
 ### 6. Bake
 
@@ -190,6 +181,22 @@ tickInterval 30minute
 - **1316 g of onion is not a typo.** The onion volume is the body of the dish, and a thin onion layer is the most common way this bake fails.
 - **Zero white flour is a rule.** If the base comes out crumbly the ladder is: more gluten (15 → 25 g), then less oil (fat shortens dough, so cutting it helps), then a thicker base, then an egg in the dough. Sifting out the bran is not on the ladder — that is making white flour by hand.
 - **Considered and rejected:** chestnuts, sumac, lemongrass and makrut lime leaves, and ordinary wholemeal in place of atta. Each with reasoning in the design doc, so none of them gets re-proposed.
+
+### Why the method says what it says
+
+**🫓 Step 1 — the autolyse is the highest-value step in this dough and it costs only clock time.** The bran hydrates and softens so its edges cut less gluten, and gluten develops without kneading. The thirst in step 2 is atta's **chakki-damaged starch**.
+
+**🧅 Step 5 — pale, and why the sweat has to be taken further than v1's.** Zwiebelkuchen onion is juicy and pale; browning collapses 1201 g to a fraction and buries the spices under sweetness. This is the opposite of the 26-10 butter masala, where caramelising was right. ⚠⚠ **14 g of salt on 1201 g of onion draws water out faster than v1's 5 g did** — the onions release liquid sooner and more of it, so stopping at *soft* rather than at *dry* leaves that water to land in the custard. The expectation written before the cook was a yield slightly **under** v1's 1550 g; it came out 505 g **over**, and the yield note under Nutrition is where that is argued out. The nooch taste-check is observation 62: **15 g of 🧀 nooch beside 4 g of 🍄‍🟫 shiitake powder reads stronger than the 3× increase suggests**, because glutamate and guanylate multiply — see **Before you start**.
+
+**🥭 Step 6 — amchur late, and kept out of the custard.** It is a dried fruit powder and long dry heat dulls it and pushes it bitter, which is why it goes in at the very end. ⚠⚠ **At 12 g the acid matters to the custard, where 5 g did not:** amchur is roughly 15% citric acid, so this is ~1.8 g of acid, and soy protein flocculates near pH 4.5. **Hot acidic onion plus soya-milk custard is how this curdles.**
+
+**🍄 Step 7 — why the Speck layer is all mushroom, and why bare metal.** ⚠⚠ **This layer was 200 g tau kwa + 250 g king oyster until 07-11-2026.** Only silken tofu was in the house on the day, and silken cannot do this job at all — at roughly 90% water and set with GDL, 8 mm cubes collapse the moment they meet a hot pan. **Mushroom took the whole layer rather than tofu taking a larger share**, because the tofu was there for discrete pieces and the mushroom for chew, and a layer that is mostly pale wet cubes is the exact failure the two-component substitution existed to avoid. The 🍄‍🟫 stems are the dashi ingredient in the freezer. Bare preheated metal rather than paper or a rack: see `../../docs/TECHNIQUES.md`.
+
+**Step 9 — the pre-bake is not traditional and is necessary.** A thin base under a wet topping goes soggy underneath, and a square that cannot be picked up by hand is useless at a buffet. **12 minutes rather than 10 because wholemeal is more porous** and lets topping moisture through faster.
+
+**🥔 Step 10 — the starch, and why there is no acid in the custard.** ⚠ **11 g, not the 15 g the plan specified for corn flour** — potato starch thickens roughly **1.3× as hard per gram**. It was the only starch in the house on 07-11-2026, and it satisfies the zero-white-flour rule the same way corn flour does: potato, not wheat. ⚠ Its weakness is that it peaks fast and then **thins under prolonged heat**, where corn starch holds; that barely matters here, because the three 🥚 are the primary setting agent and the starch is a supporting binder. In a stovetop sauce held at a simmer it would matter a great deal. ⚠ It is costed in the `.foodnoms` against the SR Legacy **cornstarch** record — both are over 99% pure starch, so the swap is nutritionally immaterial at 11 g, and the branded potato starch records are sparse and look label-rounded. ⚠ **No acid in the custard** because soy protein flocculates near pH 4.5; the dish's acid is the 🥭 amchur in the onions, deliberately.
+
+**🌰 Step 12 — the cumin scatter is the joke, and the plain corner is the escape.** *(The spec said 2 g; Holger went all out at 10.5 g.)* The Kümmel → Kreuzkümmel substitution has to be seen to read. ⚠⚠ **It is also the only raised seasoning that cannot be avoided on a plate** — salt, nooch and amchur all live in the onion layer and could in principle be served around, where the top scatter is uniform and visible. **Lara is flagged against assertive cumin** (2026-06-06 — she called a chilli-free pinto soup spicy, which Anja attributed to doubled cumin), and whole seeds on top are the most assertive form there is, bitten directly rather than met dispersed. Leaving a corner plain costs nothing and preserves the build-your-own escape that let Lara skip the squash and Jannes the sweet potato on 10-11, both still scoring in their band.
 
 ### Weigh-ins for the first cook
 

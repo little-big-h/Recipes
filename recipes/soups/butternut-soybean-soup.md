@@ -50,7 +50,7 @@ tickInterval 15minute
 
 > **Make ahead (~5 h before) — quick dashi + bean soak.** Heat 💧 1600 ml water to about 70 °C (steaming, **not** boiling — boiling 🌊 kombu turns it slimy and bitter). Off the heat, add the 🌊 kombu (wiped with a damp cloth first — don't rinse off the white bloom) and steep 30–60 min, then **lift the kombu out**. Stir in 🍄 shiitake powder, 🫗 soy sauce, 🍯 mirin and 🫚 dried ginger — that's the brine. Add the 🫘 dry soy beans and soak ~5 h, covered. Starting the soak *warm* hydrates the beans faster (5 h is short for soy), and the 🌊 kombu + 🍄 shiitake build the umami base — glutamate × guanylate — that the beans drink in. Also peel and cube the 🎃 butternut ~3 cm.
 
-1. **Cook.** Tip the 🫘 soy beans and all their brine into the Ninja, then add the 🎃 butternut cubes. Seal — high pressure, 35 min, natural release. Soy beans are stubborn and only part-soaked at 5 h, so hold the long end — 35 min sits between fully-soaked (17–20) and unsoaked (35–45). The 🎃 squash overcooks happily; it's going to be puréed.
+1. **Cook.** Tip the 🫘 soy beans and all their brine into the Ninja, then add the 🎃 butternut cubes. Seal — high pressure, 35 min, natural release.
 
 2. **Lift the 🫘 beans out** with a slotted spoon and set aside, so they stay whole.
 
@@ -58,7 +58,7 @@ tickInterval 15minute
 
 4. Return the whole 🫘 beans to the purée over low heat to warm through. **Off the heat, whisk in the 🍶 white miso** (dissolve it in a ladle of hot soup first — never boil miso). Taste, and nudge with a splash more 🫗 soy sauce if it needs it.
 
-5. Ladle into bowls. 🌶️ Bird's-eye chilli and 🍋 lime at the table for the adults — heat and brightness kept off the pot for the kids and for Lara.
+5. Ladle into bowls. 🌶️ Bird's-eye chilli and 🍋 lime at the table for the adults.
 
 ---
 
@@ -93,6 +93,11 @@ tickInterval 15minute
 - **White miso, off heat.** Family default (Jannes finds red/fermented-forward profiles underwhelming), whisked in off the heat so it isn't boiled. It's the umami-and-salt finish that keeps a sweet squash base from reading flat — the lesson from the pinto–butternut soup, which cooked bland until miso went in (`../../docs/RATINGS.md` obs 35). Here it's built in from the start.
 - **Ginger is fine; galangal/cinnamon would not be.** 🫚 Dried ginger is not on Lara's warm-aromatic caution list (cinnamon, cardamom, galangal are) and pairs naturally with butternut.
 - **Whole beans against a smooth purée.** Per the brief — the beans stay whole for texture and discrete savoury pockets against the gold purée, rather than blending in and vanishing. Lift them out before the blender, stir back after.
+
+### Why the method says what it says
+
+- **35 minutes at high pressure, holding the long end.** Soy beans are stubborn and only part-soaked at 5 h, so 35 min sits between fully-soaked (17–20) and unsoaked (35–45).
+- **The 🎃 squash overcooks happily** — it is going to be puréed, so the long bean time costs it nothing.
 
 ---
 

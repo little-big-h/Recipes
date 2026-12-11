@@ -66,35 +66,23 @@ tickInterval 30minute
 
 ### 1. Grain
 
-1. 🌾 **Cook the 200 g of kasha** in ~350 ml water. **Mash a third of it while it is still steaming** (step 5), then **spread the lot out to cool.** Spreading matters twice over: it cools fast enough to be safe, and the retrogradation that firms it starts sooner.
-   > ⚠⚠ **Mash while hot — this is the one step order that matters.** Warm gelatinized starch smears readily; once it has cooled and begun to retrograde it resists, and a hand tool is not a blender. **Nothing is lost by mashing first**, because retrogradation then proceeds in the paste exactly as it does in the whole grains.
-   > ⚠ **Check whether your buckwheat is kasha or raw groats.** If raw, **dry-toast it before cooking** — that toasting is where most of the nutty flavour comes from, and it is the main thing the grain contributes besides bulk.
+1. 🌾 **Cook the 200 g of kasha** in ~350 ml water. ⚠ **Mash a third of it while it is still steaming** — potato masher or the back of a wooden spoon, in the mixing bowl; cooled grain resists. Then **spread the lot out to cool.** ⚠ If it is raw groats rather than kasha, **dry-toast it before cooking.**
 
 ### 2. Wok — three things in sequence, nothing washed between
 
 2. 🫘 **Dry-roast the besan first**, in the dry wok, until it smells nutty. Set aside and let it cool.
-   > It binds by **protein coagulation**, which is far more forgiving than gluten, and roasted it also tastes of something. **It is the only ingredient here doing structure and flavour at once**, which is why it is in the list rather than more gluten.
-3. 🍄 **Separate the stems from the caps.** **Shred the stems raw** — a fork dragged down the cut face, along the grain, working around the stem until it is all strands. **Slice the caps.** Then dry-cook the lot together: water released, water evaporated, browning. 🥑 **10 g of oil goes in only once the surfaces have gone matte.**
-   > ⚠⚠ **The stem is the pulling material, and it has to be shredded raw.** A king oyster stem is densely packed parallel hyphae, and that alignment is the grain a fork follows. **Cook it first and it softens and smears instead of separating** — the structure that makes the strands possible is the thing heat destroys.
-   > ⚠ **The caps have no grain.** They will not pull, so they are sliced and go in as a second texture. Nothing is wasted and nothing is forced. Full technique, and the table of which mushrooms pull and which do not: [`../../docs/TECHNIQUES.md`](../../docs/TECHNIQUES.md) → *King oyster — pulling*.
-   > ⚠ **Not dice, under any circumstances.** Strands give fibre and irregularity, which is what reads as texture in the finished patty. Dice gives recognisable mushroom pieces, which is the exact thing this design is built to avoid.
+3. 🍄 **Separate the stems from the caps.** ⚠ **Shred the stems RAW** — a fork dragged down the cut face, along the grain, working around the stem until it is all strands. ⚠ **Strands, never dice.** **Slice the caps.** Then dry-cook the lot together: water released, water evaporated, browning. 🥑 **10 g of oil only once the surfaces have gone matte.** ⚠ **Lower heat than for diced mushroom** — strands go from matte to scorched quickly.
 4. 🧅 🧄 **Onion and garlic into the same wok, browned**, picking up whatever the mushrooms left behind.
 
 ### 3. Mix
 
-5. **Fold the whole grains into the mashed third** — the mash itself was done hot in step 1, with a potato masher or the back of a wooden spoon, in the mixing bowl.
-   > ✅ **This is where most of the binding comes from.** Buckwheat is high in amylose and sets as *discrete grains* — it holds its own shape and not its neighbours'. Rupturing a fraction releases the gelatinized starch that makes the rest cohere. Same pattern as the corn soup's 400 charred / 700 blended / 400 whole.
-   > ✅ **A masher, not a blender, and this is a correction rather than a concession.** The binding starch is released by **compression** just as well as by shear — it is the same mechanism that makes gluey mashed potato, where it is the failure and here it is the goal. **A blender jug is actively the wrong tool for 170 g of sticky cooked grain**: it will not circulate, so it climbs the walls and spins under the blade, and the fix is either added water — the one thing this recipe is trying to keep out — or a food processor. ⚠ **A mortar and pestle works but is the worst of the three to clean**, since starch paste adheres to stone far harder than a spice paste, and its capacity means three or four batches. **Masher > mortar > blender.**
-   > ⚠ **Do not mash all of it.** The whole-grain fraction *is* the texture, and starch alone goes pasty. If the mix looks short of cohesion when you fold it, **mash more — up to about half — rather than mashing harder.**
-   > A hand tool leaves a **gradient** rather than two populations: some grains obliterated, some whole, plenty in between. For a patty that is fine, and arguably better than the clean two-way split a blender gives.
+5. **Fold the whole grains into the mashed third.** ⚠ **Do not mash all of it** — if the mix looks short of cohesion, **mash more, up to about half, rather than mashing harder.**
 6. **Fold in** the 🍄 mushrooms, 🧅 onion, 🫘 besan, 🌽 corn starch and 🍶 soy sauce. **Then the 💪 gluten last, and stop as soon as it is distributed.**
-   > ⚠ 🍶 The soy goes in here rather than into the wok because the wok stage is about removing liquid, not adding it.
-   > ⚠ 🌽 **The corn starch does nothing for raw handling** — it binds only once heated. It is there for the crust and the set, not to get the patties into the pan intact.
-7. **Form the patties and chill them.** Twelve of roughly 90 g.
+7. **Form the patties and chill them.** Twelve of roughly 90 g. **Overnight is better.**
 
 ### 4. Fry
 
-8. 🥑 **10 g of oil in a hot pan. One flip.** Leave them undisturbed until a crust forms — that crust is what releases them, and moving them early tears the face off.
+8. 🥑 **10 g of oil in a hot pan. One flip.** ⚠ **Leave them undisturbed until a crust forms** — that crust is what releases them, and moving them early tears the face off.
 
 ---
 

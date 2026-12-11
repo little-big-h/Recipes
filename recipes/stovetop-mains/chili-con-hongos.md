@@ -82,11 +82,9 @@ section Oven
 
 ## Method
 
-> **No overnight soak.** 🫘 Beans go in dry.
-
 1. **🪵 Shiitake.** Cover **30 g dried caps** with hot water, 15–20 min, then **blend caps and soaking water together.**
 2. **🫑 Peppers.** Char under a hot grill until blackened in patches, **~20 min, turning**. Into a covered bowl 15 min, then peel. ⚠ **The skin survives a long simmer and curls into tough strips — peeling is not cosmetic.**
-3. **🫘 Beans — Instant Pot.** Unsoaked beans, the blended 🪵 shiitake, water to cover, a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves**, **1 🍃 bay leaf**. **10 min high pressure, natural release.** ⚠ **Stir before sealing** — solids settle on the base and scorch. ⚠ Never quick release.
+3. **🫘 Beans — Instant Pot.** Beans **straight from the packet, dry**, the blended 🪵 shiitake, water to cover, a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves**, **1 🍃 bay leaf**. **10 min high pressure, natural release.** ⚠ **Stir before sealing** — solids settle on the base and scorch.
 4. **🍄 Lardons.** Cut the stems **lengthwise into batons ~1 × 1 × 3 cm**. Slice the 🍄‍🟫 caps.
 5. **🧅 Onion — small STAINLESS wok.** 🫒 Oil, onion **15 min to a real deep gold**. 🧄 Garlic the last minute only.
 6. **Spices.** 🌰 Ground toasted cumin, then **🌶️ gochugaru 20–30 seconds on lowered heat** — ⚠ **have the 🍅 tomatoes open first, it burns in fifteen**. 🥫 Tomato paste, 2 min. **Deglaze and tip the lot into the Instant Pot.**

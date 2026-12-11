@@ -209,6 +209,18 @@ gets it onto a device. See `RECIPE_NUTRITION_GENERATOR.md` → Appendix A.
 
 🚫🚫 **INSTRUCTIONS ONLY. The method tells the cook what to do, and nothing else.** (Holger, 2026-12-11, emphatic.)
 
+🚫🚫 **AND POSITIVELY. Never write what the cook is not supposed to do.** (Same day, same force.) **Say what the hands do.** ⚠ **Do not mention a path that was not taken** — the chili's method opened *“no overnight soak”*, which told the cook about a step he was never going to perform.
+
+| ❌ Negative | ✅ Positive |
+|:--|:--|
+| no overnight soak | **beans go in dry** |
+| never quick release | **natural release** |
+| don't put the broccoli in the pot | **steam the broccoli separately, add it in the bowl** |
+| never boil the miso | **whisk the miso in off the heat** |
+| do not crowd the tray | **single layer, two trays if it piles** |
+
+**The information is identical; only the framing changes.** Where a genuine hazard has no positive form, **state the safe action and leave the hazard to the notes.**
+
 - **One to three lines per step.** Quantities, temperatures, times, order.
 - **Keep only the warnings a cook acts on in the moment** — *never quick release*, *stir before sealing*, *it burns in fifteen seconds*, *peeling is not cosmetic*. If knowing it changes what the hands do in the next minute, it stays.
 - ⚠⚠ **Everything else goes to Design notes**: why a technique was chosen, what it replaced, what was measured, what a book said, what changed and when, what was rejected and on what grounds. **Moved, not deleted** — the reasoning is what stops the next version repeating a mistake, it just does not belong where someone is cooking.

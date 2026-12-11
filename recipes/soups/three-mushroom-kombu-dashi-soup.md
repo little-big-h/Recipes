@@ -66,37 +66,34 @@ tickInterval 30minute
 
 ### 1. Dashi — Instant Pot, unattended
 
-1. 🌊 Kombu and 1500 ml cold 💧 into the inner pot. **Lid on and locked** — the manual says to use the pressure lid for temperature stability, and the program uses no pressure.
-2. **Sous Vide → Chicken, 60 minutes.** The program's default is 60 °C, which is the dashi target, so nothing needs setting but the time. Stir at the start and once midway: there is no circulation pump and the element is in the base.
-3. **Lift the kombu out** before anything approaches a simmer. Boiling it pulls alginates and bitter compounds.
-4. **Frozen 🍄‍🟫 shiitake stems straight in, no thawing**, into water already at 60 °C. Another **30 minutes**.
-   > ⚠ **They must go in after the bath is hot, never at the start.** Freezing ruptures the cells but does not kill the enzymes: below 50 °C phosphomonoesterase destroys 5′-GMP, and only at 60–70 °C does ribonuclease make it. This machine preheats slowly, so stems added cold would sit in the destruction band the whole way up.
+1. 🌊 Kombu and 1500 ml cold 💧 into the inner pot. **Lid on and locked** — the pressure lid, although the program uses no pressure.
+2. **Sous Vide → Chicken, 60 minutes.** The default is 60 °C, the dashi target, so nothing needs setting but the time. **Stir at the start and once midway.**
+3. ⚠ **Lift the 🌊 kombu out before anything approaches a simmer. Never boil it.**
+4. **Frozen 🍄‍🟫 shiitake stems straight in, no thawing**, into water already at 60 °C. Another **30 minutes**. ⚠ **They go in after the bath is hot, never at the start.**
 5. **Strain.** A mesh bag around the stems beforehand saves fishing woody bits out of 1.5 L.
 
 ### 2. Mushrooms — oven, two phases
 
-6. **Preheat to 220 °C, convection with fan**, with the trays in. Bare metal, **not baking paper and not a rack** — paper traps a film of liquid underneath and the mushrooms steam; a rack lets the liquor drip away and scorch, and that liquor carries the glutamate and the nucleotides.
-7. 🍄 Portobello and 🍄‍🟫 shiitake caps in thick slices, 🦪 king oyster in 1.5–2 cm coins, spread out over **two trays**. Crowding dominates every other variable.
+6. **Preheat to 220 °C, convection with fan**, with the trays in. ⚠ **Bare metal — not baking paper and not a rack.**
+7. 🍄 Portobello and 🍄‍🟫 shiitake caps in thick slices, 🦪 king oyster in 1.5–2 cm coins, spread out over **two trays**, uncrowded.
 8. **Dry phase, no oil, ~20 min**, until the cut faces go from wet to matte.
 9. **Toss with 10 g 🥑 oil, back in ~12 min** until browned. Oil only once the water has gone.
 
 ### 3. Aromatics — small wok
 
-10. 🧅 Onion in 10 g 🥑 oil, **browned properly** — unlike a Zwiebelkuchen, colour is wanted here.
-11. **Deglaze the wok with a ladle of the strained dashi** and pour it into the Instant Pot. The fond is the reason for browning; leaving it in the wok throws that away.
+10. 🧅 Onion in 10 g 🥑 oil, **browned properly** — colour is wanted here.
+11. **Deglaze the wok with a ladle of the strained dashi** and pour it into the Instant Pot.
 
 ### 4. Base
 
-12. Into the Instant Pot: the dashi, the deglazed onions, 🥔 potato, and the roasted 🍄 portobello and 🍄‍🟫 shiitake. **Sauté → Custom 1 (95 °C)**, about 20 min, until the potato gives.
-    > ⚠ 95 °C is below boiling and is the right setting: the element is a ring in the base and a thick purée catches. Keep it loose, stir, and never try to thicken by reduction in this pot. ⚠ Sauté times out at 1 hour — restart if needed.
+12. Into the Instant Pot: the dashi, the deglazed onions, 🥔 potato, and the roasted 🍄 portobello and 🍄‍🟫 shiitake. **Sauté → Custom 1 (95 °C)**, about 20 min, until the potato gives. ⚠ **Keep it loose, stir, and never try to thicken by reduction in this pot.** ⚠ Sauté times out at 1 hour — restart if needed.
 13. **Blend smooth.** Add the 🧂 salt here, where you can taste it against the finished base.
 
 ### 5. At the bowl, not in the pot
 
-14. 🥬 Spinach wilted through off the heat — blended spinach turns a brown soup khaki. **Keep the stems and cut them small**: puay leng stalks stay crunchy when cut short and added off the heat, which is a second texture for free. ⚠ Eat promptly — a bowl standing ten minutes softens them. See `../../docs/TECHNIQUES.md` → *Puay leng stems*, which also records that puay leng is true spinach despite the "Chinese spinach" label.
+14. 🥬 Spinach wilted through off the heat. **Keep the stems and cut them small.** ⚠ Eat promptly — a bowl standing ten minutes softens them.
 15. 🥛 Soya milk **off the heat, never boiled after**.
 16. 🍋 Lemon **after** the soya milk, or at the table.
-    > ⚠ These two conflict and the order matters: soy protein flocculates near pH 4.5. In a 3 kg pot buffered by potato and mushroom a squeeze will not get near that, but lemon at the table is both safer and fresher.
 17. 🦪 King oyster on top.
 
 ---
@@ -136,6 +133,17 @@ tickInterval 30minute
 - **Lemongrass and makrut lime leaves were also to hand and are deliberately absent.** `../../docs/TECHNIQUES.md` → *keep umami in-cuisine*: the stock here is kombu and shiitake, a Japanese build, and lemongrass is assertive enough to overwrite it. Holding a dashi at 60 °C for an hour to get a clean subtle stock and then putting a citrus-piney aromatic through it wastes the effort. Makrut fills no gap either — the acid is the 🍋 at the table, and makrut gives aroma rather than acidity. ⚠ There is also a lineage argument: galangal-and-lemongrass over a sweet starchy base is already two soups on file (the 30-10 purple sweet potato soup and `corn-galangal-bamboo-soup.md`), and this one was designed to be a different thing. **Where they would earn their place is lemongrass *instead of* the kombu, making a Thai mushroom broth — a replacement for this design, not an addition to it.**
 - **Scaling is limited by the mushrooms, not the pot.** For this to read as mushroom soup rather than potato soup, roasted mushroom wants to be 12–15% of the finished mass, and roasting costs about 35%. **Maximum soup ≈ raw mushroom into the base × 4.** Here that is 600 g × 4 ≈ 2.4 kg of base; the rest of the 3.3 kg is the per-bowl additions. ⚠ The Instant Pot's `PC MAX — 2/3` line caps *pressure* cooking at 3.8 L, but this recipe never pressure-cooks, so the real ceiling is about 4.5 L for stirring and blending room.
 - **Why spinach and soya milk are per-bowl.** A batch this size gets reheated two or three times. Soya milk curdles on repeated heating, spinach goes khaki and slimy, and a concentrated base takes less fridge space. Day two is then as good as day one.
+
+### Why the method says what it says
+
+- **The pressure lid goes on for the sous vide hold** because the manual asks for it for temperature stability, not for pressure — the program uses none. **Stirring twice** is needed because there is no circulation pump and the element is in the base.
+- **🌊 Kombu comes out before a simmer** because boiling it pulls alginates and bitter compounds.
+- ⚠ **The frozen 🍄‍🟫 stems must meet a bath that is already at 60 °C.** Freezing ruptures the cells but does not kill the enzymes: below 50 °C phosphomonoesterase destroys 5′-GMP, and only at 60–70 °C does ribonuclease make it. This machine preheats slowly, so stems added cold would sit in the destruction band the whole way up.
+- **Bare metal trays, no paper and no rack.** Paper traps a film of liquid underneath and the mushrooms steam; a rack lets the liquor drip away and scorch, and that liquor carries the glutamate and the nucleotides. **Crowding dominates every other variable**, which is why it is two trays.
+- **🧅 The onions are browned dark, unlike a Zwiebelkuchen**, and the wok is deglazed because the fond is the reason for browning — leaving it in the wok throws that away.
+- ⚠ **95 °C rather than a boil is the right setting.** The element is a ring in the base and a thick purée catches.
+- **🥬 Spinach is wilted in off the heat rather than blended**, because blended spinach turns a brown soup khaki. **The stems are kept and cut short**: puay leng stalks stay crunchy that way, which is a second texture for free. See `../../docs/TECHNIQUES.md` → *Puay leng stems*, which also records that puay leng is true spinach despite the "Chinese spinach" label.
+- ⚠ **🥛 Soya milk before 🍋 lemon, and the order matters**: soy protein flocculates near pH 4.5. In a 3 kg pot buffered by potato and mushroom a squeeze will not get near that, but lemon at the table is both safer and fresher.
 
 ### Weigh-ins for the first cook
 
