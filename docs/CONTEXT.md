@@ -113,8 +113,9 @@ No other significant kitchen equipment used in recipes.
 - **Never Python** — explicit user preference, no exceptions
 - **Nutrition and `.foodnoms`: `tools/js`** (local Node) — USDA lookup, recipe
   totals, file assembly. See `RECIPE_NUTRITION_GENERATOR.md`
-- **Everything else numerical: Wolfram** — code blocks in conversation; charts and
-  the timeline endpoint per CLAUDE.md
+- **Everything else numerical: Wolfram** — code blocks in conversation; charts
+  and diagrams per CLAUDE.md. **Not timelines**: those are Mermaid gantt charts
+  in the recipe file (`RECIPE_FORMAT.md` → Timeline)
 
 ### Communication style with the user
 

@@ -175,8 +175,18 @@ The Indian Roasted Vegetable Bake v1→v2 pair is the cleanest worked example in
 
 ### Visualizing cooking timelines
 
-Recipe timelines are rendered at markdown render-time via a Wolfram Cloud endpoint.
-See `docs/TECHNIQUES.md` for the endpoint URL and parameter structure.
+Recipe timelines are **Mermaid gantt charts written into the recipe file** as a
+` ```mermaid ` fenced block. GitHub and Obsidian render them natively, and the
+web app draws them with a vendored copy of Mermaid, so nothing is fetched from a
+third party at view time.
+
+One section per device or workstation, in order of first use; sync points become
+`milestone` tasks in a trailing section. ⚠ **Never put a colon in a task label** —
+Mermaid splits on the first colon and silently drops the rest of the label.
+
+See `docs/RECIPE_FORMAT.md` → Timeline for the full shape and the authoring
+rules. (Timelines were Wolfram Cloud image embeds until 2026-12-11; the endpoint
+began returning blank charts, so the dependency was removed.)
 
 ---
 
@@ -213,6 +223,7 @@ The only PDF remaining in the parent directory unrelated to this project is `jan
 
 - **Ninja ML750** combined pressure cooker / air fryer (primary cooking tool)
 - **FoodNoms** nutrition tracking app (±30% mode; midpoint is the working number)
-- **Wolfram Cloud** timeline rendering endpoint (see `docs/TECHNIQUES.md`)
+- **Mermaid** gantt charts for cooking timelines — written into the recipe
+  markdown, vendored into the web app (see `docs/RECIPE_FORMAT.md` → Timeline)
 - **HealthFit** running data — not relevant to this project but mentioned occasionally
 - **Vegan Under Pressure** by Jill Nussinow — authoritative pressure-cooking reference (see `docs/Nussinow_Cooking_Times.md`)

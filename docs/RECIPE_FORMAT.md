@@ -5,8 +5,8 @@ No PDF generation. Print directly from the markdown renderer of your choice.
 
 Each recipe produces one file: `{recipe_name}.md`
 
-Timeline images are rendered at markdown render-time via the Wolfram Cloud
-endpoint — no local SVG files needed.
+Timelines are Mermaid gantt charts written into the file itself — no image
+host, no local SVG files. See **Timeline** below.
 
 ---
 
