@@ -45,28 +45,29 @@ gantt
     dateFormat H:mm
     axisFormat %H:%M
     tickInterval 30minute
-    section Instant Pot
-    Shiitake 60C steep :instant-pot-shiitake-60c-steep, 0:00, 30m
-    Kidney beans HP :instant-pot-kidney-beans-hp, 0:32, 43m
+    section Hands
+    Rehydrate and blend shiitake :hands-rehydrate-and-blend-shiitake, 0:00, 20m
     section Grill
     Char peppers :grill-char-peppers, 0:00, 20m
     Steam and peel :grill-steam-and-peel, 0:20, 15m
-    section Hands
-    Pull stems raw :hands-pull-stems-raw, 0:35, 20m
+    section Oven
+    Brown mushroom batons 220C :oven-brown-mushroom-batons-220c, 0:00, 40m
+    section Instant Pot
+    Beans 10 min HP :instant-pot-beans-10-min-hp, 0:18, 32m
+    Simmer lid off :instant-pot-simmer-lid-off, 0:55, 60m
     section Wok
-    Onion to deep gold :wok-onion-to-deep-gold, 0:55, 15m
-    Bloom gochugaru :wok-bloom-gochugaru, 1:10, 3m
-    Simmer :wok-simmer, 1:13, 42m
-    section Second wok
-    Brown pulled stems :second-wok-brown-pulled-stems, 1:40, 15m
+    Onion to deep gold :wok-onion-to-deep-gold, 0:35, 15m
+    Bloom spices and paste :wok-bloom-spices-and-paste, 0:50, 3m
     section Milestones
-    Liquor strained :milestone, sync-liquor-strained, 0:30, 0m
-    Beans in :milestone, sync-beans-in, 1:15, 0m
-    Stems folded in :milestone, sync-stems-folded-in, 1:55, 0m
+    Beans done :milestone, sync-beans-done, 0:50, 0m
+    Deglaze into pot :milestone, sync-deglaze-into-pot, 0:55, 0m
+    Batons and miso in :milestone, sync-batons-and-miso-in, 1:55, 0m
     Ready :milestone, sync-ready, 2:00, 0m
 ```
 
-**~120 minutes active-day**, plus the overnight 🫘 soak. ✅ **ONE Instant Pot now, not two** — dropping the 60 °C 🪵 steep removed a 30-minute stage and a whole vessel. ⚠ The timeline image above is **stale on three counts**: the simmer now runs in the Instant Pot rather than a wok, and it still shows the old two-pot schedule, and the 🍄 mushrooms now brown in the oven alongside the 🫑 peppers rather than in a second wok at minute 100.
+**~2 hours, and the oven and the Instant Pot carry it.** ✅ **Regenerated 2026-12-11 with `cli.js timeline`**, after the project moved from the Wolfram endpoint to Mermaid — **the auto-converted chart was a faithful copy of a schedule that four changes had already invalidated**: the 60 °C 🪵 steep is gone, the 🍄 stems are cut rather than pulled and brown in the oven rather than a second wok, the simmer moved to the Instant Pot, and there is no overnight soak.
+
+✅ **ONE Instant Pot, not two**, and **one wok, not two.** ⚠ **The 🍄 oven tray runs alongside the 🫑 peppers, which assumes the oven will grill and roast at once** — if it will not, brown the batons in the carbon-steel wok after the onions come out, and the day runs about 20 minutes longer.
 
 ---
 
