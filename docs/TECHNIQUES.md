@@ -1823,9 +1823,9 @@ Sync line colours: use a darkened version of the triggering device's colour, or 
 
 > **⚠ Not the way to build a file any more (2026-09-04).** Use
 > `node tools/js/cli.js build <recipe.json>` — USDA lookup, totals and assembly
-> all happen locally (`CLAUDE.md` hard rule). These endpoints now do two things
-> only: **host the clickable download link** (`cli.js url` generates it) and
-> provide an **independent cross-check** that `cli.js build` runs automatically.
+> all happen locally (`CLAUDE.md` hard rule). These endpoints now do **one** thing
+> only: **host the clickable download link** (`cli.js url` generates it). The
+> cross-check `cli.js build` used to run was removed on 2026-12-11.
 > `ResolveFDC` is superseded by `cli.js search`, which is cached and does not
 > spend the endpoint's FDC quota. Full playbook:
 > `RECIPE_NUTRITION_GENERATOR.md`; the reference below is kept for the parameter

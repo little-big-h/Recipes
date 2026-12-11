@@ -41,8 +41,9 @@ Under regimes 2 and 3 the "after" reading may be **mostly vessel** (a cleaned pl
 > **Building the file (updated 2026-09-04).** Write a recipe JSON with
 > `"foodnoms": {"collectionType": 2}` and an `"uncertainty"` on **every**
 > ingredient, then `node tools/js/cli.js build meal.json`. The file is written
-> locally — USDA lookup, totals and assembly all happen on this machine — and
-> automatically cross-checked against the endpoint when it is up. Do **not**
+> locally — USDA lookup, totals and assembly all happen on this machine. Nothing
+> cross-checks it (that was removed 2026-12-11), so `cli.js read` the file back
+> and confirm the entries before quoting the numbers. Do **not**
 > `curl` the endpoint to produce the file (`CLAUDE.md` hard rule); the endpoint's
 > own USDA lookups are the thing that used to make long multi-`fdcId` calls fall
 > over. Hand back the **download link** from `cli.js url` alongside the file.

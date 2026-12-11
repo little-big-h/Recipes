@@ -54,9 +54,10 @@ won't guess) and the **current state**. Read this first if you're joining mid-st
 - **Wolfram is for charts and diagrams only** (MCP `…WolframLanguageEvaluator`),
   per CLAUDE.md. It is no longer in the nutrition path, and **no longer in the
   timeline path either** — timelines became Mermaid gantt blocks on 2026-12-11
-  (`RECIPE_FORMAT.md` → Timeline). `BuildFoodNomsRecipe` still hosts the download
-  link and serves as an independent cross-check — `cli.js build` diffs against it
-  automatically.
+  (`RECIPE_FORMAT.md` → Timeline). `BuildFoodNomsRecipe` now does one thing only:
+  **host the clickable download link**. ⚠ The cross-check `cli.js build` used to
+  run was removed on 2026-12-11, so `tools/js` is the sole implementation and
+  nothing independent confirms it — `cli.js read` the written file instead.
 - **The `foodnoms-nutrition` skill runs as an unattended cloud routine with NO
   conversation history** (2026-09 regime change) — every run is a fresh clone that
   knows only what's committed to the repo. Two consequences: (1) **any context
@@ -184,7 +185,7 @@ tools/
                           was ported from. Don't run it for new work.
   foodnoms-cloud.wl       DEPLOYED endpoint source: BuildFoodNomsRecipe + ResolveFDC
                           ($fnVersion + changelog; redeploy = Holger runs CloudDeploy as pirk0)
-                          Hosts the download link + the cross-check; no longer builds files.
+                          Hosts the download link only; no longer builds or checks files.
 docs/BWFO_GRAPHQL.md      BuyWholeFoodsOnline product data via Magento GraphQL (curl+jq)
 Books/README.md           reference-book index (cite by page, like Nussinow)
 ```
@@ -201,10 +202,10 @@ Books/README.md           reference-book index (cite by page, like Nussinow)
 - **The Wolfram Cloud endpoint (`BuildFoodNomsRecipe`) was down (503 "Scheduled
   Upgrade") for an extended stretch** covering most of this session's meal-log work.
   Every file built during that window used `tools/js` locally with **no cross-check**
-  — reported as such at build time (`cli.js build` says "endpoint unreachable...NOT
-  cross-checked"), not silently. Worth a live re-check + cross-check pass on any of
-  those files next time the endpoint responds, though the files stand regardless
-  (that's the whole point of the local build path).
+  — reported as such at build time, not silently. That is now the permanent state
+  for every file: the cross-check was removed on 2026-12-11, so there is no
+  re-check pass to run. The files stand regardless, which was the point of moving
+  the build path local.
 - **The `foodnoms-nutrition` skill now runs as an unattended cron routine** (3
   separate hourly triggers, offset ~20 min apart, firing into a persistent session)
   as the backstop for an on-demand fire from the Plate & Shoot app that fires the

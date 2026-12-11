@@ -47,66 +47,40 @@ container permits an uncompressed block, `'bvx-'` + uint32-LE length + raw JSON 
 `'bvx$'`, and that variant is verified to import into FoodNoms
 (Holger, 2026-06-12). So the file is plain JSON in a 12-byte wrapper.
 
-That leaves **two independent implementations of the same format** — this repo's
-JS and the deployed Wolfram APIFunction. An unchecked second implementation is
-just an untested fork, so `build` diffs them automatically whenever the endpoint
-is reachable:
-
 ```
 wrote Butternut and Red Lentil Soup.foodnoms (7264 bytes)
-
-  ✓ equivalent to the Wolfram endpoint (recipe JSON + totals)
 ```
 
-Four outcomes:
+`build` makes no request to Wolfram at all, and prints no verdict. **The only
+thing to read in its output is the `⚠` lines it prints itself** — reordered
+entries, missing nutrients.
 
-- **✓ equivalent** — the file is trustworthy.
-- **endpoint unreachable** — a transport failure or a 5xx. The file still
-  stands; it no longer depends on Wolfram. Reported, not silently ignored.
-- **✗ endpoint REJECTED the request** — the endpoint was reached, understood the
-  request and refused it (400, or 414 for length). **This is not an outage**, and
-  it is usually fixable in seconds. The endpoint's own `Failure` string and the
-  offending field names are printed, plus the fix where the fault is recognised
-  — see *live v6 constraints* below.
-- **✗ differs** — the diff is printed and the exit code is 1. Do not ship the
-  file: two implementations disagreeing means one has a bug.
+### What checks the output
 
-**Rejection and unreachable are deliberately distinct**, because `CLAUDE.md`
-prescribes opposite responses: an unreachable endpoint means "ship the file and
-say it was not cross-checked", while a rejection means "the URL is wrong for this
-endpoint version, go and look". Conflating them was a real defect — see the note
-under the v6 constraints.
+⚠⚠ **Nothing independent does.** Until 2026-12-11, `build` diffed every file it
+wrote against the deployed Wolfram APIFunction — a genuinely separate
+implementation of the same format — and the two had to agree. That cross-check
+was removed on Holger's instruction, together with `lib/verify.js` and the live
+differential suite. **This code is now the only implementation of the format, so
+a bug in it produces a confidently wrong file with no signal at all.** Never
+report a file as "cross-checked".
 
-### The differential suite
+Two local checks remain:
 
 ```bash
-npm run test:live      # 15 differential cases against the deployed endpoint
+npm test                              # 93 offline cases, against fixtures
+node cli.js read "<file.foodnoms>"    # decode it back: recipe JSON + whole-recipe totals
 ```
 
-`npm test` is offline and always runnable. `npm run test:live` is the
-differential suite: each case builds a recipe locally, asks the endpoint to build
-the same one, and diffs the decoded JSON and the totals. It covers single and
-multi-ingredient recipes, curated-map and mixed sources, millilitre units, meals
-(`collectionType 2`), mixed uncertainty tiers, an explicit `totalServingSize`,
-both standalone emit modes, patches (including the patched/unpatched ordering
-trap), unicode names — the only check that the two `cleanFilename`
-implementations agree — a 12-ingredient URL-length probe, and the deployed
-`$fnVersion`.
+`read` is the one to run on real output, and it is not optional when the numbers
+will be quoted. It catches the mistakes that actually happen: a wrong `fdcId`
+that resolved to a plausible but incorrect food, an entry count that does not
+match the ingredient list, totals that disagree with what `compute` printed.
 
-When the endpoint is unreachable **every case skips** rather than failing. An
-outage is not a defect in our code, and a suite that goes red to mean "Wolfram is
-down" teaches people to ignore red.
-
-Patched cases travel the endpoint's `fdcIds` path, so the endpoint does its own
-USDA lookups for those — that is why there are only two.
-
-The comparison is **semantic, not byte-for-byte**. Both sides serialise the same
-JSON, but key order follows each implementation's association order and floats
-print differently (Wolfram's `N[…,6]` vs JS's shortest round-trip). A byte diff
-would fire on every run over differences FoodNoms cannot see, and we would learn
-to ignore it. Numbers compare to a relative epsilon of 1e-6; the totals are
-diffed separately from the recipe JSON, since the totals are what a Nutrition
-block quotes.
+What it cannot catch is a format bug — it decodes using the same code that wrote
+the file, so any fault shared by the writer and the reader is invisible to it.
+The fixtures in `test/fixtures/` are real USDA records, so the arithmetic is
+pinned; the container layout is not pinned against anything but itself.
 
 `search` never auto-picks. Picking the top hit unseen is how "Squash, winter,
 butternut, raw" quietly becomes a butternut squash *soup* record — so the
@@ -185,8 +159,9 @@ Two consequences worth knowing:
   file, which is worse. Unpatched ingredients still travel inline.
 - **Ingredient order is regrouped** (patched first) when any patch is present,
   because the endpoint builds the `fdcIds` column before the `custom*` one — if
-  the two sides disagreed, every `collectionSortIndex` would be off by one and
-  the cross-check would light up. `build` warns when it reorders.
+  the two sides disagreed, every `collectionSortIndex` in the file downloaded
+  from the link would be off by one against the local file. `build` warns when
+  it reorders.
 
 A patch on a non-USDA ingredient is refused: there is no provenance to preserve.
 
@@ -273,6 +248,16 @@ Until step 3, `buildFoodNomsUrl` emits the v7 form. Opt in per call with
 
 ## Live v6 constraints on multi-ingredient URLs (measured 2026-10-11)
 
+> **These still matter, but for a different reason since 2026-12-11.** They used
+> to decide whether the cross-check could run. The cross-check is gone, so they
+> now decide **whether the download link works when Holger clicks it** — a URL
+> that violates any of them returns an endpoint error instead of a file. The
+> `.foodnoms` file itself is written locally and is unaffected either way.
+>
+> Nothing checks the link automatically any more. To test one:
+> `curl -sG -H 'Accept: application/json' "$(node cli.js url recipe.json)"` and
+> confirm HTTP 200.
+
 The deployed object reports **v6**, so `buildFoodNomsUrl` takes the `else` branch
 and emits a ragged `customNutrientNames` instead of the v8 `nutrientNameSets`
 interning. The v6 interpreter imposes three constraints the v8 draft does not.
@@ -308,12 +293,12 @@ so length was not the cause in any of these. **What distinguishes the failures i
 narrow the row is, not whether it is a subset** — the exact threshold is not established.
 
 ✅ **The workaround that does work: give every row the identical full name set, padding
-with explicit zeros.** The 23-10 hotpot meal cross-checked clean this way with 5 rows of
+with explicit zeros.** The 23-10 hotpot meal went through clean this way with 5 rows of
 31 fields each. ⚠ This is only available when the rows are written as inline `nutrients`
 blocks. A recipe assembled from `ref`/`fdcId` ingredients emits each ingredient's own
-name set, so a recipe mixing a label entry with a USDA one often cannot be cross-checked
-at all. That is a limitation of the live v6 object, not of the file, which is written
-locally and stands either way.
+name set, so a recipe mixing a label entry with a USDA one often cannot produce a
+working link at all. That is a limitation of the live v6 object, not of the file, which
+is written locally and stands either way.
 
 ⚠ Sorting widest-first usually works, because the widest row is usually a superset, and
 entry order in a collection is cosmetic so reordering costs nothing. **But it is not
@@ -330,7 +315,7 @@ Tried on the 2026-10-15 chili. It is a closed loop.
 `"<column> must be empty or the same length as the custom* arrays"` when some but
 not all ingredients fill them. Give **every** ingredient a note, or none. Brands
 and barcodes cannot be filled that way without inventing them, so **a recipe whose
-ingredients have mixed brand coverage cannot be cross-checked on v6 at all** —
+ingredients have mixed brand coverage cannot produce a working v6 link at all** —
 Anja's stir-fry sauce is the standing example.
 
 **3. There is a real URL ceiling, but it is much higher than these failures.**
@@ -338,30 +323,25 @@ Bisected at **3191 characters OK, 3197 failing**, and it returns **414**, not 40
 ⚠ **Do not read a 400 as "too long".** The 18-ingredient stir-fry at ~7000 chars
 is the only genuine 414 seen so far.
 
-✅ **Fixed 2026-11-04. `build` used to report every one of these as "endpoint
-unreachable".** That was wrong, and wrong in the dangerous direction: per
-`CLAUDE.md` an unreachable endpoint means "ship the file, say it was not
-cross-checked", whereas all three faults above are fixable in seconds. It cost
-three manual `curl` checks on 2026-11-03/04 before anyone fixed it.
+**Read the status code, not just "it failed".** A **400** means the endpoint was
+reached, understood the request and refused it — one of the faults above, each
+fixable in seconds. A **414** means genuinely too long. A **5xx or a transport
+failure** means the endpoint is down and the link is fine. Conflating refusal
+with outage was a real defect in the old `build` cross-check, and it cost three
+manual `curl` checks on 2026-11-03/04 before it was found.
 
-`build` now classifies the status — **400 rejected**, **414 too long**, **5xx or
-a transport failure unreachable** — and prints the endpoint's own `Failure`
-string together with the per-field failures, which name the offending column.
-When the failing fields are `customNutrient*` it also prints the sparse-column
-fix. Example output on a three-ingredient recipe whose rows carry 11, 7 and ~30
-nutrient names:
+Since 2026-12-11 `build` makes no endpoint request, so nothing classifies this
+for you. Check a link by hand when you want to know it works:
 
+```bash
+curl -sG -o /dev/null -w '%{http_code}\n' -H 'Accept: application/json' \
+  "$(node cli.js url recipe.json)"
 ```
-  ✗ endpoint REJECTED the request (HTTP 400 — The API could not be evaluated
-    because the following fields contain failures: "customNutrientNames",
-    "customNutrientValues".)
-    customNutrientNames: Enter data in the required shape.
-    customNutrientValues: Enter data in the required shape.
-    → the sparse-column rule: every row must carry the identical set of
-      nutrient names. Pad inline `nutrients` blocks to their union with
-      explicit zeros. Not possible for `ref`/`fdcId` rows — README.md.
-  file written, NOT cross-checked
-```
+
+A 400 body names the offending column. When the failing fields are
+`customNutrient*`, it is the sparse-column rule above: pad every inline
+`nutrients` block to the union of the names, with explicit zeros. That fix is
+not available for `ref`/`fdcId` rows.
 
 Deploying v8 removes constraints 1 and 2 — the set-interning sends each distinct
 nutrient list once and references it by id, so raggedness stops being expressible.
@@ -370,16 +350,16 @@ nutrient list once and references it by id, so raggedness stops being expressibl
 `foodID` forks.** For an inline-`nutrients` food, `foodIDfor` hashes
 `name | brand | calories`. Wolfram stringifies numbers at **6 significant figures**
 by default, so a calories value needing more digits produces a different seed on
-each side and the cross-check reports a `foodID` mismatch while the totals agree.
+each side — and the file downloaded from the link then carries different
+`foodID`s from the file `build` wrote locally, while the nutrition agrees.
 Measured on the 2026-10-11 plate: three entries matched at 50.3505, 31.4286 and
 39.5652 kcal; two forked at **177.8408** and **109.2863**, which are 7 significant
-figures. Rounding every value with `Number(x).toPrecision(6)` turned the build from
-`✗ DIFFERS` into **`✓ equivalent`**.
+figures. Rounding every value with `Number(x).toPrecision(6)` made both sides agree.
 
-⚠ This is cosmetic — a `foodID` is an identity key and the nutrition was never
-wrong — but it is worth doing, because a cross-check that cries wolf on identity
-keys is a cross-check nobody reads. ⚠ It also only bites **inline** foods: a map
-entry or a USDA record carries its own id and never reaches the hash.
+⚠ The consequence is identity, not nutrition: FoodNoms keys foods by `foodID`, so
+two ids for the same food means importing the link and importing the local file
+produce **two separate food entries** rather than one. ⚠ It only bites **inline**
+foods: a map entry or a USDA record carries its own id and never reaches the hash.
 
 ## Known gaps
 
@@ -440,8 +420,10 @@ Found 2026-11-06 building a standalone purple sweet potato record.
 writes a `contentType 3` block that declares `baseAmount: 100 gram` but carries
 **per-gram values** — 0.86 kcal where it should be 86, 0.2012 g carbohydrate
 where it should be 20.12. Every nutrient is out by 100×, and nothing in the
-build output says so, because the cross-check compares against an endpoint that
-makes the same mistake and therefore reports **✓ equivalent**.
+build output says so. ⚠ Note that the old endpoint cross-check did **not** catch
+this either: the Wolfram side made the identical mistake, so the diff came back
+**✓ equivalent** on a wrong file. It is a worked example of the limit of any
+check — two implementations that share a bug agree with each other.
 
 **The recipe path is not affected.** `Purple Sweet Potato & Soybean Soup
 [30-10-26].foodnoms` was checked and carries the patched entry correctly, at
@@ -462,7 +444,7 @@ from a `ref`. Provenance is preserved in the documented way and the food
 carries a name a human can recognise.
 
 **Not yet fixed.** The 1/100 scaling is the serious half: it ships a wrong file
-that passes its own cross-check.
+and nothing in the toolchain objects.
 
 ### ⚠ `cleanFilename` strips the date stamp, so same-dish rebuilds silently overwrite
 
