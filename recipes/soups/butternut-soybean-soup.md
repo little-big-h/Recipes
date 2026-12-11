@@ -48,7 +48,7 @@ tickInterval 15minute
 
 ## Method
 
-> **Make ahead (~5 h before) — quick dashi + bean soak.** Heat 💧 1600 ml water to about 70 °C (steaming, **not** boiling — boiling 🌊 kombu turns it slimy and bitter). Off the heat, add the 🌊 kombu (wiped with a damp cloth first — don't rinse off the white bloom) and steep 30–60 min, then **lift the kombu out**. Stir in 🍄 shiitake powder, 🫗 soy sauce, 🍯 mirin and 🫚 dried ginger — that's the brine. Add the 🫘 dry soy beans and soak ~5 h, covered. Starting the soak *warm* hydrates the beans faster (5 h is short for soy), and the 🌊 kombu + 🍄 shiitake build the umami base — glutamate × guanylate — that the beans drink in. Also peel and cube the 🎃 butternut ~3 cm.
+> **Make ahead (~5 h before) — quick dashi + bean soak.** Heat 💧 1600 ml water to about 70 °C, where it steams without bubbling (boiling 🌊 kombu turns it slimy and bitter). Off the heat, add the 🌊 kombu (wiped with a damp cloth first, leaving the white bloom on) and steep 30–60 min, then **lift the kombu out**. Stir in 🍄 shiitake powder, 🫗 soy sauce, 🍯 mirin and 🫚 dried ginger — that's the brine. Add the 🫘 dry soy beans and soak ~5 h, covered. Starting the soak *warm* hydrates the beans faster (5 h is short for soy), and the 🌊 kombu + 🍄 shiitake build the umami base — glutamate × guanylate — that the beans drink in. Also peel and cube the 🎃 butternut ~3 cm.
 
 1. **Cook.** Tip the 🫘 soy beans and all their brine into the Ninja, then add the 🎃 butternut cubes. Seal — high pressure, 35 min, natural release.
 
@@ -56,7 +56,7 @@ tickInterval 15minute
 
 3. **Blend** the 🎃 squash and the cooking liquid until completely smooth. Loosen with hot water if it's thicker than you want.
 
-4. Return the whole 🫘 beans to the purée over low heat to warm through. **Off the heat, whisk in the 🍶 white miso** (dissolve it in a ladle of hot soup first — never boil miso). Taste, and nudge with a splash more 🫗 soy sauce if it needs it.
+4. Return the whole 🫘 beans to the purée over low heat to warm through. **Off the heat, whisk in the 🍶 white miso** (dissolve it in a ladle of hot soup first; the pot stays off the heat from there). Taste, and nudge with a splash more 🫗 soy sauce if it needs it.
 
 5. Ladle into bowls. 🌶️ Bird's-eye chilli and 🍋 lime at the table for the adults.
 

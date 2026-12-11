@@ -57,9 +57,9 @@ tickInterval 15minute
 
 ## Method
 
-> **Note:** No soak needed for the 🫘 white beans — straight into the pot. Peel and dice 🍠 sweet potato ~3 cm (1420 g unpeeled yields ~1200 g flesh). Halve and slice 🧅 onion, peel 🧄 garlic. Cut 🎋 asparagus into ~2–3 cm chunks, keeping the tips separate (they cook faster). Measure the 🌿 sage and 🌱 oregano out ready to bloom.
+> **Note:** The 🫘 white beans go in dry, straight into the pot. Peel and dice 🍠 sweet potato ~3 cm (1420 g unpeeled yields ~1200 g flesh). Halve and slice 🧅 onion, peel 🧄 garlic. Cut 🎋 asparagus into ~2–3 cm chunks, keeping the tips separate (they cook faster). Measure the 🌿 sage and 🌱 oregano out ready to bloom.
 
-1. **Pressure-cook the beans.** Put the 🫘 white beans in the Ninja with ~1400 ml 💧 water (plain — no salt, no acid: both stall bean softening). Seal — **high pressure, 30 min, natural release.** Don't fill past the max line. Reserve the cooking liquor when done — it's the body of the soup. *(White beans unsoaked: ~28–32 min HP; 30 min lands them fully soft for a smooth purée — a touch longer than butter beans, which are softer.)*
+1. **Pressure-cook the beans.** Put the 🫘 white beans in the Ninja with ~1400 ml 💧 water (plain water only — salt and acid both stall bean softening). Seal — **high pressure, 30 min, natural release.** Keep the fill below the max line. Reserve the cooking liquor when done — it's the body of the soup. *(White beans unsoaked: ~28–32 min HP; 30 min lands them fully soft for a smooth purée — a touch longer than butter beans, which are softer.)*
 
 2. **Roast the sweet potato.** While the beans cook, air-fry the 🍠 sweet potato at **200 °C, ~25 min in batches** until soft and caramelising at the edges — 1200 g is more than one basket, so do two loads. Roasting (vs simmering it in) concentrates the sweetness and gives the base a deeper, rounder flavour.
 
@@ -69,7 +69,7 @@ tickInterval 15minute
 
 5. **Blend the base.** Combine the cooked 🫘 beans (with their liquor), the roasted 🍠 sweet potato and the bloomed 🧅 onion/🧄 garlic/herb mix in the blender and blend until completely smooth. Loosen with reserved bean liquor or 💧 water to the consistency you want — it should pour, not stand.
 
-6. **Season off the heat.** Return the purée to low heat to warm through. **Off the heat, whisk in the 🍶 white miso** until smooth — never boil miso, it dulls it. Taste: the base is naturally sweet, so it wants a firm savoury hand — add more miso or a little salt if it's flat (see notes; the salt here is deliberately modest).
+6. **Season off the heat.** Return the purée to low heat to warm through. **Off the heat, whisk in the 🍶 white miso** until smooth — boiled miso goes dull, so the pot stays off the heat from here. Taste: the base is naturally sweet, so it wants a firm savoury hand — add more miso or a little salt if it's flat (see notes; the salt here is deliberately modest).
 
 7. **Fold in the asparagus.** Stir the seared 🎋 asparagus chunks through the finished soup just to warm — keep them intact for bite and colour.
 

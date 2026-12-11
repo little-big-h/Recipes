@@ -105,7 +105,7 @@ tickInterval 30minute
 
 4. **Tadka:** bloom 🌰 4 g cumin, 🌼 mustard and 🌿 fennel in 🥑 15 g oil until the seeds pop. Then 🫚 ginger, then 🌻 turmeric.
 5. 🧅 Onions in on top of that, with 🧀 **15 g** nooch, 🍄‍🟫 shiitake powder and 🧂 **14 g** salt. **Sweat soft with no colour** — ⚠ **pale, not caramelised.** ⚠ **Sweat until the released liquid has gone again, not just until they are soft** — otherwise it lands in the custard. ⚠ **Taste the onion layer here**; pulling the 🧀 nooch back is impossible after assembly.
-6. 🥭 **12 g amchur in at the very end.** ⚠ **It stays on the onions and never goes into the custard**, and the onion layer must be **off the heat and no longer steaming** when the custard is poured.
+6. 🥭 **12 g amchur in at the very end.** ⚠ **It goes in with the onions only**, and the onion layer must be **off the heat and no longer steaming** when the custard is poured.
 
 ### 3. Speck layer — oven
 

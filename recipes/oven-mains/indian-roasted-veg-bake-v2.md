@@ -86,7 +86,7 @@ tickInterval 15minute
 
 5. (~45 min) Add halved 🍒 cherry tomatoes. Roast final 10 minutes until sauce is bubbling and tomatoes have collapsed.
 
-6. (~55 min) Squeeze 🍋 lemon juice over. Rest 3 minutes. Serve with cold 🥛 cottage cheese on the side — **do not stir into hot bake** (it splits).
+6. (~55 min) Squeeze 🍋 lemon juice over. Rest 3 minutes. Serve with cold 🥛 cottage cheese on the side, **spooned on at the table** (it splits stirred into a hot bake).
 
 ---
 

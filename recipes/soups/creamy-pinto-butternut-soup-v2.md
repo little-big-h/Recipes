@@ -62,7 +62,7 @@ tickInterval 30minute
 
 ## Method
 
-> **Note:** Peel and cube 🎃 butternut ~3 cm. Trim 🌼 cauliflower into florets. Wipe 🌊 kombu (don't rinse). Measure the spices. Optionally rehydrate a 🌶️ bird's-eye chilli in just-boiled water for the table.
+> **Note:** Peel and cube 🎃 butternut ~3 cm. Trim 🌼 cauliflower into florets. Wipe 🌊 kombu, leaving the white bloom on. Measure the spices. Optionally rehydrate a 🌶️ bird's-eye chilli in just-boiled water for the table.
 
 1. **Phase 1 — squash.** Put 🎃 butternut, 🧅 dried onion, 🍄 shiitake powder, 🌊 kombu and 💧 1600 ml water in the Ninja (no basket yet). Seal — low pressure, 30 min, natural release. (With the corn gone this just softens the squash and infuses the aromatics — you can drop it to ~10 min if you're in a hurry.)
 
@@ -74,7 +74,7 @@ tickInterval 30minute
 
 5. Lift out the basket of 🫘 beans. Set aside **about one-third whole**. Blend the 🎃 squash, cooking liquid, the remaining **two-thirds of the beans** and the bloomed 🌰 spice-and-tomato mix until completely smooth. Thin with more cooking liquid/water to taste — keep it loose.
 
-6. Return to low heat; stir the whole 🫘 beans back in to warm. **Off the heat, whisk in 🫙 white miso** (never boil). Season with 🫗 liquid aminos, then 🧂 salt and black pepper to taste — **taste boldly** (target ~12 g total salt; the tomato/shiitake/miso stack should already read deep and savoury). Do not hard-boil.
+6. Return to low heat; stir the whole 🫘 beans back in to warm. **Off the heat, whisk in 🫙 white miso.** Season with 🫗 liquid aminos, then 🧂 salt and black pepper to taste — **taste boldly** (target ~12 g total salt; the tomato/shiitake/miso stack should already read deep and savoury). **Keep it below a simmer from here on.**
 
 7. Ladle into bowls. Pile steamed 🌼 cauliflower on top. 🍋 Lime and the rehydrated 🌶️ chilli at the table for the adults.
 

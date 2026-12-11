@@ -73,11 +73,11 @@ tickInterval 15minute
 
 3. (~13 min) Add 🌱 cumin seeds, 🌼 turmeric, 🫚 dried ginger, 🌶️ tikka masala and 🍄 shiitake powder. Bloom 30–60 seconds, stirring constantly, until fragrant. **Watch heat — ground spices scorch fast.**
 
-4. (~14 min) Add 🥔 potato, 🥦 cauliflower and 🧊 stock. **Do not stir.** Seal — high pressure, 5 min, delayed release (10 min). Heat-up for ~2.5 kg load: ~40 min.
+4. (~14 min) Add 🥔 potato, 🥦 cauliflower and 🧊 stock. **Leave the layers as they are.** Seal — high pressure, 5 min, delayed release (10 min). Heat-up for ~2.5 kg load: ~40 min.
 
 5. (~54 min, during delayed release) Blend 🧈 silken tofu with 🫘 white beans and their liquid until completely smooth.
 
-6. (~64 min, after release) Stir blended tofu-bean cream into the pot. Switch to sauté mode and warm through 5–6 minutes. Dissolve 🫙 white miso in a ladle of hot soup and stir back in. Add 💦 liquid aminos, taste and adjust 🧂 salt. **Do not boil after adding miso.**
+6. (~64 min, after release) Stir blended tofu-bean cream into the pot. Switch to sauté mode and warm through 5–6 minutes. Dissolve 🫙 white miso in a ladle of hot soup and stir back in. Add 💦 liquid aminos, taste and adjust 🧂 salt. **Keep it below a simmer once the miso is in.**
 
 7. Serve over 🌾 kasha.
 

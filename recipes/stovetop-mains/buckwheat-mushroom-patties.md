@@ -71,12 +71,12 @@ tickInterval 30minute
 ### 2. Wok — three things in sequence, nothing washed between
 
 2. 🫘 **Dry-roast the besan first**, in the dry wok, until it smells nutty. Set aside and let it cool.
-3. 🍄 **Separate the stems from the caps.** ⚠ **Shred the stems RAW** — a fork dragged down the cut face, along the grain, working around the stem until it is all strands. ⚠ **Strands, never dice.** **Slice the caps.** Then dry-cook the lot together: water released, water evaporated, browning. 🥑 **10 g of oil only once the surfaces have gone matte.** ⚠ **Lower heat than for diced mushroom** — strands go from matte to scorched quickly.
+3. 🍄 **Separate the stems from the caps.** ⚠ **Shred the stems RAW** — a fork dragged down the cut face, along the grain, working around the stem **until the whole stem is strands.** **Slice the caps.** Then dry-cook the lot together: water released, water evaporated, browning. 🥑 **10 g of oil only once the surfaces have gone matte.** ⚠ **Lower heat than for diced mushroom** — strands go from matte to scorched quickly.
 4. 🧅 🧄 **Onion and garlic into the same wok, browned**, picking up whatever the mushrooms left behind.
 
 ### 3. Mix
 
-5. **Fold the whole grains into the mashed third.** ⚠ **Do not mash all of it** — if the mix looks short of cohesion, **mash more, up to about half, rather than mashing harder.**
+5. **Fold the whole grains into the mashed third.** ⚠ **A third mashed, half at the most** — if the mix looks short of cohesion, **mash more of it rather than mashing harder.**
 6. **Fold in** the 🍄 mushrooms, 🧅 onion, 🫘 besan, 🌽 corn starch and 🍶 soy sauce. **Then the 💪 gluten last, and stop as soon as it is distributed.**
 7. **Form the patties and chill them.** Twelve of roughly 90 g. **Overnight is better.**
 

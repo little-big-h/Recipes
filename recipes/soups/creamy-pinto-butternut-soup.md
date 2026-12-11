@@ -60,9 +60,9 @@ tickInterval 30minute
 
 ## Method
 
-> **Note:** Partially thaw 🌽 corn (frozen adds ~8–12 min to phase-1 heat-up). Peel and cube 🎃 butternut ~3 cm. Trim 🥦 broccoli into florets, set aside. Wipe 🌊 kombu with a damp cloth — do **not** rinse off the white bloom. Measure out 🧅 dried onion and 🧄 garlic powder.
+> **Note:** Partially thaw 🌽 corn (frozen adds ~8–12 min to phase-1 heat-up). Peel and cube 🎃 butternut ~3 cm. Trim 🥦 broccoli into florets, set aside. Wipe 🌊 kombu with a damp cloth, leaving the white bloom on. Measure out 🧅 dried onion and 🧄 garlic powder.
 
-1. **Phase 1 — corn + squash.** Put 🌽 corn, 🎃 butternut, 🧅 dried onion, 🍄 shiitake powder, 🌊 kombu and 💧 1700 ml water in the Ninja (no basket yet — don't fill past the max line). Seal — low pressure, 30 min, natural release. Low pressure keeps the corn sweet; the long cook fully softens the butternut for the purée and rehydrates the dried onion into the liquid. The 🍄 shiitake powder and 🌊 kombu build the umami base together here — guanylate + glutamate, which multiply each other. This phase also absorbs the long, frozen-corn heat-up.
+1. **Phase 1 — corn + squash.** Put 🌽 corn, 🎃 butternut, 🧅 dried onion, 🍄 shiitake powder, 🌊 kombu and 💧 1700 ml water in the Ninja (no basket yet — keep the fill below the max line). Seal — low pressure, 30 min, natural release. Low pressure keeps the corn sweet; the long cook fully softens the butternut for the purée and rehydrates the dried onion into the liquid. The 🍄 shiitake powder and 🌊 kombu build the umami base together here — guanylate + glutamate, which multiply each other. This phase also absorbs the long, frozen-corn heat-up.
 
 2. **Phase 2 — beans.** Open the Ninja and **lift out the 🌊 kombu now** — its umami is already in the broth, and pulling it before phase 2 stops it leaching extra iodine and bitterness. Set the rack inside, put 🫘 pinto beans in the steaming basket and lower it into the now-hot liquid (basket-in-pot = direct submersion). Seal — high pressure, 20 min, natural release. Because the liquid is already hot, this second heat-up is a quick, predictable ~10–15 min, and the beans get a controlled cook — so the third you keep whole hold their shape.
 
@@ -72,7 +72,7 @@ tickInterval 30minute
 
 5. Lift out the basket of 🫘 beans. Set aside **about one-third of the beans whole**. Blend the 🎃 squash, 🌽 corn and cooking liquid with the remaining **two-thirds of the beans** and the bloomed 🌰 spice mixture until completely smooth. Adjust consistency with cooking liquid if needed.
 
-6. Return the purée to low heat and stir the reserved whole 🫘 beans back in to warm through. **Off the heat, whisk in 🫙 red miso** (never boil it — even more critical for red than white: boiled red miso turns harsh). Season with 🫗 liquid aminos, then 🧂 salt and black pepper to taste — the sweet base needs a firm savoury hand (target ~13 g total salt; v1 was bland without the miso). Do not hard-boil. *For the family, swap to white miso — Jannes is red-averse (see design notes).*
+6. Return the purée to low heat and stir the reserved whole 🫘 beans back in to warm through. **Off the heat, whisk in 🫙 red miso** (off the heat matters even more for red than for white: boiled red miso turns harsh). Season with 🫗 liquid aminos, then 🧂 salt and black pepper to taste — the sweet base needs a firm savoury hand (target ~13 g total salt; v1 was bland without the miso). **Keep it below a simmer from here on.** *For the family, swap to white miso — Jannes is red-averse (see design notes).*
 
 7. Ladle into bowls. Pile steamed 🥦 broccoli on top. 🍋 Lime wedges at the table for the adults (brightness — kept off the pot for Lara).
 
