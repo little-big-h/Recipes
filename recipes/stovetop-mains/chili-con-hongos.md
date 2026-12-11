@@ -28,22 +28,9 @@
 | 🟢 | 🍄 King oyster stems *(cut into batons ~1 × 1 × 3 cm, lengthwise)* | 560 g | 260 | |
 | 🟣 | 🍶 White miso *(stir in off heat)* | 40 g | 76 | |
 | 🟣 | 🧂 Salt | 4 g | 0 | |
-| | **Pot total** | **~3.2 kg** | **~2787** | |
-
-### At the table
-
-⚠⚠ **Confirm you have all four of these** — `../../docs/PANTRY.md` carries **no entry** for tortillas, fresh sweet potato, carrot or cabbage, so none of them is a confirmed stock item.
-
-| Type | Ingredient | Planned | Est. kcal | Actual used |
-|:----:|:-----------|--------:|----------:|:------------|
-| 🟤 | 🌯 Wraps, wheat-flour tortilla ❓ *(warmed in the dry wok)* | 6 × ~50 g | 897 | |
-| 🟢 | 🍠 Sweet potato, **unpeeled** ❓ *(baked whole, split at the table)* | 600 g | 762 | |
-| 🟢 | 🥕 Carrot ❓ *(raw matchsticks)* | 250 g | 110 | |
-| 🟢 | 🥬 Cabbage ❓ *(raw, shredded fine)* | 250 g | 63 | |
-| ⚪ | 🍋 Lime *(squeezed per plate)* | — | — | |
-| 🟢 | 🌱 Coriander *(garnish)* | — | — | |
-| 🟠 | 🌶️ Gochugaru, extra *(adults)* | — | — | |
-| | **Table total** | **~1.4 kg** | **~1832** | |
+| ⚪ | 🍋 Lime *(at table)* | — | — | |
+| 🟢 | 🌱 Coriander *(at table)* | — | — | |
+| | **Total** | **~3.2 kg** | **~2787** | |
 
 *Legend: 🟢 Vegetables · 🟡 Aromatics · 🟠 Spices / Pastes · 🔵 Stock · 🟤 Protein · 🟣 Seasoning · ⚪ Acid*
 
@@ -62,10 +49,8 @@ section Prep
     Rehydrate shiitake :prep-rehydrate-shiitake, 0:00, 20m
     Blend shiitake :active, prep-blend-shiitake, 0:20, 3m
     Cut onion and garlic :active, prep-cut-onion-and-garlic, 0:23, 15m
-    Scrub sweet potatoes :active, prep-scrub-sweet-potatoes, 0:14, 6m
     Crush tomatoes :active, prep-crush-tomatoes, 0:38, 5m
     Cut batons and caps :active, prep-cut-batons-and-caps, 1:14, 19m
-    Shred carrot and cabbage :active, prep-shred-carrot-and-cabbage, 1:57, 12m
 section Grill
     Char peppers :grill-char-peppers, 0:00, 20m
     Steam covered :grill-steam-covered, 0:20, 15m
@@ -79,10 +64,7 @@ section Wok
     Onion to deep gold :active, wok-onion-to-deep-gold, 0:51, 15m
     Bhuna paste - 3 deglaze cycles :active, wok-bloom-spices-and-paste, 1:06, 8m
     Deglaze into pot :milestone, sync-deglaze-into-pot, 1:14, 0m
-    Warm wraps :active, wok-warm-wraps, 2:11, 5m
 section Oven
-    Bake sweet potatoes :oven-bake-sweet-potatoes, 0:20, 60m
-    Sweet potatoes out :milestone, sync-sweet-potatoes-out, 1:20, 0m
     Brown batons 220C :oven-brown-batons-220c, 1:33, 38m
     Batons and miso in :milestone, sync-batons-and-miso-in, 2:11, 0m
 ```
@@ -93,16 +75,14 @@ section Oven
 
 1. **🪵 Shiitake.** Cover **30 g dried caps** with hot water, 15–20 min, then **blend caps and soaking water together.**
 2. **🫑 Peppers.** Char under a hot grill until blackened in patches, **~20 min, turning**. Into a covered bowl 15 min, then peel. ⚠ **The skin survives a long simmer and curls into tough strips — peeling is not cosmetic.**
-3. **🍠 Sweet potatoes — oven, the moment the grill is free.** Scrub, prick all over, straight onto a bare tray. **220 °C, ~60 min**, until a skewer meets no resistance at the thickest point. **Out at the hour and wrapped in foil** — they hold serving-hot for the rest of the cook.
-4. **🫘 Beans — Instant Pot.** Beans **straight from the packet, dry**, the blended 🪵 shiitake, water to cover, a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves**, **1 🍃 bay leaf**. **10 min high pressure, natural release.** ⚠ **Stir before sealing** — solids settle on the base and scorch.
-5. **🍄 Lardons.** Cut the stems **lengthwise into batons ~1 × 1 × 3 cm**. Slice the 🍄‍🟫 caps.
-6. **🧅 Onion — small STAINLESS wok.** 🫒 Oil, onion **15 min to a real deep gold**. 🧄 Garlic the last minute only.
-7. **Spices.** 🌰 Ground toasted cumin, then **🌶️ gochugaru 20–30 seconds on lowered heat** — ⚠ **have the 🍅 tomatoes open first, it burns in fifteen**. 🥫 Tomato paste in, fried until **it catches and a brown film forms on the wok**. **Splash in a spoon of the 🍅 crushed tomatoes, scrape the film up, let it catch again — 3 cycles, ~6 min.** Each cycle comes out darker. **Deglaze and tip the lot into the Instant Pot.**
-8. **Simmer — Instant Pot, Sauté, lid off.** ⚠ **Reserve ~200 ml of bean liquid first.** Fish the boiled 🧅 onion out, blend it with a ladle of bean liquid, stir back in. Then 🍅 hand-crushed tomatoes, peeled 🫑 peppers, sliced 🍄‍🟫 caps, 🌿 oregano, and the 🫘 beans **with all their liquid**. **Simmer until no free water pools on the surface — about 55–60 min.**
-9. **🍄 Brown the batons — oven, 220 °C, single layer**, from about 20 min into the simmer. **Start dry; toss with the 🫒 oil at two-thirds**, once the released water has gone. ⚠ Watch the tray-contact edge for sticking.
-10. **🥕 Wrap fillings — raw, in the last ten minutes.** 🥕 Carrot into matchsticks, 🥬 cabbage shredded fine. Separate bowls.
-11. **Finish.** Fold the batons in **at the very end** — hold a handful back for the top. 🍶 Miso and 🧂 salt **off the heat**. Rest 5 min, and **warm the 🌯 wraps in the dry wok, 20–30 seconds a side**, while it rests.
-12. **Table.** 🍠 Sweet potatoes split open, 🌯 warm wraps, and the bowls of 🥕 carrot and 🥬 cabbage. 🍋 Lime, 🌱 coriander, extra 🌶️ gochugaru for the adults.
+3. **🫘 Beans — Instant Pot.** Beans **straight from the packet, dry**, the blended 🪵 shiitake, water to cover, a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves**, **1 🍃 bay leaf**. **10 min high pressure, natural release.** ⚠ **Stir before sealing** — solids settle on the base and scorch.
+4. **🍄 Lardons.** Cut the stems **lengthwise into batons ~1 × 1 × 3 cm**. Slice the 🍄‍🟫 caps.
+5. **🧅 Onion — small STAINLESS wok.** 🫒 Oil, onion **15 min to a real deep gold**. 🧄 Garlic the last minute only.
+6. **Spices.** 🌰 Ground toasted cumin, then **🌶️ gochugaru 20–30 seconds on lowered heat** — ⚠ **have the 🍅 tomatoes open first, it burns in fifteen**. 🥫 Tomato paste in, fried until **it catches and a brown film forms on the wok**. **Splash in a spoon of the 🍅 crushed tomatoes, scrape the film up, let it catch again — 3 cycles, ~6 min.** Each cycle comes out darker. **Deglaze and tip the lot into the Instant Pot.**
+7. **Simmer — Instant Pot, Sauté, lid off.** ⚠ **Reserve ~200 ml of bean liquid first.** Fish the boiled 🧅 onion out, blend it with a ladle of bean liquid, stir back in. Then 🍅 hand-crushed tomatoes, peeled 🫑 peppers, sliced 🍄‍🟫 caps, 🌿 oregano, and the 🫘 beans **with all their liquid**. **Simmer until no free water pools on the surface — about 55–60 min.**
+8. **🍄 Brown the batons — oven, 220 °C, single layer**, from about 20 min into the simmer. **Start dry; toss with the 🫒 oil at two-thirds**, once the released water has gone. ⚠ Watch the tray-contact edge for sticking.
+9. **Finish.** Fold the batons in **at the very end** — hold a handful back for the top. 🍶 Miso and 🧂 salt **off the heat**. Rest 5 min.
+10. **Table.** 🍋 Lime, 🌱 coriander, extra 🌶️ gochugaru for the adults.
 
 ## Nutrition
 
@@ -117,29 +97,11 @@ section Oven
 | Fibre | 133 g | Vitamin B12 | 0.0 µg |
 | Salt | 9.5 g | Folate | 2054 µg |
 
-*The **pot only**, ~3.4 kg — the table components are costed separately below. ⚠ **Recomputed 2026-12-09** after the bean-pot aromatics were added — the 🧅 onion row rises 500 → 650 g and 🧄 garlic 40 → 50 g, which is **+71 kcal and +3 g of fibre**. ✅ **The 🍃 bay leaf is NOT in the totals**: it is fished out before serving, so it carries `—` in the ingredient table and nothing here. ⚠ Computed locally by `tools/js`, which is the only implementation, so **nothing independent confirms these numbers.** **USDA-derived, not FoodNoms-verified.***
-
-### At the table, whole batch
-
-| Component | Planned | Energy | Protein | Carb | Fibre | Fat | Source |
-|:----------|--------:|-------:|--------:|-----:|------:|----:|:-------|
-| 🌯 Wraps, wheat-flour tortilla | 300 g | 897 kcal | 23.6 g | 151 g | 7.8 g | 22.2 g | [usda 2758996](https://fdc.nal.usda.gov/food-details/2758996/nutrients) |
-| 🍠 Sweet potato, unpeeled | 600 g | 762 kcal | 5.4 g | 199 g | 16.8 g | 3.0 g | map, satsumaimo unpeeled |
-| 🥕 Carrot | 250 g | 110 kcal | 2.2 g | 24.2 g | 7.3 g | 0.6 g | [usda 2709660](https://fdc.nal.usda.gov/food-details/2709660/nutrients) |
-| 🥬 Cabbage | 250 g | 63 kcal | 3.2 g | 14.5 g | 6.3 g | 0.3 g | [usda 169975](https://fdc.nal.usda.gov/food-details/169975/nutrients) |
-| **Table total** | **1400 g** | **1832 kcal** | **34.4 g** | **388 g** | **38.1 g** | **26.0 g** | |
-
-*Computed by `node cli.js compute` on the spec, rather than by hand — the hand arithmetic had protein 1.4 g high.*
-
-*⚠ **The wraps are the one component that changes the dish's character, and it is the fat.** The pot carries **42.8 g of fat across 3.4 kg**, which is deliberately lean. Six tortillas add **22.2 g**, raising the meal by just over half. Nothing else on the table is near it — the sweet potato, carrot and cabbage together bring 3.9 g.*
-
-*⚠⚠ **The sweet potato is costed as Japanese satsumaimo, unpeeled, at 127 kcal/100 g** — the variety sold here, and **48% denser than the orange sweet potato's 86 kcal/100 g** that most tables give. Substituting an orange one drops the row from 762 to 516 kcal. ⚠ **The 🌯 wrap row is a USDA generic**, so it is a placeholder until the actual pack's label is read — tortilla energy runs from roughly 270 to 330 kcal/100 g between brands, which is ±100 kcal across six.*
-
-*✅ **Why the table components are costed separately rather than folded into the pot.** Everything here is eaten, so by the project rule it has to be counted — but each plate takes a different combination, and folding 300 g of tortilla into the chili collection would make it impossible to log a bowl of chili on its own. They are single foods that FoodNoms already carries, so they go on a plate as their own entries. **Whole meal, pot plus table: ~4779 kcal.***
+*Whole recipe, ~3.4 kg. ⚠ **Recomputed 2026-12-09** after the bean-pot aromatics were added — the 🧅 onion row rises 500 → 650 g and 🧄 garlic 40 → 50 g, which is **+71 kcal and +3 g of fibre**. ✅ **The 🍃 bay leaf is NOT in the totals**: it is fished out before serving, so it carries `—` in the ingredient table and nothing here. ⚠ **Cross-check REJECTED — HTTP 414, URL too long at 8256 chars**, so these totals are locally computed and **NOT cross-checked.** **USDA-derived, not FoodNoms-verified.***
 
 *⚠⚠ **133 g of fibre and 13.6 g of potassium across the pot** — 22.2 g of fibre a serving, which is among the highest in the project. ✅ **Recomputed again 2026-12-10**: the 🪵 shiitake went from 150 g of frozen stems **discarded and uncosted** to **30 g of dried caps blended in and eaten**, which adds **89 kcal, 3 g of fibre and 2.3 mg of zinc** that the dish previously threw away.*
 
-*FoodNoms collection: **Chili con Hongos [07-12-26] ✴️**. ⚠⚠ **There is no `BuildFoodNomsRecipe` link for this recipe, because the URL cannot be served.** `cli.js url` builds it at **9137 characters** and the endpoint answers **HTTP 414, Request-URI Too Long** — requested again and confirmed 2026-12-11. Fifteen ingredient rows is simply past the length a query string can carry. **The local file `examples/Chili con Hongos.foodnoms` is the artifact**, written by `cli.js build`; `cli.js read` decodes it correctly and its collection total matches the table above.*
+*FoodNoms collection: **Chili con Hongos [07-12-26] ✴️**. ⚠⚠ **There is no `BuildFoodNomsRecipe` link for this recipe, because the URL cannot be served.** `cli.js url` builds it at **9137 characters** and the endpoint answers **HTTP 414, Request-URI Too Long** — requested and confirmed 2026-12-11. **The local file `examples/Chili con Hongos.foodnoms` is the artifact**, written by `cli.js build`; `cli.js read` decodes it and its collection total matches the table above.*
 
 ⚠ **Twenty-nine nutrients are flagged partial coverage** — supplied by some ingredients and not others. Those totals are **floors**, not totals.
 
@@ -165,14 +127,6 @@ section Oven
 
 **The simmer moved from the wok to the Instant Pot.** The decisive reason is that it is **800 g of canned tomatoes and 60 g of paste reducing for an hour** — exactly the acid-that-sits-and-simmers case that strips carbon-steel seasoning. Also **capacity**: the simmer stage is roughly 2.8 kg, which sits near the brim of a shallow sloped wok and spits, where the Instant Pot is 5.7 L with straight sides. And the beans are already in it. ⚠ **What the wok was buying was evaporation**, so budget 55–60 min rather than 40 — **but the reduction has less work to do** now that the blended 🧅 onion is carrying body.
 
-**🌯🍠 Wraps and sweet potatoes both go out, and the chili already suits both.** Holger's call, 2026-12-11. ✅ **The pot needed no change for it**: step 8 simmers until no free water pools on the surface, which is the consistency a wrap needs to stay closed and a split jacket needs to sit on top of. A thinner chili would have forced a choice.
-
-**🥕🥬 Cabbage and carrot rather than lettuce, and the reason is contact with hot filling.** ⚠ **Shredded lettuce against hot chili collapses and turns slippery inside a couple of minutes** — it is crisp in the bowl and gone by the second bite. **Cabbage shredded fine keeps its snap against the same heat**, which is why taquerias use *repollo* and not lettuce, and it keeps for weeks in the fridge where a lettuce does not. **Carrot in matchsticks is the other half**: it holds crunch even better than cabbage, and it is the one raw component that adds something the pot is short of, since there is no orange vegetable anywhere in this dish. ✅ **Both go out raw and in separate bowls** rather than dressed, because the 🍋 lime is already a per-plate item — anyone who wants a pickled-slaw effect makes one in their own bowl, and the children's portions stay acid-free. Lettuce is welcome alongside if there is one in the fridge; it just is not worth buying for this.
-
-**🍠 The sweet potatoes bake in the window between the grill and the batons, and they do NOT share the oven.** ✅ **The schedule had an hour of empty oven** — the grill finishes with the peppers at 0:20 and the batons do not go in until 1:33 — and a whole sweet potato at 220 °C wants almost exactly that. Hands-off, so it starts as early as the oven allows. ⚠⚠ **Sharing the oven with the batons would have cost the browning**: 600 g of sweet potato releases steam for the whole bake, and the batons are in there precisely to lose moisture. **Out at 1:20 and wrapped in foil, they hold serving-hot for the remaining fifty minutes** — 600 g of dense hot starch loses heat slowly. ⚠ The one hands-on cost is that scrubbing them lands at 0:14–0:20, which is earlier than the as-late-as-possible rule likes; **the oven's availability is the binding constraint here, not the hands.**
-
-**⚠⚠ Costed as Japanese satsumaimo, and that choice is worth 246 kcal.** The unpeeled satsumaimo in `tools/ingredient-map.json` is **127 kcal/100 g** against the orange sweet potato's **86** — it is a drier, starchier tuber, not the same food at the same weight. **600 g is 762 kcal as satsumaimo and 516 kcal as an orange one.** Whichever is actually bought, record which.
-
 **🥫 The tomato paste gets a real bhuna — three deglaze cycles, not a 2-minute fry.** ⚠ **The earlier version of this step said "tomato paste, 2 min", and `../../docs/TECHNIQUES.md` → Bhuna rules on exactly that: a 90-second fry deposits one thin layer and reads flat; the repetition is the bhuna.** It matters more here than in a quick curry, because **this pot then simmers for an hour at around 100 °C in a watery medium, where no browning can happen at all** — the wok stage is the only Maillard the tomato ever gets. ✅ **The splash liquid is a spoon of the hand-crushed 🍅 tomatoes** rather than water: they are already open at this point in the step, and it keeps the cycles from diluting the pan. ✅ **Three cycles rather than the doc's five**, because 60 g of paste is a small load in a small wok and the fond forms fast. ⚠ **The gochugaru is safe through this** — it goes in 20–30 seconds before the paste, and once it is wet inside the paste it is buffered well below its scorch point. ⚠ **The cost is five minutes on the critical path**: the wok stage runs 1:06–1:14 instead of 1:06–1:09, so the simmer starts at 1:14 and the dish lands at 2:11.
 
 **🍄 Browning in the oven, during the simmer.** ✅ **This replaced a wok step and then moved later, and both changes earned their place.** The oven browns evenly on all sides where a hard pan sear builds a harder crust on the contact faces — **a real cost against a bacon target**, which 220 °C rather than the book's 200 partly offsets. ⚠ **Keep the late-oil rule, which oven roasting normally breaks**: the book tosses mushrooms in oil before roasting, where this project oils after the water has gone, because dry mushroom drinks oil like a sponge. **Starting dry and oiling at two-thirds gets both with one intervention.** ✅✅ **Moving it into the simmer window fixed two things at once**: the batons used to finish at 0:40 and sit **80 minutes** before going in, and the old schedule needed the oven to grill and roast simultaneously, which nobody had confirmed. **Now the grill finishes at 0:35 and the oven starts at 1:33.**
@@ -182,9 +136,9 @@ section Oven
 
 Holger brought *Mongetes amb Bolets* (**Catalan beans and mushrooms**, *The Mushroom Hunter's Kitchen*, p. 199–200) as reference the night before cooking. **Three things transferred, two did not.**
 
-**✅ Taken:** aromatics in the bean pot (step 4), the boiled onion blended back as body (step 8), and reserving bean liquid for reheating (step 8). All three are free — no extra device, no extra stage.
+**✅ Taken:** aromatics in the bean pot (step 3), the boiled onion blended back as body (step 7), and reserving bean liquid for reheating (step 7). All three are free — no extra device, no extra stage.
 
-**✅ Resolved 2026-12-10 — the techniques pages arrived.** They are pp. 42–45, not 31, and are now summarised in [`../../docs/TECHNIQUES.md`](../../docs/TECHNIQUES.md). **Step 9 turned out to be the book's dry sauté, reached independently**, and took two refinements from it: oil into the cleared centre, and the 15-second test. **The wet sauté stays rejected, now for a stated reason rather than for want of the page** — its purposes are thorough cooking and remoistening, and this step exists to build a crust.
+**✅ Resolved 2026-12-10 — the techniques pages arrived.** They are pp. 42–45, not 31, and are now summarised in [`../../docs/TECHNIQUES.md`](../../docs/TECHNIQUES.md). **Step 8 turned out to be the book's dry sauté, reached independently**, and took two refinements from it: oil into the cleared centre, and the 15-second test. **The wet sauté stays rejected, now for a stated reason rather than for want of the page** — its purposes are thorough cooking and remoistening, and this step exists to build a crust.
 
 ⚠⚠⚠ **THE SMOKE GAP — flagged 2026-12-10 and unresolved.** Once the target became **bacon**, texture stopped being the whole job. **Smoke is arguably the larger bacon signal**, and **this dish has no smoke source at all**: 🌶️ gochugaru is fruity and hot, not smoky. ⚠ **The obvious fix, smoked paprika, is ❓ unconfirmed in `../../docs/PANTRY.md` and carries a Lara flag.** ⚠ **Without something smoky, well-browned batons read as *browned mushroom*, not as bacon** — which is a shortfall against the stated goal, not against the recipe. Worth settling before the next version.
 
