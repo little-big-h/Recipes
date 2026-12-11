@@ -34,21 +34,19 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
     section Ninja
     Load corn + soybeans :ninja-load-corn-soybeans, 0:00, 5m
     High pressure 35 min + release :ninja-high-pressure-35-min-release, 0:05, 118m
+    Ninja done :milestone, sync-ninja-done, 2:03, 0m
     Finish - miso + soybeans + bok choi :ninja-finish-miso-soybeans-bok-cho, 2:11, 7m
     section Wok
     Saute spring onion :wok-saute-spring-onion, 1:40, 10m
     section Blender
     Blend corn :blender-blend-corn, 2:05, 6m
-    section Milestones
-    Ninja done :milestone, sync-ninja-done, 2:03, 0m
     Blend done :milestone, sync-blend-done, 2:11, 0m
-    Ready :milestone, sync-ready, 2:18, 0m
 ```
 
 ---

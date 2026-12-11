@@ -49,9 +49,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Big wok
     Brown shiitake :big-wok-brown-shiitake, 0:12, 20m
     section Hands
@@ -61,15 +61,14 @@ gantt
     section Oven
     Preheat :oven-preheat, 0:28, 6m
     Roast roots :oven-roast-roots, 0:34, 30m
+    Roots out :milestone, sync-roots-out, 1:04, 0m
     section Instant Pot
     Heat bath to 60C :instant-pot-heat-bath-to-60c, 0:00, 12m
     Steep stems :instant-pot-steep-stems, 0:12, 30m
     Buckwheat :instant-pot-buckwheat, 0:42, 22m
+    Stems out :milestone, sync-stems-out, 0:42, 0m
     section Small wok
     Sauce and leaves :small-wok-sauce-and-leaves, 0:52, 16m
-    section Milestones
-    Stems out :milestone, sync-stems-out, 0:42, 0m
-    Roots out :milestone, sync-roots-out, 1:04, 0m
 ```
 
 **About 75 minutes, five stations, and the Instant Pot is now the long pole.** The sous-vide steep has to finish before the 🌰 buckwheat can start, so the pot runs from minute zero; the roots, the buckwheat and the sauce still land within four minutes of each other. The 🍄‍🟫 shiitake can be done well ahead and held, and **only the sauce has to be hot and fresh at the end.**

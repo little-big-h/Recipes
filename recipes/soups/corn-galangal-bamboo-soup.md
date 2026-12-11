@@ -48,9 +48,9 @@ Not an ingredient of the soup and not counted in its nutrition. Spooned into bow
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Hands
     Prep onion garlic broccoli :hands-prep-onion-garlic-broccoli, 0:00, 8m
     Serve :hands-serve, 0:33, 2m
@@ -60,6 +60,7 @@ gantt
     Add cooked corn and liquid :soup-pot-add-cooked-corn-and-liquid, 0:16, 4m
     Bamboo shoots :soup-pot-bamboo-shoots, 0:26, 2m
     Broccoli 2-3 min :soup-pot-broccoli-2-3-min, 0:28, 3m
+    Broccoli in :milestone, sync-broccoli-in, 0:28, 0m
     Off heat coconut powders salt :soup-pot-off-heat-coconut-powders-sal, 0:31, 2m
     section Bean pan
     Rinse peas :bean-pan-rinse-peas, 0:00, 3m
@@ -67,10 +68,7 @@ gantt
     Drain and spread :bean-pan-drain-and-spread, 0:28, 2m
     section Blender
     Blend base corn and aromatics :blender-blend-base-corn-and-aromatic, 0:20, 6m
-    section Milestones
     Base blended :milestone, sync-base-blended, 0:26, 0m
-    Broccoli in :milestone, sync-broccoli-in, 0:28, 0m
-    Ready :milestone, sync-ready, 0:35, 0m
 ```
 
 *About **35 minutes**, two burners, no pressure cooker and **no air fryer** (it did not move to Singapore). The 🫛 bean pan and the soup pot start together; the beans want tasting from minute 18 and the soup needs nothing coaxed. The only narrow window is the 🥦 broccoli at minute 28 — two to three minutes, not more.*

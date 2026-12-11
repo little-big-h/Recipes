@@ -36,9 +36,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Prep
     Chop squash :prep-chop-squash, 0:00, 10m
     Onion + garlic + ginger :prep-onion-garlic-ginger, 0:00, 8m
@@ -47,13 +47,11 @@ gantt
     Bloom ginger + paprika :ninja-bloom-ginger-paprika, 0:11, 1m
     Heat-up + pressure 10 min :ninja-heat-up-pressure-10-min, 0:12, 45m
     Delayed release :ninja-delayed-release, 0:57, 10m
+    Release + blend :milestone, sync-release-blend, 0:57, 0m
     Stir in beans, warm :ninja-stir-in-beans-warm, 1:07, 6m
     Miso + tamarind :ninja-miso-tamarind, 1:13, 2m
     section Blender
     Blend 2 tins + liquid :blender-blend-2-tins-liquid, 0:57, 6m
-    section Milestones
-    Release + blend :milestone, sync-release-blend, 0:57, 0m
-    Ready :milestone, sync-ready, 1:15, 0m
 ```
 
 ---

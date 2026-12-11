@@ -38,14 +38,16 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
     section Ninja
     Load squash, onion, shiitake, kombu :ninja-load-squash-onion-shiitake-k, 0:00, 5m
     Phase 1 - LP 30 min + release :ninja-phase-1-lp-30-min-release, 0:05, 95m
     Phase 2 - add beans, HP 20 min :ninja-phase-2-add-beans-hp-20-min, 1:40, 35m
+    Phase 1 done :milestone, sync-phase-1-done, 1:40, 0m
     Phase 2 release :ninja-phase-2-release, 2:15, 20m
+    Ninja done :milestone, sync-ninja-done, 2:35, 0m
     Season - miso + whole beans :ninja-season-miso-whole-beans, 2:40, 7m
     section Wok
     Bloom spices + tomato paste :wok-bloom-spices-tomato-paste, 2:20, 10m
@@ -53,11 +55,7 @@ gantt
     Steam cauliflower :steamer-steam-cauliflower, 2:23, 10m
     section Blender
     Blend base + 2/3 beans :blender-blend-base-2-3-beans, 2:35, 5m
-    section Milestones
-    Phase 1 done :milestone, sync-phase-1-done, 1:40, 0m
-    Ninja done :milestone, sync-ninja-done, 2:35, 0m
     Blend done :milestone, sync-blend-done, 2:40, 0m
-    Ready :milestone, sync-ready, 2:47, 0m
 ```
 
 ---

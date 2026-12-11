@@ -41,9 +41,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
     section Prep
     Cut aubergine :prep-cut-aubergine, 0:00, 5m
     Chop peppers + carrots :prep-chop-peppers-carrots, 0:05, 15m
@@ -52,13 +52,11 @@ gantt
     section Ninja
     Heat-up :ninja-heat-up, 0:32, 45m
     Pressure 12 min :ninja-pressure-12-min, 1:17, 12m
+    Heat-up to pressure :milestone, sync-heat-up-to-pressure, 1:17, 0m
     Delayed release :ninja-delayed-release, 1:29, 10m
     Miso + capers :ninja-miso-capers, 1:39, 2m
     section Hob
     Cook amaranth :hob-cook-amaranth, 1:10, 25m
-    section Milestones
-    Heat-up to pressure :milestone, sync-heat-up-to-pressure, 1:17, 0m
-    Ready :milestone, sync-ready, 1:41, 0m
 ```
 
 ---

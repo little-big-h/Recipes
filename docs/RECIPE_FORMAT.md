@@ -251,9 +251,7 @@ gantt
     section Oven
     Preheat 220 °C fan :oven-preheat, 0:14, 12m
     Mushrooms dry, no oil :oven-mushrooms-dry, 0:26, 23m
-    section Milestones
     Dashi ready :milestone, sync-dashi-ready, 2:02, 0m
-    Serve :milestone, sync-serve, 2:38, 0m
 ```
 ````
 
@@ -261,7 +259,11 @@ gantt
 - **A task is `Label :id, start, duration`.** The duration carries a unit: `74m`. Minutes (`m`) and hours (`h`) are both fine.
 - **`section` is a device or workstation**, and section order is **order of first use**, top to bottom — the same rule the old format used.
 - **Ids must be unique across the whole chart.** `<section>-<step>` is the convention; two sections often share a step name. Nothing references them yet, but they are what lets you switch a task to `after <other-id>` by hand later.
-- **Sync points become milestones in a trailing `Milestones` section**, with duration `0m`. Mermaid places a milestone at *start + duration/2*, so any other duration moves the marker off its time.
+- **⚠⚠ Milestones go INSIDE the section whose step they complete — there is no `Milestones` section.** (Holger, 2026-12-11; all 58 charts converted.) Duration is `0m`, and the line sits in its section **in time order with that section's tasks**.
+  - **The test is which step the milestone COMPLETES, not which one it feeds.** `Beans done` goes under *Instant Pot*, `Deglaze into pot` under **Wok** — not *Instant Pot* — and `Batons and miso in` under *Oven*, because that is where the batons came from.
+  - ⚠⚠⚠ **The label routinely names the DESTINATION, and that must not decide it.** `Squash to wok` belongs to **Ninja**, which is the device that just finished the squash. **A task that merely STARTS at the milestone's time never wins.**
+  - ⚠ **Ties are common** — several devices often finish something on the same minute. **Break the tie toward the ending task that names the milestone's subject**: `Cauliflower done` at 0:36 goes to the section whose *cauliflower* task ends then, not the one whose cauliflower task starts then.
+  - ❌ **No `Ready` milestone.** The chart already ends where the cooking ends, so a terminal marker duplicates it. ✅ **`Ready to chill` is different and stays** — it says what happens next rather than marking the end. Mermaid places a milestone at *start + duration/2*, so any other duration moves the marker off its time.
 - **`tickInterval`** — `15minute` up to about 90 min of cooking, `30minute` to about 4 h, `60minute` beyond. The unit is singular and takes no plural: `15minute`, never `15minutes`.
 
 ### Traps

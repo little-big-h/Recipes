@@ -42,19 +42,17 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Ninja
     Saute onions + garlic :ninja-saute-onions-garlic, 0:00, 10m
     Bloom pastes :ninja-bloom-pastes, 0:10, 3m
     Pressure cook :ninja-pressure-cook, 0:13, 47m
+    Ninja done :milestone, sync-ninja-done, 1:00, 0m
     Add coconut + season :ninja-add-coconut-season, 1:08, 5m
     section Blender
     Blend with tofu :blender-blend-with-tofu, 1:00, 8m
-    section Milestones
-    Ninja done :milestone, sync-ninja-done, 1:00, 0m
-    Ready :milestone, sync-ready, 1:13, 0m
 ```
 
 ---

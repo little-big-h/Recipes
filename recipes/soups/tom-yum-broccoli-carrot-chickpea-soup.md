@@ -31,9 +31,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Hands
     Rinse :hands-rinse, 0:01, 7m
     Prep veg :hands-prep-veg, 0:10, 15m
@@ -42,6 +42,7 @@ gantt
     Come to pressure :pressure-cooker-come-to-pressure, 0:05, 10m
     Chickpeas 35 min HP :pressure-cooker-chickpeas-35-min-hp, 0:15, 35m
     Natural release :pressure-cooker-natural-release, 0:50, 18m
+    Beans out :milestone, sync-beans-out, 1:08, 0m
     section Pan
     Crack cream, fry onion :pan-crack-cream-fry-onion, 0:52, 6m
     Fry the paste hard :pan-fry-the-paste-hard, 0:58, 3m
@@ -52,9 +53,6 @@ gantt
     Steam broccoli :steamer-steam-broccoli, 1:06, 5m
     section Jug
     Temper broth into soy :jug-temper-broth-into-soy, 1:15, 4m
-    section Milestones
-    Beans out :milestone, sync-beans-out, 1:08, 0m
-    Ready :milestone, sync-ready, 1:25, 0m
 ```
 
 *The 🫘 chickpeas are the long pole and everything else fits inside them — ~10 minutes up to pressure, 35 at high pressure, then a natural release that runs to about minute 68. Veg prep happens during that dead time. The pan doesn't start until minute 52, so the 🍲 paste is fried and the 🥕 carrots are already softening when the beans come out. The pan opens by cracking the thick 🥥 cream off the top of the can, which is why no oil appears anywhere. The last ten minutes are the delicate part: the rest of the cream in, then off heat for the 🥛 soy temper, then a warm-through that never reaches a simmer. **~85 minutes end to end**, of which about 45 is unattended.*

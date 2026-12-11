@@ -41,9 +41,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Hob
     Hard-boil eggs :hob-hard-boil-eggs, 0:00, 10m
     section Air fryer
@@ -54,8 +54,6 @@ gantt
     Marinate tofu :prep-marinate-tofu, 0:10, 5m
     Make dressing :prep-make-dressing, 0:10, 5m
     Plate :prep-plate, 0:28, 7m
-    section Milestones
-    Ready :milestone, sync-ready, 0:35, 0m
 ```
 
 ---

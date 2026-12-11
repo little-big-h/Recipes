@@ -31,9 +31,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Hands
     Prep sweet potato :hands-prep-sweet-potato, 0:00, 10m
     Fold in, serve :hands-fold-in-serve, 1:00, 4m
@@ -41,6 +41,7 @@ gantt
     Preheat 200C :oven-preheat-200c, 0:03, 7m
     Roast sweet potato :oven-roast-sweet-potato, 0:10, 35m
     Roast cherry tomatoes :oven-roast-cherry-tomatoes, 0:30, 15m
+    Oven out :milestone, sync-oven-out, 0:45, 0m
     section Wok / Pan
     Fry onion :wok-pan-fry-onion, 0:36, 6m
     Fry the tom yum paste :wok-pan-fry-the-tom-yum-paste, 0:42, 4m
@@ -49,10 +50,7 @@ gantt
     Steam asparagus :steamer-steam-asparagus, 0:48, 5m
     section Blender
     Blend with tofu and soy milk :blender-blend-with-tofu-and-soy-milk, 0:46, 8m
-    section Milestones
-    Oven out :milestone, sync-oven-out, 0:45, 0m
     Blended :milestone, sync-blended, 0:54, 0m
-    Ready :milestone, sync-ready, 1:04, 0m
 ```
 
 *The oven carries the whole first half — 🍠 sweet potato from 10 to 45 minutes with the 🍅 tomatoes joining at 30, since they need only 15. The pan starts at 36 for the 🧅 onion and 🍲 paste fry, so the paste is ready the moment the trays come out. The steamer and the blender overlap between 46 and 54, then everything meets in the pan for a **gentle** warm-through that never reaches a simmer. **~64 minutes end to end**, of which about 35 is unattended oven time.*

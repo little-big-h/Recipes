@@ -35,11 +35,12 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Air fryer
     Cauliflower 200C :air-fryer-cauliflower-200c, 0:00, 20m
+    Air-fryer done :milestone, sync-air-fryer-done, 0:20, 0m
     section Microwave
     Onion (soften) :microwave-onion-soften, 0:00, 3m
     Potatoes par-cook :microwave-potatoes-par-cook, 0:04, 8m
@@ -49,9 +50,6 @@ gantt
     Potatoes + water simmer :ninja-hob-potatoes-water-simmer, 0:14, 8m
     Chickpeas warm :ninja-hob-chickpeas-warm, 0:22, 3m
     Off heat - coconut + tofu; fold cauli :ninja-hob-off-heat-coconut-tofu-fold-c, 0:25, 5m
-    section Milestones
-    Air-fryer done :milestone, sync-air-fryer-done, 0:20, 0m
-    Ready :milestone, sync-ready, 0:30, 0m
 ```
 
 *Active assembly ~30 min, three streams in parallel (air fryer · microwave · hob). The 🫘 dried chickpeas are a separate ~40-min pressure-cook **make-ahead** (see below) — not on this clock.*

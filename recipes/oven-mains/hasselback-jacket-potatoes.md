@@ -25,9 +25,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Knife
     Cut all 4 :knife-cut-all-4, 0:00, 3m
     Spray+salt pair 1 :knife-spray-salt-pair-1, 0:09, 1m
@@ -35,14 +35,12 @@ gantt
     section Microwave
     Pair 1 full pwr :microwave-pair-1-full-pwr, 0:03, 6m
     Pair 2 full pwr :microwave-pair-2-full-pwr, 0:09, 6m
+    Pair 1 done :milestone, sync-pair-1-done, 0:09, 0m
+    Pair 2 done :milestone, sync-pair-2-done, 0:15, 0m
     section Air fryer
     Preheat 240C :air-fryer-preheat-240c, 0:10, 6m
     All 4 crisp together :air-fryer-all-4-crisp-together, 0:16, 7m
-    section Milestones
-    Pair 1 done :milestone, sync-pair-1-done, 0:09, 0m
-    Pair 2 done :milestone, sync-pair-2-done, 0:15, 0m
     All 4 in :milestone, sync-all-4-in, 0:16, 0m
-    Ready :milestone, sync-ready, 0:23, 0m
 ```
 
 *Cut all four, then two microwave pairs run back-to-back (grey, ~6 min each — pair 1 rests, sprayed and salted, while pair 2 cooks). The fryer preheats during pair 2 so it's hot exactly when both pairs are ready, then **all four go in together** for one ~7 min crisping batch (teal). Total ~23 min — a couple of minutes slower than the fully pipelined version, in exchange for every potato hitting the table at the same moment. **Needs a basket check:** this assumes four hasselbacked potatoes fit one uncrowded air-fryer layer; if they don't, crowding will steam rather than crisp (see Design notes).*

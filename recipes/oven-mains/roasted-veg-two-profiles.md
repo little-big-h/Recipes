@@ -55,24 +55,22 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Prep
     Chop veg :prep-chop-veg, 0:00, 15m
     Split + season both :prep-split-season-both, 0:15, 5m
     section Oven
     Squash + onions :oven-squash-onions, 0:20, 15m
     + Cauli + peppers :oven-cauli-peppers, 0:35, 10m
+    Add cauli + peppers :milestone, sync-add-cauli-peppers, 0:35, 0m
     + Tomatoes :oven-tomatoes, 0:45, 10m
+    Add tomatoes :milestone, sync-add-tomatoes, 0:45, 0m
     Finish both trays :oven-finish-both-trays, 0:55, 3m
     section Ninja
     Toast kasha :ninja-toast-kasha, 0:15, 4m
     Heat-up + 0 min PC + release :ninja-heat-up-0-min-pc-release, 0:19, 21m
-    section Milestones
-    Add cauli + peppers :milestone, sync-add-cauli-peppers, 0:35, 0m
-    Add tomatoes :milestone, sync-add-tomatoes, 0:45, 0m
-    Ready :milestone, sync-ready, 0:58, 0m
 ```
 
 ---

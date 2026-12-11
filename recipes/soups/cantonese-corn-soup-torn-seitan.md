@@ -43,9 +43,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Wok
     Char corn :wok-char-corn, 0:00, 12m
     Sweat aromatics :wok-sweat-aromatics, 0:12, 12m
@@ -59,7 +59,6 @@ gantt
     Steam broccoli :microwave-steam-broccoli, 0:44, 6m
     section Skillet
     Brown seitan :skillet-brown-seitan, 0:50, 10m
-    section Milestones
     Assemble :milestone, sync-assemble, 1:00, 0m
 ```
 

@@ -33,13 +33,15 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
     section Ninja (chickpeas + squash)
     Heat up ~2kg load :ninja-chickpeas-squash-heat-up-2kg-load, 0:00, 28m
     HP 38min :ninja-chickpeas-squash-hp-38min, 0:28, 38m
+    At pressure :milestone, sync-at-pressure, 0:28, 0m
     Natural release :ninja-chickpeas-squash-natural-release, 1:06, 18m
+    Ninja done :milestone, sync-ninja-done, 1:24, 0m
     section Pan (bhuna)
     Fry onion+garlic+ginger in coconut cream :pan-bhuna-fry-onion-garlic-ginger-in-c, 0:50, 10m
     Bhuna tomato+curry+turmeric :pan-bhuna-bhuna-tomato-curry-turmeric, 1:00, 8m
@@ -47,9 +49,6 @@ gantt
     Steam cauliflower - served separate :steamer-cauliflower-steam-cauliflower-served-sep, 1:00, 12m
     section Blender
     Blend base smooth + salt :blender-blend-base-smooth-salt, 1:24, 6m
-    section Milestones
-    At pressure :milestone, sync-at-pressure, 0:28, 0m
-    Ninja done :milestone, sync-ninja-done, 1:24, 0m
     Serve :milestone, sync-serve, 1:32, 0m
 ```
 

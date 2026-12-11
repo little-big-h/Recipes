@@ -31,9 +31,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Prep
     Slice mushrooms :prep-slice-mushrooms, 0:00, 2m
     Miso+capers off heat :prep-miso-capers-off-heat, 0:19, 1m
@@ -43,9 +43,7 @@ gantt
     Bloom garlic+ras el hanout :wok-bloom-garlic-ras-el-hanout, 0:02, 1m
     Simmer tomato sauce :wok-simmer-tomato-sauce, 0:03, 11m
     Add mushrooms, simmer together :wok-add-mushrooms-simmer-togethe, 0:14, 5m
-    section Milestones
     Mushrooms into sauce :milestone, sync-mushrooms-into-sauce, 0:14, 0m
-    Ready :milestone, sync-ready, 0:20, 0m
 ```
 
 *Mushrooms dry-roast in the air fryer (~12 min, high heat or grill mode) while the tomato sauce blooms and simmers in the wok — two devices running in parallel, not sequential. They meet at minute 14 and simmer together briefly to marry, then off heat for the miso and capers. ~20 min for the sauce; tofu and barley reheat separately, timed to be ready alongside.*

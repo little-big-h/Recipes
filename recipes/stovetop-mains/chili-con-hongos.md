@@ -42,9 +42,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
     section Hands
     Rehydrate and blend shiitake :hands-rehydrate-and-blend-shiitake, 0:00, 20m
     section Grill
@@ -52,17 +52,15 @@ gantt
     Steam and peel :grill-steam-and-peel, 0:20, 15m
     section Oven
     Brown mushroom batons 220C :oven-brown-mushroom-batons-220c, 0:00, 40m
+    Batons and miso in :milestone, sync-batons-and-miso-in, 1:55, 0m
     section Instant Pot
     Beans 10 min HP :instant-pot-beans-10-min-hp, 0:18, 32m
+    Beans done :milestone, sync-beans-done, 0:50, 0m
     Simmer lid off :instant-pot-simmer-lid-off, 0:55, 60m
     section Wok
     Onion to deep gold :wok-onion-to-deep-gold, 0:35, 15m
     Bloom spices and paste :wok-bloom-spices-and-paste, 0:50, 3m
-    section Milestones
-    Beans done :milestone, sync-beans-done, 0:50, 0m
     Deglaze into pot :milestone, sync-deglaze-into-pot, 0:55, 0m
-    Batons and miso in :milestone, sync-batons-and-miso-in, 1:55, 0m
-    Ready :milestone, sync-ready, 2:00, 0m
 ```
 
 **~2 hours, and the oven and the Instant Pot carry it.** ✅ **Regenerated 2026-12-11 with `cli.js timeline`**, after the project moved from the Wolfram endpoint to Mermaid — **the auto-converted chart was a faithful copy of a schedule that four changes had already invalidated**: the 60 °C 🪵 steep is gone, the 🍄 stems are cut rather than pulled and brown in the oven rather than a second wok, the simmer moved to the Instant Pot, and there is no overnight soak.
