@@ -23,9 +23,9 @@
 | 🟠 | 🌶️ Gochugaru *(bloom in fat — never dry-toast)* | 25 g | 80 | |
 | 🟠 | 🥫 Tomato paste | 60 g | 63 | |
 | 🟢 | 🍅 Whole peeled tomatoes, canned *(hand-crushed)* | 800 g | 200 | |
-| 🟢 | 🍄‍🟫 King oyster caps *(sliced)* | 240 g | 111 | |
+| 🟢 | 🍄‍🟫 King oyster caps *(sliced)* | 240 g | 111 | **130 g** |
 | 🟠 | 🌿 Oregano, dried | 4 g | 11 | |
-| 🟢 | 🍄 King oyster stems *(cut into batons ~1 × 1 × 3 cm, lengthwise)* | 560 g | 260 | |
+| 🟢 | 🍄 King oyster stems *(cut into batons ~1 × 1 × 3 cm, lengthwise)* | 560 g | 260 | **566 g** |
 | 🟣 | 🍶 White miso *(stir in off heat)* | 40 g | 76 | |
 | 🟣 | 🧂 Salt | 4 g | 0 | |
 | ⚪ | 🍋 Lime *(at table)* | — | — | |
