@@ -66,8 +66,8 @@ tickInterval 30minute
 
 1. 🌊 Kombu and 1500 ml cold 💧 into the inner pot. **Lid on and locked** — the pressure lid, although the program uses no pressure.
 2. **Sous Vide → Chicken, 60 minutes.** The default is 60 °C, the dashi target, so nothing needs setting but the time. **Stir at the start and once midway.**
-3. ⚠ **Lift the 🌊 kombu out before anything approaches a simmer. Never boil it.**
-4. **Frozen 🍄‍🟫 shiitake stems straight in, no thawing**, into water already at 60 °C. Another **30 minutes**. ⚠ **They go in after the bath is hot, never at the start.**
+3. ⚠ **Lift the 🌊 kombu out while the water is still well short of a simmer.**
+4. **Frozen 🍄‍🟫 shiitake stems straight in, no thawing**, into water already at 60 °C. Another **30 minutes**. ⚠ **They go in once the bath is already at temperature.**
 5. **Strain.** A mesh bag around the stems beforehand saves fishing woody bits out of 1.5 L.
 
 ### 2. Mushrooms — oven, two phases
@@ -84,13 +84,13 @@ tickInterval 30minute
 
 ### 4. Base
 
-12. Into the Instant Pot: the dashi, the deglazed onions, 🥔 potato, and the roasted 🍄 portobello and 🍄‍🟫 shiitake. **Sauté → Custom 1 (95 °C)**, about 20 min, until the potato gives. ⚠ **Keep it loose, stir, and never try to thicken by reduction in this pot.** ⚠ Sauté times out at 1 hour — restart if needed.
+12. Into the Instant Pot: the dashi, the deglazed onions, 🥔 potato, and the roasted 🍄 portobello and 🍄‍🟫 shiitake. **Sauté → Custom 1 (95 °C)**, about 20 min, until the potato gives. ⚠ **Keep it loose and stir — the body comes from the blend in step 13.** ⚠ Sauté times out at 1 hour — restart if needed.
 13. **Blend smooth.** Add the 🧂 salt here, where you can taste it against the finished base.
 
 ### 5. At the bowl, not in the pot
 
 14. 🥬 Spinach wilted through off the heat. **Keep the stems and cut them small.** ⚠ Eat promptly — a bowl standing ten minutes softens them.
-15. 🥛 Soya milk **off the heat, never boiled after**.
+15. 🥛 Soya milk **off the heat — the pot stays off the heat from here on**.
 16. 🍋 Lemon **after** the soya milk, or at the table.
 17. 🦪 King oyster on top.
 

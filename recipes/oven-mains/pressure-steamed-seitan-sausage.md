@@ -55,11 +55,11 @@ tickInterval 30minute
 1. **Blend the onion.** Blitz the 🧅 onion to a smooth puree — ~1-2 min.
 2. **Mix and knead hard.** Combine the 🌾 seitan flour, the onion puree, 60 g of the 🍶 tamari, and the ~90 ml 💧 water in a bowl. Bring together into a shaggy mass, then **knead hard for 5-8 min** until it tightens and resists. ⚠ **The resistance is not a sign to stop.**
 3. **Shape and wrap.** Roll into a tight log (~20 cm). Wrap firmly in foil, twisting both ends hard like a sweet-wrapper.
-4. **Pressure-steam.** Add ~500 ml water to the Ninja's base and set the trivet in. The log sits **on the trivet, above the water, never submerged.** Seal — **high pressure, 30 min, delayed release** (~10 min). ⚠ **Never use immediate/quick release.**
+4. **Pressure-steam.** Add ~500 ml water to the Ninja's base and set the trivet in. The log sits **on the trivet, above the water.** Seal — **high pressure, 30 min, delayed release** (~10 min). ⚠ **Delayed release — the valve stays shut and the pressure comes down on its own.**
 5. **Cool before slicing.** Leave the log wrapped and resting until cool enough to handle, about 15 min. ⚠ **Slicing it warm tears the crumb.**
 6. **Slice.** Unwrap and cut into rounds, ~1.5 cm thick.
 7. **Dip and dredge.** Dip each round in the remaining 20 g 🍶 tamari, then dredge through a mixed 🌽 corn flour + 🍚 rice flour dish.
-8. **Air-fry to crisp.** Toss with the 🥑 oil (or a light spray), single layer, uncrowded. High heat, ~200-220C, ~8-12 min, flipping once.
+8. **Air-fry to crisp.** Toss with the 🥑 oil (or a light spray), single layer, two batches if it piles. High heat, ~200-220C, ~8-12 min, flipping once.
 9. **Serve** sliced, alongside rice/grain and vegetables — straight from the basket rather than held.
 
 ---

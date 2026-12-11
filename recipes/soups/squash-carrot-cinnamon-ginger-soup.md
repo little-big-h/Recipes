@@ -59,17 +59,17 @@ tickInterval 15minute
 
 ## Method
 
-> **Prep.** **Scrub the 🎃 squash — do not peel it** — and cut it into **triangles 25–30 mm thick that will stand on their own edge**. 🥕 Carrot in batons, 🧅 onion in wedges cut through the root. 🍠 Beetroot peeled and diced, kept separate.
+> **Prep.** **Scrub the 🎃 squash and leave the skin on** — and cut it into **triangles 25–30 mm thick that will stand on their own edge**. 🥕 Carrot in batons, 🧅 onion in wedges cut through the root. 🍠 Beetroot peeled and diced, kept separate.
 
 1. **Roast — two trays, 220 °C, 35–40 min, until the edges are properly browned rather than merely soft.** **Spray the tray first**, then stand the 🎃 squash wedges on it; 🥕 carrot and 🧅 onion alongside. **🍠 Beetroot on its own tray.**
    - ✅ **Standing the squash is what puts all 1050 g of roots on one tray.** The 700–800 g single-layer figure is a proxy for *footprint*, and it holds only because dice lying flat take tray area in proportion to mass. A wedge on its edge has about half the footprint of the same mass lying flat.
-   - ✅ **Spray, do not toss** — dose it by weighing the sprayer before and after on the 0.1 g scale. Nothing is handled after oiling, no oil is spent on faces that end up against the tray, and a thin sprayed film stays put where a thick tossed coat runs. ⚠ **Work from two or three directions**: pieces in rows shade each other, and before−after gives you the dose, not the evenness. ⚠ The 🥕 carrot lies flat, so toss that or spray and turn once.
+   - ✅ **Spray the oil on** — dose it by weighing the sprayer before and after on the 0.1 g scale. Nothing is handled after oiling, no oil is spent on faces that end up against the tray, and a thin sprayed film stays put where a thick tossed coat runs. ⚠ **Work from two or three directions**: pieces in rows shade each other, and before−after gives you the dose, not the evenness. ⚠ The 🥕 carrot lies flat, so toss that or spray and turn once.
    - ⚠ **Skin-on changes two things and one of them is a cost.** ✅ The wedges hold their shape better, which is exactly what the standing arrangement needs. ⚠ But **roasted skin blends in as darker flecks and will dull the orange slightly** — and colour is load-bearing in this dish. The compensation is that **dark roasted skin delivers the bitterness named in the balance notes**, from an ingredient already bought.
    - ⚠⚠ **🍠 Beetroot on its own tray is necessary, not tidy.** Betanin bleeds and would streak the 🎃 squash and 🥕 carrot, undoing the pigment separation before the soup exists.
    - ⚠⚠ **Weigh the root tray in and out — but the test is no longer clean, because the 🎃 squash is now skin-on.** `loss% ≈ 24.6 − 0.0046 × tray load in g` predicts **19.8% at 1050 g on one tray** against **22.2% split over two**, and every point behind that formula was measured on **peeled** butternut. **Skin is a barrier to water leaving, so it pushes loss DOWN while the standing geometry, if it works, pushes loss UP. The two confounds run in opposite directions.**
      - ⚠ **So a low figure is now uninterpretable** — it could mean the geometry did nothing, or that it worked and the skin cancelled it.
      - ✅ **A high figure still proves something.** If it loses near 22% *despite* skin holding water in, the standing geometry worked, and worked harder than the formula's gap suggests.
-     - ⚠⚠ **Record it as a SKIN-ON figure either way.** The project's rule, already written on the beetroot soup: a skin-on number and a peeled number are not interchangeable and must not be banked as if they were.
+     - ⚠⚠ **Record it as a SKIN-ON figure either way.** The project's rule, already written on the beetroot soup: a skin-on number and a peeled number are two separate series, each banked under its own label.
 
 2. **Bloom.** Warm the remaining **5 g of 🫒 oil** in the pot. 🪵 **Cassia 30 seconds**, then **12 g of the 🫚 ginger** for another 30. 🧊 Stock and **~700 ml water** in.
    - ⚠⚠ **This fat cannot come out of the tray's 10 g.** Cinnamaldehyde and gingerol are both fat-soluble; a dry pot extracts neither, which removes the only reason the 🪵 cassia is whole bark rather than ground.
@@ -78,20 +78,19 @@ tickInterval 15minute
 3. **🫘 Lentils in with the 🪵 cassia and the early 🫚 ginger. Seal — high pressure, 6 min, natural release.** Unattended, and it runs while the oven does.
    - ✅ `TECHNIQUES.md` gives lentils of any colour at 4–6 min; take the top, because these are a blended thickener that wants full collapse.
    - ✅✅ **Sealing the 🪵 cassia in is better for the cinnamon, not worse.** A sealed vessel cannot lose volatiles — in an open simmer cinnamaldehyde leaves with the steam. It is also **less** total thermal exposure than the open-pot route it replaced, and 115 °C extracts faster than 100 °C.
-   - ⚠ **Red lentils foam**, and the manual lists foaming foods as able to clog the release pipe. At 100 g in ~700 ml this is ~15% of the pot, well under the ½ limit, and the bloom's oil suppresses foam. **Never vent early.**
+   - ⚠ **Red lentils foam**, and the manual lists foaming foods as able to clog the release pipe. At 100 g in ~700 ml this is ~15% of the pot, well under the ½ limit, and the bloom's oil suppresses foam. **Natural release — wait for the pressure to fall on its own.**
 
 4. **🪵 Cassia out the moment the pressure is down**, while the pot is still thin lentil mash — not after the vegetables go in.
 
 5. **Roasted vegetables straight from the oven into the pot, and blend.**
-   - ✅ **They never needed a simmer.** They leave a 220 °C oven fully soft, so holding them in liquid only leached browned compounds back out.
    - ⚠ **Judge the consistency here** and add the held-back water to taste.
 
 6. **Off the heat:** the remaining **8 g of 🫚 ginger** grated in, 🍶 miso whisked in, 🫐 pepper, 🧂 salt, 🥥 coconut milk if using.
-   - ⚠ **🍶 Miso never boils.** ✅ The split 🫚 ginger is deliberate: gingerol converts to zingerone under heat, so the early 12 g gives background warmth and the late 8 g carries the pungency.
+   - ⚠ **The 🍶 miso is whisked in off the heat.** ✅ The split 🫚 ginger is deliberate: gingerol converts to zingerone under heat, so the early 12 g gives background warmth and the late 8 g carries the pungency.
 
 7. **At the table:** 🍋‍🟩 lime squeezed per bowl, 🍠 roasted beetroot spooned on top, 🌿 parsley scattered last.
-   - ⚠ **🌿 Parsley on top, never stirred in** — stirred through hot soup it wilts and dulls within a minute.
-   - ⚠ **🍠 Beetroot on top, never blended.** Betanin is magenta and beta-carotene is orange; **they average to brick-brown rather than reinforcing.** Kept separate, the two colours are a dish.
+   - ⚠ **🌿 Parsley scattered on the surface of each bowl** — it wilts and dulls within a minute once it is down in hot soup.
+   - ⚠ **🍠 Beetroot spooned on top, left in the pieces it roasted in.** Betanin is magenta and beta-carotene is orange, and **together they average to brick-brown rather than reinforcing.** Kept separate, the two colours are a dish.
 
 ---
 
@@ -157,6 +156,8 @@ tickInterval 15minute
 ### Why the method says what it says
 
 **✅ The 🎃 squash is not peeled.** The skin softens completely at 220 °C and the soup is blended, so there is no texture risk; it also **holds the wedges together, so they slump later and stand more reliably**, and **600 g is now the as-bought weight rather than a peeled yield**.
+
+**✅ The roasted vegetables go from oven to blender with no simmer in between.** They leave a 220 °C oven fully soft, so holding them in liquid only leached browned compounds back out.
 
 ---
 

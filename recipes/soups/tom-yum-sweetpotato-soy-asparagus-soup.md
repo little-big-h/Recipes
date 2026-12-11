@@ -57,15 +57,15 @@ tickInterval 15minute
 
 ## Method
 
-> ⚠ **The one rule that governs this recipe: soy curdles in acid.** **Both the 🥛 soy milk and the 🍮 tofu go in at the blender, off the heat, and nothing boils afterwards** — and the 🍅 tomatoes never share a pan with the soy until the last minute.
+> ⚠ **The one rule that governs this recipe: soy curdles in acid.** **Both the 🥛 soy milk and the 🍮 tofu go in at the blender, off the heat, and the pan stays below a simmer from there on** — and the 🍅 tomatoes meet the soup in the bowl, at the table.
 
 1. **Roast the 🍠 sweet potato.** Peel, cube to ~3 cm, toss with about half the 🥑 oil, spread in a single layer and roast at 200 C for ~35 minutes until the edges caramelise and a cube collapses under a spoon. **Two trays rather than one crowded one** — crowded sweet potato steams, and the roast is the entire reason there is no stock in this recipe.
 2. **Roast the 🍅 cherry tomatoes** on a separate tray for the last ~15 minutes, halved, cut side up, until blistered and slightly collapsed. Set aside whole — they are not going in the blender.
-3. **Steam the 🌿 asparagus** 3–5 minutes depending on thickness, until just yielding and still bright. **Do not overshoot** — it is the only texture and the only green in the bowl. If it will wait more than a few minutes, refresh it under cold water to hold the colour.
+3. **Steam the 🌿 asparagus** 3–5 minutes depending on thickness, until just yielding and still bright. **Pull it while it still has bite** — it is the only texture and the only green in the bowl. If it will wait more than a few minutes, refresh it under cold water to hold the colour.
 4. **Fry the 🧅 onion** in the remaining 🥑 oil, ~6 minutes, until soft and just colouring.
 5. **Fry the 🍲 paste** into it, 3–4 minutes, until it darkens and smells cooked rather than raw. Add the 🍃 makrut lime leaves and a splash of water to deglaze. **This is the only seasoning step in the dish** — there is no stock and no salt behind it.
 6. **Blend.** Fish out the 🍃 lime leaves and discard. **Take the pan off the heat.** Combine the roasted 🍠 sweet potato, the 🧅 onion-and-paste mixture, the 🍮 silken tofu and the 🥛 soy milk in the blender and blend until completely smooth. Blending is what protects the soy: it disperses the acid instantly and evenly instead of letting it hit the milk in a hot, concentrated pocket.
-7. **Warm gently.** Return to the pan over low heat, just to serving temperature. **Never let it simmer**, let alone boil.
+7. **Warm gently.** Return to the pan over low heat, just to serving temperature. **Hold it below a simmer throughout.**
 8. **Fold in** the steamed 🌿 asparagus off the heat, along with the 🍄 mushroom powder. **Taste before adding any salt at all.**
 9. **Serve** with the roasted 🍅 tomatoes **in a separate bowl at the table**, to be spooned over, and 🍋 lime wedges alongside.
 

@@ -87,13 +87,13 @@ tickInterval 30minute
 ### 2. Pot — aromatics
 
 3. 🥥 **Skim the thick top layer off the coconut cream and fry the aromatics in it** rather than adding oil.
-4. 🫚 **Ginger, 🧄 garlic and 🪵 20 g galangal paste into the skimmed coconut fat.** **Thirty to sixty seconds**, until they smell cooked and the fat takes colour. ⚠ **No 🌾 lemongrass here** — it goes into the simmer at step 6; the 🧄 garlic burns long before a leathery stalk gives anything up.
+4. 🫚 **Ginger, 🧄 garlic and 🪵 20 g galangal paste into the skimmed coconut fat.** **Thirty to sixty seconds**, until they smell cooked and the fat takes colour. ⚠ **The 🌾 lemongrass waits for the simmer at step 6** — the 🧄 garlic burns long before a leathery stalk gives anything up.
 5. 🧅 **Onion in, sweat soft with no colour**, about 15 minutes.
 
 ### 3. Pot — the base
 
-6. 🟣 Roasted beetroot in, 🫘 **taucheo**, 🧈 **silken tofu**, the 💧 water and 🌾 **the lemongrass — cut into 6–8 cm lengths and bruised hard** with the back of a knife. **Simmer gently, 10–12 minutes** — long enough to melt the taucheo, short enough that the colour holds. ⚠ **Keep the lemongrass pieces big enough to find again**, and do not hold the pot hot while everything else catches up.
-7. **Pull the lemongrass out. Immersion-blend smooth in the pot.** ⚠ **Then take it OFF the heat** and stir in the 🥥 coconut cream. **Taste for body**: if it is genuinely thin, a cornflour slurry goes in here — **cornflour, not potato starch.**
+6. 🟣 Roasted beetroot in, 🫘 **taucheo**, 🧈 **silken tofu**, the 💧 water and 🌾 **the lemongrass — cut into 6–8 cm lengths and bruised hard** with the back of a knife. **Simmer gently, 10–12 minutes** — long enough to melt the taucheo, short enough that the colour holds. ⚠ **Keep the lemongrass pieces big enough to find again**, and ⚠ **time this simmer to run straight into serving** — the colour holds when the pot comes off the heat as soon as the 10–12 minutes are up.
+7. **Pull the lemongrass out. Immersion-blend smooth in the pot.** ⚠ **Then take it OFF the heat** and stir in the 🥥 coconut cream. **Taste for body**: if it is genuinely thin, **a cornflour slurry** goes in here — cornflour holds under prolonged heat.
 
 ### 4. Table
 

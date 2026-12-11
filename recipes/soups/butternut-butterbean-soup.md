@@ -70,7 +70,7 @@ tickInterval 15minute
 
 5. (~67 min, after release) Stir blended 🫘 beans and whole drained 🫘 beans into the pot. Switch to sauté mode and warm through 5–6 minutes.
 
-6. (~73 min) Dissolve 🫙 white miso and 🥭 tamarind paste in a ladle of hot soup, stir back in. Taste and adjust — tamarind for acidity, 🧂 salt for seasoning. **Do not boil after this point** (miso).
+6. (~73 min) Dissolve 🫙 white miso and 🥭 tamarind paste in a ladle of hot soup, stir back in. Taste and adjust — tamarind for acidity, 🧂 salt for seasoning. **Hold it at a gentle steam from here, below a boil** (miso).
 
 ---
 

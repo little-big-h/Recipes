@@ -69,11 +69,11 @@ tickInterval 30minute
 
 1. **Toast the oat flour, and make the paste.** 🌾 Oat flour in a dry pan over medium, stirring, ~5 min until it smells nutty and darkens a shade. Cool it. Then **whisk 35 g of the 🍚 glutinous rice flour into ~85 ml boiling 💧 water** until it thickens to a stiff, sticky paste, and leave it to cool.
 
-2. **Roast the squash.** 🎃 Squash **spread over two trays** — 760 g crowded onto one steams rather than roasts. **200 °C, ~25 min** until soft with caramelised edges. ⚠ **Do not boil it.**
+2. **Roast the squash.** 🎃 Squash **spread over two trays** — 760 g crowded onto one steams rather than roasts. **200 °C, ~25 min** until soft with caramelised edges.
 
-3. **Caramelise the onion.** 🧅 Onion in a covered bowl with a pinch of 🧂 salt, **microwave 8–10 min**, stirring once, until properly translucent. **Don't drain the liquor away — tip it into the pan on its own and boil it down to a syrup first, then add the onions.** ⚠ Watch the last 30 seconds: the moment the water has gone the concentrated sugars catch fast, so drop the heat as it turns syrupy. Then oil lightly and brown the 🧅 onions in the glaze ~10 min until genuinely dark.
+3. **Caramelise the onion.** 🧅 Onion in a covered bowl with a pinch of 🧂 salt, **microwave 8–10 min**, stirring once, until properly translucent. **Keep the liquor — tip it into the pan on its own and boil it down to a syrup first, then add the onions.** ⚠ Watch the last 30 seconds: the moment the water has gone the concentrated sugars catch fast, so drop the heat as it turns syrupy. Then oil lightly and brown the 🧅 onions in the glaze ~10 min until genuinely dark.
 
-4. **Make the crust — oil first, then paste, then milk.** Combine the toasted 🌾 oat flour, 🌱 quinoa flakes, 💪 vital wheat gluten, the remaining 20 g dry 🍚 glutinous rice flour and 2.5 g 🧂 salt. **Rub the 🥑 oil through the dry mix first**, until it looks like damp sand. Work in the cooled 🍚 rice-flour paste, then add 🥛 milk (~60 ml) a splash at a time until it just comes together. Don't knead.
+4. **Make the crust — oil first, then paste, then milk.** Combine the toasted 🌾 oat flour, 🌱 quinoa flakes, 💪 vital wheat gluten, the remaining 20 g dry 🍚 glutinous rice flour and 2.5 g 🧂 salt. **Rub the 🥑 oil through the dry mix first**, until it looks like damp sand. Work in the cooled 🍚 rice-flour paste, then add 🥛 milk (~60 ml) a splash at a time until it just comes together. **Stop there** — it needs only enough working to hold.
 
 5. **Press, rest, blind bake with beans, then seal.** Press into the tin, up the sides. **Rest 10 min**, then judge hydration and patch cracks. Prick the base all over with a fork. Line with crumpled parchment and **fill with baking beans, banked right up the sides**. **Blind bake 180 °C, 12 min → lift out beans and parchment → back in 6 min** — ⚠ the beans must come out, or the base steams under them. Then **brush the hot shell with beaten 🥚 egg and return it for 3 min** until the film sets glossy. ⚠ **Beans: this tin needs 900 g–1 kg** and retail packs are 500 g — ceramic ones against the sides, dried chickpeas, butter beans or rice bulking out the middle; jar them for baking afterwards, as they will not cook properly again.
 
@@ -81,7 +81,7 @@ tickInterval 30minute
 
 *Cross-section through the tin at each stage — grey = tin, gold band = crust; panel 4's thin yellow line is the egg seal.*
 
-6. **Blend the custard.** Blend the 🥚 eggs, 🥛 milk, 🧊 cottage cheese, remaining 30 g 🍚 glutinous rice flour, 🍶 white miso, 🍄 mushroom powder, 🌿 sage, 3 g 🧂 salt and plenty of black pepper until completely smooth. **The 🧊 cottage cheese must be blended smooth — never leave visible curds.**
+6. **Blend the custard.** Blend the 🥚 eggs, 🥛 milk, 🧊 cottage cheese, remaining 30 g 🍚 glutinous rice flour, 🍶 white miso, 🍄 mushroom powder, 🌿 sage, 3 g 🧂 salt and plenty of black pepper until completely smooth. **Blend the 🧊 cottage cheese right out — the curds have to disappear completely.**
 
 7. **Fill and bake.** Scatter the roasted 🎃 squash and caramelised 🧅 onion over the blind-baked crust, pour the custard over, and bake until just set with a faint wobble at the centre — a 5 cm circle that moves as a unit, not like liquid. **Shallow tart tin (~2.5 cm of filling): 180 °C, ~40 min. Deep 24 cm springform (~4 cm of filling): 170 °C, 55–65 min.** It firms up further as it cools.
 

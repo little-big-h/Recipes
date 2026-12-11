@@ -61,7 +61,7 @@ tickInterval 15minute
 
 ### 1. Cauliflower — the oven, and this is the flavour
 
-1. **Break into florets, peel and dice the stalk.** ~1 g 🥑 oil per 100 g. **220 °C, convection with fan, ~35 min**, until deep golden at the edges. ⚠⚠ **Do not crowd the tray — 1010 g wants two trays, not one.** ⚠ **Deep golden, not black**: burnt brassica goes acrid and there is no sauce here to hide it.
+1. **Break into florets, peel and dice the stalk.** ~1 g 🥑 oil per 100 g. **220 °C, convection with fan, ~35 min**, until deep golden at the edges. ⚠⚠ **Single layer — 1010 g wants two trays.** ⚠ **Deep golden, not black**: burnt brassica goes acrid and there is no sauce here to hide it.
 
 ### 2. Onions — small wok, pale
 
@@ -71,8 +71,8 @@ tickInterval 15minute
 ### 3. Assemble and blend — off the heat
 
 4. **Dissolve the 🍥 dashi powder in a little hot 💧 water.**
-5. **Everything into the pot off the heat**: roasted 🥦 cauliflower, 🧅 onions and 🧄 garlic, 🫘 silken tofu, the 🍥 dashi, 🥣 miso, 🧀 nooch, 🧂 salt, and the 🥛 soya milk **cold**. ⚠⚠ **The 🥛 soya milk is never heated, and the 🥣 miso goes in off the heat.**
-6. **Blend smooth. Do not reboil.** ⚠⚠ Reheating it after blending is what turns the 🫘 silken tofu grainy — serve from here.
+5. **Everything into the pot off the heat**: roasted 🥦 cauliflower, 🧅 onions and 🧄 garlic, 🫘 silken tofu, the 🍥 dashi, 🥣 miso, 🧀 nooch, 🧂 salt, and the 🥛 soya milk **cold**. ⚠⚠ **The 🥛 soya milk goes in cold and the 🥣 miso goes in off the heat — the pot stays off the heat from here.**
+6. **Blend smooth, and serve straight from there.** ⚠⚠ Reheating it after blending is what turns the 🫘 silken tofu grainy.
 
 ---
 

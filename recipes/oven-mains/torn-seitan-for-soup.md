@@ -73,7 +73,7 @@ tickInterval 60minute
 ### 2. Dough — mixed short, then stretched
 
 3. **Combine all the dry**: 🌾 gluten, the cooled 🫘 besan, 🫓 atta, 🧀 nooch, 🫧 instant yeast, 🍬 sugar and 🧂 salt. Mix dry and thoroughly so the yeast is distributed before water arrives.
-4. **Add the wet** — ~310 g warm 💧 water, 🥑 oil, 🦪 oyster sauce and 🍥 dashi powder — and mix **2–3 minutes**, to a cohesive, slightly firm dough. ⚠ **Do not knead it into a tight ball.**
+4. **Add the wet** — ~310 g warm 💧 water, 🥑 oil, 🦪 oyster sauce and 🍥 dashi powder — and mix **2–3 minutes**, to a cohesive, slightly firm dough. ⚠ **Mix only, and leave it as a rough mass** — the gluten takes its direction from the stretches in step 6.
 5. **Rest 20 minutes, covered.**
 
 ### 3. Stretching — this is the recipe
@@ -88,17 +88,17 @@ tickInterval 60minute
 
 ### 5. Steam — bamboo basket over a wok
 
-10. **Bamboo steamer, 90 minutes over briskly boiling water**, the wrapped log sitting in the basket it proofed in. ⚠⚠ **Top the wok up with BOILING water, never cold** — ninety minutes will run a wok dry, and a dry wok under a bamboo basket scorches it and can crack it. ⚠⚠ **Not the Instant Pot, and never submerge or simmer.** **Alternative:** 175 °C for **75 minutes** in a covered bain-marie — the wrapped log in a tray holding ~2 cm of hot water, the tray covered.
+10. **Bamboo steamer, 90 minutes over briskly boiling water**, the wrapped log sitting in the basket it proofed in. ⚠⚠ **Top the wok up with BOILING water** — ninety minutes will run a wok dry, and a dry wok under a bamboo basket scorches it and can crack it. ⚠⚠ **The log stays in the bamboo basket, above the water, in steam the whole time.** **Alternative:** 175 °C for **75 minutes** in a covered bain-marie — the wrapped log in a tray holding ~2 cm of hot water, the tray covered.
 
 ### 6. Cool, then tear
 
 11. ⚠⚠ **Cool completely in the wrap, ideally overnight in the fridge.** Warm seitan smears rather than tears.
-12. **Tear by hand, along the grain. Do not cut.**
+12. **Tear it into pieces by hand, following the grain.**
 13. ⚠ **Brown the torn pieces before they meet the broth.** Dry pan or a little oil, hard heat, until the ragged edges catch.
 
 ### 7. Into the soup — late
 
-14. **Add in the last five minutes, or put the pieces in the bowl and ladle the broth over them.** ⚠ **Do not simmer it in the soup.**
+14. **Add in the last five minutes, or put the pieces in the bowl and ladle the broth over them.** ⚠ **The pieces meet hot broth rather than cooking in it.**
 
 ---
 
