@@ -47,30 +47,35 @@ axisFormat %H:%M
 tickInterval 30minute
     section Prep
     Rehydrate shiitake :prep-rehydrate-shiitake, 0:00, 20m
-    Cut batons, caps, onion, garlic :prep-cut-batons-caps-onion-garlic, 0:00, 25m
-    Blend shiitake :prep-blend-shiitake, 0:25, 3m
+    Cut onion and garlic :active, prep-cut-onion-and-garlic, 0:00, 15m
+    Blend shiitake :active, prep-blend-shiitake, 0:20, 3m
+    Crush tomatoes :active, prep-crush-tomatoes, 0:35, 5m
+    Cut batons and caps :active, prep-cut-batons-and-caps, 1:00, 20m
     section Grill
-    Char peppers :grill-char-peppers, 0:28, 20m
-    Steam and peel peppers :grill-steam-and-peel-peppers, 0:48, 15m
-    Peppers peeled :milestone, sync-peppers-peeled, 1:03, 0m
+    Char peppers :active, grill-char-peppers, 0:00, 20m
+    Steam and peel peppers :active, grill-steam-and-peel-peppers, 0:20, 15m
+    Peppers peeled :milestone, sync-peppers-peeled, 0:35, 0m
     section Instant Pot
-    Beans 10 min HP :instant-pot-beans-10-min-hp, 0:28, 32m
-    Beans done :milestone, sync-beans-done, 1:00, 0m
-    Simmer lid off :instant-pot-simmer-lid-off, 1:08, 57m
+    Beans 10 min HP :instant-pot-beans-10-min-hp, 0:23, 32m
+    Beans done :milestone, sync-beans-done, 0:55, 0m
+    Simmer lid off :instant-pot-simmer-lid-off, 1:00, 57m
     section Wok
-    Onion to deep gold :wok-onion-to-deep-gold, 0:48, 15m
-    Bloom spices and paste :wok-bloom-spices-and-paste, 1:03, 3m
-    Deglaze into pot :milestone, sync-deglaze-into-pot, 1:06, 0m
+    Onion to deep gold :active, wok-onion-to-deep-gold, 0:40, 15m
+    Bloom spices and paste :active, wok-bloom-spices-and-paste, 0:55, 3m
+    Deglaze into pot :milestone, sync-deglaze-into-pot, 0:58, 0m
     section Oven
-    Brown batons 220C :oven-brown-batons-220c, 1:25, 40m
-    Batons and miso in :milestone, sync-batons-and-miso-in, 2:05, 0m
+    Brown batons 220C :oven-brown-batons-220c, 1:20, 37m
+    Batons and miso in :milestone, sync-batons-and-miso-in, 1:57, 0m
 ```
 
-**About 2 h 10, and the knife work is now ON the chart.** ✅ **Two corrections from Holger, 2026-12-11.**
+**About 2 hours, with the knife work on the chart and overlapped.** ✅ **Three corrections from Holger, 2026-12-11.**
 
-- ⚠⚠ **Prep was missing entirely.** The old chart began with the 🍄 batons already in the oven, which quietly assumed 560 g of stems, 240 g of caps, 650 g of 🧅 onion, the 🧄 garlic and 800 g of hand-crushed 🍅 tomatoes had been dealt with before the clock started. **That is about 25 minutes and it is now the first section.** ✅ The 🪵 shiitake steeps through it, so the rehydration costs nothing.
-- ✅✅ **The 🍄 batons now brown DURING the simmer rather than at the start, and that fixes two things at once.** They used to finish at 0:40 and sit **75 minutes** before being folded in — the exact cost flagged when the oven route was adopted. **Browned from 1:25 they go in hot.** The simmer needs occasional stirring rather than attention, so the capacity is free.
-- ✅✅✅ **It also makes the oven question moot.** The old schedule needed the oven to grill and roast at the same time, which no one had confirmed. **The 🫑 peppers now finish under the grill at 0:48 and the oven does not start until 1:25** — nothing runs simultaneously, and the wok fallback is no longer needed.
+- ⚠⚠ **Prep was missing entirely.** The old chart began with the 🍄 batons already in the oven, which quietly assumed 560 g of stems, 240 g of caps, 650 g of 🧅 onion, the 🧄 garlic and 800 g of hand-crushed 🍅 tomatoes had been dealt with before the clock started.
+- ✅✅ **The cutting overlaps the charring and the pressure cook**, rather than preceding them. The 🫑 peppers only need turning and the 🫘 beans need nothing at all, so the knife work fits inside both.
+- ✅✅ **And it is SPLIT by when each thing is needed, which is what makes the overlap safe.** 🧅 **Onion and garlic must be cut before the wok at 0:40**, so they go first. 🍄 **The batons are not needed until the oven at 1:20**, so they are cut during the simmer — **and then browned during the same simmer.**
+- ✅✅✅ **The oven question is moot.** The old schedule needed the oven to grill and roast at once, which nobody had confirmed. **The grill finishes at 0:35 and the oven does not start until 1:20.**
+
+✅ **`:active` marks the hands-on steps.** Everything untagged runs without you — the 🪵 shiitake steeping, the 🫘 beans under pressure, the simmer, the oven.
 
 ---
 

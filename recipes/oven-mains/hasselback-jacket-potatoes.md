@@ -29,9 +29,9 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Knife
-    Cut all 4 :knife-cut-all-4, 0:00, 3m
-    Spray+salt pair 1 :knife-spray-salt-pair-1, 0:09, 1m
-    Spray+salt pair 2 :knife-spray-salt-pair-2, 0:15, 1m
+    Cut all 4 :active, knife-cut-all-4, 0:00, 3m
+    Spray+salt pair 1 :active, knife-spray-salt-pair-1, 0:09, 1m
+    Spray+salt pair 2 :active, knife-spray-salt-pair-2, 0:15, 1m
     section Microwave
     Pair 1 full pwr :microwave-pair-1-full-pwr, 0:03, 6m
     Pair 2 full pwr :microwave-pair-2-full-pwr, 0:09, 6m

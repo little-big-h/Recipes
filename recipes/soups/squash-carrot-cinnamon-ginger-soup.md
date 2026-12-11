@@ -52,7 +52,7 @@ tickInterval 15minute
     Lentils 6 min HP :instant-pot-lentils-6-min-hp, 0:22, 26m
     Cassia out :milestone, sync-cassia-out, 0:48, 0m
     section Blend
-    Stick blender in pot :blend-stick-blender-in-pot, 0:50, 5m
+    Stick blender in pot :active, blend-stick-blender-in-pot, 0:50, 5m
 ```
 
 **~58 minutes, two devices in parallel.** The oven run and the pressure cycle are deliberately concurrent — that is the whole shape of this cook.

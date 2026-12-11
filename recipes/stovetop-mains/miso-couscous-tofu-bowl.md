@@ -45,7 +45,7 @@ tickInterval 15minute
     Assemble :milestone, sync-assemble, 0:14, 0m
     section Pan (broth)
     Warm dashi + mirin nikiri :pan-broth-warm-dashi-mirin-nikiri, 0:05, 3m
-    Whisk miso off heat :pan-broth-whisk-miso-off-heat, 0:08, 1m
+    Whisk miso off heat :active, pan-broth-whisk-miso-off-heat, 0:08, 1m
     Broth ready :milestone, sync-broth-ready, 0:09, 0m
 ```
 

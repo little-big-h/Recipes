@@ -45,11 +45,11 @@ tickInterval 15minute
     Onion (soften) :microwave-onion-soften, 0:00, 3m
     Potatoes par-cook :microwave-potatoes-par-cook, 0:04, 8m
     section Ninja (hob)
-    Bhuna onion puree :ninja-hob-bhuna-onion-puree, 0:03, 8m
-    Spices + tomato bhuna :ninja-hob-spices-tomato-bhuna, 0:11, 3m
+    Bhuna onion puree :active, ninja-hob-bhuna-onion-puree, 0:03, 8m
+    Spices + tomato bhuna :active, ninja-hob-spices-tomato-bhuna, 0:11, 3m
     Potatoes + water simmer :ninja-hob-potatoes-water-simmer, 0:14, 8m
     Chickpeas warm :ninja-hob-chickpeas-warm, 0:22, 3m
-    Off heat - coconut + tofu; fold cauli :ninja-hob-off-heat-coconut-tofu-fold-c, 0:25, 5m
+    Off heat - coconut + tofu; fold cauli :active, ninja-hob-off-heat-coconut-tofu-fold-c, 0:25, 5m
 ```
 
 *Active assembly ~30 min, three streams in parallel (air fryer · microwave · hob). The 🫘 dried chickpeas are a separate ~40-min pressure-cook **make-ahead** (see below) — not on this clock.*

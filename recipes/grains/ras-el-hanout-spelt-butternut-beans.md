@@ -48,9 +48,9 @@ tickInterval 30minute
     Spelt HP + release :ninja-spelt-hp-release, 1:45, 56m
     Spelt in :milestone, sync-spelt-in, 1:45, 0m
     section Wok
-    Sauce - bhuna + simmer :wok-sauce-bhuna-simmer, 2:00, 15m
-    Fold-in :wok-fold-in, 2:41, 5m
-    Miso :wok-miso, 2:46, 2m
+    Sauce - bhuna + simmer :active, wok-sauce-bhuna-simmer, 2:00, 15m
+    Fold-in :active, wok-fold-in, 2:41, 5m
+    Miso :active, wok-miso, 2:46, 2m
 ```
 
 *Three sequential Ninja jobs are the long pole: air-fry the squash (two batches), then two pressure stages — beans (25 min HP + release), then spelt cooked in the reserved liquor. The wok sauce runs during the spelt cook; beans + spelt fold in, miso off heat, squash piled on top. ~168 min end to end. The squash can be air-fried at any free Ninja moment — it's folded in at the end and rewarms — so it doesn't have to be first.*

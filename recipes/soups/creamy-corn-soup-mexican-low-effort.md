@@ -50,21 +50,21 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Ninja
-    Load corn + beans :ninja-load-corn-beans, 0:00, 5m
+    Load corn + beans :active, ninja-load-corn-beans, 0:00, 5m
     Heat-up + pressure + release :ninja-heat-up-pressure-release, 0:05, 90m
     Ninja done :milestone, sync-ninja-done, 1:35, 0m
-    Combine + warm :ninja-combine-warm, 1:45, 5m
+    Combine + warm :active, ninja-combine-warm, 1:45, 5m
     Spinach + acid :ninja-spinach-acid, 1:50, 2m
     section Pickup
-    Pick up Jannes :pickup-pick-up-jannes, 0:20, 40m
+    Pick up Jannes :active, pickup-pick-up-jannes, 0:20, 40m
     Back home :milestone, sync-back-home, 1:00, 0m
     section Pan
-    Saute onion + garlic :pan-saute-onion-garlic, 1:00, 8m
-    Bloom spices :pan-bloom-spices, 1:08, 2m
+    Saute onion + garlic :active, pan-saute-onion-garlic, 1:00, 8m
+    Bloom spices :active, pan-bloom-spices, 1:08, 2m
     section Steamer
     Steam asparagus :steamer-steam-asparagus, 1:00, 10m
     section Blender
-    Remove chipotle + blend :blender-remove-chipotle-blend, 1:35, 10m
+    Remove chipotle + blend :active, blender-remove-chipotle-blend, 1:35, 10m
 ```
 
 ---

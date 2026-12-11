@@ -49,11 +49,11 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Ninja
-    Prep onions + garlic :ninja-prep-onions-garlic, 0:00, 10m
-    Saute :ninja-saute, 0:10, 8m
-    Bloom spices :ninja-bloom-spices, 0:18, 2m
+    Prep onions + garlic :active, ninja-prep-onions-garlic, 0:00, 10m
+    Saute :active, ninja-saute, 0:10, 8m
+    Bloom spices :active, ninja-bloom-spices, 0:18, 2m
     Heat-up :ninja-heat-up, 0:20, 30m
-    Pressure 10 min :ninja-pressure-10-min, 0:50, 10m
+    Pressure 10 min :active, ninja-pressure-10-min, 0:50, 10m
     Pressure reached :milestone, sync-pressure-reached, 0:50, 0m
     Delayed release :ninja-delayed-release, 1:00, 10m
     Blend :milestone, sync-blend, 1:10, 0m
@@ -62,7 +62,7 @@ tickInterval 15minute
     section Steamer
     Steam asparagus :steamer-steam-asparagus, 0:50, 10m
     section Blender
-    Remove chipotle + blend :blender-remove-chipotle-blend, 1:10, 7m
+    Remove chipotle + blend :active, blender-remove-chipotle-blend, 1:10, 7m
 ```
 
 ---

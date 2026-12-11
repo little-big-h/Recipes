@@ -48,14 +48,14 @@ tickInterval 30minute
     Rest then serve :milestone, sync-rest-then-serve, 2:15, 0m
     section Hob (onion)
     Microwave onion :hob-onion-microwave-onion, 0:12, 8m
-    Reduce liquor then caramelise :hob-onion-reduce-liquor-then-caramelis, 0:20, 14m
+    Reduce liquor then caramelise :active, hob-onion-reduce-liquor-then-caramelis, 0:20, 14m
     section Prep (crust)
-    Toast oat flour :prep-crust-toast-oat-flour, 0:00, 8m
+    Toast oat flour :active, prep-crust-toast-oat-flour, 0:00, 8m
     Rice-flour paste - cool :prep-crust-rice-flour-paste-cool, 0:08, 4m
-    Rub oil in - paste - milk - press - rest :prep-crust-rub-oil-in-paste-milk-press, 0:28, 10m
+    Rub oil in - paste - milk - press - rest :active, prep-crust-rub-oil-in-paste-milk-press, 0:28, 10m
     Crust in :milestone, sync-crust-in, 0:38, 0m
     section Blender
-    Blend custard smooth :blender-blend-custard-smooth, 0:58, 5m
+    Blend custard smooth :active, blender-blend-custard-smooth, 0:58, 5m
     Filling in :milestone, sync-filling-in, 1:05, 0m
 ```
 

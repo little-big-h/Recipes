@@ -42,17 +42,17 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Hands
-    Break down cauli :hands-break-down-cauli, 0:00, 12m
-    Assemble :hands-assemble, 0:55, 10m
+    Break down cauli :active, hands-break-down-cauli, 0:00, 12m
+    Assemble :active, hands-assemble, 0:55, 10m
     section Oven
     Preheat :oven-preheat, 0:12, 8m
     Roast cauliflower :oven-roast-cauliflower, 0:20, 35m
     Cauliflower out :milestone, sync-cauliflower-out, 0:55, 0m
     section Small wok
-    Sweat onions :small-wok-sweat-onions, 0:12, 28m
-    Garlic :small-wok-garlic, 0:40, 3m
+    Sweat onions :active, small-wok-sweat-onions, 0:12, 28m
+    Garlic :active, small-wok-garlic, 0:40, 3m
     section Blender
-    Blend off heat :blender-blend-off-heat, 1:05, 13m
+    Blend off heat :active, blender-blend-off-heat, 1:05, 13m
 ```
 
 **About 80 minutes, and the oven and the wok run in parallel the whole way.** Nothing has to be timed tightly — the roasted cauliflower and the sweated onion both hold happily while the other finishes.

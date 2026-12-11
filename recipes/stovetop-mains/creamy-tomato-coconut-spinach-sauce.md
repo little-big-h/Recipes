@@ -36,14 +36,14 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Wok/Pan
-    Bhuna tomato paste :wok-pan-bhuna-tomato-paste, 0:00, 2m
-    Bloom spices :wok-pan-bloom-spices, 0:02, 1m
+    Bhuna tomato paste :active, wok-pan-bhuna-tomato-paste, 0:00, 2m
+    Bloom spices :active, wok-pan-bloom-spices, 0:02, 1m
     Coconut milk simmer :wok-pan-coconut-milk-simmer, 0:03, 5m
-    Wilt spinach :wok-pan-wilt-spinach, 0:08, 2m
-    Off heat stir tofu :wok-pan-off-heat-stir-tofu, 0:10, 1m
+    Wilt spinach :active, wok-pan-wilt-spinach, 0:08, 2m
+    Off heat stir tofu :active, wok-pan-off-heat-stir-tofu, 0:10, 1m
     Sauce ready :milestone, sync-sauce-ready, 0:11, 0m
     section Blender
-    Blend tofu smooth :blender-blend-tofu-smooth, 0:00, 1m
+    Blend tofu smooth :active, blender-blend-tofu-smooth, 0:00, 1m
 ```
 
 *One pan, ~11 min active: bhuna the paste, bloom the powdered aromatics, loosen with coconut milk and simmer gently, wilt the spinach, then pull off the heat and fold in the blended tofu. Short enough to run entirely inside the hasselback potatoes' ~23 min window — start it once the potatoes are cut and the first microwave pair is running, and it's done well before the potatoes are.*

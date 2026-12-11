@@ -25,7 +25,7 @@ const USAGE = `Usage:
                                 write the .foodnoms file locally
   cli.js url <recipe.json>      BuildFoodNomsRecipe link (nutrients inline, no server FDC)
   cli.js read <file.foodnoms>   decode a file: recipe JSON + whole-recipe totals.
-                                Run it on what `build` just wrote — nothing else
+                                Run it on what \`build\` just wrote — nothing else
                                 checks the output. Also audits a file this repo
                                 didn't write (e.g. attached by another routine).
   cli.js cache-clear            drop cached USDA records

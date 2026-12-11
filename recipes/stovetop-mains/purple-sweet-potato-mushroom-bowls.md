@@ -53,11 +53,11 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Big wok
-    Brown shiitake :big-wok-brown-shiitake, 0:12, 20m
+    Brown shiitake :active, big-wok-brown-shiitake, 0:12, 20m
     section Hands
-    Dice roots :hands-dice-roots, 0:00, 10m
-    Pound paste :hands-pound-paste, 0:32, 12m
-    Assemble :hands-assemble, 1:08, 8m
+    Dice roots :active, hands-dice-roots, 0:00, 10m
+    Pound paste :active, hands-pound-paste, 0:32, 12m
+    Assemble :active, hands-assemble, 1:08, 8m
     section Oven
     Preheat :oven-preheat, 0:28, 6m
     Roast roots :oven-roast-roots, 0:34, 30m
@@ -68,7 +68,7 @@ tickInterval 15minute
     Buckwheat :instant-pot-buckwheat, 0:42, 22m
     Stems out :milestone, sync-stems-out, 0:42, 0m
     section Small wok
-    Sauce and leaves :small-wok-sauce-and-leaves, 0:52, 16m
+    Sauce and leaves :active, small-wok-sauce-and-leaves, 0:52, 16m
 ```
 
 **About 75 minutes, five stations, and the Instant Pot is now the long pole.** The sous-vide steep has to finish before the 🌰 buckwheat can start, so the pot runs from minute zero; the roots, the buckwheat and the sauce still land within four minutes of each other. The 🍄‍🟫 shiitake can be done well ahead and held, and **only the sauce has to be hot and fresh at the end.**

@@ -47,21 +47,21 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Ninja
-    Air fry tofu :ninja-air-fry-tofu, 0:10, 10m
+    Air fry tofu :active, ninja-air-fry-tofu, 0:10, 10m
     Add squash + seal :ninja-add-squash-seal, 0:20, 2m
     Air fry to pressure :milestone, sync-air-fry-to-pressure, 0:20, 0m
     Heat-up :ninja-heat-up, 0:22, 21m
-    Pressure 3 min :ninja-pressure-3-min, 0:43, 3m
+    Pressure 3 min :active, ninja-pressure-3-min, 0:43, 3m
     Delayed release :ninja-delayed-release, 0:46, 10m
-    Mash :ninja-mash, 0:56, 5m
+    Mash :active, ninja-mash, 0:56, 5m
     section Pan-gravy
-    Caramelise onion + apple :pan-gravy-caramelise-onion-apple, 0:05, 25m
-    Finish gravy + miso :pan-gravy-finish-gravy-miso, 0:30, 8m
+    Caramelise onion + apple :active, pan-gravy-caramelise-onion-apple, 0:05, 25m
+    Finish gravy + miso :active, pan-gravy-finish-gravy-miso, 0:30, 8m
     section Pan-beans
-    Heat beans :pan-beans-heat-beans, 0:52, 7m
+    Heat beans :active, pan-beans-heat-beans, 0:52, 7m
     section Prep
-    Tofu prep :prep-tofu-prep, 0:00, 10m
-    Squash prep :prep-squash-prep, 0:10, 10m
+    Tofu prep :active, prep-tofu-prep, 0:00, 10m
+    Squash prep :active, prep-squash-prep, 0:10, 10m
 ```
 
 ---

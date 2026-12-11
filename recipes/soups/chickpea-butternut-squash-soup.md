@@ -43,12 +43,12 @@ tickInterval 30minute
     Natural release :ninja-chickpeas-squash-natural-release, 1:06, 18m
     Ninja done :milestone, sync-ninja-done, 1:24, 0m
     section Pan (bhuna)
-    Fry onion+garlic+ginger in coconut cream :pan-bhuna-fry-onion-garlic-ginger-in-c, 0:50, 10m
-    Bhuna tomato+curry+turmeric :pan-bhuna-bhuna-tomato-curry-turmeric, 1:00, 8m
+    Fry onion+garlic+ginger in coconut cream :active, pan-bhuna-fry-onion-garlic-ginger-in-c, 0:50, 10m
+    Bhuna tomato+curry+turmeric :active, pan-bhuna-bhuna-tomato-curry-turmeric, 1:00, 8m
     section Steamer (cauliflower)
     Steam cauliflower - served separate :steamer-cauliflower-steam-cauliflower-served-sep, 1:00, 12m
     section Blender
-    Blend base smooth + salt :blender-blend-base-smooth-salt, 1:24, 6m
+    Blend base smooth + salt :active, blender-blend-base-smooth-salt, 1:24, 6m
     Serve :milestone, sync-serve, 1:32, 0m
 ```
 

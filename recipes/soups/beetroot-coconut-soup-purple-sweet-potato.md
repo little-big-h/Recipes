@@ -64,15 +64,15 @@ tickInterval 30minute
     Roast sweet potato, second tray :oven-roast-sweet-potato-second-tr, 0:20, 50m
     Trays out :milestone, sync-trays-out, 1:10, 0m
     section Pot
-    Fry ginger, garlic, galangal in coconut fat :pot-fry-ginger-garlic-galangal-i, 1:00, 12m
-    Sweat onion :pot-sweat-onion, 1:12, 16m
-    Lemongrass, water, taucheo, tofu :pot-lemongrass-water-taucheo-tof, 1:28, 12m
-    Pull lemongrass, immersion blend :pot-pull-lemongrass-immersion-bl, 1:40, 6m
-    Coconut cream, off heat :pot-coconut-cream-off-heat, 1:46, 4m
+    Fry ginger, garlic, galangal in coconut fat :active, pot-fry-ginger-garlic-galangal-i, 1:00, 12m
+    Sweat onion :active, pot-sweat-onion, 1:12, 16m
+    Lemongrass, water, taucheo, tofu :active, pot-lemongrass-water-taucheo-tof, 1:28, 12m
+    Pull lemongrass, immersion blend :active, pot-pull-lemongrass-immersion-bl, 1:40, 6m
+    Coconut cream, off heat :active, pot-coconut-cream-off-heat, 1:46, 4m
     Serve :milestone, sync-serve, 1:53, 0m
     section Table
     Wilt greens, thaw edamame :table-wilt-greens-thaw-edamame, 1:35, 10m
-    Assemble bowls :table-assemble-bowls, 1:50, 8m
+    Assemble bowls :active, table-assemble-bowls, 1:50, 8m
 ```
 
 ---

@@ -35,18 +35,18 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Ninja
-    Air-fry cauliflower 2 batches 200C :ninja-air-fry-cauliflower-2-batche, 0:00, 40m
-    Load soybeans + 1300ml water :ninja-load-soybeans-1300ml-water, 0:40, 5m
+    Air-fry cauliflower 2 batches 200C :active, ninja-air-fry-cauliflower-2-batche, 0:00, 40m
+    Load soybeans + 1300ml water :active, ninja-load-soybeans-1300ml-water, 0:40, 5m
     Cauliflower done :milestone, sync-cauliflower-done, 0:40, 0m
     HP 40 min + natural release :ninja-hp-40-min-natural-release, 0:45, 92m
     Ninja done :milestone, sync-ninja-done, 2:17, 0m
     section Wok/Pan
-    Bloom curry paste :wok-pan-bloom-curry-paste, 2:17, 2m
+    Bloom curry paste :active, wok-pan-bloom-curry-paste, 2:17, 2m
     Warm corn, coconut-peanut, beans, cauliflower :wok-pan-warm-corn-coconut-peanut-bea, 2:26, 6m
-    Wilt spinach :wok-pan-wilt-spinach, 2:32, 3m
-    Off heat - whisk in miso :wok-pan-off-heat-whisk-in-miso, 2:35, 3m
+    Wilt spinach :active, wok-pan-wilt-spinach, 2:32, 3m
+    Off heat - whisk in miso :active, wok-pan-off-heat-whisk-in-miso, 2:35, 3m
     section Blender
-    Blend base + reserved water smooth :blender-blend-base-reserved-water-sm, 2:19, 7m
+    Blend base + reserved water smooth :active, blender-blend-base-reserved-water-sm, 2:19, 7m
     Blend done :milestone, sync-blend-done, 2:26, 0m
 ```
 

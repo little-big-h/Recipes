@@ -39,12 +39,12 @@ tickInterval 15minute
     Potato in :milestone, sync-potato-in, 0:23, 0m
     Tofu ready :milestone, sync-tofu-ready, 0:38, 0m
     section Wok
-    Bhuna onion :wok-bhuna-onion, 0:03, 6m
-    Curry powder bloom :wok-curry-powder-bloom, 0:09, 1m
-    Tomato puree bhuna :wok-tomato-puree-bhuna, 0:10, 1m
+    Bhuna onion :active, wok-bhuna-onion, 0:03, 6m
+    Curry powder bloom :active, wok-curry-powder-bloom, 0:09, 1m
+    Tomato puree bhuna :active, wok-tomato-puree-bhuna, 0:10, 1m
     Coconut milk simmer :wok-coconut-milk-simmer, 0:11, 12m
     Simmer with potato :wok-simmer-with-potato, 0:23, 15m
-    Add spinach, wilt :wok-add-spinach-wilt, 0:38, 2m
+    Add spinach, wilt :active, wok-add-spinach-wilt, 0:38, 2m
     Curry ready :milestone, sync-curry-ready, 0:40, 0m
 ```
 

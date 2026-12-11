@@ -74,11 +74,11 @@ axisFormat %H:%M
 tickInterval 30minute
     section Dough
     Autolyse :dough-autolyse, 0:00, 30m
-    Add yeast, salt, oil, knead :dough-add-yeast-salt-oil-knead, 0:30, 12m
+    Add yeast, salt, oil, knead :active, dough-add-yeast-salt-oil-knead, 0:30, 12m
     Rise :dough-rise, 0:42, 78m
     section Wok
-    Tadka, then sweat onions pale :wok-tadka-then-sweat-onions-pale, 0:55, 40m
-    Amchur in late :wok-amchur-in-late, 1:35, 5m
+    Tadka, then sweat onions pale :active, wok-tadka-then-sweat-onions-pale, 0:55, 40m
+    Amchur in late :active, wok-amchur-in-late, 1:35, 5m
     section Oven
     Tofu + king oyster, dry then brown :oven-tofu-king-oyster-dry-then-br, 1:00, 40m
     Toppings ready :milestone, sync-toppings-ready, 1:40, 0m
@@ -87,8 +87,8 @@ tickInterval 30minute
     Bake 200 C fan :oven-bake-200-c-fan, 2:30, 40m
     Serve :milestone, sync-serve, 3:10, 0m
     section Assembly
-    Press base, 2 cm rim :assembly-press-base-2-cm-rim, 2:00, 8m
-    Layer, pour custard, cumin on top :assembly-layer-pour-custard-cumin-on, 2:20, 10m
+    Press base, 2 cm rim :active, assembly-press-base-2-cm-rim, 2:00, 8m
+    Layer, pour custard, cumin on top :active, assembly-layer-pour-custard-cumin-on, 2:20, 10m
 ```
 
 **Four tracks, and the schedule only works because they overlap.** The dough's 78-minute rise is when the onions sweat and the tofu and mushroom brown. Run as a sequence this is over four hours; run as four tracks it is **190 minutes, about 80 of them active**.

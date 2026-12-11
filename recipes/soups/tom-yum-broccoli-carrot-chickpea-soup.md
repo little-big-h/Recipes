@@ -35,24 +35,24 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Hands
-    Rinse :hands-rinse, 0:01, 7m
-    Prep veg :hands-prep-veg, 0:10, 15m
-    Serve :hands-serve, 1:22, 3m
+    Rinse :active, hands-rinse, 0:01, 7m
+    Prep veg :active, hands-prep-veg, 0:10, 15m
+    Serve :active, hands-serve, 1:22, 3m
     section Pressure cooker
-    Come to pressure :pressure-cooker-come-to-pressure, 0:05, 10m
+    Come to pressure :active, pressure-cooker-come-to-pressure, 0:05, 10m
     Chickpeas 35 min HP :pressure-cooker-chickpeas-35-min-hp, 0:15, 35m
     Natural release :pressure-cooker-natural-release, 0:50, 18m
     Beans out :milestone, sync-beans-out, 1:08, 0m
     section Pan
-    Crack cream, fry onion :pan-crack-cream-fry-onion, 0:52, 6m
-    Fry the paste hard :pan-fry-the-paste-hard, 0:58, 3m
+    Crack cream, fry onion :active, pan-crack-cream-fry-onion, 0:52, 6m
+    Fry the paste hard :active, pan-fry-the-paste-hard, 0:58, 3m
     Simmer carrots :pan-simmer-carrots, 1:01, 12m
-    Coconut cream in :pan-coconut-cream-in, 1:13, 2m
+    Coconut cream in :active, pan-coconut-cream-in, 1:13, 2m
     Warm gently, never boil :pan-warm-gently-never-boil, 1:19, 3m
     section Steamer
     Steam broccoli :steamer-steam-broccoli, 1:06, 5m
     section Jug
-    Temper broth into soy :jug-temper-broth-into-soy, 1:15, 4m
+    Temper broth into soy :active, jug-temper-broth-into-soy, 1:15, 4m
 ```
 
 *The 🫘 chickpeas are the long pole and everything else fits inside them — ~10 minutes up to pressure, 35 at high pressure, then a natural release that runs to about minute 68. Veg prep happens during that dead time. The pan doesn't start until minute 52, so the 🍲 paste is fried and the 🥕 carrots are already softening when the beans come out. The pan opens by cracking the thick 🥥 cream off the top of the can, which is why no oil appears anywhere. The last ten minutes are the delicate part: the rest of the cream in, then off heat for the 🥛 soy temper, then a warm-through that never reaches a simmer. **~85 minutes end to end**, of which about 45 is unattended.*

@@ -59,8 +59,8 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Prep
-    Chop veg :prep-chop-veg, 0:00, 15m
-    Split + season both :prep-split-season-both, 0:15, 5m
+    Chop veg :active, prep-chop-veg, 0:00, 15m
+    Split + season both :active, prep-split-season-both, 0:15, 5m
     section Oven
     Squash + onions :oven-squash-onions, 0:20, 15m
     + Cauli + peppers :oven-cauli-peppers, 0:35, 10m
@@ -69,7 +69,7 @@ tickInterval 15minute
     Add tomatoes :milestone, sync-add-tomatoes, 0:45, 0m
     Finish both trays :oven-finish-both-trays, 0:55, 3m
     section Ninja
-    Toast kasha :ninja-toast-kasha, 0:15, 4m
+    Toast kasha :active, ninja-toast-kasha, 0:15, 4m
     Heat-up + 0 min PC + release :ninja-heat-up-0-min-pc-release, 0:19, 21m
 ```
 

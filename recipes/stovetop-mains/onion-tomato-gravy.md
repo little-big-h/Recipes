@@ -39,14 +39,14 @@ tickInterval 15minute
     section Microwave
     Soften onions :microwave-soften-onions, 0:00, 6m
     section Wok
-    Saute onions gold :wok-saute-onions-gold, 0:06, 10m
-    Bhuna paste :wok-bhuna-paste, 0:16, 2m
-    Bloom spices :wok-bloom-spices, 0:18, 1m
+    Saute onions gold :active, wok-saute-onions-gold, 0:06, 10m
+    Bhuna paste :active, wok-bhuna-paste, 0:16, 2m
+    Bloom spices :active, wok-bloom-spices, 0:18, 1m
     Simmer tomatoes :wok-simmer-tomatoes, 0:19, 20m
     Tomatoes in :milestone, sync-tomatoes-in, 0:19, 0m
     Blend :milestone, sync-blend, 0:39, 0m
     section Blender
-    Blend smooth :blender-blend-smooth, 0:39, 4m
+    Blend smooth :active, blender-blend-smooth, 0:39, 4m
     Sauce ready :milestone, sync-sauce-ready, 0:43, 0m
 ```
 

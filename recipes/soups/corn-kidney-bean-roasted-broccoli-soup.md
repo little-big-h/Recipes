@@ -40,12 +40,12 @@ tickInterval 15minute
     Corn and beans 10 min HP :instant-pot-corn-and-beans-10-min-hp, 0:00, 40m
     Pot open :milestone, sync-pot-open, 0:40, 0m
     section Wok
-    Onion to deep gold :wok-onion-to-deep-gold, 0:15, 17m
+    Onion to deep gold :active, wok-onion-to-deep-gold, 0:15, 17m
     section Oven
     Roast broccoli 220C :oven-roast-broccoli-220c, 0:18, 24m
     Onions and shiitake in :milestone, sync-onions-and-shiitake-in, 0:42, 0m
     section Blend
-    Stick blender in pot :blend-stick-blender-in-pot, 0:42, 6m
+    Stick blender in pot :active, blend-stick-blender-in-pot, 0:42, 6m
     Miso off heat :milestone, sync-miso-off-heat, 0:48, 0m
 ```
 

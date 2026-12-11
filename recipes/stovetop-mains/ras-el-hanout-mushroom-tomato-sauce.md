@@ -35,12 +35,12 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Prep
-    Slice mushrooms :prep-slice-mushrooms, 0:00, 2m
-    Miso+capers off heat :prep-miso-capers-off-heat, 0:19, 1m
+    Slice mushrooms :active, prep-slice-mushrooms, 0:00, 2m
+    Miso+capers off heat :active, prep-miso-capers-off-heat, 0:19, 1m
     section Air fryer
     Mushrooms dry-roast 220C+ :air-fryer-mushrooms-dry-roast-220c, 0:02, 12m
     section Wok
-    Bloom garlic+ras el hanout :wok-bloom-garlic-ras-el-hanout, 0:02, 1m
+    Bloom garlic+ras el hanout :active, wok-bloom-garlic-ras-el-hanout, 0:02, 1m
     Simmer tomato sauce :wok-simmer-tomato-sauce, 0:03, 11m
     Add mushrooms, simmer together :wok-add-mushrooms-simmer-togethe, 0:14, 5m
     Mushrooms into sauce :milestone, sync-mushrooms-into-sauce, 0:14, 0m

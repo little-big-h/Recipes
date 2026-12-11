@@ -264,6 +264,11 @@ gantt
 - **A task is `Label :id, start, duration`.** The duration carries a unit: `74m`. Minutes (`m`) and hours (`h`) are both fine.
 - **`section` is a device or workstation**, and section order is **order of first use**, top to bottom — the same rule the old format used.
 - **Ids must be unique across the whole chart.** `<section>-<step>` is the convention; two sections often share a step name. Nothing references them yet, but they are what lets you switch a task to `after <other-id>` by hand later.
+- **✅✅ `:active` marks the HANDS-ON steps** (Holger, 2026-12-11). The tag goes before the id: `Label :active, id, start, duration`. **An untagged bar is a step that runs without the cook** — so the chart shows at a glance where the attention has to be, and where the time is free for something else.
+  - **The test is whether the cook is occupied for the step's DURATION**, not whether it begins with an action. Loading a pressure cooker takes hands, but the bar is the cook, so it is untagged.
+  - ⚠⚠ **An unattended appliance beats the verb.** `Brown batons 220C` in an **Oven** section is the oven browning them, so it is NOT active. **Ninja and Instant Pot are the exception** — both have a sauté mode where the cook stirs, so those go by the verb.
+  - ⚠ **Two hands-on bars may legitimately overlap.** On the chili the 🫑 peppers char while the 🧅 onion is cut, because charring only needs an occasional turn. That is the chart being honest about a real kitchen, not an error.
+
 - **⚠⚠ Milestones go INSIDE the section whose step they complete — there is no `Milestones` section.** (Holger, 2026-12-11; all 58 charts converted.) Duration is `0m`, and the line sits in its section **in time order with that section's tasks**.
   - **The test is which step the milestone COMPLETES, not which one it feeds.** `Beans done` goes under *Instant Pot*, `Deglaze into pot` under **Wok** — not *Instant Pot* — and `Batons and miso in` under *Oven*, because that is where the batons came from.
   - ⚠⚠⚠ **The label routinely names the DESTINATION, and that must not decide it.** `Squash to wok` belongs to **Ninja**, which is the device that just finished the squash. **A task that merely STARTS at the milestone's time never wins.**

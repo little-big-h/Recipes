@@ -40,8 +40,8 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Prep
-    Chop wave 1 :prep-chop-wave-1, 0:00, 12m
-    Chop broccoli + bloom curry :prep-chop-broccoli-bloom-curry, 0:12, 10m
+    Chop wave 1 :active, prep-chop-wave-1, 0:00, 12m
+    Chop broccoli + bloom curry :active, prep-chop-broccoli-bloom-curry, 0:12, 10m
     section Oven
     Wave 1 roast :oven-wave-1-roast, 0:12, 20m
     + Broccoli + sauce :oven-broccoli-sauce, 0:32, 12m

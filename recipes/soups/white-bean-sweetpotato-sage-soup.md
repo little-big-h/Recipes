@@ -44,12 +44,12 @@ tickInterval 15minute
     section Air fryer (sweet potato)
     Roast 200C in batches :air-fryer-sweet-potato-roast-200c-in-batches, 0:20, 30m
     section Pan (aromatics)
-    Saute onion+garlic :pan-aromatics-saute-onion-garlic, 0:50, 11m
-    Bloom sage+oregano :pan-aromatics-bloom-sage-oregano, 1:01, 2m
+    Saute onion+garlic :active, pan-aromatics-saute-onion-garlic, 0:50, 11m
+    Bloom sage+oregano :active, pan-aromatics-bloom-sage-oregano, 1:01, 2m
     section Pan (asparagus)
-    Sear asparagus chunks :pan-asparagus-sear-asparagus-chunks, 1:04, 8m
+    Sear asparagus chunks :active, pan-asparagus-sear-asparagus-chunks, 1:04, 8m
     section Blender
-    Blend base + miso :blender-blend-base-miso, 1:16, 4m
+    Blend base + miso :active, blender-blend-base-miso, 1:16, 4m
     Serve :milestone, sync-serve, 1:22, 0m
 ```
 

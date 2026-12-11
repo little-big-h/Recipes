@@ -35,21 +35,21 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Hands
-    Prep sweet potato :hands-prep-sweet-potato, 0:00, 10m
-    Fold in, serve :hands-fold-in-serve, 1:00, 4m
+    Prep sweet potato :active, hands-prep-sweet-potato, 0:00, 10m
+    Fold in, serve :active, hands-fold-in-serve, 1:00, 4m
     section Oven
     Preheat 200C :oven-preheat-200c, 0:03, 7m
     Roast sweet potato :oven-roast-sweet-potato, 0:10, 35m
     Roast cherry tomatoes :oven-roast-cherry-tomatoes, 0:30, 15m
     Oven out :milestone, sync-oven-out, 0:45, 0m
     section Wok / Pan
-    Fry onion :wok-pan-fry-onion, 0:36, 6m
-    Fry the tom yum paste :wok-pan-fry-the-tom-yum-paste, 0:42, 4m
+    Fry onion :active, wok-pan-fry-onion, 0:36, 6m
+    Fry the tom yum paste :active, wok-pan-fry-the-tom-yum-paste, 0:42, 4m
     Warm gently - never boil :wok-pan-warm-gently-never-boil, 0:54, 6m
     section Steamer
     Steam asparagus :steamer-steam-asparagus, 0:48, 5m
     section Blender
-    Blend with tofu and soy milk :blender-blend-with-tofu-and-soy-milk, 0:46, 8m
+    Blend with tofu and soy milk :active, blender-blend-with-tofu-and-soy-milk, 0:46, 8m
     Blended :milestone, sync-blended, 0:54, 0m
 ```
 

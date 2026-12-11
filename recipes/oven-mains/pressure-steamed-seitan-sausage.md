@@ -31,12 +31,12 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Blender
-    Blend onion :blender-blend-onion, 0:00, 2m
+    Blend onion :active, blender-blend-onion, 0:00, 2m
     section Hands
-    Knead dough hard :hands-knead-dough-hard, 0:02, 8m
-    Shape+wrap log :hands-shape-wrap-log, 0:10, 3m
+    Knead dough hard :active, hands-knead-dough-hard, 0:02, 8m
+    Shape+wrap log :active, hands-shape-wrap-log, 0:10, 3m
     Log wrapped :milestone, sync-log-wrapped, 0:13, 0m
-    Dip+dredge :hands-dip-dredge, 1:32, 6m
+    Dip+dredge :active, hands-dip-dredge, 1:32, 6m
     section Ninja
     30min HP + delayed release :ninja-30min-hp-delayed-release, 0:13, 60m
     Pressure done :milestone, sync-pressure-done, 1:13, 0m
@@ -44,7 +44,7 @@ tickInterval 30minute
     Preheat 210C :air-fryer-preheat-210c, 1:18, 5m
     Crisp finish :air-fryer-crisp-finish, 1:38, 10m
     section Knife
-    Slice cooled log :knife-slice-cooled-log, 1:28, 4m
+    Slice cooled log :active, knife-slice-cooled-log, 1:28, 4m
     Cool enough to slice :milestone, sync-cool-enough-to-slice, 1:28, 0m
 ```
 

@@ -47,17 +47,17 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Grain
-    Cook buckwheat :grain-cook-buckwheat, 0:00, 20m
+    Cook buckwheat :active, grain-cook-buckwheat, 0:00, 20m
     section Wok
     Dry-roast the besan :wok-dry-roast-the-besan, 0:20, 6m
-    Shred and dry-cook king oyster :wok-shred-and-dry-cook-king-oyst, 0:26, 26m
-    Brown onion and garlic :wok-brown-onion-and-garlic, 0:52, 16m
+    Shred and dry-cook king oyster :active, wok-shred-and-dry-cook-king-oyst, 0:26, 26m
+    Brown onion and garlic :active, wok-brown-onion-and-garlic, 0:52, 16m
     Components ready :milestone, sync-components-ready, 1:08, 0m
     section Mix
-    Mash a third, fold, form :mix-mash-a-third-fold-form, 1:10, 10m
+    Mash a third, fold, form :active, mix-mash-a-third-fold-form, 1:10, 10m
     Chill, overnight is better :mix-chill-overnight-is-better, 1:20, 60m
     Into the pan :milestone, sync-into-the-pan, 2:21, 0m
-    Fry, one flip :mix-fry-one-flip, 2:22, 20m
+    Fry, one flip :active, mix-fry-one-flip, 2:22, 20m
 ```
 
 ---

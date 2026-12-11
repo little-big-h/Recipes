@@ -49,11 +49,11 @@ tickInterval 15minute
     section Air fryer
     Air fry tofu :air-fryer-air-fry-tofu, 0:20, 8m
     section Prep
-    Dress rice :prep-dress-rice, 0:00, 5m
-    Microwave + slice tofu :prep-microwave-slice-tofu, 0:05, 5m
+    Dress rice :active, prep-dress-rice, 0:00, 5m
+    Microwave + slice tofu :active, prep-microwave-slice-tofu, 0:05, 5m
     Marinate tofu :prep-marinate-tofu, 0:10, 5m
-    Make dressing :prep-make-dressing, 0:10, 5m
-    Plate :prep-plate, 0:28, 7m
+    Make dressing :active, prep-make-dressing, 0:10, 5m
+    Plate :active, prep-plate, 0:28, 7m
 ```
 
 ---

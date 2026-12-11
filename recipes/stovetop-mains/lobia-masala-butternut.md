@@ -43,9 +43,9 @@ tickInterval 15minute
     Squash batch 1 :air-fryer-squash-batch-1, 0:46, 20m
     Squash batch 2 :air-fryer-squash-batch-2, 1:06, 20m
     section Wok
-    Sauce - bloom, bhuna, simmer :wok-sauce-bloom-bhuna-simmer, 0:50, 12m
-    Fold in peas :wok-fold-in-peas, 1:02, 6m
-    Miso + lemon off heat :wok-miso-lemon-off-heat, 1:08, 2m
+    Sauce - bloom, bhuna, simmer :active, wok-sauce-bloom-bhuna-simmer, 0:50, 12m
+    Fold in peas :active, wok-fold-in-peas, 1:02, 6m
+    Miso + lemon off heat :active, wok-miso-lemon-off-heat, 1:08, 2m
 ```
 
 *Peas pressure-cook first (the Ninja is busy, ~46 min with heat-up + natural release), then the squash air-fries in two batches while the wok sauce comes together — bloom, bhuna, simmer, fold in the peas, miso + lemon off heat. Squash tops it the moment its second batch is done. ~86 min end to end.*

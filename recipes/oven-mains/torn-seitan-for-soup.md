@@ -43,18 +43,18 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 60minute
     section Pan
-    Besan :pan-besan, 0:00, 20m
+    Besan :active, pan-besan, 0:00, 20m
     section Hands
-    Mix :hands-mix, 0:20, 5m
-    Stretch :hands-stretch, 0:45, 2m
-    Stretch :hands-stretch-2, 0:57, 2m
-    Stretch :hands-stretch-3, 1:07, 2m
-    Twist and wrap :hands-twist-and-wrap, 1:19, 8m
+    Mix :active, hands-mix, 0:20, 5m
+    Stretch :active, hands-stretch, 0:45, 2m
+    Stretch :active, hands-stretch-2, 0:57, 2m
+    Stretch :active, hands-stretch-3, 1:07, 2m
+    Twist and wrap :active, hands-twist-and-wrap, 1:19, 8m
     section Log
     Rest 20 min :log-rest-20-min, 0:25, 20m
     Proof in basket :log-proof-in-basket, 1:27, 60m
     Basket on :milestone, sync-basket-on, 2:27, 0m
-    Cool wrapped :log-cool-wrapped, 3:57, 78m
+    Cool wrapped :active, log-cool-wrapped, 3:57, 78m
     section Steamer
     Boil wok :steamer-boil-wok, 2:17, 10m
     Steam 90 min :steamer-steam-90-min, 2:27, 90m
