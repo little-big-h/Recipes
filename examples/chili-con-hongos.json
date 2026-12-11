@@ -3,7 +3,7 @@
   "servings": 6,
   "foodnoms": {
     "collectionType": 3,
-    "totalServingSize": 3300
+    "totalServingSize": 3247
   },
   "ingredients": [
     {
@@ -23,18 +23,18 @@
     },
     {
       "fdcId": 171413,
-      "grams": 25,
-      "note": "olive oil"
+      "grams": 10,
+      "note": "as cooked: 10 g TOTAL, all of it in the wok - the batons roasted dry"
     },
     {
       "ref": "Onion",
-      "grams": 650,
-      "note": "diced, browned to deep gold. Includes a whole 150 g onion boiled with the beans and blended back in as body (Catalan picada, Mushroom Hunter's Kitchen p.199)"
+      "grams": 701,
+      "note": "as cooked 2026-12-11: 541 g diced for the wok + 160 g whole, boiled with the beans and blended back in as body"
     },
     {
       "ref": "Garlic (Raw)",
-      "grams": 50,
-      "note": "crushed. Includes 2 whole cloves boiled with the beans"
+      "grams": 52,
+      "note": "as cooked: 42 g crushed + ~10 g as 2 whole cloves in the bean pot (cloves not weighed)"
     },
     {
       "ref": "Cumin Seeds",
@@ -42,9 +42,9 @@
       "note": "toasted whole then ground"
     },
     {
-      "ref": "Paprika",
-      "grams": 25,
-      "note": "PROXY for gochugaru, which has no USDA or FoodNoms record. Bloomed in the fat, never dry-toasted"
+      "grams": 26,
+      "note": "as cooked: gochujang, NOT the gochugaru specified. Label-derived; roughly 7% chilli powder against gochugaru 100%",
+      "ref": "Gochujang (Onggojib Mom's Sauce), Korean red pepper paste"
     },
     {
       "fdcId": 2685580,
@@ -58,18 +58,13 @@
     },
     {
       "fdcId": 2003599,
-      "grams": 240,
-      "note": "king oyster caps, diced, into the base early"
-    },
-    {
-      "fdcId": 171328,
-      "grams": 4,
-      "note": "dried oregano"
+      "grams": 130,
+      "note": "king oyster caps, sliced, into the base - as cooked 130 g"
     },
     {
       "fdcId": 2003599,
-      "grams": 560,
-      "note": "king oyster stems, pulled RAW along the grain, browned hard, folded in at the end"
+      "grams": 566,
+      "note": "king oyster stems as lardons, browned dry in the oven - as cooked 566 g"
     },
     {
       "ref": "White Miso",

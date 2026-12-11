@@ -88,16 +88,16 @@ section Oven
 
 | Macro | Total | Micro | Total |
 |:------|------:|:------|------:|
-| Energy | 2947 kcal | Iron | 50.9 mg |
-| Protein | 148 g | Calcium | 922 mg |
-| Carbohydrates | 522 g | Zinc | 24.2 mg |
-| — of which sugars | 87.1 g | Magnesium | 1030 mg |
-| Fat | 42.8 g | Potassium | 13557 mg |
-| — of which saturates | 5.1 g | Vitamin D | 0.6 µg |
-| Fibre | 133 g | Vitamin B12 | 0.0 µg |
-| Salt | 9.5 g | Folate | 2054 µg |
+| Energy | 2757 kcal | Iron | 43.9 mg |
+| Protein | 143 g | Calcium | 813 mg |
+| Carbohydrates | 514 g | Zinc | 22.5 mg |
+| — of which sugars | 93.1 g | Magnesium | 966 mg |
+| Fat | 24.7 g | Potassium | 12725 mg |
+| — of which saturates | 2.7 g | Vitamin D | 1.7 µg |
+| Fibre | 121 g | Vitamin B12 | 0.0 µg |
+| Salt | 11.0 g | Folate | 2054 µg |
 
-*Whole recipe, ~3.4 kg. ⚠ **Recomputed 2026-12-09** after the bean-pot aromatics were added — the 🧅 onion row rises 500 → 650 g and 🧄 garlic 40 → 50 g, which is **+71 kcal and +3 g of fibre**. ✅ **The 🍃 bay leaf is NOT in the totals**: it is fished out before serving, so it carries `—` in the ingredient table and nothing here. ⚠ **Cross-check REJECTED — HTTP 414, URL too long at 8256 chars**, so these totals are locally computed and **NOT cross-checked.** **USDA-derived, not FoodNoms-verified.***
+*⚠⚠ **AS COOKED 2026-12-11**, recomputed from the weighed actuals; the planned figures were 2947 kcal, 148 g protein, 133 g fibre and 42.8 g fat. **`totalServingSize` is 3247 g — the pot weighed 4075 g on inner pot A, the lighter one at 828 g.** ⚠ The ingredient rows sum to 3277 g, which is **not** the same quantity and should not be read as a reconciliation: the beans are counted dry, about a litre of water went in, 200 ml of bean liquid came out as the reserve, and the open simmer ran an hour. ⚠ **Recomputed 2026-12-09** after the bean-pot aromatics were added — the 🧅 onion row rises 500 → 650 g and 🧄 garlic 40 → 50 g, which is **+71 kcal and +3 g of fibre**. ✅ **The 🍃 bay leaf is NOT in the totals**: it is fished out before serving, so it carries `—` in the ingredient table and nothing here. ⚠ **Cross-check REJECTED — HTTP 414, URL too long at 8256 chars**, so these totals are locally computed and **NOT cross-checked.** **USDA-derived, not FoodNoms-verified.***
 
 *⚠⚠ **133 g of fibre and 13.6 g of potassium across the pot** — 22.2 g of fibre a serving, which is among the highest in the project. ✅ **Recomputed again 2026-12-10**: the 🪵 shiitake went from 150 g of frozen stems **discarded and uncosted** to **30 g of dried caps blended in and eaten**, which adds **89 kcal, 3 g of fibre and 2.3 mg of zinc** that the dish previously threw away.*
 
@@ -105,7 +105,7 @@ section Oven
 
 ⚠ **Twenty-nine nutrients are flagged partial coverage** — supplied by some ingredients and not others. Those totals are **floors**, not totals.
 
-⚠⚠ **🌶️ Gochugaru is costed against paprika**, the nearest USDA record; neither USDA nor FoodNoms has gochugaru. Paprika is also dried red capsicum, so energy and macros transfer well, but **treat the micronutrients on that row as indicative**.
+✅ **🌶️ The pepper row is now label data, not a proxy.** The gochugaru the recipe specifies has no USDA or FoodNoms record and was costed against paprika; **as cooked it was 26 g of Onggojib gochujang**, whose panel is filed in `../../docs/PANTRY.md` and entered in `../../tools/ingredient-map.json` as a `local:` food. **Energy, macros and sodium on that row are now read off the tub.** ⚠ It carries no micronutrient data at all, which is why the partial-coverage note below still applies to it.
 
 ---
 
@@ -171,4 +171,17 @@ Holger brought *Mongetes amb Bolets* (**Catalan beans and mushrooms**, *The Mush
 
 ## Cook log
 
-*Not yet cooked.*
+**Cooked 2026-12-11.** Every ingredient weighed; actuals are in the Ingredients table.
+
+**Four departures from plan, one of which changes the dish.**
+
+1. ⚠⚠ **Gochujang in place of gochugaru, 26 g.** Not a like-for-like swap. Gochugaru is 100% dried chilli; this paste is 39% rice, syrup-sweetened, and its chilli sits inside a "red pepper seasoning" that is itself only 40% red pepper powder — so **26 g carried roughly 2 g of chilli powder where the recipe assumed 25 g.** The pot is correspondingly mild. It also brought sugar, salt and MSG the design had not budgeted for, and because it is sugary it went in with the 🥫 tomato paste for the bhuna rather than taking a short dry bloom.
+2. ⚠ **Beans at 6 min high pressure**, below Nussinow's 12–15 unsoaked band, chosen for bite. The beans then simmered an hour in 800 g of tomatoes, and acid stalls pectin solubilising, so the texture at release is the texture on the plate.
+3. ⚠ **10 g of oil in total, all of it in the wok** — 15 g under plan, so the 🍄 batons roasted dry from start to finish and skipped the two-thirds toss. The late-oil step was borrowed to stop dry mushroom drinking oil; roasting dry forgoes the crust it was buying rather than the browning.
+4. **No 🌿 oregano** — none in the kitchen, and `../../docs/PANTRY.md` has no oregano, marjoram or thyme either. The dish went out without a herb.
+
+**The 🍄 cap-to-stem split in the plan was wrong about the mushroom.** 130 g of caps against 566 g of stems is **19% cap**, where the plan assumed 30%. King oyster is mostly stem, which is the reason it was chosen for lardons; the planned rows never carried that through. A future plan should read roughly 150 g caps / 650 g stems per 800 g bought.
+
+⚠ **Not weighed: the beans out of the pressure cooker.** The repo still has **no unsoaked kidney figure** — the 2.31× on file is soaked, 8 min, pulled for chew — so that gap is still open.
+
+*Ratings pending.*
