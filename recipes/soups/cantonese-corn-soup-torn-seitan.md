@@ -71,20 +71,15 @@ tickInterval 15minute
 ### 1. Wok — char, then sweat
 
 1. **🌽 400 g of the corn, dry in the wok, hard**, no oil, until the kernels are spotted brown and starting to pop. Tip out and reserve.
-   > ⚠⚠ **This is the step that decides whether the soup is one-note.** 1.5 kg of corn plus 390 g of onion is a sweet pot, and Maillard on the kernels is the only thing in the dish that supplies savoury depth in the opposite direction. ⚠ **Frozen kernels mean there are no cobs**, so there is no corn stock to build on either — the body comes from blending and the depth comes from browning. Nothing else can stand in for it.
 2. **🧅 onion, 🧄 garlic, 🫚 ginger into the same wok with 🥑 2 g oil** and sweat soft without colour.
-   > **2 g here, and 3 g later for the seitan — 5 g of oil in the entire dish.** The charring in step 1 uses none at all, and the aromatics only need enough not to catch.
 
 ### 2. Pot — simmer and blend
 
-3. **Deglaze the wok into the Instant Pot** — the charring left fond and that fond is the rest of the savoury depth.
+3. **Deglaze the wok into the Instant Pot.**
 4. **🌽 700 g corn, 🍥 dashi powder and 1800 ml 💧 water into the pot.** Simmer **18 minutes**.
-5. **Blend smooth, then stop.**
-   > ⚠ **Leave it pourable.** The body has to be light enough that a seitan strand sits in it rather than being coated by it. There is no 🥔 starch in this soup and that is deliberate.
-6. **🌽 the remaining 400 g whole corn and the 400 g charred corn go in after the blend.** Simmer 8 minutes.
-   > ⚠ **The char only survives if it never meets the blender.** This is the whole reason the corn is split three ways.
+5. **Blend smooth, then stop.** ⚠ **Leave it pourable** — light enough that a seitan strand sits in it rather than being coated by it.
+6. **🌽 the remaining 400 g whole corn and the 400 g charred corn go in after the blend.** Simmer 8 minutes. ⚠ **The charred corn must never meet the blender.**
 7. **🧀 nooch, 🦪 oyster sauce and 🧂 salt in**, then hold off the boil.
-   > **Three umami sources that multiply rather than add**: shiitake guanylate in the 🍥 dashi, mushroom guanylate in the 🦪 LKK sauce, and 🧀 glutamate. ⚠ The 🦪 sauce is roughly **30% sugar**, so the 15 g increase over the plan pushes the same direction the charring is pulling against.
 
 ### 3. Broccoli — into the pot, as cooked
 
