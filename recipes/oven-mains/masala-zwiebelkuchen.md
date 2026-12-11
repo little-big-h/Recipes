@@ -69,9 +69,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
     section Dough
     Autolyse :dough-autolyse, 0:00, 30m
     Add yeast, salt, oil, knead :dough-add-yeast-salt-oil-knead, 0:30, 12m
@@ -81,15 +81,14 @@ gantt
     Amchur in late :wok-amchur-in-late, 1:35, 5m
     section Oven
     Tofu + king oyster, dry then brown :oven-tofu-king-oyster-dry-then-br, 1:00, 40m
+    Toppings ready :milestone, sync-toppings-ready, 1:40, 0m
     Pre-bake base 220 C fan :oven-pre-bake-base-220-c-fan, 2:08, 12m
+    Base pre-baked :milestone, sync-base-pre-baked, 2:20, 0m
     Bake 200 C fan :oven-bake-200-c-fan, 2:30, 40m
+    Serve :milestone, sync-serve, 3:10, 0m
     section Assembly
     Press base, 2 cm rim :assembly-press-base-2-cm-rim, 2:00, 8m
     Layer, pour custard, cumin on top :assembly-layer-pour-custard-cumin-on, 2:20, 10m
-    section Milestones
-    Toppings ready :milestone, sync-toppings-ready, 1:40, 0m
-    Base pre-baked :milestone, sync-base-pre-baked, 2:20, 0m
-    Serve :milestone, sync-serve, 3:10, 0m
 ```
 
 **Four tracks, and the schedule only works because they overlap.** The dough's 78-minute rise is when the onions sweat and the tofu and mushroom brown. Run as a sequence this is over four hours; run as four tracks it is **190 minutes, about 80 of them active**.

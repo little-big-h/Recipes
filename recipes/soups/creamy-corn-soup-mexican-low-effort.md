@@ -46,16 +46,18 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
     section Ninja
     Load corn + beans :ninja-load-corn-beans, 0:00, 5m
     Heat-up + pressure + release :ninja-heat-up-pressure-release, 0:05, 90m
+    Ninja done :milestone, sync-ninja-done, 1:35, 0m
     Combine + warm :ninja-combine-warm, 1:45, 5m
     Spinach + acid :ninja-spinach-acid, 1:50, 2m
     section Pickup
     Pick up Jannes :pickup-pick-up-jannes, 0:20, 40m
+    Back home :milestone, sync-back-home, 1:00, 0m
     section Pan
     Saute onion + garlic :pan-saute-onion-garlic, 1:00, 8m
     Bloom spices :pan-bloom-spices, 1:08, 2m
@@ -63,10 +65,6 @@ gantt
     Steam asparagus :steamer-steam-asparagus, 1:00, 10m
     section Blender
     Remove chipotle + blend :blender-remove-chipotle-blend, 1:35, 10m
-    section Milestones
-    Back home :milestone, sync-back-home, 1:00, 0m
-    Ninja done :milestone, sync-ninja-done, 1:35, 0m
-    Ready :milestone, sync-ready, 1:52, 0m
 ```
 
 ---

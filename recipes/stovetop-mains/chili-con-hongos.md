@@ -10,7 +10,7 @@
 
 | Type | Ingredient | Planned | Est. kcal | Actual used |
 |:----:|:-----------|--------:|----------:|:------------|
-| 🟤 | 🫘 Kidney beans, dried *(soak ~5 h)* | 400 g | 1348 | |
+| 🟤 | 🫘 Kidney beans, dried *(**NO SOAK**)* | 400 g | 1348 | |
 | 🟡 | 🧅 Onion, whole *(boiled with the beans, then BLENDED back in)* | 150 g | 57 | |
 | 🟡 | 🧄 Garlic, whole cloves *(boiled with the beans)* | 10 g | 14 | |
 | 🟠 | 🍃 Bay leaf *(ONE, removed before serving)* | 1 leaf | — | |
@@ -42,37 +42,41 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
-    section Instant Pot
-    Shiitake 60C steep :instant-pot-shiitake-60c-steep, 0:00, 30m
-    Kidney beans HP :instant-pot-kidney-beans-hp, 0:32, 43m
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
+    section Hands
+    Rehydrate and blend shiitake :hands-rehydrate-and-blend-shiitake, 0:00, 20m
     section Grill
     Char peppers :grill-char-peppers, 0:00, 20m
     Steam and peel :grill-steam-and-peel, 0:20, 15m
-    section Hands
-    Pull stems raw :hands-pull-stems-raw, 0:35, 20m
+    section Oven
+    Brown mushroom batons 220C :oven-brown-mushroom-batons-220c, 0:00, 40m
+    Batons and miso in :milestone, sync-batons-and-miso-in, 1:55, 0m
+    section Instant Pot
+    Beans 10 min HP :instant-pot-beans-10-min-hp, 0:18, 32m
+    Beans done :milestone, sync-beans-done, 0:50, 0m
+    Simmer lid off :instant-pot-simmer-lid-off, 0:55, 60m
     section Wok
-    Onion to deep gold :wok-onion-to-deep-gold, 0:55, 15m
-    Bloom gochugaru :wok-bloom-gochugaru, 1:10, 3m
-    Simmer :wok-simmer, 1:13, 42m
-    section Second wok
-    Brown pulled stems :second-wok-brown-pulled-stems, 1:40, 15m
-    section Milestones
-    Liquor strained :milestone, sync-liquor-strained, 0:30, 0m
-    Beans in :milestone, sync-beans-in, 1:15, 0m
-    Stems folded in :milestone, sync-stems-folded-in, 1:55, 0m
-    Ready :milestone, sync-ready, 2:00, 0m
+    Onion to deep gold :wok-onion-to-deep-gold, 0:35, 15m
+    Bloom spices and paste :wok-bloom-spices-and-paste, 0:50, 3m
+    Deglaze into pot :milestone, sync-deglaze-into-pot, 0:55, 0m
 ```
 
-**~120 minutes active-day**, plus the overnight 🫘 soak. ✅ **ONE Instant Pot now, not two** — dropping the 60 °C 🪵 steep removed a 30-minute stage and a whole vessel. ⚠ The timeline image above is **stale on two counts**: it still shows the old two-pot schedule, and the 🍄 mushrooms now brown in the oven alongside the 🫑 peppers rather than in a second wok at minute 100.
+**~2 hours, and the oven and the Instant Pot carry it.** ✅ **Regenerated 2026-12-11 with `cli.js timeline`**, after the project moved from the Wolfram endpoint to Mermaid — **the auto-converted chart was a faithful copy of a schedule that four changes had already invalidated**: the 60 °C 🪵 steep is gone, the 🍄 stems are cut rather than pulled and brown in the oven rather than a second wok, the simmer moved to the Instant Pot, and there is no overnight soak.
+
+✅ **ONE Instant Pot, not two**, and **one wok, not two.** ⚠ **The 🍄 oven tray runs alongside the 🫑 peppers, which assumes the oven will grill and roast at once** — if it will not, brown the batons in the carbon-steel wok after the onions come out, and the day runs about 20 minutes longer.
 
 ---
 
 ## Method
 
-> **The night before.** Soak the 🫘 kidney beans. ⚠ **Discard the soaking water.**
+> **No overnight soak.** ✅ **Decided 2026-12-11 (Holger), and the recipe had never justified the soak it asked for.**
+> - ❌ **Not for safety.** Phytohaemagglutinin is destroyed at pressure long before the beans are tender. The soak-and-hard-boil advice exists for **stovetop and slow cookers**, which can sit near 80 °C — the worst possible temperature. A pressure cooker never goes there.
+> - ⚠ **Barely for time.** This project has cooked kidney beans both ways and the figures nearly coincide: **8 min HP soaked** (2026-10-15) against **8–10 min HP unsoaked** (Corn soup, 2026-12-08). For comparison the one soak-versus-not pair in the time table is soybeans, **35–45 unsoaked against 17–20 soaked** — but soybeans are far denser, and a long natural release on a full pot does much of the work either way. ⚠ **Caveat: the corn soup's beans were deliberately left with bite, so the two figures may not share an endpoint.**
+> - ✅ **What the soak actually bought was oligosaccharide removal** — raffinose and stachyose leach into the water, which is the only reason the old step said to discard it. ⚠⚠ **Half-defeated here anyway: step 7 puts the beans in with ALL their cooking liquid**, so whatever leaches out during the cook goes straight back.
+> - ✅ **And even hydration**, which is the real loss: unsoaked beans carry a moisture gradient, so some finish firmer than others. **Accepted.**
+> - ⚠ **The soak also threw away water-soluble minerals and flavour**, which sat oddly in a dish otherwise designed so that nothing is discarded.
 
 1. **🪵 Dried shiitake — rehydrate and blend, no separate stage.** Cover **30 g of dried caps** with hot water, leave 15–20 min, then **blend caps and soaking water together** and use the whole lot as part of the 🫘 beans' cooking liquid in step 3.
    > ✅✅ **Changed 2026-12-10 (Holger), and it DELETES a stage rather than adding one.** The design used **frozen stems steeped at Sous Vide 60 °C for 30 minutes**, because phosphomonoesterase destroys 5′-GMP at 40–50 °C and ribonuclease makes it at 60–70, so a pot climbing from cold spends the climb in the destructive band. ⚠⚠⚠ **That entire argument applies to FROZEN mushroom only. Drying is itself the enzymatic step, so dried shiitake already carries its GMP** — which `../../docs/TECHNIQUES.md` already records. **Dried needs no 60 °C hold, no Sous Vide, and no second Instant Pot.**
@@ -82,7 +86,7 @@ gantt
 
 2. **🫑 Char the peppers — and run the 🍄 mushroom tray at the same time if the oven allows it (step 8).** Under a hot grill until blackened in patches, ~20 min, turning. **Into a covered bowl for 15 min**, then peel. ⚠⚠ **The skin is the part that survives a long simmer and curls into tough strips — peeling is not cosmetic.**
 
-3. **🫘 Beans (Instant Pot) — in the blended 🪵 shiitake, with aromatics, not in bare water.** Soaked beans, the **blended shiitake from step 1**, more water to cover, plus a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves** and **ONE 🍃 bay leaf**. **8 min high pressure, natural release.** ⚠ Never quick release.
+3. **🫘 Beans (Instant Pot) — in the blended 🪵 shiitake, with aromatics, not in bare water.** **Unsoaked** beans, the **blended shiitake from step 1**, more water to cover, plus a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves** and **ONE 🍃 bay leaf**. **10 min high pressure, natural release.** ⚠ Never quick release. ✅ **Up from 8 because they go in dry** — the corn soup's unsoaked beans ran 8–10 min and were wanted with bite, where these should be cooked through.
    > ✅✅ **Cooking the beans IN the mushroom is better than adding liquor to the pot later, and sealed is the reason.** An open 40-minute simmer loses volatiles; a sealed vessel cannot. The beans also take the umami up from the inside over 8 minutes at 115 °C instead of meeting it at the end. ✅ **Nothing is lost to the swap** — step 7 already puts the beans in *with their water*, so all of it reaches the dish.
    > ⚠ **Mushroom is near-neutral at about pH 6–6.5 and brings no salt, so this does NOT break the bean rule.** Acid and salt stop pectin solubilising; blended mushroom does neither.
    > ⚠⚠ **Keep the blend THIN and stir before sealing.** 30 g of dried into the full bean liquid is dilute, which is the point — **a thick slurry would settle on the directly-heated base and scorch**, and beans already foam. At this dose the pot stays well under the half-fill line that foaming foods need.
@@ -95,11 +99,17 @@ gantt
    > ⚠⚠ **Changed 2026-12-10, and it is a change of TARGET, not of knife work.** The dish was designed around **pulling the stems raw into strands** so they would read as **shredded** meat. Holger's call on cook day: **the chunks are standing in for bacon**, which is a different thing — firm, chewy, holding their shape in the sauce rather than dissolving into it.
    > 📄 **The pulled-raw technique is not wrong and is kept on file for the shredded target**: drag a fork down the cut face along the grain. ⚠ **It must be done RAW** — heat softens the hyphal walls and the fork smears instead of separating, which is the opposite order from pulling cooked meat.
 
-5. **🧅 Onion, deep gold.** 🫒 Oil in the wok, onion 15 min to a real brown. 🧄 Garlic for the last minute.
+5. **🧅 Onion, deep gold — in the SMALL STAINLESS wok.** 🫒 Oil in, onion 15 min to a real brown. 🧄 Garlic for the last minute.
+   > ⚠ **Stainless rather than the carbon steel**, because the 🥫 tomato paste follows in step 6 and acid in the seasoned wok is what strips it. ⚠ **650 g is a lot for the small wok** — it collapses hard so it should fit, but brown it in two batches if it piles.
 
-6. **Bloom the spices — and have the tomatoes open first.** 🌰 Ground toasted cumin in, then **🌶️ gochugaru for 20–30 seconds on lowered heat.** ⚠⚠ **Never dry-toast gochugaru.** Flakes have enormous surface per gram and burn in about fifteen seconds, and its red is **capsanthin, a carotenoid that dry heat degrades to brown.** In fat both the colour and the capsaicin dissolve out and stain the whole pot. 🥫 Tomato paste, 2 min.
+6. **Bloom the spices — and have the tomatoes open first.** 🌰 Ground toasted cumin in, then **🌶️ gochugaru for 20–30 seconds on lowered heat.** ⚠⚠ **Never dry-toast gochugaru.** Flakes have enormous surface per gram and burn in about fifteen seconds, and its red is **capsanthin, a carotenoid that dry heat degrades to brown.** In fat both the colour and the capsaicin dissolve out and stain the whole pot. 🥫 Tomato paste, 2 min. **Then deglaze the wok and tip everything into the Instant Pot** — the fond is the reason the onions were browned at all.
 
-7. **Build and simmer.** 🍅 Hand-crushed tomatoes — **the brake on the spices** — then the peeled 🫑 peppers, sliced 🍄‍🟫 caps and 🌿 oregano. 🫘 **Beans with all their liquid** when they are ready — that liquid is now carrying the 🪵 shiitake as well. **Simmer uncovered until there are no puddles of free water left sitting on the surface — about 40 min.**
+7. **Build and simmer — IN THE INSTANT POT, not the wok. Sauté, lid off.**
+   > ⚠⚠⚠ **Changed 2026-12-11 (Holger: “why would we simmer in the wok when the Instant Pot seems almost made for that”). The decisive reason is one this file established the day before and failed to apply here.** The simmer is **800 g of canned tomatoes and 60 g of paste reducing for forty minutes** — **exactly the “acid that sits and simmers” case that strips carbon-steel seasoning**, as opposed to a splash that flashes off.
+   > ✅ **Two more reasons.** **Capacity**: the simmer stage is roughly **2.8 kg** (the 🍄 batons go in at the end), and a wok is shallow and sloped, so that much thick chili sits near the brim and spits; the Instant Pot is 5.7 L with straight sides. **And no transfer**: the 🫘 beans and their liquid are already in it.
+   > ⚠ **What the wok was buying was EVAPORATION** — far more open surface per unit volume, and the endpoint here is *no free water pooling*. **Budget 55–60 min in the Instant Pot rather than 40.**
+   > ✅ **But the reduction has less work to do than the original design assumed**, because the Catalan change added a thickener the dish never had: **the boiled 🧅 onion blended with bean liquid.** Body no longer has to come entirely from boiling water off.
+ 🍅 Hand-crushed tomatoes — **the brake on the spices** — then the peeled 🫑 peppers, sliced 🍄‍🟫 caps and 🌿 oregano. 🫘 **Beans with all their liquid** when they are ready — that liquid is now carrying the 🪵 shiitake as well. **Simmer uncovered until there are no puddles of free water left sitting on the surface — about 40 min.**
    > ✅ **The doneness test is borrowed from the same book** (*Oyster Mushroom Chilaquiles*, p. 137–138): *“until there are no puddles of extra water released by the tomatoes left simmering in the sauce.”* ⚠ **That is something you can look at, where “40 min, to thick” is a clock and an adjective.** The tomatoes release water and the simmer is done when that water has gone — **which may be 30 minutes or 50, depending on the tomatoes.**
    > ✅✅ **Fish the boiled 🧅 onion out of the bean pot and blend it smooth with a ladle of bean liquid, then stir it in here.** The second borrowing from the Catalan recipe, where it is a **picada**: the aromatic that flavoured the beans comes back as **body** rather than going in the bin. ⚠ **This is a different onion doing a different job from step 5** — boiled-and-blended is texture, deep-gold is Maillard. Keep both.
    > ✅ **Optional, and the same idea taken further: blend toasted nuts in with it.** That is what a picada is. ⚠ **Pepitas or almonds rather than the book's pine nuts** — toasted nuts and seeds are exactly how a mole thickens, so it stays inside the fusion. ⚠ None of the three is in `../../docs/PANTRY.md`.

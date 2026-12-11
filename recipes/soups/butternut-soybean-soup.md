@@ -32,18 +32,16 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Ninja
     Load soaked beans + brine + squash :ninja-load-soaked-beans-brine-squa, 0:00, 5m
     HP 35 min + natural release :ninja-hp-35-min-natural-release, 0:05, 73m
+    Ninja done :milestone, sync-ninja-done, 1:18, 0m
     section Blender
     Blend squash to puree :blender-blend-squash-to-puree, 1:18, 6m
-    section Milestones
-    Ninja done :milestone, sync-ninja-done, 1:18, 0m
     Blend done :milestone, sync-blend-done, 1:24, 0m
-    Ready :milestone, sync-ready, 1:28, 0m
 ```
 
 ---

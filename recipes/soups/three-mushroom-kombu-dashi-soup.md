@@ -34,28 +34,27 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
     section Instant Pot
     Kombu in, Sous Vide 60 C :instant-pot-kombu-in-sous-vide-60-c, 0:05, 74m
     Pull kombu, stems in :instant-pot-pull-kombu-stems-in, 1:19, 5m
     Stems 30 min at 60 C :instant-pot-stems-30-min-at-60-c, 1:24, 30m
     Strain + deglazed wok in :instant-pot-strain-deglazed-wok-in, 1:54, 8m
     Saute 95 C - potato + mushrooms :instant-pot-saute-95-c-potato-mushrooms, 2:02, 22m
+    Dashi ready :milestone, sync-dashi-ready, 2:02, 0m
     section Oven
     Preheat 220 C fan :oven-preheat-220-c-fan, 0:14, 12m
     Mushrooms dry, no oil :oven-mushrooms-dry-no-oil, 0:26, 23m
     Oil, then brown :oven-oil-then-brown, 0:49, 13m
+    Mushrooms roasted :milestone, sync-mushrooms-roasted, 1:02, 0m
     section Wok
     Brown onions :wok-brown-onions, 1:04, 28m
     Deglaze with dashi :wok-deglaze-with-dashi, 1:32, 7m
     section Finish
     Blend base :finish-blend-base, 2:24, 8m
     Per bowl :finish-per-bowl, 2:32, 6m
-    section Milestones
-    Mushrooms roasted :milestone, sync-mushrooms-roasted, 1:02, 0m
-    Dashi ready :milestone, sync-dashi-ready, 2:02, 0m
     Serve :milestone, sync-serve, 2:38, 0m
 ```
 

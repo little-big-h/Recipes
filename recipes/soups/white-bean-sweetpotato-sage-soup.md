@@ -32,13 +32,15 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Ninja (beans)
     Heat up ~2kg load :ninja-beans-heat-up-2kg-load, 0:00, 28m
     HP 30min :ninja-beans-hp-30min, 0:28, 30m
+    Beans at pressure :milestone, sync-beans-at-pressure, 0:28, 0m
     Natural release :ninja-beans-natural-release, 0:58, 18m
+    Beans ready :milestone, sync-beans-ready, 1:16, 0m
     section Air fryer (sweet potato)
     Roast 200C in batches :air-fryer-sweet-potato-roast-200c-in-batches, 0:20, 30m
     section Pan (aromatics)
@@ -48,9 +50,6 @@ gantt
     Sear asparagus chunks :pan-asparagus-sear-asparagus-chunks, 1:04, 8m
     section Blender
     Blend base + miso :blender-blend-base-miso, 1:16, 4m
-    section Milestones
-    Beans at pressure :milestone, sync-beans-at-pressure, 0:28, 0m
-    Beans ready :milestone, sync-beans-ready, 1:16, 0m
     Serve :milestone, sync-serve, 1:22, 0m
 ```
 

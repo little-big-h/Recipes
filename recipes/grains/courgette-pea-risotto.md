@@ -42,9 +42,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Pan-tofu
     Microwave :pan-tofu-microwave, 0:00, 5m
     Pan-fry tofu :pan-tofu-pan-fry-tofu, 0:05, 13m
@@ -58,8 +58,6 @@ gantt
     section Prep
     Dice veg :prep-dice-veg, 0:00, 15m
     Dress salad :prep-dress-salad, 0:38, 4m
-    section Milestones
-    Ready :milestone, sync-ready, 0:46, 0m
 ```
 
 ---

@@ -43,13 +43,15 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
     section Ninja
     Load corn + stock :ninja-load-corn-stock, 0:00, 5m
     Low pressure 30 min + release :ninja-low-pressure-30-min-release, 0:05, 80m
+    Add beans :milestone, sync-add-beans, 1:25, 0m
     High pressure 8 min + release :ninja-high-pressure-8-min-release, 1:30, 35m
+    Ninja done :milestone, sync-ninja-done, 2:05, 0m
     section Wok
     Saute + bloom :wok-saute-bloom, 1:30, 15m
     Blend :wok-blend, 2:05, 7m
@@ -57,10 +59,6 @@ gantt
     Finish :wok-finish, 2:18, 4m
     section Steamer
     Steam asparagus :steamer-steam-asparagus, 1:30, 12m
-    section Milestones
-    Add beans :milestone, sync-add-beans, 1:25, 0m
-    Ninja done :milestone, sync-ninja-done, 2:05, 0m
-    Ready :milestone, sync-ready, 2:22, 0m
 ```
 
 ---

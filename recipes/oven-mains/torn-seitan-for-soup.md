@@ -39,9 +39,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 60minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 60minute
     section Pan
     Besan :pan-besan, 0:00, 20m
     section Hands
@@ -53,12 +53,11 @@ gantt
     section Log
     Rest 20 min :log-rest-20-min, 0:25, 20m
     Proof in basket :log-proof-in-basket, 1:27, 60m
+    Basket on :milestone, sync-basket-on, 2:27, 0m
     Cool wrapped :log-cool-wrapped, 3:57, 78m
     section Steamer
     Boil wok :steamer-boil-wok, 2:17, 10m
     Steam 90 min :steamer-steam-90-min, 2:27, 90m
-    section Milestones
-    Basket on :milestone, sync-basket-on, 2:27, 0m
     Steam done :milestone, sync-steam-done, 3:57, 0m
 ```
 

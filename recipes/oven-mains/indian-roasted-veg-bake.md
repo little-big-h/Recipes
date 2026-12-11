@@ -36,21 +36,19 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Prep
     Chop wave 1 :prep-chop-wave-1, 0:00, 12m
     Chop broccoli + bloom curry :prep-chop-broccoli-bloom-curry, 0:12, 10m
     section Oven
     Wave 1 roast :oven-wave-1-roast, 0:12, 20m
     + Broccoli + sauce :oven-broccoli-sauce, 0:32, 12m
-    + Cherry tomatoes :oven-cherry-tomatoes, 0:44, 10m
-    Rest :oven-rest, 0:54, 3m
-    section Milestones
     Add broccoli + sauce :milestone, sync-add-broccoli-sauce, 0:32, 0m
+    + Cherry tomatoes :oven-cherry-tomatoes, 0:44, 10m
     Add tomatoes :milestone, sync-add-tomatoes, 0:44, 0m
-    Ready :milestone, sync-ready, 0:57, 0m
+    Rest :oven-rest, 0:54, 3m
 ```
 
 ---

@@ -36,23 +36,21 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
     section Air fryer
     Squash batch 1 :air-fryer-squash-batch-1, 0:00, 20m
     Squash batch 2 :air-fryer-squash-batch-2, 0:20, 20m
+    Beans in :milestone, sync-beans-in, 0:40, 0m
     section Ninja
     Beans 25min HP + release :ninja-beans-25min-hp-release, 0:40, 65m
     Spelt HP + release :ninja-spelt-hp-release, 1:45, 56m
+    Spelt in :milestone, sync-spelt-in, 1:45, 0m
     section Wok
     Sauce - bhuna + simmer :wok-sauce-bhuna-simmer, 2:00, 15m
     Fold-in :wok-fold-in, 2:41, 5m
     Miso :wok-miso, 2:46, 2m
-    section Milestones
-    Beans in :milestone, sync-beans-in, 0:40, 0m
-    Spelt in :milestone, sync-spelt-in, 1:45, 0m
-    Ready :milestone, sync-ready, 2:48, 0m
 ```
 
 *Three sequential Ninja jobs are the long pole: air-fry the squash (two batches), then two pressure stages — beans (25 min HP + release), then spelt cooked in the reserved liquor. The wok sauce runs during the spelt cook; beans + spelt fold in, miso off heat, squash piled on top. ~168 min end to end. The squash can be air-fried at any free Ninja moment — it's folded in at the end and rewarms — so it doesn't have to be first.*

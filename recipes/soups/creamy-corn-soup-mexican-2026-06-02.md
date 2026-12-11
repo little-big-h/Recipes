@@ -37,9 +37,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
     section Ninja
     Prep :ninja-prep, 0:00, 10m
     Saute :ninja-saute, 0:10, 8m
@@ -48,19 +48,17 @@ gantt
     Phase 1 pressure 35 min :ninja-phase-1-pressure-35-min, 0:50, 35m
     Phase 1 release :ninja-phase-1-release, 1:25, 25m
     Phase 2 heat-up :ninja-phase-2-heat-up, 1:50, 10m
+    Add kidney bean basket :milestone, sync-add-kidney-bean-basket, 1:50, 0m
     Phase 2 pressure 15 min :ninja-phase-2-pressure-15-min, 2:00, 15m
     Phase 2 release :ninja-phase-2-release, 2:15, 25m
+    Ninja done :milestone, sync-ninja-done, 2:40, 0m
     Warm kidney beans :ninja-warm-kidney-beans, 2:50, 3m
     Spinach + acid :ninja-spinach-acid, 2:53, 2m
     section Steamer
     Steam asparagus :steamer-steam-asparagus, 2:20, 10m
     section Blender
     Lift basket + blend :blender-lift-basket-blend, 2:40, 10m
-    section Milestones
-    Add kidney bean basket :milestone, sync-add-kidney-bean-basket, 1:50, 0m
-    Ninja done :milestone, sync-ninja-done, 2:40, 0m
     Blend done :milestone, sync-blend-done, 2:50, 0m
-    Ready :milestone, sync-ready, 2:55, 0m
 ```
 
 ---

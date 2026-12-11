@@ -35,15 +35,17 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
     section Oven
     Preheat 200C :oven-preheat-200c, 0:00, 10m
     Roast squash :oven-roast-squash, 0:10, 25m
     Blind bake crust 180C :oven-blind-bake-crust-180c, 0:40, 18m
     Egg-wash seal :oven-egg-wash-seal, 0:58, 3m
+    Sealed :milestone, sync-sealed, 1:01, 0m
     Bake quiche 170C - deep tin :oven-bake-quiche-170c-deep-tin, 1:05, 60m
+    Rest then serve :milestone, sync-rest-then-serve, 2:15, 0m
     section Hob (onion)
     Microwave onion :hob-onion-microwave-onion, 0:12, 8m
     Reduce liquor then caramelise :hob-onion-reduce-liquor-then-caramelis, 0:20, 14m
@@ -51,13 +53,10 @@ gantt
     Toast oat flour :prep-crust-toast-oat-flour, 0:00, 8m
     Rice-flour paste - cool :prep-crust-rice-flour-paste-cool, 0:08, 4m
     Rub oil in - paste - milk - press - rest :prep-crust-rub-oil-in-paste-milk-press, 0:28, 10m
+    Crust in :milestone, sync-crust-in, 0:38, 0m
     section Blender
     Blend custard smooth :blender-blend-custard-smooth, 0:58, 5m
-    section Milestones
-    Crust in :milestone, sync-crust-in, 0:38, 0m
-    Sealed :milestone, sync-sealed, 1:01, 0m
     Filling in :milestone, sync-filling-in, 1:05, 0m
-    Rest then serve :milestone, sync-rest-then-serve, 2:15, 0m
 ```
 
 *~135 min including a rest, in the deep springform. The oven does four jobs back to back: roast the 🎃 squash, blind bake the crust, set the 🥚 egg-wash seal, bake the quiche. The 🧅 onion caramelises on the hob in parallel — its liquor reduced to a glaze first — and the 🌾 oat flour gets toasted (plus the 🍚 rice-flour paste made and cooled) at the very start while the oven comes up. In a shallow tart tin the final bake is ~40 min rather than 60, so the whole thing lands nearer 115 min.*

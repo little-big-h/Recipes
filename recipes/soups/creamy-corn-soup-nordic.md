@@ -36,18 +36,17 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 30minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 30minute
     section Ninja
     Load corn + stock :ninja-load-corn-stock, 0:00, 5m
     Low pressure 30 min + release :ninja-low-pressure-30-min-release, 0:05, 95m
+    Add beans :milestone, sync-add-beans, 1:40, 0m
     Low pressure 8 min + release :ninja-low-pressure-8-min-release, 1:45, 33m
+    Ninja done :milestone, sync-ninja-done, 2:18, 0m
     section Blender
     Blend :blender-blend, 2:18, 10m
-    section Milestones
-    Add beans :milestone, sync-add-beans, 1:40, 0m
-    Ninja done :milestone, sync-ninja-done, 2:18, 0m
     Ready to chill :milestone, sync-ready-to-chill, 2:28, 0m
 ```
 

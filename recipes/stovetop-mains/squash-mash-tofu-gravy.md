@@ -43,12 +43,13 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Ninja
     Air fry tofu :ninja-air-fry-tofu, 0:10, 10m
     Add squash + seal :ninja-add-squash-seal, 0:20, 2m
+    Air fry to pressure :milestone, sync-air-fry-to-pressure, 0:20, 0m
     Heat-up :ninja-heat-up, 0:22, 21m
     Pressure 3 min :ninja-pressure-3-min, 0:43, 3m
     Delayed release :ninja-delayed-release, 0:46, 10m
@@ -61,9 +62,6 @@ gantt
     section Prep
     Tofu prep :prep-tofu-prep, 0:00, 10m
     Squash prep :prep-squash-prep, 0:10, 10m
-    section Milestones
-    Air fry to pressure :milestone, sync-air-fry-to-pressure, 0:20, 0m
-    Ready :milestone, sync-ready, 1:01, 0m
 ```
 
 ---

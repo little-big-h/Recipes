@@ -42,19 +42,17 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Oven
     Roast roots 220C :oven-roast-roots-220c, 0:10, 40m
+    Roast veg in :milestone, sync-roast-veg-in, 0:50, 0m
     section Instant Pot
     Lentils 6 min HP :instant-pot-lentils-6-min-hp, 0:22, 26m
+    Cassia out :milestone, sync-cassia-out, 0:48, 0m
     section Blend
     Stick blender in pot :blend-stick-blender-in-pot, 0:50, 5m
-    section Milestones
-    Cassia out :milestone, sync-cassia-out, 0:48, 0m
-    Roast veg in :milestone, sync-roast-veg-in, 0:50, 0m
-    Ready :milestone, sync-ready, 0:58, 0m
 ```
 
 **~58 minutes, two devices in parallel.** The oven run and the pressure cycle are deliberately concurrent — that is the whole shape of this cook.

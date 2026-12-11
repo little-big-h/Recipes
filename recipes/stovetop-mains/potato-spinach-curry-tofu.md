@@ -28,14 +28,16 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Microwave
     Jumpstart onion :microwave-jumpstart-onion, 0:00, 3m
     section Air fryer
     Potato batch :air-fryer-potato-batch, 0:03, 20m
     Tofu batch :air-fryer-tofu-batch, 0:23, 15m
+    Potato in :milestone, sync-potato-in, 0:23, 0m
+    Tofu ready :milestone, sync-tofu-ready, 0:38, 0m
     section Wok
     Bhuna onion :wok-bhuna-onion, 0:03, 6m
     Curry powder bloom :wok-curry-powder-bloom, 0:09, 1m
@@ -43,9 +45,6 @@ gantt
     Coconut milk simmer :wok-coconut-milk-simmer, 0:11, 12m
     Simmer with potato :wok-simmer-with-potato, 0:23, 15m
     Add spinach, wilt :wok-add-spinach-wilt, 0:38, 2m
-    section Milestones
-    Potato in :milestone, sync-potato-in, 0:23, 0m
-    Tofu ready :milestone, sync-tofu-ready, 0:38, 0m
     Curry ready :milestone, sync-curry-ready, 0:40, 0m
 ```
 

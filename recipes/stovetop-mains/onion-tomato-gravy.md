@@ -33,9 +33,9 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Microwave
     Soften onions :microwave-soften-onions, 0:00, 6m
     section Wok
@@ -43,11 +43,10 @@ gantt
     Bhuna paste :wok-bhuna-paste, 0:16, 2m
     Bloom spices :wok-bloom-spices, 0:18, 1m
     Simmer tomatoes :wok-simmer-tomatoes, 0:19, 20m
-    section Blender
-    Blend smooth :blender-blend-smooth, 0:39, 4m
-    section Milestones
     Tomatoes in :milestone, sync-tomatoes-in, 0:19, 0m
     Blend :milestone, sync-blend, 0:39, 0m
+    section Blender
+    Blend smooth :blender-blend-smooth, 0:39, 4m
     Sauce ready :milestone, sync-sauce-ready, 0:43, 0m
 ```
 

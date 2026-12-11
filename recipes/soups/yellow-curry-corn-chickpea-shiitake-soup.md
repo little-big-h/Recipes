@@ -44,9 +44,9 @@ The 🌾 millet and the 🫘 chickpeas are **cooked in their own pots and set on
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Hands
     Prep onion and garlic :hands-prep-onion-and-garlic, 0:00, 10m
     Serve :hands-serve, 0:47, 3m
@@ -57,16 +57,14 @@ gantt
     Chickpeas and coconut milk :soup-pot-chickpeas-and-coconut-milk, 0:38, 4m
     Broccoli from frozen, 2-3 min :soup-pot-broccoli-from-frozen-2-3-min, 0:42, 3m
     Off heat - powder, salt, tamarind :soup-pot-off-heat-powder-salt-tamarin, 0:45, 2m
+    Broccoli in :milestone, sync-broccoli-in, 0:45, 0m
     section Millet pan
     Toast millet dry :millet-pan-toast-millet-dry, 0:10, 3m
     Simmer covered 25 min :millet-pan-simmer-covered-25-min, 0:13, 25m
     Rest off heat :millet-pan-rest-off-heat, 0:38, 9m
     section Blender
     Blend base - corn and aromatics only :blender-blend-base-corn-and-aromatic, 0:30, 8m
-    section Milestones
     Base blended, millet done :milestone, sync-base-blended-millet-done, 0:38, 0m
-    Broccoli in :milestone, sync-broccoli-in, 0:45, 0m
-    Ready :milestone, sync-ready, 0:50, 0m
 ```
 
 *About **50 minutes**, no pressure cooker, two burners. The 🌾 millet pan and the soup pot both start at minute 10 and the millet finishes just as the base comes out of the blender. Nothing in the soup pot needs coaxing — no temperature to steer, no ingredient that has to go in cold — so it can be run at whatever pace suits. The only step with a narrow window is the 🥦 broccoli at minute 42: it is already blanched and wants 2–3 minutes, not more.*

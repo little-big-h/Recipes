@@ -34,18 +34,20 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Hands
     Prep veg :hands-prep-veg, 0:00, 10m
     Fold cauliflower, serve :hands-fold-cauliflower-serve, 1:03, 3m
     section Oven
     Preheat 200C :oven-preheat-200c, 0:03, 7m
     Roast squash :oven-roast-squash, 0:10, 35m
+    Squash out :milestone, sync-squash-out, 0:45, 0m
     section Air fryer
     Preheat 200C :air-fryer-preheat-200c, 0:28, 5m
     Air-fry cauliflower :air-fryer-air-fry-cauliflower, 0:33, 20m
+    Cauli crisp :milestone, sync-cauli-crisp, 0:53, 0m
     section Wok / Pan
     Fry onion :wok-pan-fry-onion, 0:38, 4m
     Fry the tom yum paste :wok-pan-fry-the-tom-yum-paste, 0:42, 4m
@@ -53,11 +55,7 @@ gantt
     Wilt spinach, finish off heat :wok-pan-wilt-spinach-finish-off-heat, 0:58, 5m
     section Blender
     Blend base with silken tofu :blender-blend-base-with-silken-tofu, 0:52, 6m
-    section Milestones
-    Squash out :milestone, sync-squash-out, 0:45, 0m
-    Cauli crisp :milestone, sync-cauli-crisp, 0:53, 0m
     Blended :milestone, sync-blended, 0:58, 0m
-    Ready :milestone, sync-ready, 1:06, 0m
 ```
 
 *The 🟡 oven owns the first stretch — squash in at 10 minutes for 35 minutes — and the ⚙ air fryer overlaps from 33 to 53 so the cauliflower finishes crisp just as the base is coming together. The pan only starts at 38, which is deliberate: the paste fry is four minutes of work and there is no reason to do it early and let it sit. Blending at 52 and the final off-heat finish at 58 mean the 🥬 spinach and 🍄 mushroom powder never see a boil. **~66 minutes end to end**, of which roughly 45 is unattended oven and fryer time.*

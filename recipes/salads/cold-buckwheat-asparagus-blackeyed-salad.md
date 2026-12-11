@@ -37,22 +37,21 @@
 
 ```mermaid
 gantt
-    dateFormat H:mm
-    axisFormat %H:%M
-    tickInterval 15minute
+dateFormat H:mm
+axisFormat %H:%M
+tickInterval 15minute
     section Ninja (beans)
     Come to pressure :ninja-beans-come-to-pressure, 0:00, 10m
     Beans 4 min HP :ninja-beans-beans-4-min-hp, 0:10, 4m
     Natural release :ninja-beans-natural-release, 0:14, 16m
     Drain + spread to cool :ninja-beans-drain-spread-to-cool, 0:30, 2m
+    All cooked - chill all afternoon :milestone, sync-all-cooked-chill-all-afterno, 0:32, 0m
     section Pan (kasha)
     Kasha simmer (pre-toasted) :pan-kasha-kasha-simmer-pre-toasted, 0:00, 10m
     Drain, spread to cool :pan-kasha-drain-spread-to-cool, 0:10, 2m
     section Pan (eggs)
     Eggs hard-boil :pan-eggs-eggs-hard-boil, 0:00, 10m
     Ice bath + peel :pan-eggs-ice-bath-peel, 0:10, 2m
-    section Milestones
-    All cooked - chill all afternoon :milestone, sync-all-cooked-chill-all-afterno, 0:32, 0m
 ```
 
 *Then, just before dinner (~15 min): blanch + chill 🫛 asparagus, char the 🌽 corn, dice raw 🫑 peppers, whisk the dressing, assemble.*
