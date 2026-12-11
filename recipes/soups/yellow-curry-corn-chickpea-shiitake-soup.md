@@ -53,15 +53,15 @@ tickInterval 15minute
     section Soup pot
     Fry onion and garlic :active, soup-pot-fry-onion-and-garlic, 0:10, 6m
     Bloom paste 60-90s medium :active, soup-pot-bloom-paste-60-90s-medium, 0:16, 2m
-    Water and corn, simmer 10 min :done, soup-pot-water-and-corn-simmer-10-min, 0:18, 12m
+    Water and corn, simmer 10 min :soup-pot-water-and-corn-simmer-10-min, 0:18, 12m
     Chickpeas and coconut milk :active, soup-pot-chickpeas-and-coconut-milk, 0:38, 4m
     Broccoli from frozen, 2-3 min :active, soup-pot-broccoli-from-frozen-2-3-min, 0:42, 3m
     Off heat - powder, salt, tamarind :active, soup-pot-off-heat-powder-salt-tamarin, 0:45, 2m
     Broccoli in :milestone, sync-broccoli-in, 0:45, 0m
     section Millet pan
     Toast millet dry :active, millet-pan-toast-millet-dry, 0:10, 3m
-    Simmer covered 25 min :done, millet-pan-simmer-covered-25-min, 0:13, 25m
-    Rest off heat :done, millet-pan-rest-off-heat, 0:38, 9m
+    Simmer covered 25 min :millet-pan-simmer-covered-25-min, 0:13, 25m
+    Rest off heat :millet-pan-rest-off-heat, 0:38, 9m
     section Blender
     Blend base - corn and aromatics only :active, blender-blend-base-corn-and-aromatic, 0:30, 8m
     Base blended, millet done :milestone, sync-base-blended-millet-done, 0:38, 0m

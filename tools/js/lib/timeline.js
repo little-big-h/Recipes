@@ -253,12 +253,13 @@ export function toMermaidGantt({ tracks, syncs = [], onWarning = () => {} }) {
       if (entry.step) {
         const { start, end, label: raw } = entry.step;
         const label = sanitizeLabel(raw);
-        // `:done` is Mermaid's muted class, used here to render hands-off bars
-        // grey — it does not mean finished. The tag has to carry the styling
-        // because the webapp runs securityLevel 'strict' and blocks %%{init}%%.
-        const tag = unattended ? 'done' : 'active';
+        // Hands-on bars carry `:active`. Hands-off bars carry NO tag and are
+        // greyed by the webapp's themeVariables (taskBkgColor), so every tag
+        // in the output means what it says. Earlier versions emitted `:done`
+        // here, which labelled steps that had not started as finished.
+        const tag = unattended ? '' : 'active, ';
         if (!unattended) guessed.push(`${sanitizeLabel(track.name)}: ${label}`);
-        lines.push(`    ${label} :${tag}, ${nextId(track.name, label)}, ${minutesToClock(start)}, ${end - start}m`);
+        lines.push(`    ${label} :${tag}${nextId(track.name, label)}, ${minutesToClock(start)}, ${end - start}m`);
       } else {
         const label = sanitizeLabel(entry.sync.label);
         lines.push(`    ${label} :milestone, ${nextId('sync', label)}, ${minutesToClock(entry.sync.t)}, 0m`);
@@ -270,8 +271,8 @@ export function toMermaidGantt({ tracks, syncs = [], onWarning = () => {} }) {
     onWarning(
       `tagged ${guessed.length} bar${guessed.length === 1 ? '' : 's'} \`:active\` by default, because a ` +
       'RenderTimeline URL does not record whether the cook is occupied and the track name settles it only ' +
-      'for an unattended appliance (Oven, Grill, Air fryer, Microwave, Steamer). Retag any of these that ' +
-      'leaves the cook free as `:done` — a pressure cook, simmer, steep, rest or chill does, and a Ninja or ' +
+      'for an unattended appliance (Oven, Grill, Air fryer, Microwave, Steamer). Drop the tag from any of ' +
+      'these that leaves the cook free — a pressure cook, simmer, steep, rest or chill does, and a Ninja or ' +
       `Instant Pot bar usually does: ${guessed.join('; ')}`,
     );
   }

@@ -59,7 +59,7 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
 section Prep
-    Rehydrate shiitake :done, prep-rehydrate-shiitake, 0:00, 20m
+    Rehydrate shiitake :prep-rehydrate-shiitake, 0:00, 20m
     Blend shiitake :active, prep-blend-shiitake, 0:20, 3m
     Cut onion and garlic :active, prep-cut-onion-and-garlic, 0:23, 15m
     Scrub sweet potatoes :active, prep-scrub-sweet-potatoes, 0:14, 6m
@@ -67,23 +67,23 @@ section Prep
     Cut batons and caps :active, prep-cut-batons-and-caps, 1:14, 19m
     Shred carrot and cabbage :active, prep-shred-carrot-and-cabbage, 1:57, 12m
 section Grill
-    Char peppers :done, grill-char-peppers, 0:00, 20m
-    Steam covered :done, grill-steam-covered, 0:20, 15m
+    Char peppers :grill-char-peppers, 0:00, 20m
+    Steam covered :grill-steam-covered, 0:20, 15m
     Peel peppers :active, grill-peel-peppers, 0:43, 8m
     Peppers peeled :milestone, sync-peppers-peeled, 0:51, 0m
 section Instant Pot
-    Beans 10 min HP :done, instant-pot-beans-10-min-hp, 0:23, 32m
+    Beans 10 min HP :instant-pot-beans-10-min-hp, 0:23, 32m
     Beans done :milestone, sync-beans-done, 0:55, 0m
-    Simmer lid off :done, instant-pot-simmer-lid-off, 1:14, 57m
+    Simmer lid off :instant-pot-simmer-lid-off, 1:14, 57m
 section Wok
     Onion to deep gold :active, wok-onion-to-deep-gold, 0:51, 15m
     Bhuna paste - 3 deglaze cycles :active, wok-bloom-spices-and-paste, 1:06, 8m
     Deglaze into pot :milestone, sync-deglaze-into-pot, 1:14, 0m
     Warm wraps :active, wok-warm-wraps, 2:11, 5m
 section Oven
-    Bake sweet potatoes :done, oven-bake-sweet-potatoes, 0:20, 60m
+    Bake sweet potatoes :oven-bake-sweet-potatoes, 0:20, 60m
     Sweet potatoes out :milestone, sync-sweet-potatoes-out, 1:20, 0m
-    Brown batons 220C :done, oven-brown-batons-220c, 1:33, 38m
+    Brown batons 220C :oven-brown-batons-220c, 1:33, 38m
     Batons and miso in :milestone, sync-batons-and-miso-in, 2:11, 0m
 ```
 

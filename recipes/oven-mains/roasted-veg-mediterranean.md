@@ -49,15 +49,15 @@ tickInterval 15minute
     Chop veg :active, prep-chop-veg, 0:00, 15m
     Toss + season :active, prep-toss-season, 0:15, 5m
     section Oven
-    Squash + onions :done, oven-squash-onions, 0:20, 15m
-    + Cauli + peppers :done, oven-cauli-peppers, 0:35, 10m
+    Squash + onions :oven-squash-onions, 0:20, 15m
+    + Cauli + peppers :oven-cauli-peppers, 0:35, 10m
     Add cauli + peppers :milestone, sync-add-cauli-peppers, 0:35, 0m
-    + Tomatoes :done, oven-tomatoes, 0:45, 10m
+    + Tomatoes :oven-tomatoes, 0:45, 10m
     Add tomatoes :milestone, sync-add-tomatoes, 0:45, 0m
-    Capers + remove rosemary :done, oven-capers-remove-rosemary, 0:55, 2m
+    Capers + remove rosemary :oven-capers-remove-rosemary, 0:55, 2m
     section Ninja
     Toast kasha :active, ninja-toast-kasha, 0:15, 4m
-    Heat-up + 0 min PC + release :done, ninja-heat-up-0-min-pc-release, 0:19, 21m
+    Heat-up + 0 min PC + release :ninja-heat-up-0-min-pc-release, 0:19, 21m
 ```
 
 ---

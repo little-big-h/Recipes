@@ -34,19 +34,19 @@ axisFormat %H:%M
 tickInterval 15minute
     section Prep
     Cut+salt aubergine :active, prep-cut-salt-aubergine, 0:00, 3m
-    Salt rest :done, prep-salt-rest, 0:03, 17m
-    Pat dry+oil :done, prep-pat-dry-oil, 0:20, 2m
+    Salt rest :prep-salt-rest, 0:03, 17m
+    Pat dry+oil :prep-pat-dry-oil, 0:20, 2m
     Rest done :milestone, sync-rest-done, 0:20, 0m
     Whisk miso :active, prep-whisk-miso, 0:38, 1m
     Toss all+capers :active, prep-toss-all-capers, 0:40, 1m
     section Air fryer
-    Mushrooms 200C :done, air-fryer-mushrooms-200c, 0:03, 10m
+    Mushrooms 200C :air-fryer-mushrooms-200c, 0:03, 10m
     Mushrooms done :milestone, sync-mushrooms-done, 0:13, 0m
-    Aubergine 200C :done, air-fryer-aubergine-200c, 0:22, 18m
+    Aubergine 200C :air-fryer-aubergine-200c, 0:22, 18m
     Aubergine done :milestone, sync-aubergine-done, 0:40, 0m
     section Pan
     Dry-fry amaranth :active, pan-dry-fry-amaranth, 0:31, 5m
-    Warm tofu :done, pan-warm-tofu, 0:36, 2m
+    Warm tofu :pan-warm-tofu, 0:36, 2m
 ```
 
 ---

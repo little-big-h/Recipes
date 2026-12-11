@@ -58,7 +58,7 @@ tickInterval 30minute
     Combine :active, wok-combine, 2:12, 6m
     Finish :active, wok-finish, 2:18, 4m
     section Steamer
-    Steam asparagus :done, steamer-steam-asparagus, 1:30, 12m
+    Steam asparagus :steamer-steam-asparagus, 1:30, 12m
 ```
 
 ---

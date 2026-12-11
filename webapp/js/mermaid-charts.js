@@ -71,6 +71,15 @@ export async function renderMermaidCharts(root = document) {
     securityLevel: 'loose',
     suppressErrorRendering: true,
     theme: darkQuery?.matches ? 'dark' : 'default',
+    // Hands-off timeline bars are UNTAGGED and render grey from here; hands-on
+    // bars carry :active and keep each theme's own accent. Holger's call,
+    // 2026-12-11, replacing a :done tag that put the word "done" on steps that
+    // had not started. These two values are the colours :done used to produce,
+    // measured in both themes, so the rendered chart is unchanged.
+    themeVariables: {
+      taskBkgColor: '#d3d3d3',
+      taskBorderColor: '#808080',
+    },
   });
 
   for (const el of charts) {

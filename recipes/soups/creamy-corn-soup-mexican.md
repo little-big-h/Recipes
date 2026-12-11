@@ -52,15 +52,15 @@ tickInterval 15minute
     Prep onions + garlic :active, ninja-prep-onions-garlic, 0:00, 10m
     Saute :active, ninja-saute, 0:10, 8m
     Bloom spices :active, ninja-bloom-spices, 0:18, 2m
-    Heat-up :done, ninja-heat-up, 0:20, 30m
+    Heat-up :ninja-heat-up, 0:20, 30m
     Pressure 10 min :active, ninja-pressure-10-min, 0:50, 10m
     Pressure reached :milestone, sync-pressure-reached, 0:50, 0m
-    Delayed release :done, ninja-delayed-release, 1:00, 10m
+    Delayed release :ninja-delayed-release, 1:00, 10m
     Blend :milestone, sync-blend, 1:10, 0m
-    Warm beans :done, ninja-warm-beans, 1:17, 3m
-    Spinach + acid :done, ninja-spinach-acid, 1:20, 2m
+    Warm beans :ninja-warm-beans, 1:17, 3m
+    Spinach + acid :ninja-spinach-acid, 1:20, 2m
     section Steamer
-    Steam asparagus :done, steamer-steam-asparagus, 0:50, 10m
+    Steam asparagus :steamer-steam-asparagus, 0:50, 10m
     section Blender
     Remove chipotle + blend :active, blender-remove-chipotle-blend, 1:10, 7m
 ```

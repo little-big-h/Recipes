@@ -40,12 +40,12 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
     section Air fryer
-    Squash batch 1 :done, air-fryer-squash-batch-1, 0:00, 20m
-    Squash batch 2 :done, air-fryer-squash-batch-2, 0:20, 20m
+    Squash batch 1 :air-fryer-squash-batch-1, 0:00, 20m
+    Squash batch 2 :air-fryer-squash-batch-2, 0:20, 20m
     Beans in :milestone, sync-beans-in, 0:40, 0m
     section Ninja
-    Beans 25min HP + release :done, ninja-beans-25min-hp-release, 0:40, 65m
-    Spelt HP + release :done, ninja-spelt-hp-release, 1:45, 56m
+    Beans 25min HP + release :ninja-beans-25min-hp-release, 0:40, 65m
+    Spelt HP + release :ninja-spelt-hp-release, 1:45, 56m
     Spelt in :milestone, sync-spelt-in, 1:45, 0m
     section Wok
     Sauce - bhuna + simmer :active, wok-sauce-bhuna-simmer, 2:00, 15m

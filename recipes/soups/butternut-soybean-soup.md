@@ -37,7 +37,7 @@ axisFormat %H:%M
 tickInterval 15minute
     section Ninja
     Load soaked beans + brine + squash :active, ninja-load-soaked-beans-brine-squa, 0:00, 5m
-    HP 35 min + natural release :done, ninja-hp-35-min-natural-release, 0:05, 73m
+    HP 35 min + natural release :ninja-hp-35-min-natural-release, 0:05, 73m
     Ninja done :milestone, sync-ninja-done, 1:18, 0m
     section Blender
     Blend squash to puree :active, blender-blend-squash-to-puree, 1:18, 6m

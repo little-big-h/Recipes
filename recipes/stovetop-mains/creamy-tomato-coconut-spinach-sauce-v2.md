@@ -40,7 +40,7 @@ tickInterval 15minute
     section Wok/Pan
     Bhuna tomato paste :active, wok-pan-bhuna-tomato-paste, 0:00, 2m
     Bloom spices+cinnamon :active, wok-pan-bloom-spices-cinnamon, 0:02, 1m
-    Coconut milk simmer :done, wok-pan-coconut-milk-simmer, 0:03, 5m
+    Coconut milk simmer :wok-pan-coconut-milk-simmer, 0:03, 5m
     Wilt spinach :active, wok-pan-wilt-spinach, 0:08, 2m
     Off heat - tofu+shiitake+nutmeg :active, wok-pan-off-heat-tofu-shiitake-nutme, 0:10, 1m
     Sauce ready :milestone, sync-sauce-ready, 0:11, 0m

@@ -51,13 +51,13 @@ tickInterval 60minute
     Stretch :active, hands-stretch-3, 1:07, 2m
     Twist and wrap :active, hands-twist-and-wrap, 1:19, 8m
     section Log
-    Rest 20 min :done, log-rest-20-min, 0:25, 20m
-    Proof in basket :done, log-proof-in-basket, 1:27, 60m
+    Rest 20 min :log-rest-20-min, 0:25, 20m
+    Proof in basket :log-proof-in-basket, 1:27, 60m
     Basket on :milestone, sync-basket-on, 2:27, 0m
     Cool wrapped :active, log-cool-wrapped, 3:57, 78m
     section Steamer
-    Boil wok :done, steamer-boil-wok, 2:17, 10m
-    Steam 90 min :done, steamer-steam-90-min, 2:27, 90m
+    Boil wok :steamer-boil-wok, 2:17, 10m
+    Steam 90 min :steamer-steam-90-min, 2:27, 90m
     Steam done :milestone, sync-steam-done, 3:57, 0m
 ```
 

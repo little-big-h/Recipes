@@ -40,17 +40,17 @@ tickInterval 15minute
     Serve :active, hands-serve, 1:22, 3m
     section Pressure cooker
     Come to pressure :active, pressure-cooker-come-to-pressure, 0:05, 10m
-    Chickpeas 35 min HP :done, pressure-cooker-chickpeas-35-min-hp, 0:15, 35m
-    Natural release :done, pressure-cooker-natural-release, 0:50, 18m
+    Chickpeas 35 min HP :pressure-cooker-chickpeas-35-min-hp, 0:15, 35m
+    Natural release :pressure-cooker-natural-release, 0:50, 18m
     Beans out :milestone, sync-beans-out, 1:08, 0m
     section Pan
     Crack cream, fry onion :active, pan-crack-cream-fry-onion, 0:52, 6m
     Fry the paste hard :active, pan-fry-the-paste-hard, 0:58, 3m
-    Simmer carrots :done, pan-simmer-carrots, 1:01, 12m
+    Simmer carrots :pan-simmer-carrots, 1:01, 12m
     Coconut cream in :active, pan-coconut-cream-in, 1:13, 2m
-    Warm gently, never boil :done, pan-warm-gently-never-boil, 1:19, 3m
+    Warm gently, never boil :pan-warm-gently-never-boil, 1:19, 3m
     section Steamer
-    Steam broccoli :done, steamer-steam-broccoli, 1:06, 5m
+    Steam broccoli :steamer-steam-broccoli, 1:06, 5m
     section Jug
     Temper broth into soy :active, jug-temper-broth-into-soy, 1:15, 4m
 ```

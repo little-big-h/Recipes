@@ -124,7 +124,7 @@ test('toMermaidGantt emits absolute start + duration per track', () => {
     '    section Ninja',
     '    Saute onions :active, ninja-saute-onions, 0:05, 20m',
     '    section Oven',
-    '    Preheat 220 C :done, oven-preheat-220-c, 0:00, 12m',
+    '    Preheat 220 C :oven-preheat-220-c, 0:00, 12m',
     '    Oven up to temp :milestone, sync-oven-up-to-temp, 0:12, 0m',
   ].join('\n'));
 });
@@ -253,7 +253,7 @@ test('toMermaidGantt gives clashing labels distinct ids', () => {
       { name: 'Wok', steps: [{ start: 5, end: 15, label: 'Broccoli' }] },
     ],
   });
-  assert.match(chart, /:done, microwave-broccoli,/);
+  assert.match(chart, /Broccoli :microwave-broccoli,/);
   assert.match(chart, /:active, wok-broccoli,/);
 });
 
@@ -267,12 +267,12 @@ test('toMermaidGantt dedupes ids repeated within one track', () => {
       ],
     }],
   });
-  const ids = [...chart.matchAll(/ :(?:active|done), ([a-z][a-z0-9-]*),/g)].map((m) => m[1]);
+  const ids = [...chart.matchAll(/ :(?:active, )?([a-z][a-z0-9-]*),/g)].map((m) => m[1]);
   assert.deepEqual(ids, ['pan-stir', 'pan-stir-2']);
   assert.equal(new Set(ids).size, ids.length);
 });
 
-test('toMermaidGantt tags an unattended appliance :done and everything else :active', () => {
+test('toMermaidGantt leaves an unattended appliance untagged and tags everything else :active', () => {
   const warnings = [];
   const chart = toMermaidGantt({
     tracks: [
@@ -290,7 +290,8 @@ test('toMermaidGantt tags an unattended appliance :done and everything else :act
   });
 
   for (const label of ['Roast', 'Potato', 'Broccoli', 'Seitan', 'Char peppers']) {
-    assert.match(chart, new RegExp(`${label} :done,`), `${label} should be hands-off`);
+    assert.match(chart, new RegExp(`${label} :[a-z][a-z0-9-]*,`), `${label} should be hands-off, i.e. untagged`);
+    assert.doesNotMatch(chart, new RegExp(`${label} :active,`), `${label} should not be tagged hands-on`);
   }
   for (const label of ['Pressure cook', 'Beans', 'Fry']) {
     assert.match(chart, new RegExp(`${label} :active,`), `${label} should default to hands-on`);

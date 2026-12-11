@@ -59,13 +59,13 @@ tickInterval 15minute
     Pound paste :active, hands-pound-paste, 0:32, 12m
     Assemble :active, hands-assemble, 1:08, 8m
     section Oven
-    Preheat :done, oven-preheat, 0:28, 6m
-    Roast roots :done, oven-roast-roots, 0:34, 30m
+    Preheat :oven-preheat, 0:28, 6m
+    Roast roots :oven-roast-roots, 0:34, 30m
     Roots out :milestone, sync-roots-out, 1:04, 0m
     section Instant Pot
-    Heat bath to 60C :done, instant-pot-heat-bath-to-60c, 0:00, 12m
-    Steep stems :done, instant-pot-steep-stems, 0:12, 30m
-    Buckwheat :done, instant-pot-buckwheat, 0:42, 22m
+    Heat bath to 60C :instant-pot-heat-bath-to-60c, 0:00, 12m
+    Steep stems :instant-pot-steep-stems, 0:12, 30m
+    Buckwheat :instant-pot-buckwheat, 0:42, 22m
     Stems out :milestone, sync-stems-out, 0:42, 0m
     section Small wok
     Sauce and leaves :active, small-wok-sauce-and-leaves, 0:52, 16m

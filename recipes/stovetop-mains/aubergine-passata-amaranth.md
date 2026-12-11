@@ -47,14 +47,14 @@ tickInterval 30minute
     section Prep
     Cut aubergine :active, prep-cut-aubergine, 0:00, 5m
     Chop peppers + carrots :active, prep-chop-peppers-carrots, 0:05, 15m
-    Salt rest :done, prep-salt-rest, 0:20, 10m
+    Salt rest :prep-salt-rest, 0:20, 10m
     Layer Ninja :active, prep-layer-ninja, 0:30, 2m
     section Ninja
-    Heat-up :done, ninja-heat-up, 0:32, 45m
+    Heat-up :ninja-heat-up, 0:32, 45m
     Pressure 12 min :active, ninja-pressure-12-min, 1:17, 12m
     Heat-up to pressure :milestone, sync-heat-up-to-pressure, 1:17, 0m
-    Delayed release :done, ninja-delayed-release, 1:29, 10m
-    Miso + capers :done, ninja-miso-capers, 1:39, 2m
+    Delayed release :ninja-delayed-release, 1:29, 10m
+    Miso + capers :ninja-miso-capers, 1:39, 2m
     section Hob
     Cook amaranth :active, hob-cook-amaranth, 1:10, 25m
 ```
