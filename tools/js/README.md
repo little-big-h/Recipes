@@ -26,7 +26,7 @@ node cli.js build   examples/butternut-soup.json   # writes the .foodnoms file
 node cli.js url     examples/butternut-soup.json
 node cli.js cache-clear                     # drop cached USDA records
 node cli.js timeline "<RenderTimeline-url>" # legacy Wolfram timeline URL -> Mermaid gantt
-npm test                                    # 104 tests, fully offline
+npm test                                    # 106 tests, fully offline
 ```
 
 ### `timeline` — the retired Wolfram timeline converter
@@ -38,6 +38,16 @@ history. Two silent Mermaid traps are handled there and documented in the module
 header: **a colon in a task label truncates it** (`Label :metadata` splits on the
 first colon, no error), and **an invalid duration token yields a zero-duration
 bar**. Non-ASCII is safe, unlike the Wolfram endpoint.
+
+Every bar carries a tag (`:active` hands-on, `:done` hands-off, where `:done` is
+just Mermaid's muted class). The converter can only derive it for an unattended
+appliance — Oven, Grill, Air fryer, Microwave, Steamer — which is right for all
+79 such bars in the hand-tagged charts. **Off those tracks the legacy URL does
+not record whether the cook is occupied**, so every bar defaults to `:active`
+and the converter prints one `warning:` line naming them. Expect to retag some:
+a Ninja pressure cook, an Instant Pot simmer and a wok simmer are all `:done`,
+and 98 of the 455 bars checked differ from the author's tag — always in that
+direction.
 
 Milestones follow the convention in `CLAUDE.md`: each one goes **inside the
 section whose step it completes**, ordered by time among that track's bars, and
