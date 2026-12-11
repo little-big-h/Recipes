@@ -53,7 +53,7 @@ Reference docs for specific dish families and project infrastructure:
 - `docs/IDEAS.md` — recipe-idea backlog: external recipes to adapt + flavour directions to try, before they're speced or cooked
 - `docs/FOODNOMS_FORMAT.md` — spec for generating `.foodnoms` files (JSON in a thin LZFSE container); samples in `examples/`
 - `docs/USDA_FDC.md` — pulling authentic USDA nutrition into FoodNoms blocks; tool in `tools/js/`
-- `tools/js/README.md` — the nutrition tool itself: USDA lookup, recipe totals, `.foodnoms` generation, endpoint cross-check
+- `tools/js/README.md` — the nutrition tool itself: USDA lookup, recipe totals, `.foodnoms` generation (fully local)
 - `docs/BWFO_GRAPHQL.md` — pulling BuyWholeFoodsOnline product macros/price/URL via their Magento GraphQL API (curl + jq, GET not POST); ingredients aren't exposed
 - `docs/RECIPE_NUTRITION_GENERATOR.md` — playbook: recipe `.md` → USDA → `.foodnoms` file + written-back Nutrition table
 - `docs/MEAL_LOGGING.md` — logging *eaten* food: weigh-by-difference (before/after photos) → `.foodnoms` meal file; uncertainty policy (10 % weighed / 30 % photo-only); the top-down/bottom-up/midpoint estimation method
@@ -104,7 +104,7 @@ Recipes/
 │   ├── fdc-lookup.wl                          Reference only — the mapping spec ported
 │   │                                          into tools/js; don't run for new work
 │   └── foodnoms-cloud.wl                      Deployed endpoint source (hosts the
-│                                              download link + the cross-check)
+│                                              download link only)
 │
 ├── design/                                    Dish-family design libraries
 │   ├── CORN-SOUPS.md                          Corn soup 7-profile matrix

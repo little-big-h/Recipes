@@ -3,12 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Local USDA FoodData Central lookup and recipe nutrition computation. Replaces the FDC-fetch and arithmetic halves of the Wolfram toolchain; Wolfram Cloud is kept for artifact hosting only.",
+  "description": "Local USDA FoodData Central lookup and recipe nutrition computation. Fully local: resolves ingredients, computes totals and writes the .foodnoms file with no network dependency beyond the USDA API.",
   "engines": {
     "node": ">=20"
   },
   "scripts": {
-    "test": "node --test \"test/*.test.js\"",
-    "test:live": "node --test \"test/*.live.js\""
+    "test": "node --test \"test/*.test.js\""
   }
 }

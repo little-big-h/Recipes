@@ -153,8 +153,13 @@ JSON and run:
 ```bash
 cd tools/js
 node cli.js compute recipe.json    # whole-recipe totals + coverage report
-node cli.js build   recipe.json    # writes the .foodnoms, cross-checks the endpoint
+node cli.js build   recipe.json    # writes the .foodnoms (fully local, no network)
+node cli.js read    out.foodnoms   # decode it back: entry names + whole-recipe totals
 ```
+
+⚠ **Nothing verifies the file against a second implementation** — the endpoint
+cross-check was removed on 2026-12-11. `read` the file back and confirm the
+totals match this table before quoting the numbers.
 
 Full procedure: `RECIPE_NUTRITION_GENERATOR.md`. **No division by servings** —
 totals are for the whole recipe. `compute` prints per-serving alongside the total

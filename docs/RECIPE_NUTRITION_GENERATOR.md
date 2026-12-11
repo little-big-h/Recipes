@@ -17,16 +17,21 @@ It ties together the existing specs — read them first:
 recipe.md ─▶ parse ingredients+amounts        (Step 1, by hand)
           ─▶ resolve each to a USDA fdcId     (Step 2, cli.js search — you judge)
           ─▶ write a recipe JSON spec         (Step 3)
-          ─▶ cli.js build                     (Step 4: fetch, compute, write the file,
-                                               cross-check against Wolfram)
+          ─▶ cli.js build                     (Step 4: fetch, compute, write the file)
+          ─▶ cli.js read                      (Step 4b: decode it back and check it)
           ─▶ write back the Nutrition table   (Step 5)
 ```
 
 > **Where the work happens:** USDA lookup, the nutrition arithmetic and
 > `.foodnoms` assembly all run **locally in `tools/js`** (Node, zero
-> dependencies). Never Python; never hand-build the JSON; never rely on the
-> Wolfram endpoint to produce the file. The endpoint is still used — as a
-> download link and as an independent cross-check — see **Appendix A**.
+> dependencies). Never Python; never hand-build the JSON. The Wolfram endpoint's
+> only remaining job is **hosting the clickable download link** — see
+> **Appendix A**.
+>
+> ⚠ **The endpoint cross-check was removed on 2026-12-11** (Holger's
+> instruction). `tools/js` is now the only implementation of this format, and
+> **nothing independent confirms its output.** Never say a file was
+> "cross-checked". Step 4b is what replaces it.
 
 ---
 
@@ -179,21 +184,38 @@ the patch, so the arithmetic stays auditable. Details and the two consequences
 
 ```bash
 node cli.js compute recipe.json   # inspect the totals first
-node cli.js build   recipe.json   # write the .foodnoms + cross-check
+node cli.js build   recipe.json   # write the .foodnoms — local, no network
 ```
 
 `compute` prints whole-recipe totals and — importantly — a **partial-coverage**
 list naming any nutrient that only some ingredients reported. Those totals are
 *floors*, not totals; say so rather than quoting them flat.
 
-`build` writes the file and then diffs it against the Wolfram endpoint's
-rendering of the same recipe. **Report the outcome, never swallow it:**
+`build` writes the file and stops. It makes no Wolfram request and prints no
+verdict, so **the only warnings worth reading are the `⚠` lines it prints
+itself** (reordered entries, missing nutrients).
 
-- **✓ equivalent** — say so; the file is trustworthy.
-- **endpoint unreachable** — the file still stands (it does not depend on
-  Wolfram). Say it was *not* cross-checked.
-- **✗ differs** — **stop.** Do not ship the file or quote its numbers. Show the
-  diff; two implementations disagreeing means one has a bug worth finding.
+### Step 4b — Read the file back
+
+```bash
+node cli.js read "<the file build just wrote>"
+```
+
+This decodes the container and prints the recipe JSON plus whole-recipe totals.
+It is the only check left, so it is not optional when the numbers are going to
+be quoted. Confirm:
+
+- **every entry name is the food you meant** — a wrong `fdcId` produces a
+  plausible file with the wrong ingredient in it, and the totals alone will not
+  show it;
+- **the entry count matches the ingredient list**, minus anything excluded for
+  being removed before serving;
+- **the totals match what `compute` printed**, and what you are about to write
+  into the Nutrition table.
+
+⚠ This is a self-check: it decodes what `tools/js` wrote using `tools/js`. A bug
+shared by the writer and the reader is invisible to it. It catches resolution and
+arithmetic mistakes, not format bugs.
 
 Save the file as `../examples/<Recipe Name> <ddmmyy>.foodnoms` (FoodNoms' own
 naming: date slashes dropped). The download filename `build` chooses already
@@ -204,8 +226,8 @@ stamped name is kept as the in-file collection name.
 
 ## Step 5 — Write back the Nutrition table
 
-Take the totals from `cli.js compute` (or `build`'s cross-check) and map them to
-the table rows, with these rules:
+Take the totals from `cli.js compute` (or `cli.js read` on the written file) and
+map them to the table rows, with these rules:
 
 - **Salt** is reported, not sodium: `salt_g = sodium_total_mg * 2.5 / 1000`
   (FDC gives sodium; the tool derives `salt` for you).
@@ -243,11 +265,11 @@ Write back into the recipe `.md`:
 
 ## Step 6 — Verify
 
-- **Read the entry names back.** `cli.js build`'s cross-check prints the
-  endpoint's decoded recipe; check each USDA id resolved to the intended food
-  (raw vs cooked, right variety, right bean). A mis-resolution shows up here
-  immediately. Offline, decode the file directly — Appendix B.
-- **Cross-checks:** summed entry `calories` ≈ Nutrition Energy;
+- **Read the entry names back** with `cli.js read` (Step 4b); check each USDA id
+  resolved to the intended food (raw vs cooked, right variety, right bean). A
+  mis-resolution shows up here immediately and nowhere else. To decode the
+  container by hand instead, see Appendix B.
+- **Internal consistency:** summed entry `calories` ≈ Nutrition Energy;
   `totalServingSize` ≈ Σ ingredient mass; `Est. kcal` column sum == Total row ==
   Nutrition Energy.
 - **Spot-check** one or two ingredients' fetched values against FDC.

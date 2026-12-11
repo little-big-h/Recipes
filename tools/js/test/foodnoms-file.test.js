@@ -6,7 +6,6 @@ import {
   buildFoodNomsJson, foodnomsBytes, foodnomsDecode, foodnomsTotals,
   cleanFilename, mkLocalID, foodIDfor,
 } from '../lib/foodnoms-file.js';
-import { diffJson } from '../lib/verify.js';
 
 const ing = (name, nutrients, quantity, extra = {}) => ({
   block: { name, baseAmount: 100, baseUnit: 'gram', nutrients, ...extra },
@@ -162,31 +161,6 @@ test('totals scale by quantity/baseAmount and derive salt from sodium', () => {
 test('totals read identically from raw bytes and from decoded JSON', () => {
   const { json } = buildFoodNomsJson(soup);
   assert.deepEqual(foodnomsTotals(foodnomsBytes(json)), foodnomsTotals(json));
-});
-
-// --- the endpoint diff -------------------------------------------------------
-
-test('diffJson tolerates float noise between the two implementations', () => {
-  // Wolfram prints N[...,6]; JS prints shortest round-trip. A diff that fired on
-  // this would fire on every single comparison and teach us to ignore it.
-  assert.deepEqual(diffJson({ kcal: 1591.23456 }, { kcal: 1591.23457 }), []);
-});
-
-test('diffJson reports real differences, including one-sided keys', () => {
-  assert.deepEqual(diffJson({ a: 1 }, { a: 2 }), ['a: local 1 vs endpoint 2']);
-  assert.match(diffJson({ a: 1 }, { a: 1, b: 2 })[0], /b: missing locally/);
-  assert.match(diffJson({ a: 1, b: 2 }, { a: 1 })[0], /b: missing at endpoint/);
-  assert.match(diffJson([1, 2], [1])[0], /length 2 vs 1/);
-});
-
-test('a genuine per-100-vs-scaled bug would be caught by the diff', () => {
-  const good = buildFoodNomsJson(soup).json;
-  const bad = structuredClone(good);
-  bad.foodEntries[0].nutrients.calories = 405; // pre-scaled by mistake
-  assert.match(
-    diffJson(good, bad).join('\n'),
-    /foodEntries\[0\]\.nutrients\.calories: local 45 vs endpoint 405/,
-  );
 });
 
 test('a barcode survives every emit shape, not just the recipe', () => {

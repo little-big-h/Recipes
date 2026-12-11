@@ -15,7 +15,6 @@ import { toFoodNomsBlock } from './lib/nutrients.js';
 import { computeRecipe, incompleteNutrients } from './lib/recipe.js';
 import { buildFoodNomsUrl } from './lib/foodnoms-url.js';
 import { buildFoodNomsJson, foodnomsBytes, cleanFilename, foodnomsDecode, foodnomsTotals } from './lib/foodnoms-file.js';
-import { verifyAgainstEndpoint } from './lib/verify.js';
 import { renderTimelineUrlToMermaid } from './lib/timeline.js';
 
 const USAGE = `Usage:
@@ -23,13 +22,12 @@ const USAGE = `Usage:
   cli.js food <fdcId>           per-100 g FoodNoms block for one USDA record
   cli.js compute <recipe.json>  whole-recipe totals
   cli.js build <recipe.json> [-o out.foodnoms]
-                                write the .foodnoms file locally, then cross-check
-                                it against the Wolfram endpoint when reachable
-                                (--no-verify skips the check)
+                                write the .foodnoms file locally
   cli.js url <recipe.json>      BuildFoodNomsRecipe link (nutrients inline, no server FDC)
-  cli.js read <file.foodnoms>   decode an existing file: recipe JSON + whole-recipe totals
-                                (for auditing a file this repo didn't just write —
-                                e.g. one attached by another session/routine)
+  cli.js read <file.foodnoms>   decode a file: recipe JSON + whole-recipe totals.
+                                Run it on what `build` just wrote — nothing else
+                                checks the output. Also audits a file this repo
+                                didn't write (e.g. attached by another routine).
   cli.js cache-clear            drop cached USDA records
   cli.js timeline <RenderTimeline-url>
                                 convert a legacy Wolfram timeline URL into the
@@ -108,40 +106,6 @@ async function main() {
         console.log(`  + companion (${c.kind}): ${path}`);
       }
       for (const w of file.warnings) console.log(`  ⚠ ${w}`);
-
-      if (args.includes('--no-verify')) break;
-      // The endpoint is a second implementation of this format. Whenever it is
-      // up, diff it — an unchecked second implementation is just an untested
-      // fork. When it is down, say so and carry on: the file no longer depends
-      // on it.
-      const check = await verifyAgainstEndpoint(file, buildFoodNomsUrl(result, opts));
-      if (!check.reachable) {
-        if (check.kind === 'outage' || check.kind === 'unknown') {
-          console.log(`\n  endpoint unreachable (${check.reason}) — file written, NOT cross-checked`);
-        } else {
-          // Reached, understood, refused. Say so plainly: calling this an outage
-          // sends the reader hunting for a network fault that is not there.
-          console.log(`\n  ✗ endpoint REJECTED the request (${check.reason})`);
-          for (const f of check.fieldFailures) console.log(`    ${f}`);
-          if (check.fieldFailures.some((f) => /customNutrient/i.test(f))) {
-            console.log('    → the sparse-column rule: every row must carry the identical set of');
-            console.log('      nutrient names. Pad inline `nutrients` blocks to their union with');
-            console.log('      explicit zeros. Not possible for `ref`/`fdcId` rows — README.md.');
-          }
-          if (check.kind === 'url-too-long') {
-            console.log('    → shorten the notes, or drop nutrients — README.md, live v6 constraints.');
-          }
-          console.log('  file written, NOT cross-checked');
-        }
-        break;
-      }
-      if (check.equivalent) {
-        console.log('\n  ✓ equivalent to the Wolfram endpoint (recipe JSON + totals)');
-        break;
-      }
-      console.log('\n  ✗ DIFFERS from the Wolfram endpoint:');
-      for (const d of [...check.differences, ...check.totalsDifferences]) console.log(`    ${d}`);
-      process.exitCode = 1;
       break;
     }
     case 'url': {

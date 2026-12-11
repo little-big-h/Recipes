@@ -16,12 +16,13 @@ into FoodNoms `nutrients` blocks — the same source FoodNoms itself uses.
 > `../tools/fdc-lookup.wl` is **retained for reference** — its nutrient-mapping
 > logic is the spec `lib/nutrients.js` was ported from, and its comments document
 > two traps worth understanding (see *Mapping traps* below). Do not run it for new
-> work: it burns the FDC quota without the local cache, and its results are not
-> cross-checked.
+> work: it burns the FDC quota without the local cache.
 >
 > The Cloud Objects (`ResolveFDC`, `BuildFoodNomsRecipe`) still exist. Their only
-> remaining job is **hosting the download link and providing an independent
-> cross-check** — see `RECIPE_NUTRITION_GENERATOR.md` → Appendix A.
+> remaining job is **hosting the clickable download link** — see
+> `RECIPE_NUTRITION_GENERATOR.md` → Appendix A. The endpoint cross-check was
+> removed on 2026-12-11, so `tools/js` is the only implementation and nothing
+> independent confirms its output.
 
 ---
 
