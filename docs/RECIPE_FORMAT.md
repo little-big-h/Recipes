@@ -223,6 +223,12 @@ gets it onto a device. See `RECIPE_NUTRITION_GENERATOR.md` → Appendix A.
 
 **The information is identical; only the framing changes.** Where a genuine hazard has no positive form, **state the safe action and leave the hazard to the notes.**
 
+### Two carve-outs, both ruled on 2026-12-11
+
+**✅ `X, not Y` doneness calibrations stay exactly as they are.** `pale, not caramelised` · `golden, not mahogany` · `deep golden, not black` · `just-tender, not soft` · `sixty minutes, not ninety`. These are **two points on one scale, and the second point is the useful half** — `golden` on its own does not say where to stop. They are not telling the cook to refrain from anything, so the positive-framing rule does not reach them, and converting one costs real precision. ⚠ **Leave them alone.** About twenty exist across the recipes.
+
+**✅ A negative that sits in the *reason* moves to the notes rather than getting rewritten.** Where the instruction is already positive and only its explanation is negative — *“Pull the pan off the heat — boiling it now would split the emulsion”* — the mechanism goes under Design notes and the method keeps the bare instruction. This satisfies both method rules at once, and it loses nothing, because the explanation was in the wrong section to begin with. ⚠ In most cases the notes **already carry the same fact**, so the method line is simply deleted; check before writing a new bullet.
+
 - **One to three lines per step.** Quantities, temperatures, times, order.
 - **Keep only the warnings a cook acts on in the moment** — *never quick release*, *stir before sealing*, *it burns in fifteen seconds*, *peeling is not cosmetic*. If knowing it changes what the hands do in the next minute, it stays.
 - ⚠⚠ **Everything else goes to Design notes**: why a technique was chosen, what it replaced, what was measured, what a book said, what changed and when, what was rejected and on what grounds. **Moved, not deleted** — the reasoning is what stops the next version repeating a mistake, it just does not belong where someone is cooking.

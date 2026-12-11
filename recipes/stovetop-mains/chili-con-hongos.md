@@ -50,7 +50,7 @@ section Prep
     Blend shiitake :active, prep-blend-shiitake, 0:20, 3m
     Cut onion and garlic :active, prep-cut-onion-and-garlic, 0:23, 15m
     Crush tomatoes :active, prep-crush-tomatoes, 0:38, 5m
-    Cut batons and caps :active, prep-cut-batons-and-caps, 1:09, 19m
+    Cut batons and caps :active, prep-cut-batons-and-caps, 1:14, 19m
 section Grill
     Char peppers :done, grill-char-peppers, 0:00, 20m
     Steam covered :done, grill-steam-covered, 0:20, 15m
@@ -59,14 +59,14 @@ section Grill
 section Instant Pot
     Beans 10 min HP :done, instant-pot-beans-10-min-hp, 0:23, 32m
     Beans done :milestone, sync-beans-done, 0:55, 0m
-    Simmer lid off :done, instant-pot-simmer-lid-off, 1:09, 57m
+    Simmer lid off :done, instant-pot-simmer-lid-off, 1:14, 57m
 section Wok
     Onion to deep gold :active, wok-onion-to-deep-gold, 0:51, 15m
-    Bloom spices and paste :active, wok-bloom-spices-and-paste, 1:06, 3m
-    Deglaze into pot :milestone, sync-deglaze-into-pot, 1:09, 0m
+    Bhuna paste - 3 deglaze cycles :active, wok-bloom-spices-and-paste, 1:06, 8m
+    Deglaze into pot :milestone, sync-deglaze-into-pot, 1:14, 0m
 section Oven
-    Brown batons 220C :done, oven-brown-batons-220c, 1:28, 38m
-    Batons and miso in :milestone, sync-batons-and-miso-in, 2:06, 0m
+    Brown batons 220C :done, oven-brown-batons-220c, 1:33, 38m
+    Batons and miso in :milestone, sync-batons-and-miso-in, 2:11, 0m
 ```
 
 ---
@@ -78,7 +78,7 @@ section Oven
 3. **🫘 Beans — Instant Pot.** Beans **straight from the packet, dry**, the blended 🪵 shiitake, water to cover, a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves**, **1 🍃 bay leaf**. **10 min high pressure, natural release.** ⚠ **Stir before sealing** — solids settle on the base and scorch.
 4. **🍄 Lardons.** Cut the stems **lengthwise into batons ~1 × 1 × 3 cm**. Slice the 🍄‍🟫 caps.
 5. **🧅 Onion — small STAINLESS wok.** 🫒 Oil, onion **15 min to a real deep gold**. 🧄 Garlic the last minute only.
-6. **Spices.** 🌰 Ground toasted cumin, then **🌶️ gochugaru 20–30 seconds on lowered heat** — ⚠ **have the 🍅 tomatoes open first, it burns in fifteen**. 🥫 Tomato paste, 2 min. **Deglaze and tip the lot into the Instant Pot.**
+6. **Spices.** 🌰 Ground toasted cumin, then **🌶️ gochugaru 20–30 seconds on lowered heat** — ⚠ **have the 🍅 tomatoes open first, it burns in fifteen**. 🥫 Tomato paste in, fried until **it catches and a brown film forms on the wok**. **Splash in a spoon of the 🍅 crushed tomatoes, scrape the film up, let it catch again — 3 cycles, ~6 min.** Each cycle comes out darker. **Deglaze and tip the lot into the Instant Pot.**
 7. **Simmer — Instant Pot, Sauté, lid off.** ⚠ **Reserve ~200 ml of bean liquid first.** Fish the boiled 🧅 onion out, blend it with a ladle of bean liquid, stir back in. Then 🍅 hand-crushed tomatoes, peeled 🫑 peppers, sliced 🍄‍🟫 caps, 🌿 oregano, and the 🫘 beans **with all their liquid**. **Simmer until no free water pools on the surface — about 55–60 min.**
 8. **🍄 Brown the batons — oven, 220 °C, single layer**, from about 20 min into the simmer. **Start dry; toss with the 🫒 oil at two-thirds**, once the released water has gone. ⚠ Watch the tray-contact edge for sticking.
 9. **Finish.** Fold the batons in **at the very end** — hold a handful back for the top. 🍶 Miso and 🧂 salt **off the heat**. Rest 5 min.
@@ -127,7 +127,9 @@ section Oven
 
 **The simmer moved from the wok to the Instant Pot.** The decisive reason is that it is **800 g of canned tomatoes and 60 g of paste reducing for an hour** — exactly the acid-that-sits-and-simmers case that strips carbon-steel seasoning. Also **capacity**: the simmer stage is roughly 2.8 kg, which sits near the brim of a shallow sloped wok and spits, where the Instant Pot is 5.7 L with straight sides. And the beans are already in it. ⚠ **What the wok was buying was evaporation**, so budget 55–60 min rather than 40 — **but the reduction has less work to do** now that the blended 🧅 onion is carrying body.
 
-**🍄 Browning in the oven, during the simmer.** ✅ **This replaced a wok step and then moved later, and both changes earned their place.** The oven browns evenly on all sides where a hard pan sear builds a harder crust on the contact faces — **a real cost against a bacon target**, which 220 °C rather than the book's 200 partly offsets. ⚠ **Keep the late-oil rule, which oven roasting normally breaks**: the book tosses mushrooms in oil before roasting, where this project oils after the water has gone, because dry mushroom drinks oil like a sponge. **Starting dry and oiling at two-thirds gets both with one intervention.** ✅✅ **Moving it into the simmer window fixed two things at once**: the batons used to finish at 0:40 and sit **80 minutes** before going in, and the old schedule needed the oven to grill and roast simultaneously, which nobody had confirmed. **Now the grill finishes at 0:35 and the oven starts at 1:20.**
+**🥫 The tomato paste gets a real bhuna — three deglaze cycles, not a 2-minute fry.** ⚠ **The earlier version of this step said "tomato paste, 2 min", and `../../docs/TECHNIQUES.md` → Bhuna rules on exactly that: a 90-second fry deposits one thin layer and reads flat; the repetition is the bhuna.** It matters more here than in a quick curry, because **this pot then simmers for an hour at around 100 °C in a watery medium, where no browning can happen at all** — the wok stage is the only Maillard the tomato ever gets. ✅ **The splash liquid is a spoon of the hand-crushed 🍅 tomatoes** rather than water: they are already open at this point in the step, and it keeps the cycles from diluting the pan. ✅ **Three cycles rather than the doc's five**, because 60 g of paste is a small load in a small wok and the fond forms fast. ⚠ **The gochugaru is safe through this** — it goes in 20–30 seconds before the paste, and once it is wet inside the paste it is buffered well below its scorch point. ⚠ **The cost is five minutes on the critical path**: the wok stage runs 1:06–1:14 instead of 1:06–1:09, so the simmer starts at 1:14 and the dish lands at 2:11.
+
+**🍄 Browning in the oven, during the simmer.** ✅ **This replaced a wok step and then moved later, and both changes earned their place.** The oven browns evenly on all sides where a hard pan sear builds a harder crust on the contact faces — **a real cost against a bacon target**, which 220 °C rather than the book's 200 partly offsets. ⚠ **Keep the late-oil rule, which oven roasting normally breaks**: the book tosses mushrooms in oil before roasting, where this project oils after the water has gone, because dry mushroom drinks oil like a sponge. **Starting dry and oiling at two-thirds gets both with one intervention.** ✅✅ **Moving it into the simmer window fixed two things at once**: the batons used to finish at 0:40 and sit **80 minutes** before going in, and the old schedule needed the oven to grill and roast simultaneously, which nobody had confirmed. **Now the grill finishes at 0:35 and the oven starts at 1:33.**
 
 **Folding the batons in last.** ⚠⚠ **The instruction was right and the reason originally given here was wrong.** This step used to say the strands would be *waterlogged, the same failure the torn seitan records*. **Seitan is gluten, which hydrates and softens. Mushroom structure is chitin, which does not** — it does not soften significantly in water and often comes out firmer. **What the simmer destroys is the crust, not the structure** — and the crust is the only thing carrying the bacon impression.
 

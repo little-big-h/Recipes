@@ -54,9 +54,9 @@ tickInterval 15minute
 
 1. **Bhuna the tomato paste.** Heat the 🥑 oil in the wok/pan, add the 🍅 tomato paste, and fry **~2 min**, stirring constantly so it cooks against the hot base and darkens — the whole flavour base, same principle as the onion-tomato gravy's bhuna step.
 2. **Bloom the aromatics.** Stir in the 🧄 garlic powder and 🌰 ground cumin + 🌿 ground coriander (as cooked 2026-07-02 — the original design used 🫚 ground ginger instead; either works); bloom **~30 sec-1 min**, **keeping it moving the whole time** — ground spice scorches in seconds where it sits still.
-3. **Loosen with coconut milk, simmer gently.** Pour in the 🥥 light coconut milk, stir to loosen the darkened paste into a sauce, and **simmer gently ~5 min** — a light bubble; coconut milk tolerates gentle heat fine (it's the tofu, not the coconut milk, that's fragile).
+3. **Loosen with coconut milk, simmer gently.** Pour in the 🥥 light coconut milk, stir to loosen the darkened paste into a sauce, and **simmer gently ~5 min** — a light bubble.
 4. **Wilt the spinach.** Add the 🥬 fresh spinach and stir through **~2 min**, just until it collapses down into the sauce.
-5. **Off heat: fold in the tofu and nutritional yeast.** Pull the pan **off the heat** (or to the barest simmer) and stir in the blended 🍮 silken tofu — boiling it now would split the emulsion (per `../../docs/TECHNIQUES.md`). If it goes grainy, a splash more coconut milk and off the heat rescues it. Stir in the 🧀 nutritional yeast for extra savoury depth (as cooked 2026-07-02 — not in the original plan). 🧂 Salt to taste.
+5. **Off heat: fold in the tofu and nutritional yeast.** Pull the pan **off the heat** (or to the barest simmer) and stir in the blended 🍮 silken tofu. If it goes grainy, a splash more coconut milk and off the heat rescues it. Stir in the 🧀 nutritional yeast for extra savoury depth (as cooked 2026-07-02 — not in the original plan). 🧂 Salt to taste.
 6. **Serve.** Spoon generously over the fanned hasselback potatoes. 🌶️ Chilli flakes at the table for the adults — the pot stays mild.
 
 ---

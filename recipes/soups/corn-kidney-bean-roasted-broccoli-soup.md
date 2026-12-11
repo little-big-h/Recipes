@@ -71,7 +71,6 @@ tickInterval 15minute
 6. **Finish off the heat.** 🫘 Beans stirred through **whole**. 🍶 Miso whisked in **off the heat**. Taste.
 
 7. **🥦 Broccoli in, off the heat, last.** Stir the roasted florets through just before serving.
-   - ⚠⚠ **In the pot rather than the bowls, and the reason is compliance, not cooking** — in the bowls the children can leave it. See the design notes.
    - ✅ **Off the heat and at the very end is what makes that affordable.** Three minutes in hot liquid instead of twenty keeps most of the roast and most of the colour.
 
 ---
