@@ -18,7 +18,7 @@
 | 🟢 | 🫑 Red bell peppers *(charred and peeled)* | 450 g | 141 | **450 g** |
 | 🟣 | 🫒 Olive oil | 25 g | 221 | |
 | 🟡 | 🧅 Onion *(diced)* | 500 g | 190 | **541 g** |
-| 🟡 | 🧄 Garlic *(crushed)* | 40 g | 57 | |
+| 🟡 | 🧄 Garlic *(crushed)* | 40 g | 57 | **42 g** |
 | 🟠 | 🌰 Cumin seed *(toasted whole, then ground)* | 8 g | 30 | |
 | 🟠 | 🌶️ Gochugaru *(bloom in fat — never dry-toast)* | 25 g | 80 | |
 | 🟠 | 🥫 Tomato paste | 60 g | 63 | |
