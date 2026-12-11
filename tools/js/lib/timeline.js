@@ -120,37 +120,86 @@ function idFactory() {
 }
 
 /**
+ * Decide which track each sync belongs to, and which syncs to drop.
+ *
+ * A milestone goes in the section whose step it COMPLETES, so the track that
+ * owns it is the one with a step ending at the sync's own time. Two cases have
+ * no mechanical answer and are reported through `onWarning` so a person can
+ * move them: several tracks ending at that time, and no track ending there at
+ * all (the recipe's steps were edited after the marker was placed). Both fall
+ * back to the step that ends closest to the sync without ending after it.
+ *
+ * A sync labelled exactly "Ready" is dropped, because the chart already ends
+ * where the cooking does. That is the only label dropped: a marker that names
+ * what happens at the end ("Serve", "Ready to chill") still carries
+ * information, and 8 of the hand-written charts keep one.
+ */
+function placeSyncs(withSteps, syncs, onWarning) {
+  const byTrack = new Map(withSteps.map((t) => [t, []]));
+
+  for (const sync of syncs) {
+    const label = sanitizeLabel(sync.label);
+    const at = minutesToClock(sync.t);
+
+    if (label.toLowerCase() === 'ready') {
+      onWarning(`dropped milestone "${label}" at ${at}: the chart already ends where the cooking does`);
+      continue;
+    }
+
+    const endingHere = withSteps.filter((t) => t.steps.some((s) => s.end === sync.t));
+    let owner = endingHere[0];
+
+    if (endingHere.length > 1) {
+      onWarning(
+        `milestone "${label}" at ${at} put under "${owner.name}": steps on ` +
+        `${endingHere.length} tracks (${endingHere.map((t) => t.name).join(', ')}) end at that time, ` +
+        'so which step it completes is a judgement call — check it',
+      );
+    } else if (endingHere.length === 0) {
+      let previousEnd = -1;
+      for (const track of withSteps) {
+        for (const step of track.steps) {
+          if (step.end < sync.t && step.end > previousEnd) {
+            previousEnd = step.end;
+            owner = track;
+          }
+        }
+      }
+      owner ??= withSteps[0];
+      onWarning(
+        `milestone "${label}" at ${at} put under "${owner.name}": no step ends at that time` +
+        (previousEnd >= 0 ? `, so the last step to finish before it (${minutesToClock(previousEnd)}) decided it` : '') +
+        ' — check it',
+      );
+    }
+
+    byTrack.get(owner).push(sync);
+  }
+
+  return byTrack;
+}
+
+/**
  * Render tracks + syncs as a Mermaid gantt chart body (no code fence).
  *
  * Absolute start + duration is used rather than `after <id>` chains: the source
  * data is absolute minute offsets, so translating it directly keeps the schedule
  * exact and means one mistimed step cannot shift everything after it.
  *
- * Syncs become `milestone` tasks in a trailing section. Mermaid places a
- * milestone at start + duration/2, so the duration is 0m to pin it to its time.
- * (`vert`, which would draw a vertical line, throws in mermaid 11.4.1.)
+ * Syncs become `milestone` tasks inside the section whose step they complete,
+ * ordered by time among that track's bars. Mermaid places a milestone at
+ * start + duration/2, so the duration is 0m to pin it to its time. (`vert`,
+ * which would draw a vertical line, throws in mermaid 11.4.1.)
+ *
+ * `onWarning` is called with a sentence per milestone the converter could not
+ * place by rule, and per "Ready" milestone it dropped. Nothing is skipped
+ * silently.
  */
-export function toMermaidGantt({ tracks, syncs = [], milestoneSection = 'Milestones' }) {
+export function toMermaidGantt({ tracks, syncs = [], onWarning = () => {} }) {
   const withSteps = tracks.filter((t) => t.steps.length > 0);
   if (withSteps.length === 0) throw new Error('timeline has no steps');
 
-  const ends = [
-    ...withSteps.flatMap((t) => t.steps.map((s) => s.end)),
-    ...syncs.map((s) => s.t),
-  ];
-  const starts = withSteps.flatMap((t) => t.steps.map((s) => s.start));
-  const span = Math.max(...ends) - Math.min(...starts, 0);
-
-  const nextId = idFactory();
-  const lines = [
-    'gantt',
-    '    dateFormat H:mm',
-    '    axisFormat %H:%M',
-    `    tickInterval ${pickTickInterval(span)}`,
-  ];
-
   for (const track of withSteps) {
-    lines.push(`    section ${sanitizeLabel(track.name)}`);
     for (const step of track.steps) {
       const duration = step.end - step.start;
       if (!Number.isInteger(duration) || duration <= 0) {
@@ -159,16 +208,41 @@ export function toMermaidGantt({ tracks, syncs = [], milestoneSection = 'Milesto
           `(${step.start} -> ${step.end}); Mermaid would draw it as a zero-width bar`,
         );
       }
-      const label = sanitizeLabel(step.label);
-      lines.push(`    ${label} :${nextId(track.name, label)}, ${minutesToClock(step.start)}, ${duration}m`);
     }
   }
 
-  if (syncs.length > 0) {
-    lines.push(`    section ${sanitizeLabel(milestoneSection)}`);
-    for (const sync of syncs) {
-      const label = sanitizeLabel(sync.label);
-      lines.push(`    ${label} :milestone, ${nextId('sync', label)}, ${minutesToClock(sync.t)}, 0m`);
+  const lastEnd = Math.max(...withSteps.flatMap((t) => t.steps.map((s) => s.end)));
+  const firstStart = Math.min(...withSteps.flatMap((t) => t.steps.map((s) => s.start)), 0);
+  const milestones = placeSyncs(withSteps, syncs, onWarning);
+
+  const nextId = idFactory();
+  const lines = [
+    'gantt',
+    '    dateFormat H:mm',
+    '    axisFormat %H:%M',
+    `    tickInterval ${pickTickInterval(lastEnd - firstStart)}`,
+  ];
+
+  for (const track of withSteps) {
+    lines.push(`    section ${sanitizeLabel(track.name)}`);
+
+    // Bars and markers interleave by time. A marker shares its time with the
+    // step it completes, so `isMilestone` breaks that tie and keeps the bar
+    // above its own marker. Array#sort is stable, so equal keys hold input order.
+    const entries = [
+      ...track.steps.map((step) => ({ at: step.start, isMilestone: 0, step })),
+      ...milestones.get(track).map((sync) => ({ at: sync.t, isMilestone: 1, sync })),
+    ].sort((a, b) => a.at - b.at || a.isMilestone - b.isMilestone);
+
+    for (const entry of entries) {
+      if (entry.step) {
+        const { start, end, label: raw } = entry.step;
+        const label = sanitizeLabel(raw);
+        lines.push(`    ${label} :${nextId(track.name, label)}, ${minutesToClock(start)}, ${end - start}m`);
+      } else {
+        const label = sanitizeLabel(entry.sync.label);
+        lines.push(`    ${label} :milestone, ${nextId('sync', label)}, ${minutesToClock(entry.sync.t)}, 0m`);
+      }
     }
   }
 
@@ -176,6 +250,7 @@ export function toMermaidGantt({ tracks, syncs = [], milestoneSection = 'Milesto
 }
 
 /** Convenience: URL in, fenced Mermaid block out. */
-export function renderTimelineUrlToMermaid(url) {
-  return ['```mermaid', toMermaidGantt(parseRenderTimelineUrl(url)), '```'].join('\n');
+export function renderTimelineUrlToMermaid(url, onWarning) {
+  const { tracks, syncs } = parseRenderTimelineUrl(url);
+  return ['```mermaid', toMermaidGantt({ tracks, syncs, onWarning }), '```'].join('\n');
 }

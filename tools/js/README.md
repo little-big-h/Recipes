@@ -26,7 +26,7 @@ node cli.js build   examples/butternut-soup.json   # writes the .foodnoms file
 node cli.js url     examples/butternut-soup.json
 node cli.js cache-clear                     # drop cached USDA records
 node cli.js timeline "<RenderTimeline-url>" # legacy Wolfram timeline URL -> Mermaid gantt
-npm test                                    # 96 tests, fully offline
+npm test                                    # 104 tests, fully offline
 ```
 
 ### `timeline` — the retired Wolfram timeline converter
@@ -38,6 +38,18 @@ history. Two silent Mermaid traps are handled there and documented in the module
 header: **a colon in a task label truncates it** (`Label :metadata` splits on the
 first colon, no error), and **an invalid duration token yields a zero-duration
 bar**. Non-ASCII is safe, unlike the Wolfram endpoint.
+
+Milestones follow the convention in `CLAUDE.md`: each one goes **inside the
+section whose step it completes**, ordered by time among that track's bars, and
+there is no `Milestones` section. The converter reads that as *the track with a
+step ending at the milestone's own time*, and drops a marker labelled exactly
+`Ready`. Two cases have no answer in the data — several tracks ending at that
+time, and no track ending there (the recipe's steps were edited after the marker
+was placed) — so both fall back to the step that finishes last before the
+milestone and print a `warning:` line on stderr naming the milestone. **Check
+every milestone the converter warns about**; against the 58 hand-written charts
+it placed 109 of 114 in the same section as the author, and warned on all 5 it
+did not.
 
 ## Generating the file, and checking it
 
