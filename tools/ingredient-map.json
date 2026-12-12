@@ -5122,6 +5122,25 @@
   "secondary": "usda-168482-vitaminA-zeroed",
   "source": "usda+correction"
  },
+ "local:B7E3A14C-62D8-4F05-9C73-150AE8D6F23B": {
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Bauli",
+  "foodID": "local:B7E3A14C-62D8-4F05-9C73-150AE8D6F23B",
+  "name": "Pandoro (Bauli, Il Pandoro di Verona), CAKE ONLY, sachet unused",
+  "per100": {
+   "calories": 401,
+   "protein": 8.1,
+   "fat": 20.9,
+   "fatSaturated": 13.2,
+   "carbs": 44,
+   "sugars": 20.2,
+   "fiber": 1.5,
+   "sodium": 264
+  },
+  "secondary": null,
+  "source": "label"
+ },
  "local:C64E654B-E028-4547-B160-C1559BE0D34E": {
   "baseAmount": 20,
   "baseUnit": "gram",
