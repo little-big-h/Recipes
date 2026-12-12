@@ -184,4 +184,10 @@ Holger brought *Mongetes amb Bolets* (**Catalan beans and mushrooms**, *The Mush
 
 ⚠ **Not weighed: the beans out of the pressure cooker.** The repo still has **no unsoaked kidney figure** — the 2.31× on file is soaked, 8 min, pulled for chew — so that gap is still open.
 
-*Ratings pending.*
+**Ratings — family average 8.73 on four scores, spread 1.8.** Anja **9.5** (her adjusted plate, after salt and lime), Julina **9.0**, Holger **8.7**, Lara **7.7**. ⚠ **Jannes did not rate.**
+
+✅✅ **Lara's 7.7 is the top of her band** — her last eight scores run 7.25 to 7.8 — so **450 g of red bell pepper cost her nothing.** The design recorded a prediction that an objection would show her pepper dislike to be flavour rather than form. ⚠⚠ **No objection came, and the test was hedged**, since the peppers were charred and peeled on purpose. **What it establishes is narrow: charred, peeled, simmered RED pepper is fine for her.** Green, or red left unpeeled, is untested.
+
+⚠⚠⚠ **The gochujang is the thing to look at before cooking this again.** `../../docs/RATINGS.md` remark 90 chose gochugaru over gochujang **specifically on Jannes's behalf**, because he prefers less-fermented profiles — and gochujang is what went in, and he is the one person without a score. **Whether he ate it is not recorded.** ✅ One figure in that reasoning was wrong and is corrected: it put gochujang at 40–55 g of sugar per 100 g, and **the tub reads 22 g.** The fermentation argument stands; the sugar one was roughly double the truth.
+
+⚠ **The pot was nearly heatless and still scored second-highest on file**, because 26 g of gochujang carries about 2 g of chilli powder against the 25 g of gochugaru the recipe assumed. It also went out **under half its planned fat** and with no herb at all. None of that cost it anything.
