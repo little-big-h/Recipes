@@ -1,0 +1,27 @@
+{
+  "name": "Biscoff Caramel Tiramisu (Tirato)",
+  "ingredients": [
+    {
+      "name": "Biscoff Caramel Tiramisu (Tirato)",
+      "grams": 100,
+      "nutrients": {
+        "calories": 355,
+        "protein": 4.2,
+        "carbs": 41,
+        "sugars": 26,
+        "fat": 20,
+        "fiber": 0.6,
+        "sodium": 123,
+        "potassium": 150,
+        "calcium": 70,
+        "iron": 0.6,
+        "magnesium": 12,
+        "zinc": 0.4,
+        "folate": 10,
+        "vitaminD": 0.3,
+        "vitaminB12": 0.2
+      }
+    }
+  ],
+  "foodnoms": { "emit": "fooddef" }
+}
