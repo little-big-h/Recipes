@@ -1,0 +1,15 @@
+{
+  "name": "Brown rice, pressure-cooked (Anja) [14-12-26] ✴️",
+  "servings": 1,
+  "foodnoms": {
+    "collectionType": 3,
+    "totalServingSize": 1135
+  },
+  "ingredients": [
+    {
+      "fdcId": 2512380,
+      "grams": 395,
+      "note": "DRY weight. Nutrition is computed from the dry rice, and the water taken up adds none. totalServingSize 1135 g is the cooked yield (2000 g gross less inner pot B at 865 g), so the per-100 g figures are for the COOKED rice at 2.87x. Variety recorded only as brown rice, costed against USDA long-grain brown - if it was brown Hom Mali the macros still transfer. Water volume and whether it was rinsed were not recorded"
+    }
+  ]
+}

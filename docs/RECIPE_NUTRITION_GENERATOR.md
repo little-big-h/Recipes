@@ -147,6 +147,7 @@ committing — useful when two records differ in which nutrients they even carry
 }
 ```
 
+- ⚠⚠ **A `note` must contain no semicolon.** It is the endpoint's column separator, so `cli.js url` rejects the whole spec with *"note must not contain ';'"*. **`cli.js build` accepts it and writes the file regardless**, which is the trap: the local artifact looks finished and only the link fails. **Use a comma or a dash.** Hit twice on 2026-12-14, on the pandoro and on Anja's brown rice.
 - `fdcId` pins a USDA record; `ref` looks up the curated map.
 - `grams` is the quantity in the block's base unit. Metric only.
 - `unit` defaults to `gram`; use `milliliter` for liquids.
