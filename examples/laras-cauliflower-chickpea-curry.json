@@ -1,0 +1,16 @@
+{
+  "name": "Cauliflower & Chickpea Curry (Lara) [14-12-26] ✴️",
+  "servings": 5,
+  "foodnoms": { "collectionType": 3, "totalServingSize": 2014 },
+  "ingredients": [
+    { "ref": "Cauliflower", "grams": 1019, "note": "as cooked 2026-12-14" },
+    { "fdcId": 2644288, "grams": 800, "note": "canned chickpeas, DRAINED weight as weighed - confirmed drained, not tin gross" },
+    { "ref": "Onion", "grams": 403 },
+    { "fdcId": 170929, "grams": 29, "note": "brown mustard seeds, WHOLE. Costed against USDA ground mustard seed - same material, so composition transfers; the grind does not change it" },
+    { "ref": "Garlic (Raw)", "grams": 28 },
+    { "ref": "Ginger Root (Raw)", "grams": 27 },
+    { "ref": "Pure Coconut Cream, 270 ml can (Ayam Brand)", "grams": 80 },
+    { "ref": "Vegetable Stock Cube (Knorr)", "grams": 15, "note": "1.5 cubes at the project's 10 g per cube" },
+    { "fdcId": 171413, "grams": 13, "note": "oil - TYPE NOT RECORDED, costed as olive. At 13 g any plant oil gives the same energy and macros; only the fatty-acid split and vitamin E would move" }
+  ]
+}
