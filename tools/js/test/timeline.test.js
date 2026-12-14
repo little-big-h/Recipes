@@ -20,7 +20,7 @@ import {
  * Warnings about where a milestone went, with the per-chart `:active` tag
  * warning (which every chart with an off-appliance bar raises) filtered out.
  */
-const placement = (warnings) => warnings.filter((w) => !w.startsWith('tagged') && !w.startsWith('dropped'));
+const placement = (warnings) => warnings.filter((w) => !w.startsWith('emitted') && !w.startsWith('dropped'));
 
 const ENDPOINT = 'https://www.wolframcloud.com/obj/pirk0/RenderTimeline';
 
@@ -122,7 +122,7 @@ test('toMermaidGantt emits absolute start + duration per track', () => {
     '    axisFormat %H:%M',
     '    tickInterval 15minute',
     '    section Ninja',
-    '    Saute onions :active, ninja-saute-onions, 0:05, 20m',
+    '    Saute onions :ninja-saute-onions, 0:05, 20m',
     '    section Oven',
     '    Preheat 220 C :oven-preheat-220-c, 0:00, 12m',
     '    Oven up to temp :milestone, sync-oven-up-to-temp, 0:12, 0m',
@@ -164,10 +164,10 @@ test('toMermaidGantt orders a milestone by time among its track\'s bars', () => 
   // The bar sharing a milestone's time comes first, so the marker reads as the
   // completion of the step above it.
   assert.deepEqual(chart.split('\n').slice(5), [
-    '    Squash :active, ninja-squash, 0:00, 15m',
-    '    Carrot :active, ninja-carrot, 0:15, 13m',
+    '    Squash :ninja-squash, 0:00, 15m',
+    '    Carrot :ninja-carrot, 0:15, 13m',
     '    Squash to wok :milestone, sync-squash-to-wok, 0:15, 0m',
-    '    Cauliflower :active, ninja-cauliflower, 0:28, 8m',
+    '    Cauliflower :ninja-cauliflower, 0:28, 8m',
     '    Carrot done :milestone, sync-carrot-done, 0:28, 0m',
   ]);
 });
@@ -254,7 +254,7 @@ test('toMermaidGantt gives clashing labels distinct ids', () => {
     ],
   });
   assert.match(chart, /Broccoli :microwave-broccoli,/);
-  assert.match(chart, /:active, wok-broccoli,/);
+  assert.match(chart, /Broccoli :wok-broccoli,/);
 });
 
 test('toMermaidGantt dedupes ids repeated within one track', () => {
@@ -267,52 +267,35 @@ test('toMermaidGantt dedupes ids repeated within one track', () => {
       ],
     }],
   });
-  const ids = [...chart.matchAll(/ :(?:active, )?([a-z][a-z0-9-]*),/g)].map((m) => m[1]);
+  // Ids start with a letter; the `0:05` clock times start with a digit.
+  const ids = [...chart.matchAll(/ :([a-z][a-z0-9-]*),/g)].map((m) => m[1]);
   assert.deepEqual(ids, ['pan-stir', 'pan-stir-2']);
   assert.equal(new Set(ids).size, ids.length);
 });
 
-test('toMermaidGantt leaves an unattended appliance untagged and tags everything else :active', () => {
+test('toMermaidGantt tags no bar, and says every bar needs tagging by hand', () => {
   const warnings = [];
   const chart = toMermaidGantt({
     tracks: [
+      // A RenderTimeline URL records nothing about whether the cook is
+      // occupied, so neither an appliance name nor a verb is read as a tag.
       { name: 'Oven', steps: [{ start: 0, end: 40, label: 'Roast' }] },
-      { name: 'Air fryer', steps: [{ start: 0, end: 20, label: 'Potato' }] },
-      { name: 'Microwave', steps: [{ start: 0, end: 5, label: 'Broccoli' }] },
-      { name: 'Steamer', steps: [{ start: 0, end: 30, label: 'Seitan' }] },
-      { name: 'Grill', steps: [{ start: 0, end: 20, label: 'Char peppers' }] },
-      // Both have a saute mode, so the track name does not settle it.
       { name: 'Ninja', steps: [{ start: 0, end: 35, label: 'Pressure cook' }] },
-      { name: 'Instant Pot', steps: [{ start: 0, end: 50, label: 'Beans' }] },
       { name: 'Wok', steps: [{ start: 30, end: 40, label: 'Fry' }] },
     ],
     onWarning: (m) => warnings.push(m),
   });
 
-  for (const label of ['Roast', 'Potato', 'Broccoli', 'Seitan', 'Char peppers']) {
-    assert.match(chart, new RegExp(`${label} :[a-z][a-z0-9-]*,`), `${label} should be hands-off, i.e. untagged`);
-    assert.doesNotMatch(chart, new RegExp(`${label} :active,`), `${label} should not be tagged hands-on`);
-  }
-  for (const label of ['Pressure cook', 'Beans', 'Fry']) {
-    assert.match(chart, new RegExp(`${label} :active,`), `${label} should default to hands-on`);
+  assert.doesNotMatch(chart, /:active,/);
+  assert.doesNotMatch(chart, /:done,/);
+  for (const label of ['Roast', 'Pressure cook', 'Fry']) {
+    assert.match(chart, new RegExp(`${label} :[a-z][a-z0-9-]*, `), `${label} should be an untagged bar`);
   }
 
-  // The three off-appliance bars are guesses, and the converter says so once.
-  const tagged = warnings.filter((w) => w.startsWith('tagged'));
-  assert.equal(tagged.length, 1);
-  assert.match(tagged[0], /tagged 3 bars `:active` by default/);
-  assert.match(tagged[0], /Oven, Grill, Air fryer, Microwave, Steamer/);
-  // The warning names the bars, so it is a checklist rather than a count.
-  assert.match(tagged[0], /Ninja: Pressure cook; Instant Pot: Beans; Wok: Fry/);
-});
-
-test('toMermaidGantt raises no tag warning when every bar is on an unattended appliance', () => {
-  const warnings = [];
-  toMermaidGantt({
-    tracks: [{ name: 'Oven', steps: [{ start: 0, end: 40, label: 'Roast' }] }],
-    onWarning: (m) => warnings.push(m),
-  });
-  assert.deepEqual(warnings, []);
+  const emitted = warnings.filter((w) => w.startsWith('emitted'));
+  assert.equal(emitted.length, 1);
+  assert.match(emitted[0], /emitted 3 untagged bars/);
+  assert.match(emitted[0], /add `:active` by hand/);
 });
 
 test('toMermaidGantt never emits a Milestones section', () => {

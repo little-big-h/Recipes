@@ -39,7 +39,7 @@ axisFormat %H:%M
 tickInterval 30minute
     section Ninja
     Load corn + soybeans :active, ninja-load-corn-soybeans, 0:00, 5m
-    High pressure 35 min + release :active, ninja-high-pressure-35-min-release, 0:05, 118m
+    High pressure 35 min + release :ninja-high-pressure-35-min-release, 0:05, 118m
     Ninja done :milestone, sync-ninja-done, 2:03, 0m
     Finish - miso + soybeans + bok choi :active, ninja-finish-miso-soybeans-bok-cho, 2:11, 7m
     section Wok

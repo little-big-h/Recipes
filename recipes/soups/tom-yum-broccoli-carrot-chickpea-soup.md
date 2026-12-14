@@ -39,7 +39,7 @@ tickInterval 15minute
     Prep veg :active, hands-prep-veg, 0:10, 15m
     Serve :active, hands-serve, 1:22, 3m
     section Pressure cooker
-    Come to pressure :active, pressure-cooker-come-to-pressure, 0:05, 10m
+    Come to pressure :pressure-cooker-come-to-pressure, 0:05, 10m
     Chickpeas 35 min HP :pressure-cooker-chickpeas-35-min-hp, 0:15, 35m
     Natural release :pressure-cooker-natural-release, 0:50, 18m
     Beans out :milestone, sync-beans-out, 1:08, 0m
