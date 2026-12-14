@@ -45,11 +45,11 @@ tickInterval 30minute
     Saute :active, ninja-saute, 0:10, 8m
     Bloom spices :active, ninja-bloom-spices, 0:18, 2m
     Phase 1 heat-up :ninja-phase-1-heat-up, 0:20, 30m
-    Phase 1 pressure 35 min :active, ninja-phase-1-pressure-35-min, 0:50, 35m
+    Phase 1 pressure 35 min :ninja-phase-1-pressure-35-min, 0:50, 35m
     Phase 1 release :ninja-phase-1-release, 1:25, 25m
     Phase 2 heat-up :ninja-phase-2-heat-up, 1:50, 10m
     Add kidney bean basket :milestone, sync-add-kidney-bean-basket, 1:50, 0m
-    Phase 2 pressure 15 min :active, ninja-phase-2-pressure-15-min, 2:00, 15m
+    Phase 2 pressure 15 min :ninja-phase-2-pressure-15-min, 2:00, 15m
     Phase 2 release :ninja-phase-2-release, 2:15, 25m
     Ninja done :milestone, sync-ninja-done, 2:40, 0m
     Warm kidney beans :ninja-warm-kidney-beans, 2:50, 3m

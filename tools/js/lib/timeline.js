@@ -23,18 +23,6 @@
 // Non-ASCII is safe too (`220°C`, `Sauté`, `–`, `×` and emoji all render), which
 // is why the ASCII-only rule the Wolfram endpoint forced no longer applies.
 
-/**
- * Appliances that run unattended, so a bar on one of these tracks is hands-off
- * whatever the verb says (CLAUDE.md: "an unattended appliance beats the verb").
- * Ninja and Instant Pot are deliberately absent — both have a saute mode, so
- * the track name does not settle it.
- *
- * Across the 58 hand-tagged charts this gets every one of the 79 bars on these
- * tracks right. Off these tracks there is no rule: 287 bars are `:active` and
- * 102 are `:done`, and nothing in a RenderTimeline URL distinguishes them.
- */
-const UNATTENDED_APPLIANCE = /^(oven|grill|air[ -]?fryer|microwave|steamer)\b/i;
-
 /** Mermaid reads these as task tags or structure, never as an id. */
 const RESERVED_IDS = new Set([
   'active', 'done', 'crit', 'milestone', 'vert',
@@ -235,11 +223,10 @@ export function toMermaidGantt({ tracks, syncs = [], onWarning = () => {} }) {
     `    tickInterval ${pickTickInterval(lastEnd - firstStart)}`,
   ];
 
-  const guessed = [];
+  let barCount = 0;
 
   for (const track of withSteps) {
     lines.push(`    section ${sanitizeLabel(track.name)}`);
-    const unattended = UNATTENDED_APPLIANCE.test(track.name);
 
     // Bars and markers interleave by time. A marker shares its time with the
     // step it completes, so `isMilestone` breaks that tie and keeps the bar
@@ -253,13 +240,13 @@ export function toMermaidGantt({ tracks, syncs = [], onWarning = () => {} }) {
       if (entry.step) {
         const { start, end, label: raw } = entry.step;
         const label = sanitizeLabel(raw);
-        // Hands-on bars carry `:active`. Hands-off bars carry NO tag and are
-        // greyed by the webapp's themeVariables (taskBkgColor), so every tag
-        // in the output means what it says. Earlier versions emitted `:done`
-        // here, which labelled steps that had not started as finished.
-        const tag = unattended ? '' : 'active, ';
-        if (!unattended) guessed.push(`${sanitizeLabel(track.name)}: ${label}`);
-        lines.push(`    ${label} :${tag}${nextId(track.name, label)}, ${minutesToClock(start)}, ${end - start}m`);
+        // No `:active` / hands-off tag is emitted. Whether the cook is occupied
+        // for a step's duration is not in a RenderTimeline URL, and guessing it
+        // from the track name was wrong on 98 of 455 bars when measured against
+        // the hand-tagged charts, always by claiming hands-off work was
+        // hands-on. The warning below says to tag them by hand instead.
+        barCount += 1;
+        lines.push(`    ${label} :${nextId(track.name, label)}, ${minutesToClock(start)}, ${end - start}m`);
       } else {
         const label = sanitizeLabel(entry.sync.label);
         lines.push(`    ${label} :milestone, ${nextId('sync', label)}, ${minutesToClock(entry.sync.t)}, 0m`);
@@ -267,15 +254,11 @@ export function toMermaidGantt({ tracks, syncs = [], onWarning = () => {} }) {
     }
   }
 
-  if (guessed.length > 0) {
-    onWarning(
-      `tagged ${guessed.length} bar${guessed.length === 1 ? '' : 's'} \`:active\` by default, because a ` +
-      'RenderTimeline URL does not record whether the cook is occupied and the track name settles it only ' +
-      'for an unattended appliance (Oven, Grill, Air fryer, Microwave, Steamer). Drop the tag from any of ' +
-      'these that leaves the cook free — a pressure cook, simmer, steep, rest or chill does, and a Ninja or ' +
-      `Instant Pot bar usually does: ${guessed.join('; ')}`,
-    );
-  }
+  onWarning(
+    `emitted ${barCount} untagged bar${barCount === 1 ? '' : 's'}: a RenderTimeline URL does not record ` +
+    'whether the cook is occupied, so add `:active` by hand to each bar that holds the cook for its ' +
+    'duration, and leave the rest untagged',
+  );
 
   return lines.join('\n');
 }

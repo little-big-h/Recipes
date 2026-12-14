@@ -48,7 +48,7 @@ tickInterval 15minute
     section Ninja
     Saute onions + garlic :active, ninja-saute-onions-garlic, 0:00, 10m
     Bloom pastes :active, ninja-bloom-pastes, 0:10, 3m
-    Pressure cook :active, ninja-pressure-cook, 0:13, 47m
+    Pressure cook :ninja-pressure-cook, 0:13, 47m
     Ninja done :milestone, sync-ninja-done, 1:00, 0m
     Add coconut + season :active, ninja-add-coconut-season, 1:08, 5m
     section Blender

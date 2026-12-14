@@ -41,9 +41,9 @@ axisFormat %H:%M
 tickInterval 30minute
     section Ninja
     Load corn + stock :active, ninja-load-corn-stock, 0:00, 5m
-    Low pressure 30 min + release :active, ninja-low-pressure-30-min-release, 0:05, 95m
+    Low pressure 30 min + release :ninja-low-pressure-30-min-release, 0:05, 95m
     Add beans :milestone, sync-add-beans, 1:40, 0m
-    Low pressure 8 min + release :active, ninja-low-pressure-8-min-release, 1:45, 33m
+    Low pressure 8 min + release :ninja-low-pressure-8-min-release, 1:45, 33m
     Ninja done :milestone, sync-ninja-done, 2:18, 0m
     section Blender
     Blend :active, blender-blend, 2:18, 10m

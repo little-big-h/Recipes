@@ -26,7 +26,7 @@ node cli.js build   examples/butternut-soup.json   # writes the .foodnoms file
 node cli.js url     examples/butternut-soup.json
 node cli.js cache-clear                     # drop cached USDA records
 node cli.js timeline "<RenderTimeline-url>" # legacy Wolfram timeline URL -> Mermaid gantt
-npm test                                    # 106 tests, fully offline
+npm test                                    # 105 tests, fully offline
 ```
 
 ### `timeline` — the retired Wolfram timeline converter
@@ -39,15 +39,13 @@ header: **a colon in a task label truncates it** (`Label :metadata` splits on th
 first colon, no error), and **an invalid duration token yields a zero-duration
 bar**. Non-ASCII is safe, unlike the Wolfram endpoint.
 
-Every bar carries a tag (`:active` hands-on, `:done` hands-off, where `:done` is
-just Mermaid's muted class). The converter can only derive it for an unattended
-appliance — Oven, Grill, Air fryer, Microwave, Steamer — which is right for all
-79 such bars in the hand-tagged charts. **Off those tracks the legacy URL does
-not record whether the cook is occupied**, so every bar defaults to `:active`
-and the converter prints one `warning:` line naming them. Expect to retag some:
-a Ninja pressure cook, an Instant Pot simmer and a wok simmer are all `:done`,
-and 98 of the 455 bars checked differ from the author's tag — always in that
-direction.
+**The converter tags nothing**, and prints a `warning:` line saying so. Hands-on
+bars carry `:active` and hands-off bars carry no tag (`docs/RECIPE_FORMAT.md` →
+Timeline), but whether the cook is occupied for a step's duration is not in a
+RenderTimeline URL. Deriving it from the track name was tried and removed: it
+was wrong on 98 of 455 bars measured against the hand-tagged charts, always by
+claiming hands-off work was hands-on, which is the error that corrupts the
+as-late-as-possible schedule. **Tag the bars by hand after converting.**
 
 Milestones follow the convention in `CLAUDE.md`: each one goes **inside the
 section whose step it completes**, ordered by time among that track's bars, and

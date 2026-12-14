@@ -41,7 +41,7 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 15minute
     section Ninja (beans)
-    Come to pressure :active, ninja-beans-come-to-pressure, 0:00, 10m
+    Come to pressure :ninja-beans-come-to-pressure, 0:00, 10m
     Beans 4 min HP :ninja-beans-beans-4-min-hp, 0:10, 4m
     Natural release :ninja-beans-natural-release, 0:14, 16m
     Drain + spread to cool :active, ninja-beans-drain-spread-to-cool, 0:30, 2m

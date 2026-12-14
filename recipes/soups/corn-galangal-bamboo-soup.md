@@ -64,7 +64,7 @@ tickInterval 15minute
     Off heat coconut powders salt :active, soup-pot-off-heat-coconut-powders-sal, 0:31, 2m
     section Bean pan
     Rinse peas :active, bean-pan-rinse-peas, 0:00, 3m
-    Bare simmer taste from 18 :active, bean-pan-bare-simmer-taste-from-18, 0:03, 25m
+    Bare simmer taste from 18 :bean-pan-bare-simmer-taste-from-18, 0:03, 25m
     Drain and spread :active, bean-pan-drain-and-spread, 0:28, 2m
     section Blender
     Blend base corn and aromatics :active, blender-blend-base-corn-and-aromatic, 0:20, 6m

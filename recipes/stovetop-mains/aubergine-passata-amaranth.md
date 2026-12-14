@@ -51,7 +51,7 @@ tickInterval 30minute
     Layer Ninja :active, prep-layer-ninja, 0:30, 2m
     section Ninja
     Heat-up :ninja-heat-up, 0:32, 45m
-    Pressure 12 min :active, ninja-pressure-12-min, 1:17, 12m
+    Pressure 12 min :ninja-pressure-12-min, 1:17, 12m
     Heat-up to pressure :milestone, sync-heat-up-to-pressure, 1:17, 0m
     Delayed release :ninja-delayed-release, 1:29, 10m
     Miso + capers :ninja-miso-capers, 1:39, 2m
