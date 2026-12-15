@@ -15,7 +15,7 @@
 | 🟡 | 🧅 Onion *(rough-chopped for the bhuna, plus one whole in the bean pot)* | 500 g planned | 190 | **721 g** — 505 g bhuna + 216 g whole |
 | 🟡 | 🧄 Garlic *(whole cloves in the bean pot, the rest crushed)* | 40 g planned | 57 | **16 g whole in the beans**; crushed pending |
 | 🟣 | 🫒 Olive oil | 15 g | 133 | |
-| 🟠 | 🫛 Brown mustard seed *(popped in the oil first)* ✅ | 10 g | 51 | |
+| 🟠 | 🫛 Brown mustard seed *(popped in the oil first)* 🛒 | 10 g | 51 | **none — absent 2026-12-15** |
 | 🟠 | 🌰 Cumin seed *(toasted whole, then ground)* ✅ | 8 g | 30 | |
 | 🟠 | 🌶️ Paprika *(bloomed in fat)* ❓ | 25 g | 80 | |
 | 🟠 | 🥫 Tomato paste | 60 g | 63 | |
@@ -76,7 +76,7 @@ section Instant Pot
     Beans done :milestone, sync-beans-done, 1:17, 0m
     Simmer lid off :instant-pot-simmer-lid-off, 1:32, 48m
 section Stainless wok
-    Pop mustard and bhuna onion puree :active, wok-pop-mustard-and-bhuna-onion-puree, 1:12, 12m
+    Bhuna onion puree :active, wok-bhuna-onion-puree, 1:12, 12m
     Bhuna paste - 3 deglaze cycles :active, wok-bhuna-paste, 1:24, 8m
     Deglaze into pot :milestone, sync-deglaze-into-pot, 1:32, 0m
 section Carbon wok
@@ -92,7 +92,7 @@ section Carbon wok
 2. **🍠 Sweet potatoes — oven, peeled and oiled.** **Spray with ~8 g of 🫒 oil**, dosed by weighing the bottle before and after. Straight onto a bare tray. **160 °C for 75 min, then 220 °C for the last 10–15 min** for colour.
 3. **🫘 Beans — Instant Pot.** Beans **straight from the packet, dry**, the strained 🪵 steep liquor, a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves**, **1 🍃 bay leaf**. **6 min high pressure, natural release.** ⚠ **Stir before sealing** — solids settle on the base and scorch.
 4. **🧅 Onion — microwave first.** Rough-chop the onion (it is going in the blender), into a covered bowl with a pinch of 🧂 salt, **microwave 11–14 min for 505 g**, stirring once, until properly translucent. **Blend to a purée with all its liquor.**
-5. **Base — small STAINLESS wok.** 🫒 Oil in, then **🫛 brown mustard seed until it pops**, about 30 seconds. **🧅 Onion purée in, bhuna'd to deep gold** — fry → it catches → splash water → scrape the fond up → repeat, **about 8 min**. 🧄 Garlic the last minute only.
+5. **Base — small STAINLESS wok.** 🫒 Oil in, **🧅 onion purée in, bhuna'd to deep gold** — fry → it catches → splash water → scrape the fond up → repeat, **about 8 min**. 🧄 Garlic the last minute only.
 6. **Spices.** 🌰 Ground toasted cumin, then **🌶️ paprika 20–30 seconds on lowered heat** — ⚠ **have the 🍅 tomatoes open first, it scorches fast**. 🥫 Tomato paste in, fried until **a brown film forms on the wok**. **Splash in a spoon of the 🍅 crushed tomatoes, scrape the film up, let it catch again — 3 cycles, ~6 min.** **Deglaze and tip the lot into the Instant Pot.**
 7. **Simmer — Instant Pot, Sauté, lid off.** ⚠ **Reserve ~200 ml of bean liquid first.** Fish the boiled 🧅 onion out, blend it with a ladle of bean liquid, stir back in. Then 🍅 hand-crushed tomatoes and the 🫘 beans **with all their liquid**. **Simmer until no free water pools on the surface — about 45 min.**
 8. **🍄 Mushrooms — microwave first, then the big CARBON STEEL wok.** 🍄 King oyster and 🍄‍🟫 fresh shiitake caps, **covered, 100%, about 5 min for 500 g.** **Drain and keep the liquid.** Spread on a rack **1–2 min uncovered** to dry the cut faces. Then oil the wok, mushrooms in, **toss once to redistribute and then leave them still** — the water phase is already done, so the wok is browning only. **🫗 Soy sauce goes in the small wok**, with the drained liquid reduced back into it; transfer the browned mushrooms across at the end.
@@ -106,13 +106,13 @@ section Carbon wok
 
 | Macro | Pot | Micro | Pot |
 |:------|----:|:------|----:|
-| Energy | 2311 kcal | Iron | 45.0 mg |
-| Protein | 124 g | Calcium | 809 mg |
-| Carbohydrates | 405 g | Zinc | 16.2 mg |
-| — of which sugars | 91.0 g | Magnesium | 843 mg |
-| Fat | 32.9 g | Potassium | 9510 mg |
+| Energy | 2260 kcal | Iron | 45.0 mg |
+| Protein | 121 g | Calcium | 809 mg |
+| Carbohydrates | 402 g | Zinc | 16.2 mg |
+| — of which sugars | 90.3 g | Magnesium | 843 mg |
+| Fat | 29.3 g | Potassium | 9510 mg |
 | — of which saturates | 3.8 g | Vitamin D | 0.0 µg |
-| Fibre | 101 g | Vitamin B12 | 0.0 µg |
+| Fibre | 100 g | Vitamin B12 | 0.0 µg |
 | Salt | 9.5 g | Folate | 1770 µg |
 
 *The **pot only**, planned. `totalServingSize` is set to **2500 g as an estimate** and must be replaced with the weighed yield. Computed locally by `tools/js`, which is the only implementation, so **nothing independent confirms these numbers**. **USDA-derived, not FoodNoms-verified.***
@@ -143,6 +143,8 @@ section Carbon wok
 **🌊 The kombu is dropped rather than bought, and the miso replaces it.** Holger's plan opened with a kombu-and-shiitake soak. ⚠⚠ **`../../docs/PANTRY.md` has kombu as 🛒 absent, confirmed 2026-10-01** — never restocked after the move. ✅ **The entry also says what kombu is uniquely for: it is "the only salt-free glutamate source in this kitchen's repertoire".** That property matters when salt is the binding constraint, and here it is not. **40 g of white miso supplies the same glutamate**, is confirmed in stock, and was in the 8.68 cook already. The 🪵 shiitake carries the guanylate either way, which is the half that multiplies.
 
 **🥦 The broccoli on the side reverses a call made on 2026-12-08, and that is recorded here so it is a choice rather than a drift.** [`corn-kidney-bean-roasted-broccoli-soup.md`](../soups/corn-kidney-bean-roasted-broccoli-soup.md) states: *"THE BROCCOLI GOES IN THE POT, AND THE REASON OVERRIDES THE COOKING ARGUMENT: in the bowls, the children can leave it."* ✅ **The cooking evidence favours this version** — separate cooking runs ~1.4% loss against ~20%, and simmered broccoli greys and turns sulfurous. ⚠ **The compliance argument has not gone away**, and this design answers it from the other side: **the broccoli is seasoned to be worth eating** rather than relied on to be unavoidable.
+
+**🫛 The brown mustard is out of the pot, because there is none in the kitchen (2026-12-15).** ⚠⚠ **Yellow is a poor stand-in for THIS job, which is why it was dropped rather than swapped.** The pot's mustard was there to be **popped in oil and then simmered for 45 minutes**, so that the pungency is destroyed and a **nutty, faintly bitter depth** is what survives. ✅ **Brown and black seed do that; yellow does not.** Their heat chemistries differ: brown carries **sinigrin**, whose product is volatile allyl isothiocyanate — sharp, nasal, and gone with heat — while yellow carries **sinalbin**, whose product is **non-volatile**, so it gives a flatter, more persistent mouth-bitterness that a long simmer does **not** cook away. ⚠ **And the texture is against it**: yellow seeds are larger and harder, pop far less, and stay as discrete firm specks through 45 minutes of simmering. **In a pot for five, two of whom are texture-sensitive, that is a real objection rather than a theoretical one.** ✅✅ **Yellow stays where it was always right — on the 🥦 broccoli**, popped seconds before the florets, where the job is to be aromatic rather than to be cooked out, and where mustard and brassica share the glucosinolate chemistry. ⚠ **Nothing load-bearing is lost.** The depth in this pot is the onion bhuna, the paste bhuna, the 🍶 miso and the 🪵 steep liquor; the mustard was an addition, not a foundation. **Put 10 g of brown back when there is some, in the same place.**
 
 **🌼🫛 Two mustards, two jobs, and the timing decides which.** Mustard pungency comes from glucosinolates meeting **myrosinase**, which needs water and is **destroyed by heat**. ✅ **In the pot, brown seed popped in oil at the very start and then simmered for 45 minutes keeps none of its bite** — what survives is a nutty, faintly bitter depth. **That is the point: flavour without heat**, which is what a pot shared with Jannes and Lara needs. ✅ **On the broccoli it does the opposite job**: popped in the wok seconds before the florets, it stays aromatic. ✅✅ **Mustard and broccoli are the same botanical family and share the glucosinolate chemistry, so it reinforces rather than clashes.** ⚠ **10 g in a ~2.5 kg pot is restrained on purpose** — Lara's cauliflower curry used 29 g, and here mustard is a supporting note rather than the theme.
 
