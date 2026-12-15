@@ -2,7 +2,7 @@
 
 *A stripped-back rebuild of [Chili con Hongos](chili-con-hongos.md), which scored **8.68** — the highest full-family average in the project. **The mushrooms leave the pot and become a side**, wok-fried, which is where most of the effort went. **The charred-and-peeled peppers go entirely**, which is where the rest went. What stays is the part that worked: dried shiitake blended into the bean water and eaten, a real bhuna on the tomato paste, beans with bite, and no heat in the pot.*
 
-**⚠ Designed 2026-12-15 from Holger's brief. NOT YET COOKED.** ⚠⚠ **The pot halves, the meal does not.** Hands-on for the **chili itself** falls from **73 minutes to 40**. The three sides add **44 minutes** back, so the whole meal is **84 minutes hands-on against v1 at 73**. See the note at the foot.
+**⚠ Designed 2026-12-15 from Holger's brief. NOT YET COOKED.** ✅✅ **The chili itself drops from 73 minutes hands-on to 31.** ⚠ The three sides add **44** back, so the whole meal is **75 against v1’s 73** — a much better chili for the same work, rather than less work. See the note at the foot.
 
 ---
 
@@ -57,22 +57,25 @@ section Prep
     Soak shiitake :prep-soak-shiitake, 0:00, 30m
     Scrub sweet potatoes :active, prep-scrub-sweet-potatoes, 0:20, 6m
     Blend shiitake :active, prep-blend-shiitake, 0:30, 3m
-    Cut onion and garlic :active, prep-cut-onion-and-garlic, 0:40, 12m
-    Cut mushrooms and broccoli :active, prep-cut-mushrooms-and-broccoli, 1:17, 15m
+    Rough-chop onion and garlic :active, prep-rough-chop-onion-and-garlic, 0:40, 8m
+    Blend onion :active, prep-blend-onion, 0:58, 3m
+    Cut mushrooms and broccoli :active, prep-cut-mushrooms-and-broccoli, 1:18, 15m
+section Microwave
+    Soften onion :microwave-soften-onion, 0:48, 10m
 section Oven
     Slow-bake sweet potatoes 160 C :oven-slow-bake-sweet-potatoes, 0:26, 90m
     Sweet potatoes out :milestone, sync-sweet-potatoes-out, 1:56, 0m
 section Instant Pot
     Beans 6 min HP :instant-pot-beans-6-min-hp, 0:33, 32m
     Beans done :milestone, sync-beans-done, 1:05, 0m
-    Simmer lid off :instant-pot-simmer-lid-off, 1:17, 48m
+    Simmer lid off :instant-pot-simmer-lid-off, 1:18, 48m
 section Stainless wok
-    Pop mustard and brown onion :active, wok-pop-mustard-and-brown-onion, 0:52, 17m
-    Bhuna paste - 3 deglaze cycles :active, wok-bhuna-paste, 1:09, 8m
-    Deglaze into pot :milestone, sync-deglaze-into-pot, 1:17, 0m
+    Pop mustard and bhuna onion puree :active, wok-pop-mustard-and-bhuna-onion-puree, 1:01, 9m
+    Bhuna paste - 3 deglaze cycles :active, wok-bhuna-paste, 1:10, 8m
+    Deglaze into pot :milestone, sync-deglaze-into-pot, 1:18, 0m
 section Carbon wok
-    Fry mushrooms :active, carbon-wok-fry-mushrooms, 1:42, 15m
-    Fry broccoli :active, carbon-wok-fry-broccoli, 1:57, 8m
+    Fry mushrooms :active, carbon-wok-fry-mushrooms, 1:43, 15m
+    Fry broccoli :active, carbon-wok-fry-broccoli, 1:58, 8m
 ```
 
 ---
@@ -82,13 +85,14 @@ section Carbon wok
 1. **🪵 Shiitake.** Cover **30 g dried caps** with **1 L hot 💧 water**, 30 min, then **blend caps and soaking water together.**
 2. **🍠 Sweet potatoes — oven.** Scrub, prick all over, straight onto a bare tray. **160 °C, 90 min**, until a skewer meets no resistance at the thickest point.
 3. **🫘 Beans — Instant Pot.** Beans **straight from the packet, dry**, the blended 🪵 shiitake, a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves**, **1 🍃 bay leaf**. **6 min high pressure, natural release.** ⚠ **Stir before sealing** — solids settle on the base and scorch.
-4. **Base — small STAINLESS wok.** 🫒 Oil in, then **🫛 brown mustard seed until it pops**, about 30 seconds. 🧅 Diced onion, **15 min to a real deep gold**. 🧄 Garlic the last minute only.
-5. **Spices.** 🌰 Ground toasted cumin, then **🌶️ paprika 20–30 seconds on lowered heat** — ⚠ **have the 🍅 tomatoes open first, it scorches fast**. 🥫 Tomato paste in, fried until **a brown film forms on the wok**. **Splash in a spoon of the 🍅 crushed tomatoes, scrape the film up, let it catch again — 3 cycles, ~6 min.** **Deglaze and tip the lot into the Instant Pot.**
-6. **Simmer — Instant Pot, Sauté, lid off.** ⚠ **Reserve ~200 ml of bean liquid first.** Fish the boiled 🧅 onion out, blend it with a ladle of bean liquid, stir back in. Then 🍅 hand-crushed tomatoes and the 🫘 beans **with all their liquid**. **Simmer until no free water pools on the surface — about 45 min.**
-7. **🍄 Mushrooms — big CARBON STEEL wok.** **Oil the wok first, mushrooms in dry.** Leave them **still until a crust forms**, then toss. **🫗 Soy sauce goes in the small wok** — transfer the browned mushrooms across to it at the end.
-8. **🥦 Broccoli — same big wok.** **🌼 Yellow mustard seed until it pops**, broccoli in, **6–8 min**, still bright and squeaky.
-9. **Finish.** 🍶 Miso and 🧂 salt **off the heat**. Rest 5 min.
-10. **Table.** 🍠 Sweet potatoes split open, 🍄 mushrooms and 🥦 broccoli in their own bowls. 🍋 Lime, 🌱 coriander, chilli for the adults.
+4. **🧅 Onion — microwave first.** Rough-chop the onion (it is going in the blender), into a covered bowl with a pinch of 🧂 salt, **microwave 8–10 min**, stirring once, until properly translucent. **Blend to a purée with all its liquor.**
+5. **Base — small STAINLESS wok.** 🫒 Oil in, then **🫛 brown mustard seed until it pops**, about 30 seconds. **🧅 Onion purée in, bhuna'd to deep gold** — fry → it catches → splash water → scrape the fond up → repeat, **about 8 min**. 🧄 Garlic the last minute only.
+6. **Spices.** 🌰 Ground toasted cumin, then **🌶️ paprika 20–30 seconds on lowered heat** — ⚠ **have the 🍅 tomatoes open first, it scorches fast**. 🥫 Tomato paste in, fried until **a brown film forms on the wok**. **Splash in a spoon of the 🍅 crushed tomatoes, scrape the film up, let it catch again — 3 cycles, ~6 min.** **Deglaze and tip the lot into the Instant Pot.**
+7. **Simmer — Instant Pot, Sauté, lid off.** ⚠ **Reserve ~200 ml of bean liquid first.** Fish the boiled 🧅 onion out, blend it with a ladle of bean liquid, stir back in. Then 🍅 hand-crushed tomatoes and the 🫘 beans **with all their liquid**. **Simmer until no free water pools on the surface — about 45 min.**
+8. **🍄 Mushrooms — big CARBON STEEL wok.** **Oil the wok first, mushrooms in dry.** Leave them **still until a crust forms**, then toss. **🫗 Soy sauce goes in the small wok** — transfer the browned mushrooms across to it at the end.
+9. **🥦 Broccoli — same big wok.** **🌼 Yellow mustard seed until it pops**, broccoli in, **6–8 min**, still bright and squeaky.
+10. **Finish.** 🍶 Miso and 🧂 salt **off the heat**. Rest 5 min.
+11. **Table.** 🍠 Sweet potatoes split open, 🍄 mushrooms and 🥦 broccoli in their own bowls. 🍋 Lime, 🌱 coriander, chilli for the adults.
 
 ---
 
@@ -131,6 +135,8 @@ section Carbon wok
 
 **🌼🫛 Two mustards, two jobs, and the timing decides which.** Mustard pungency comes from glucosinolates meeting **myrosinase**, which needs water and is **destroyed by heat**. ✅ **In the pot, brown seed popped in oil at the very start and then simmered for 45 minutes keeps none of its bite** — what survives is a nutty, faintly bitter depth. **That is the point: flavour without heat**, which is what a pot shared with Jannes and Lara needs. ✅ **On the broccoli it does the opposite job**: popped in the wok seconds before the florets, it stays aromatic. ✅✅ **Mustard and broccoli are the same botanical family and share the glucosinolate chemistry, so it reinforces rather than clashes.** ⚠ **10 g in a ~2.5 kg pot is restrained on purpose** — Lara's cauliflower curry used 29 g, and here mustard is a supporting note rather than the theme.
 
+**🧅 The onion is microwaved and blended rather than sautéed, and that is the project's own shortcut rather than a new one.** Holger's call, 2026-12-15: the 15-minute sauté was the most labour-intensive step in v1. ✅ `../../docs/TECHNIQUES.md` records the route under *Microwave-and-blend onion shortcut* — microwave to soften and drive off water, blend to a purée, and **the purée then browns much faster because it is pre-softened, partly dehydrated and all surface area.** ✅✅ **It keeps the Maillard, which is the point.** The alternative considered was roasting the onion on a tray at 160 °C beside the sweet potatoes, which saves twice as much hands-on and costs nothing in oven time — **but that is the *caramelise* route, not the *bhuna* route**, and the same file draws the distinction: low-and-slow gives sweet and jammy where frying gives savoury and roasty. **In a pot carrying 800 g of tomatoes and no chilli, the browned onion and the paste are the only two Maillard sources**, so the sweeter base was judged the riskier change. ✅ **A second saving falls out of it: the chop can be rough**, since everything goes through the blender. ⚠ **Keep the liquor** — it blends in, and nothing is discarded. ⚠ The oven-tray version remains a reasonable experiment if the brief ever becomes least-work-wins, and it is cheap to try.
+
 **🌶️ Paprika carries the colour and no heat, which is deliberate.** No Mexican dried chiles exist in this kitchen and nothing in the pantry substitutes for the sweet, raisiny depth of ancho or guajillo. ⚠⚠ **The v1 cook came in near heatless — 26 g of gochujang carried about 2 g of chilli powder — and scored the highest full-family average in the project.** ✅ So mildness in the pot is now an argued position rather than an accident. **Heat goes on the table.** ⚠ **Bloom paprika in fat and get the tomatoes in quickly**: the red is **capsanthin**, a carotenoid that dry heat degrades to brown, so dry-toasting destroys the one thing it is there for.
 
 **❌ Smoked paprika, cocoa and cinnamon stay out.** All three would supply the missing chile depth, and all three were cut from Lara's dislike list when v1 was designed. `PANTRY.md` still carries smoked paprika with a standing Lara flag.
@@ -141,7 +147,7 @@ section Carbon wok
 
 **🫘 Beans at 6 minutes, for bite.** Below Nussinow's 12–15 unsoaked band, and chosen deliberately: the v1 cook at this setting produced the project's best-scoring dish. ✅ **The acid holds the texture where the release leaves it** — the beans then simmer in 800 g of tomatoes, and acid stalls pectin solubilising, so they will not soften further.
 
-**⏱⚠⚠ THE EFFORT CLAIM, MEASURED FROM THE CHART RATHER THAN ASSERTED — AND IT ONLY HOLDS FOR THE POT.** The first draft of this file claimed 45 minutes hands-on against v1's 73. **Summing the `:active` bars gives 84.** ✅ **The chili itself did get much cheaper**: blending, cutting the aromatics, the mustard-and-onion run and the bhuna come to **40 minutes against v1's 73**, because v1 spent roughly **8 minutes of hands-on peeling peppers** (43 elapsed) and **19 cutting mushroom batons**, and both are gone. ⚠⚠ **But the three sides add 44 minutes back** — 6 scrubbing sweet potatoes, 15 cutting mushrooms and broccoli, 15 frying the mushrooms, 8 frying the broccoli. **Two wok runs cost more hands than one oven tray did.** ✅ **Where to buy it back, if the brief is still low effort:** `../../docs/TECHNIQUES.md` records **microwaved broccoli, covered, with a tablespoon of water, at 1.4% loss** — the lowest of any method on file and better than wok-frying on yield. Microwaving it and then tossing it through popped 🌼 mustard seed takes about **2 minutes in the wok instead of 8**, and keeps the seasoning idea intact. ✅ Ordering is unchanged either way: **mushrooms first, broccoli last**, because mushrooms hold their quality sitting warm and broccoli does not.
+**⏱⚠⚠ THE EFFORT FIGURES ARE SUMMED FROM THE CHART, NOT ASSERTED — AND THEY MOVED TWICE WHILE THIS FILE WAS WRITTEN.** The first draft claimed 45 minutes hands-on against v1's 73; summing the `:active` bars gave **84**. The microwave-and-blend onion then brought it to **75**. ✅✅ **The chili itself is where the saving is: 31 minutes against v1's 73.** v1 spent roughly **8 minutes of hands-on peeling peppers** (43 elapsed) and **19 cutting mushroom batons**, and both are gone; the onion sauté fell from 15 minutes of stirring to 9, plus 3 to blend, with the microwave doing the softening unattended. ⚠⚠ **The three sides cost 44 minutes and that is now most of the work** — 6 scrubbing sweet potatoes, 15 cutting mushrooms and broccoli, 15 frying the mushrooms, 8 frying the broccoli. **Two wok runs cost more hands than one oven tray did.** ✅ **The cheapest remaining saving is the broccoli:** `../../docs/TECHNIQUES.md` records **microwaved broccoli, covered, with a tablespoon of water, at 1.4% loss** — the lowest of any method on file and better than wok-frying on yield. Microwaving it and tossing it through popped 🌼 mustard seed takes about **2 minutes in the wok instead of 8**, which would land the meal at **69**. ✅ Ordering is unchanged: **mushrooms first, broccoli last**, because mushrooms hold their quality sitting warm and broccoli does not.
 
 ---
 
