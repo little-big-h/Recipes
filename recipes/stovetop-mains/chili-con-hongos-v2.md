@@ -107,16 +107,16 @@ section Carbon wok
 
 | Macro | Pot | Micro | Pot |
 |:------|----:|:------|----:|
-| Energy | 2132 kcal | Iron | 45.0 mg |
+| Energy | 2132 kcal | Iron | 42.4 mg |
 | Protein | 120 g | Calcium | 809 mg |
 | Carbohydrates | 402 g | Zinc | 16.2 mg |
 | — of which sugars | 89.3 g | Magnesium | 843 mg |
-| Fat | 15.0 g | Potassium | 9510 mg |
+| Fat | 15.0 g | Potassium | 9586 mg |
 | — of which saturates | 1.7 g | Vitamin D | 0.0 µg |
 | Fibre | 96.5 g | Vitamin B12 | 0.0 µg |
 | Salt | 12.4 g | Folate | 1770 µg |
 
-*The **pot only**, planned. `totalServingSize` is set to **2500 g as an estimate** and must be replaced with the weighed yield. Computed locally by `tools/js`, which is the only implementation, so **nothing independent confirms these numbers**. **USDA-derived, not FoodNoms-verified.***
+*⚠⚠ **AS COOKED 2026-12-15.** `totalServingSize` is **2615 g** — **3480 g gross in inner pot B, the heavier one at 865 g.** Per 100 g of finished chili that is **81.5 kcal**, and a sixth of the pot is **436 g at 355 kcal**. ⚠ **The ingredient rows sum to 2098 g, which is NOT comparable**: the ~1 L shiitake steep liquor is not a row, the beans are counted dry, and ~200 ml of bean liquid was reserved out. ⚠ **One row is still unweighed** — the crushed 🧄 garlic for the wok, carried at the planned 30 g beside the 16 g weighed into the beans. Computed locally by `tools/js`; **nothing independent confirms it.** **USDA-derived, not FoodNoms-verified.***
 
 ### At the table, whole batch
 
