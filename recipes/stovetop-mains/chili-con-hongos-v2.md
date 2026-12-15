@@ -2,7 +2,7 @@
 
 *A stripped-back rebuild of [Chili con Hongos](chili-con-hongos.md), which scored **8.68** — the highest full-family average in the project. **The mushrooms leave the pot and become a side**, wok-fried, which is where most of the effort went. **The charred-and-peeled peppers go entirely**, which is where the rest went. What stays is the part that worked: a 60 °C shiitake steep for the guanylate, a real bhuna on the tomato paste, beans with bite, and no heat in the pot.*
 
-**⚠ Designed 2026-12-15 from Holger's brief. NOT YET COOKED.** ✅✅ **Hands-on is 64 minutes, against v1’s 73 for the chili alone.** The 60 °C steep adds 5 minutes of hands-on and about 15 of elapsed time. **Every saving comes from the same move: the water phase goes to an unattended appliance and the hot tool only browns.**
+**⚠ Designed 2026-12-15 from Holger's brief. NOT YET COOKED.** ✅✅ **Hands-on is 69 minutes, against v1’s 73 for the chili alone.** The 60 °C steep adds 5 minutes of hands-on and about 15 of elapsed time. **Every saving comes from the same move: the water phase goes to an unattended appliance and the hot tool only browns.**
 
 ---
 
@@ -12,7 +12,7 @@
 |:----:|:-----------|--------:|----------:|:------------|
 | 🟤 | 🫘 Kidney beans, dried *(go in dry)* | 400 g | 1348 | **400 g** |
 | 🔵 | 🪵 Frozen shiitake stems *(60 °C steep, **strained out and removed before serving**)* | 150 g | — | |
-| 🟡 | 🧅 Onion *(diced for the wok, plus one whole in the bean pot)* | 500 g planned | 190 | **216 g whole in the beans**; diced pending |
+| 🟡 | 🧅 Onion *(rough-chopped for the bhuna, plus one whole in the bean pot)* | 500 g planned | 190 | **721 g** — 505 g bhuna + 216 g whole |
 | 🟡 | 🧄 Garlic *(whole cloves in the bean pot, the rest crushed)* | 40 g planned | 57 | **16 g whole in the beans**; crushed pending |
 | 🟣 | 🫒 Olive oil | 15 g | 133 | |
 | 🟠 | 🫛 Brown mustard seed *(popped in the oil first)* ✅ | 10 g | 51 | |
@@ -55,33 +55,33 @@ dateFormat H:mm
 axisFormat %H:%M
 tickInterval 30minute
 section Prep
-    Scrub sweet potatoes :active, prep-scrub-sweet-potatoes, 0:45, 6m
-    Rough-chop onion and garlic :active, prep-rough-chop-onion-and-garlic, 0:52, 8m
-    Blend onion :active, prep-blend-onion, 1:10, 3m
-    Cut mushrooms and broccoli :active, prep-cut-mushrooms-and-broccoli, 1:30, 15m
+    Rough-chop onion and garlic :active, prep-rough-chop-onion-and-garlic, 0:45, 10m
+    Scrub and oil sweet potatoes :active, prep-scrub-sweet-potatoes, 0:55, 6m
+    Blend onion :active, prep-blend-onion, 1:09, 3m
+    Cut mushrooms and broccoli :active, prep-cut-mushrooms-and-broccoli, 1:32, 15m
 section Microwave
-    Soften onion :microwave-soften-onion, 1:00, 10m
-    Dry mushrooms :microwave-dry-mushrooms, 1:58, 5m
-    Stand uncovered :microwave-stand-uncovered, 2:03, 2m
-    Steam broccoli :microwave-steam-broccoli, 2:13, 4m
+    Soften onion :microwave-soften-onion, 0:55, 14m
+    Dry mushrooms :microwave-dry-mushrooms, 2:08, 5m
+    Stand uncovered :microwave-stand-uncovered, 2:13, 2m
+    Steam broccoli :microwave-steam-broccoli, 2:23, 4m
 section Oven
-    Bake sweet potatoes 160 C :oven-bake-sweet-potatoes-160, 0:51, 75m
-    Finish hot 220 C :oven-finish-hot-220, 2:06, 15m
-    Sweet potatoes out :milestone, sync-sweet-potatoes-out, 2:21, 0m
+    Bake sweet potatoes 160 C :oven-bake-sweet-potatoes-160, 1:01, 75m
+    Finish hot 220 C :oven-finish-hot-220, 2:16, 15m
+    Sweet potatoes out :milestone, sync-sweet-potatoes-out, 2:31, 0m
 section Instant Pot
     Heat bath to 60 C :instant-pot-heat-bath, 0:00, 10m
     Steep frozen stems 60 C :instant-pot-steep-stems, 0:10, 30m
     Strain and keep liquor :active, instant-pot-strain-liquor, 0:40, 5m
     Beans 6 min HP :instant-pot-beans-6-min-hp, 0:45, 32m
     Beans done :milestone, sync-beans-done, 1:17, 0m
-    Simmer lid off :instant-pot-simmer-lid-off, 1:30, 48m
+    Simmer lid off :instant-pot-simmer-lid-off, 1:32, 48m
 section Stainless wok
-    Pop mustard and bhuna onion puree :active, wok-pop-mustard-and-bhuna-onion-puree, 1:13, 9m
-    Bhuna paste - 3 deglaze cycles :active, wok-bhuna-paste, 1:22, 8m
-    Deglaze into pot :milestone, sync-deglaze-into-pot, 1:30, 0m
+    Pop mustard and bhuna onion puree :active, wok-pop-mustard-and-bhuna-onion-puree, 1:12, 12m
+    Bhuna paste - 3 deglaze cycles :active, wok-bhuna-paste, 1:24, 8m
+    Deglaze into pot :milestone, sync-deglaze-into-pot, 1:32, 0m
 section Carbon wok
-    Fry mushrooms :active, carbon-wok-fry-mushrooms, 2:05, 8m
-    Fry broccoli :active, carbon-wok-fry-broccoli, 2:19, 2m
+    Fry mushrooms :active, carbon-wok-fry-mushrooms, 2:15, 8m
+    Fry broccoli :active, carbon-wok-fry-broccoli, 2:29, 2m
 ```
 
 ---
@@ -91,7 +91,7 @@ section Carbon wok
 1. **🪵 Shiitake stems — Instant Pot, Sous Vide → Chicken, 60 °C.** **1 L 💧 water, lid on and locked.** ⚠ **Drop the frozen stems in once the bath has reached temperature**, straight from the freezer. Hold **30 min**, stirring at the start and once midway. **Strain, keep the liquor, and the stems are done** — they stay woody through any cook.
 2. **🍠 Sweet potatoes — oven, peeled and oiled.** **Spray with ~8 g of 🫒 oil**, dosed by weighing the bottle before and after. Straight onto a bare tray. **160 °C for 75 min, then 220 °C for the last 10–15 min** for colour.
 3. **🫘 Beans — Instant Pot.** Beans **straight from the packet, dry**, the strained 🪵 steep liquor, a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves**, **1 🍃 bay leaf**. **6 min high pressure, natural release.** ⚠ **Stir before sealing** — solids settle on the base and scorch.
-4. **🧅 Onion — microwave first.** Rough-chop the onion (it is going in the blender), into a covered bowl with a pinch of 🧂 salt, **microwave 8–10 min**, stirring once, until properly translucent. **Blend to a purée with all its liquor.**
+4. **🧅 Onion — microwave first.** Rough-chop the onion (it is going in the blender), into a covered bowl with a pinch of 🧂 salt, **microwave 11–14 min for 505 g**, stirring once, until properly translucent. **Blend to a purée with all its liquor.**
 5. **Base — small STAINLESS wok.** 🫒 Oil in, then **🫛 brown mustard seed until it pops**, about 30 seconds. **🧅 Onion purée in, bhuna'd to deep gold** — fry → it catches → splash water → scrape the fond up → repeat, **about 8 min**. 🧄 Garlic the last minute only.
 6. **Spices.** 🌰 Ground toasted cumin, then **🌶️ paprika 20–30 seconds on lowered heat** — ⚠ **have the 🍅 tomatoes open first, it scorches fast**. 🥫 Tomato paste in, fried until **a brown film forms on the wok**. **Splash in a spoon of the 🍅 crushed tomatoes, scrape the film up, let it catch again — 3 cycles, ~6 min.** **Deglaze and tip the lot into the Instant Pot.**
 7. **Simmer — Instant Pot, Sauté, lid off.** ⚠ **Reserve ~200 ml of bean liquid first.** Fish the boiled 🧅 onion out, blend it with a ladle of bean liquid, stir back in. Then 🍅 hand-crushed tomatoes and the 🫘 beans **with all their liquid**. **Simmer until no free water pools on the surface — about 45 min.**
@@ -106,13 +106,13 @@ section Carbon wok
 
 | Macro | Pot | Micro | Pot |
 |:------|----:|:------|----:|
-| Energy | 2227 kcal | Iron | 45.0 mg |
-| Protein | 122 g | Calcium | 809 mg |
-| Carbohydrates | 386 g | Zinc | 16.2 mg |
-| — of which sugars | 78.2 g | Magnesium | 843 mg |
-| Fat | 32.7 g | Potassium | 9510 mg |
+| Energy | 2311 kcal | Iron | 45.0 mg |
+| Protein | 124 g | Calcium | 809 mg |
+| Carbohydrates | 405 g | Zinc | 16.2 mg |
+| — of which sugars | 91.0 g | Magnesium | 843 mg |
+| Fat | 32.9 g | Potassium | 9510 mg |
 | — of which saturates | 3.8 g | Vitamin D | 0.0 µg |
-| Fibre | 97.4 g | Vitamin B12 | 0.0 µg |
+| Fibre | 101 g | Vitamin B12 | 0.0 µg |
 | Salt | 9.5 g | Folate | 1770 µg |
 
 *The **pot only**, planned. `totalServingSize` is set to **2500 g as an estimate** and must be replaced with the weighed yield. Computed locally by `tools/js`, which is the only implementation, so **nothing independent confirms these numbers**. **USDA-derived, not FoodNoms-verified.***
@@ -170,7 +170,7 @@ section Carbon wok
 
 **🫘 Beans at 6 minutes, for bite.** Below Nussinow's 12–15 unsoaked band, and chosen deliberately: the v1 cook at this setting produced the project's best-scoring dish. ✅ **The acid holds the texture where the release leaves it** — the beans then simmer in 800 g of tomatoes, and acid stalls pectin solubilising, so they will not soften further.
 
-**⏱ THE EFFORT FIGURES ARE SUMMED FROM THE CHART, NOT ASSERTED — AND THEY MOVED THREE TIMES WHILE THIS FILE WAS WRITTEN.** The first draft claimed 45 minutes against v1's 73; summing the `:active` bars gave **84**. Microwaving and blending the onion brought it to **75**. Microwaving both sides before frying them brought it to **62**, and returning the 60 °C shiitake steep to **64**. ✅✅ **The chili is 33 minutes and the three sides 31**, against v1's 73 for the chili alone. ✅ **The pattern behind all of it is the same**: give the water phase to an unattended appliance and leave the hot tool doing only what needs a cook standing there. The onion softens in the microwave and is blended; the 🍄 king oyster gives up its water in the microwave so the wok only browns; the 🥦 broccoli cooks in the microwave so the wok only carries the mustard seed. ⚠ v1 spent roughly **8 minutes of hands-on peeling peppers** (43 elapsed) and **19 cutting mushroom batons**; both are gone. ⚠ **What is left is mostly knife work** — 15 minutes cutting the mushrooms and broccoli and 8 on the aromatics — which is the floor for this many components.
+**⏱ THE EFFORT FIGURES ARE SUMMED FROM THE CHART, NOT ASSERTED — AND THEY MOVED THREE TIMES WHILE THIS FILE WAS WRITTEN.** The first draft claimed 45 minutes against v1's 73; summing the `:active` bars gave **84**. Microwaving and blending the onion brought it to **75**. Microwaving both sides before frying them brought it to **62**, and returning the 60 °C shiitake steep to **64**. **As actually weighed on the night it is 69**, because 721 g of onion is 44% more than planned and both the microwave and the bhuna scale with it. ✅✅ **The chili is 33 minutes and the three sides 31**, against v1's 73 for the chili alone. ✅ **The pattern behind all of it is the same**: give the water phase to an unattended appliance and leave the hot tool doing only what needs a cook standing there. The onion softens in the microwave and is blended; the 🍄 king oyster gives up its water in the microwave so the wok only browns; the 🥦 broccoli cooks in the microwave so the wok only carries the mustard seed. ⚠ v1 spent roughly **8 minutes of hands-on peeling peppers** (43 elapsed) and **19 cutting mushroom batons**; both are gone. ⚠ **What is left is mostly knife work** — 15 minutes cutting the mushrooms and broccoli and 8 on the aromatics — which is the floor for this many components.
 
 ---
 
