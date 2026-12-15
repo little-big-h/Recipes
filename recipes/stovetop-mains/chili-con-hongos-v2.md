@@ -22,7 +22,7 @@
 | 🟢 | 🍅 Whole peeled tomatoes, canned *(hand-crushed)* | 800 g | 200 | **800 g** |
 | 🟠 | 🍃 Bay leaf *(ONE, removed before serving)* ❓ | 1 leaf | — | |
 | 🟣 | 🍶 White miso *(whisked in off the heat)* ✅ | 40 g | 76 | **40 g** |
-| 🟣 | 🧂 Salt | 4 g | 0 | |
+| 🟣 | 🧂 Salt | 4 g planned | 0 | **7 g** |
 | 🔵 | 💧 Water *(the 60 °C steep)* | 1000 g | — | |
 | | **Pot total** | **~2.9 kg in** | **~2227** | |
 
@@ -113,7 +113,7 @@ section Carbon wok
 | Fat | 15.0 g | Potassium | 9510 mg |
 | — of which saturates | 1.7 g | Vitamin D | 0.0 µg |
 | Fibre | 96.5 g | Vitamin B12 | 0.0 µg |
-| Salt | 9.5 g | Folate | 1770 µg |
+| Salt | 12.4 g | Folate | 1770 µg |
 
 *The **pot only**, planned. `totalServingSize` is set to **2500 g as an estimate** and must be replaced with the weighed yield. Computed locally by `tools/js`, which is the only implementation, so **nothing independent confirms these numbers**. **USDA-derived, not FoodNoms-verified.***
 
