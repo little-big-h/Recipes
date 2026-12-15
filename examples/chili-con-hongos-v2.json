@@ -1,19 +1,64 @@
 {
   "name": "Chili con Hongos v2, low effort [15-12-26] ✴️",
   "servings": 6,
-  "foodnoms": { "collectionType": 3, "totalServingSize": 2500 },
+  "foodnoms": {
+    "collectionType": 3,
+    "totalServingSize": 2500
+  },
   "ingredients": [
-    { "ref": "Kidney Beans, red, DRY (USDA 173744)", "grams": 400, "note": "dry, unsoaked, 6 min high pressure, natural release - the setting that produced the 8.68 cook" },
-    { "fdcId": 168436, "grams": 30, "note": "dried shiitake CAPS, soaked then blended into the bean water and eaten" },
-    { "ref": "Onion", "grams": 500, "note": "350 g diced for the wok, 150 g whole in the bean pot and blended back as body" },
-    { "ref": "Garlic (Raw)", "grams": 40 },
-    { "fdcId": 171413, "grams": 15, "note": "olive oil, in the stainless wok" },
-    { "fdcId": 170929, "grams": 10, "note": "brown mustard seed, WHOLE, popped in the oil first. Costed against USDA ground mustard seed - same material, different cut" },
-    { "ref": "Cumin Seeds", "grams": 8, "note": "toasted whole then ground" },
-    { "ref": "Paprika", "grams": 25, "note": "bloomed in fat off the fiercest heat" },
-    { "fdcId": 2685580, "grams": 60, "note": "tomato paste, bhuna'd in 3 deglaze cycles" },
-    { "ref": "Cirio Canned Tomatoes", "grams": 800, "note": "hand-crushed, in AFTER the beans are tender" },
-    { "ref": "White Miso", "grams": 40, "note": "whisked in off the heat - the glutamate, standing in for the absent kombu" },
-    { "fdcId": 173468, "grams": 4, "note": "salt" }
+    {
+      "ref": "Kidney Beans, red, DRY (USDA 173744)",
+      "grams": 400,
+      "note": "dry, unsoaked, 6 min high pressure, natural release - the setting that produced the 8.68 cook"
+    },
+    {
+      "ref": "Onion",
+      "grams": 500,
+      "note": "350 g diced for the wok, 150 g whole in the bean pot and blended back as body"
+    },
+    {
+      "ref": "Garlic (Raw)",
+      "grams": 40
+    },
+    {
+      "fdcId": 171413,
+      "grams": 15,
+      "note": "olive oil, in the stainless wok"
+    },
+    {
+      "fdcId": 170929,
+      "grams": 10,
+      "note": "brown mustard seed, WHOLE, popped in the oil first. Costed against USDA ground mustard seed - same material, different cut"
+    },
+    {
+      "ref": "Cumin Seeds",
+      "grams": 8,
+      "note": "toasted whole then ground"
+    },
+    {
+      "ref": "Paprika",
+      "grams": 25,
+      "note": "bloomed in fat off the fiercest heat"
+    },
+    {
+      "fdcId": 2685580,
+      "grams": 60,
+      "note": "tomato paste, bhuna'd in 3 deglaze cycles"
+    },
+    {
+      "ref": "Cirio Canned Tomatoes",
+      "grams": 800,
+      "note": "hand-crushed, in AFTER the beans are tender"
+    },
+    {
+      "ref": "White Miso",
+      "grams": 40,
+      "note": "whisked in off the heat - the glutamate, standing in for the absent kombu"
+    },
+    {
+      "fdcId": 173468,
+      "grams": 4,
+      "note": "salt"
+    }
   ]
 }
