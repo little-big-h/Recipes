@@ -1,0 +1,9 @@
+{
+  "name": "Sweet potato, peeled and slow-baked [15-12-26] ✴️",
+  "servings": 1,
+  "foodnoms": { "collectionType": 3, "totalServingSize": 1300 },
+  "ingredients": [
+    { "ref": "Sweet Potato, Japanese (satsumaimo), PEELED, raw", "grams": 1653, "note": "RAW peeled weight. Japanese satsumaimo, which is 127 kcal per 100 g unpeeled against an orange sweet potato's 86 - not interchangeable" },
+    { "fdcId": 171413, "grams": 25, "note": "olive oil sprayed on, 1.51 g per 100 g of potato" }
+  ]
+}
