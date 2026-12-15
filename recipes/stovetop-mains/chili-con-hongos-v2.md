@@ -17,7 +17,7 @@
 | 🟣 | 🫒 Olive oil | 15 g | 133 | |
 | 🟠 | 🫛 Brown mustard seed *(popped in the oil first)* 🛒 | 10 g | 51 | **none — absent 2026-12-15** |
 | 🟠 | 🌰 Cumin seed *(toasted whole, then ground)* ✅ | 8 g | 30 | |
-| 🟠 | 🌶️ Paprika *(bloomed in fat)* ❓ | 25 g | 80 | |
+| 🟠 | 🌶️ Paprika *(bloomed in fat)* | 25 g planned | 80 | **15 g** |
 | 🟠 | 🥫 Tomato paste | 60 g | 63 | |
 | 🟢 | 🍅 Whole peeled tomatoes, canned *(hand-crushed)* | 800 g | 200 | |
 | 🟠 | 🍃 Bay leaf *(ONE, removed before serving)* ❓ | 1 leaf | — | |
@@ -106,13 +106,13 @@ section Carbon wok
 
 | Macro | Pot | Micro | Pot |
 |:------|----:|:------|----:|
-| Energy | 2260 kcal | Iron | 45.0 mg |
-| Protein | 121 g | Calcium | 809 mg |
-| Carbohydrates | 402 g | Zinc | 16.2 mg |
-| — of which sugars | 90.3 g | Magnesium | 843 mg |
-| Fat | 29.3 g | Potassium | 9510 mg |
+| Energy | 2228 kcal | Iron | 45.0 mg |
+| Protein | 120 g | Calcium | 809 mg |
+| Carbohydrates | 397 g | Zinc | 16.2 mg |
+| — of which sugars | 89.3 g | Magnesium | 843 mg |
+| Fat | 28.0 g | Potassium | 9510 mg |
 | — of which saturates | 3.8 g | Vitamin D | 0.0 µg |
-| Fibre | 100 g | Vitamin B12 | 0.0 µg |
+| Fibre | 96.5 g | Vitamin B12 | 0.0 µg |
 | Salt | 9.5 g | Folate | 1770 µg |
 
 *The **pot only**, planned. `totalServingSize` is set to **2500 g as an estimate** and must be replaced with the weighed yield. Computed locally by `tools/js`, which is the only implementation, so **nothing independent confirms these numbers**. **USDA-derived, not FoodNoms-verified.***
@@ -161,6 +161,8 @@ section Carbon wok
 **⚠⚠ 25 g OF OIL WENT ON, WHICH IS 2.34 g PER 100 g — AND IT CONFOUNDS THE MEASUREMENT THIS BAKE WAS GOING TO PRODUCE.** The roasting row is calibrated at **~1 g per 100 g**, and this is **more than double it**. ✅ **As cooking it is defensible and probably good**: more oil means better heat transfer, so the crust forms sooner, and a peeled root needs that more than a skin-on one does. ⚠⚠ **As a measurement it is no longer clean.** The point of weighing this tray was to isolate **peeled against skin-on**. What it now compares is **peeled at 2.34 g/100 g against skin-on at 1 g/100 g** — **two variables moved, and they push the loss in opposite directions**: peeling should raise it, extra oil should lower it by forming the barrier faster. **Whatever number comes out cannot be attributed to either.** ✅ **It is still worth weighing** — it is the first peeled figure of any kind — **but it goes in the file as a peeled-and-heavily-oiled point, not as the peeled-versus-skin-on answer**, and the clean comparison still needs a cook at the usual dose. ⚠ This is the same failure as the tagine pair, where a 8.3-point swing in loss could not be attributed because nobody recorded whether the lid was on.
 
 **🍠 Peeled, so the bake changes shape: oiled, and finished hot.** ⚠ **The peeling happened before this file caught up**, so the skin is no longer available to hold the moisture in. ✅ **Oiling is the right response, and the mechanism is worth stating correctly**: a thin oil film does slow evaporation a little, but **its larger contribution is heat transfer** — it lets the surface reach browning temperature and form a crust, and **the crust is the actual moisture barrier.** The oil buys the barrier rather than being one. ⚠⚠ **Which is why 160 °C alone will not deliver the browning.** A moist surface sits near 140–150 °C at best in a 160 °C oven, and caramelising the maltose the slow bake is making needs more than that. **So: 160 °C for 75 minutes for the beta-amylase, then 220 °C for the last 10–15 for colour.** ✅ **That two-stage shape is the project's own**, recorded against fennel: *"For deeper colour give it 220 °C for the last 5–10 min rather than running hot throughout, which chars the edges before the core softens."* ✅ **Dose is ~1 g of oil per 100 g**, the figure the roasting row uses, so **8 g on 800 g** — sprayed and weighed before and after on the 0.1 g scale, which is this kitchen's method and qualifies for uncertainty tier 0. ⚠⚠ **This produces the project’s first PEELED roasting figure, and the roasting row covers skin-on roots only.** They go on **ceramic tray B**, the designated 🍠 tray, weighed today at **585 g** against the stored 584 — **use the fresh reading**, per the stored-tare rule. **As weighed it is 1068 g, not the 800 g planned** — 1653 g gross less the 585 g tare. **At that load the formula predicts 19.7%, so 858 g out, and a peeled root should beat that**, since the skin is the barrier every measurement behind the formula had. ⚠ **The last prediction of this shape was wrong in the opposite direction** — beetroot was forecast at high-teens and came in at **33.0%** — so that is a direction, not a number. **Weigh the tray out and it is settled.**
+
+**⚠⚠ As cooked the pot is MUCH more lightly spiced than designed: 15 g of paprika against 25, and no mustard at all.** Spice in the pot is now **8 g of cumin and 15 g of paprika in roughly 2.9 kg**. ✅ **The depth is unaffected** — it comes from the onion bhuna, the paste bhuna, the 🍶 miso and the 🪵 steep liquor, all intact. ⚠⚠ **What is affected is the colour and the sweet-pepper body**, since paprika is the stand-in for the Mexican chiles this kitchen cannot get and is the only thing supplying that. **At 60% of the planned dose, expect a browner, more tomato-led pot than the design intended.** ⚠ **Taste it before the 🍶 miso goes in**, which is the last point where more paprika can still be bloomed into a spoonful of hot fat and stirred through rather than going in raw.
 
 **🌶️ Paprika carries the colour and no heat, which is deliberate.** No Mexican dried chiles exist in this kitchen and nothing in the pantry substitutes for the sweet, raisiny depth of ancho or guajillo. ⚠⚠ **The v1 cook came in near heatless — 26 g of gochujang carried about 2 g of chilli powder — and scored the highest full-family average in the project.** ✅ So mildness in the pot is now an argued position rather than an accident. **Heat goes on the table.** ⚠ **Bloom paprika in fat and get the tomatoes in quickly**: the red is **capsanthin**, a carotenoid that dry heat degrades to brown, so dry-toasting destroys the one thing it is there for.
 
