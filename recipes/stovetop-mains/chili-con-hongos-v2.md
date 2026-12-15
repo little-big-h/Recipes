@@ -118,6 +118,8 @@ section Carbon wok
 
 *⚠⚠ **AS COOKED 2026-12-15.** `totalServingSize` is **2615 g** — **3480 g gross in inner pot B, the heavier one at 865 g.** Per 100 g of finished chili that is **81.5 kcal**, and a sixth of the pot is **436 g at 355 kcal**. ⚠ **The ingredient rows sum to 2098 g, which is NOT comparable**: the ~1 L shiitake steep liquor is not a row, the beans are counted dry, and ~200 ml of bean liquid was reserved out. ⚠ **One row is still unweighed** — the crushed 🧄 garlic for the wok, carried at the planned 30 g beside the 16 g weighed into the beans. Computed locally by `tools/js`; **nothing independent confirms it.** **USDA-derived, not FoodNoms-verified.***
 
+*FoodNoms collections: **Chili con Hongos v2, low effort [15-12-26] ✴️** (the pot) and **Chili con Hongos v2 sides [15-12-26] ✴️**, both in `examples/`, written by `cli.js build` and read back to confirm they decode. ⚠⚠ **Neither has a `BuildFoodNomsRecipe` link: both were requested with `Accept: application/json` on 2026-12-15 and both returned HTTP 400** — the sparse-column rule, where rows declaring different nutrient-name sets are rejected, which v1 of this dish hits too. **The local files are the artifacts.** ⚠ The sides’ `totalServingSize` of 2250 g is an **estimate**: only the 🍠 sweet potato’s cooked mass is measured, at 1300 g, and the mushrooms and 🥦 broccoli are carried at raw weights.*
+
 ### At the table, whole batch
 
 | Component | Planned | Energy | Protein | Carb | Fibre |

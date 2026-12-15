@@ -1,0 +1,43 @@
+{
+  "name": "Chili con Hongos v2 sides [15-12-26] ✴️",
+  "servings": 6,
+  "foodnoms": {
+    "collectionType": 3,
+    "totalServingSize": 2250
+  },
+  "ingredients": [
+    {
+      "fdcId": 2003599,
+      "grams": 250,
+      "note": "king oyster, microwaved covered then wok-fried"
+    },
+    {
+      "fdcId": 169242,
+      "grams": 250,
+      "note": "fresh shiitake caps, microwaved covered then wok-fried"
+    },
+    {
+      "ref": "Broccoli",
+      "grams": 500,
+      "note": "microwaved covered with a tablespoon of water, then 2 min in the wok with popped yellow mustard seed"
+    },
+    {
+      "ref": "Sweet Potato, Japanese (satsumaimo), PEELED, raw",
+      "grams": 1653,
+      "note": "RAW peeled weight as weighed 2026-12-15 - baked to 1300 g (1885 g gross on tray B less 585 g)"
+    },
+    {
+      "fdcId": 170929,
+      "grams": 5
+    },
+    {
+      "fdcId": 171413,
+      "grams": 35,
+      "note": "25 g as weighed onto the peeled sweet potatoes, plus 10 g for the two wok runs"
+    },
+    {
+      "ref": "Soy Sauce",
+      "grams": 20
+    }
+  ]
+}
