@@ -161,6 +161,7 @@ When does a new version warrant a new file (`-v2.md`) vs editing the existing on
 | Corn, Kidney Bean & Roasted Broccoli Soup | Fusion |
 | Squash, Carrot, Cinnamon & Ginger Soup | Fusion |
 | Chili con Hongos | Fusion |
+| Chili con Hongos v2, low effort | Fusion |
 
 ---
 
@@ -235,6 +236,7 @@ When does a new version warrant a new file (`-v2.md`) vs editing the existing on
 | Chickpea & Apricot Tagine, with Millet (Anja) | v2 | cooked | 2026-12-09 | [chickpea-apricot-tagine.md](../anjas-cooking/chickpea-apricot-tagine.md) |
 | Squash, Carrot, Cinnamon & Ginger Soup | v1 | cooked | 2026-12-09 | [squash-carrot-cinnamon-ginger-soup.md](../recipes/soups/squash-carrot-cinnamon-ginger-soup.md) |
 | Chili con Hongos | v1 | cooked | 2026-12-11 | [chili-con-hongos.md](../recipes/stovetop-mains/chili-con-hongos.md) |
+| Chili con Hongos v2, low effort | v1 | planned | — | [chili-con-hongos-v2.md](../recipes/stovetop-mains/chili-con-hongos-v2.md) |
 
 ---
 
