@@ -10,7 +10,7 @@
 
 | Type | Ingredient | Planned | Est. kcal | Actual used |
 |:----:|:-----------|--------:|----------:|:------------|
-| 🟤 | 🫘 Kidney beans, dried *(go in dry)* | 400 g | 1348 | |
+| 🟤 | 🫘 Kidney beans, dried *(go in dry)* | 400 g | 1348 | **400 g** |
 | 🔵 | 🪵 Frozen shiitake stems *(60 °C steep, **strained out and removed before serving**)* | 150 g | — | |
 | 🟡 | 🧅 Onion *(diced for the wok, plus one whole in the bean pot)* | 500 g planned | 190 | **216 g whole in the beans**; diced pending |
 | 🟡 | 🧄 Garlic *(whole cloves in the bean pot, the rest crushed)* | 40 g planned | 57 | **16 g whole in the beans**; crushed pending |
