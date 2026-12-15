@@ -21,7 +21,7 @@
 | 🟠 | 🥫 Tomato paste | 60 g | 63 | **61 g** |
 | 🟢 | 🍅 Whole peeled tomatoes, canned *(hand-crushed)* | 800 g | 200 | **800 g** |
 | 🟠 | 🍃 Bay leaf *(ONE, removed before serving)* ❓ | 1 leaf | — | |
-| 🟣 | 🍶 White miso *(whisked in off the heat)* ✅ | 40 g | 76 | |
+| 🟣 | 🍶 White miso *(whisked in off the heat)* ✅ | 40 g | 76 | **40 g** |
 | 🟣 | 🧂 Salt | 4 g | 0 | |
 | 🔵 | 💧 Water *(the 60 °C steep)* | 1000 g | — | |
 | | **Pot total** | **~2.9 kg in** | **~2227** | |
