@@ -1,0 +1,28 @@
+{
+  "name": "The Spread - Build-Your-Own Salad Bowl (meal log)",
+  "ingredients": [
+    {
+      "name": "Build-Your-Own Salad Bowl (The Spread)",
+      "grams": 386.8,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 94,
+        "protein": 4.7,
+        "carbs": 11.2,
+        "sugars": 3.8,
+        "fat": 3.1,
+        "fiber": 2.8,
+        "sodium": 311,
+        "potassium": 339,
+        "calcium": 35,
+        "iron": 0.99,
+        "magnesium": 29.9,
+        "zinc": 0.48,
+        "folate": 64.8,
+        "vitaminD": 0.08,
+        "vitaminB12": 0.09
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
