@@ -33,13 +33,13 @@
 | 🟢 | 🍄 King oyster mushroom *(microwaved, then wok-fried)* | 250 g | 116 | |
 | 🟢 | 🍄‍🟫 Fresh shiitake, caps sliced *(microwaved, then wok-fried)* | 250 g | 86 | |
 | 🟢 | 🥦 Broccoli *(wok-fried with yellow mustard seed)* | 500 g | 195 | |
-| 🟢 | 🍠 Sweet potato, **unpeeled** *(slow-baked whole)* ❓ | 800 g | 1016 | |
+| 🟢 | 🍠 Sweet potato *(baked whole, **peeled at the table**)* ❓ | 800 g as bought | 882 | |
 | 🟠 | 🌼 Yellow mustard seed *(popped with the broccoli)* ✅ | 5 g | 25 | |
 | 🟣 | 🫗 Soy sauce *(on the mushrooms)* | 20 g | 11 | |
 | 🟣 | 🫒 Olive oil *(the two wok runs)* | 10 g | 88 | |
 | ⚪ | 🍋 Lime *(squeezed per plate)* | — | — | |
 | 🟢 | 🌱 Coriander *(garnish)* | — | — | |
-| | **Table total** | **~1.8 kg** | **~1567** | |
+| | **Table total** | **~1.7 kg** | **~1402** | |
 
 *Legend: 🟢 Vegetables · 🟡 Aromatics · 🟠 Spices / Pastes · 🔵 Stock · 🟤 Protein · 🟣 Seasoning · ⚪ Acid*
 
@@ -88,7 +88,7 @@ section Carbon wok
 ## Method
 
 1. **🪵 Shiitake stems — Instant Pot, Sous Vide → Chicken, 60 °C.** **1 L 💧 water, lid on and locked.** ⚠ **Drop the frozen stems in once the bath has reached temperature**, straight from the freezer. Hold **30 min**, stirring at the start and once midway. **Strain, keep the liquor, and the stems are done** — they stay woody through any cook.
-2. **🍠 Sweet potatoes — oven.** Scrub, prick all over, straight onto a bare tray. **160 °C, 90 min**, until a skewer meets no resistance at the thickest point.
+2. **🍠 Sweet potatoes — oven, baked WHOLE in their skins.** Scrub, prick all over, straight onto a bare tray. **160 °C, 90 min**, until a skewer meets no resistance at the thickest point. **The skins slip off at the table.**
 3. **🫘 Beans — Instant Pot.** Beans **straight from the packet, dry**, the strained 🪵 steep liquor, a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves**, **1 🍃 bay leaf**. **6 min high pressure, natural release.** ⚠ **Stir before sealing** — solids settle on the base and scorch.
 4. **🧅 Onion — microwave first.** Rough-chop the onion (it is going in the blender), into a covered bowl with a pinch of 🧂 salt, **microwave 8–10 min**, stirring once, until properly translucent. **Blend to a purée with all its liquor.**
 5. **Base — small STAINLESS wok.** 🫒 Oil in, then **🫛 brown mustard seed until it pops**, about 30 seconds. **🧅 Onion purée in, bhuna'd to deep gold** — fry → it catches → splash water → scrape the fond up → repeat, **about 8 min**. 🧄 Garlic the last minute only.
@@ -123,13 +123,15 @@ section Carbon wok
 | 🍄 King oyster | 250 g | 116 kcal | 7.5 g | 22.0 g | 6.3 g |
 | 🍄‍🟫 Fresh shiitake | 250 g | 86 kcal | 5.7 g | 17.0 g | 6.3 g |
 | 🥦 Broccoli | 500 g | 195 kcal | 16.6 g | 32.9 g | 13.0 g |
-| 🍠 Sweet potato, unpeeled | 800 g | 1016 kcal | 7.2 g | 265 g | 22.4 g |
+| 🍠 Sweet potato, peeled at the table | 700 g eaten | 882 kcal | 8.4 g | 221 g | 15.4 g |
 | 🌼 Yellow mustard seed + 🫗 soy + 🫒 oil | 35 g | 124 kcal | 1.2 g | 1.9 g | 0.9 g |
-| **Table total** | **1835 g** | **1536 kcal** | **34.6 g** | **337 g** | **48.9 g** |
+| **Table total** | **1735 g** | **1402 kcal** | **35.8 g** | **292 g** | **41.9 g** |
+
+*⚠⚠ **The peeled and unpeeled satsumaimo rows in `../../tools/ingredient-map.json` are NOT a clean pair, and their micronutrients should not be differenced.** Energy and carbohydrate track as you would expect — 127 against 126 kcal, 33.1 against 31.5 g — but **vitamin C reads 25 mg unpeeled against 3.6 peeled**, an 85% collapse that peeling cannot cause, since the vitamin is through the flesh rather than in the skin, and **potassium goes UP on peeling, 380 to 510**. Two rows from different sources, not one measurement taken twice. **Macros from the difference are usable; micros are not.** Flagged 2026-12-15, in the same spirit as the `baseAmount` and FNDDS-kidney-bean defects already on file.*
 
 *⚠ **Losing the dried caps took the pot’s only vitamin D with them** — 1.2 µg to zero. Dried shiitake is UV-exposed and carries it; fresh is not, in any meaningful quantity. At 1.2 µg it was never a source worth defending, but the row moves and the file should say why.*
 
-*⚠⚠ **Pot and table together come to 146 g of fibre**, which would be **the project record** — v1 held it at 133 g and the mushroom bowls at 130 g. That is **25 g a serving over six**. Worth knowing before anyone has a second plate.*
+*⚠⚠ **Pot and table together come to 139 g of fibre**, which would be **the project record** — v1 held it at 133 g and the mushroom bowls at 130 g. That is **25 g a serving over six**. Worth knowing before anyone has a second plate.*
 
 *✅ **The table components are costed separately on purpose.** Each plate takes a different combination, so folding 800 g of sweet potato into the chili collection would make a bowl of chili impossible to log on its own.*
 
@@ -150,6 +152,8 @@ section Carbon wok
 **🪵 The shiitake changed source mid-design, and it brings the 60 °C steep back with it.** The dried caps this recipe was built on **were infested with storage mites and thrown out (2026-12-15)**, leaving frozen stems and fresh caps. ⚠⚠ **Those are not interchangeable with dried, and the difference is enzymatic.** **Drying IS the enzymatic step** — the mushroom's own ribonuclease converts RNA to 5′-GMP as it dries, which is why dried shiitake is so much more savoury than fresh rather than merely more concentrated. **Dried therefore needs no hold and can go straight into a cold pot.** ⚠⚠⚠ **Frozen stems carry no such stock, and a pot climbing from cold actively destroys what little there is**: phosphomonoesterase breaks 5′-GMP down at **40–50 °C** and ribonuclease builds it at **60–70 °C**, so the climb is spent in the destructive band before pressure overshoots to ~115 °C. **Holding at 60 °C for 30 minutes is what makes the guanylate**, and it is the same method as the three-mushroom dashi. ⚠ **Two real costs.** The Instant Pot does the steep and then the beans, so the whole schedule moves back about **15 minutes**, and the stems are **strained out and discarded** — reversing the one thing the dried-cap version was best at, which was that nothing was thrown away. **They stay woody through any cook and will not blend smooth**, so there is no way to eat them. ✅ **The liquor carries the guanylate, which is the part that matters**, and observation 62's glutamate pairing is intact through the 🍅 tomatoes and the 🍶 miso. ⚠ **The 🍄‍🟫 fresh caps are for the side, not the pot** — fresh shiitake has little GMP for the same reason, so it is there for flavour and texture rather than as the umami lever.
 
 **🐛 Why the dried caps were thrown out: almost certainly MOULD MITES, and the fix is humidity rather than packaging.** ⚠⚠ **An earlier version of this note proposed cigarette beetle (*Lasioderma serricorne*) or *Dacne picta*, and both are RETRACTED on one measurement: Holger put the insects at about 0.5 mm, and both of those beetles are 2–3 mm.** At half a millimetre the realistic identification is an astigmatid storage mite — **mould mite (*Tyrophagus putrescentiae*)** or grain mite (*Acarus siro*), which run 0.3–0.7 mm, look like pale dust that moves, and have **dried mushrooms as a documented host**. ✅✅ **That inverts the remedy.** Beetles bore through packaging, so a better seal buys nothing against them; **mites are a moisture problem** — they feed on fungal growth and need the air around them above roughly 60% relative humidity. **Their presence is itself evidence the caps had taken up water.** ✅ **So the controls are: tight screw-lid containers, relative humidity held under 60%, and the fridge or freezer for dried fungi in this climate** — Singapore makes a cupboard a plausible 70%+ even with the flat climate-controlled. ⚠ **Freezing kills them but does not prevent recurrence** if the humidity stays up. ⚠⚠ **The cupboard is still worth checking, but for a different reason than the beetle theory gave**: not because something burrowed from pack to pack, but because everything in there shares the same damp air. ✅ **Throwing them out was right** — mite-contaminated food is a documented cause of allergic reaction, and washing does not undo it.
+
+**🍠 The sweet potatoes are peeled AFTER baking, not before, and that is not a detail.** Holger's call to peel them, 2026-12-15. ⚠⚠ **The skin is doing work in this method.** The whole reason for 160 °C over 90 minutes is that **beta-amylase converts starch to maltose between about 50 and 75 °C**, and the skin is what holds the moisture in while that happens. **A peeled sweet potato spends 90 minutes losing water from its entire surface and comes out dry and leathery rather than jammy** — it would give up the sweetness the slow bake was chosen for. ✅ **Baked whole and peeled at the table the skin slips off**, so the end state is identical and nothing is lost. ⚠ **If they must be peeled before cooking, change the method rather than just the step**: cut them into pieces and roast hot and short, which is a different and browner dish with less of the maltose conversion. ✅ **The fibre saving is the same either way**, since the skin is discarded in both cases.
 
 **🌶️ Paprika carries the colour and no heat, which is deliberate.** No Mexican dried chiles exist in this kitchen and nothing in the pantry substitutes for the sweet, raisiny depth of ancho or guajillo. ⚠⚠ **The v1 cook came in near heatless — 26 g of gochujang carried about 2 g of chilli powder — and scored the highest full-family average in the project.** ✅ So mildness in the pot is now an argued position rather than an accident. **Heat goes on the table.** ⚠ **Bloom paprika in fat and get the tomatoes in quickly**: the red is **capsanthin**, a carotenoid that dry heat degrades to brown, so dry-toasting destroys the one thing it is there for.
 
