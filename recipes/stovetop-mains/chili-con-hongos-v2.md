@@ -18,7 +18,7 @@
 | 🟠 | 🫛 Brown mustard seed *(popped in the oil first)* 🛒 | 10 g | 51 | **none — absent 2026-12-15** |
 | 🟠 | 🌰 Cumin seed *(toasted whole, then ground)* ✅ | 8 g | 30 | **8 g** |
 | 🟠 | 🌶️ Paprika *(bloomed in fat)* | 25 g planned | 80 | **15 g** |
-| 🟠 | 🥫 Tomato paste | 60 g | 63 | |
+| 🟠 | 🥫 Tomato paste | 60 g | 63 | **61 g** |
 | 🟢 | 🍅 Whole peeled tomatoes, canned *(hand-crushed)* | 800 g | 200 | |
 | 🟠 | 🍃 Bay leaf *(ONE, removed before serving)* ❓ | 1 leaf | — | |
 | 🟣 | 🍶 White miso *(whisked in off the heat)* ✅ | 40 g | 76 | |
