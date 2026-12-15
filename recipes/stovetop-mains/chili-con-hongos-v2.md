@@ -13,7 +13,7 @@
 | 🟤 | 🫘 Kidney beans, dried *(go in dry)* | 400 g | 1348 | |
 | 🔵 | 🪵 Frozen shiitake stems *(60 °C steep, **strained out and removed before serving**)* | 150 g | — | |
 | 🟡 | 🧅 Onion *(diced for the wok, plus one whole in the bean pot)* | 500 g planned | 190 | **216 g whole in the beans**; diced pending |
-| 🟡 | 🧄 Garlic *(2 cloves whole in the bean pot, the rest crushed)* | 40 g | 57 | |
+| 🟡 | 🧄 Garlic *(whole cloves in the bean pot, the rest crushed)* | 40 g planned | 57 | **16 g whole in the beans**; crushed pending |
 | 🟣 | 🫒 Olive oil | 15 g | 133 | |
 | 🟠 | 🫛 Brown mustard seed *(popped in the oil first)* ✅ | 10 g | 51 | |
 | 🟠 | 🌰 Cumin seed *(toasted whole, then ground)* ✅ | 8 g | 30 | |
