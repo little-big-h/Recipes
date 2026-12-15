@@ -468,6 +468,18 @@ These were UK standing stock and/or are trivially available in Singapore, but **
 - ❓ **Coriander leaf.** Cheap and everywhere in Singapore. ⚠ **Carries a family flag** — usable in solo dishes without constraint.
 - ❓ **Bay leaves.** ⚠⚠ **Note for pressure cooking specifically: bay is stronger sealed than in an open pot**, because the sealed vessel retains its 1,8-cineole instead of simmering it off. Dose below the open-pot habit, and do not add it to a sealed cook that already has another woody aromatic in it. Removed before serving, so it carries `—` in any nutrition table.
 
+### Storage — dried goods in this climate
+
+⚠⚠ **Dried shiitake was lost to MOULD MITES on 2026-12-15, and the whole stock was thrown out.** The insects were about **0.5 mm**, which identifies them as astigmatid storage mites — **mould mite (*Tyrophagus putrescentiae*)** or grain mite (*Acarus siro*), 0.3–0.7 mm, pale, looking like dust that moves. **Dried mushrooms are a documented host.**
+
+- ✅✅ **They are a MOISTURE problem, not a packaging one.** They feed on fungal growth and need the surrounding air above roughly **60% relative humidity**. **Finding them is evidence the product had taken up water.** ⚠ This is the opposite of the beetle case, where the insect bores through packaging and a better seal buys nothing.
+- ✅ **Controls: tight screw-lid containers, relative humidity under 60%, and the fridge or freezer for dried fungi.** Singapore makes a kitchen cupboard a plausible 70%+ even with the flat climate-controlled.
+- ⚠ **Freezing kills them; it does not stop them coming back** while the humidity stays up.
+- ⚠⚠ **Everything in the same cupboard shares the same damp air**, so a find in one packet is a reason to open the others — not because anything travelled, but because the conditions are common to all of them.
+- ✅ **Discarding is correct.** Mite-contaminated food is a documented cause of allergic reaction and washing does not undo it.
+
+---
+
 ### Spices and pastes
 
 - 🛒 **Horseradish, prepared — absent, flagged 2026-11-26.** Wanted as a **table condiment for beetroot soup**, which is the borscht pairing Holger grew up with. Costed against USDA `173472`: per 100 g **48 kcal, 1.18 g protein, 0.69 g fat, 11.29 g carbohydrate, 3.3 g fibre**, 85.1% water. At a 25 g dose that is **12 kcal**, so it is nutritionally free and bought purely for the pungency. ⚠ **Fresh root is hard to find in Singapore; jarred prepared horseradish is the realistic buy** and the vinegar in it stabilises the pungency, which is an advantage here. ✅ **Most "wasabi" sold here is horseradish, mustard and colouring**, so a tube is the same allyl isothiocyanate under another name and is available everywhere. Food definition: `examples/food-definitions/Horseradish, prepared.foodnoms`. Method and the form-it-cold rule: `TECHNIQUES.md` and the beetroot soup recipe, step 11.
