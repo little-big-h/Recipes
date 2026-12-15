@@ -33,13 +33,13 @@
 | 🟢 | 🍄 King oyster mushroom *(microwaved, then wok-fried)* | 250 g | 116 | |
 | 🟢 | 🍄‍🟫 Fresh shiitake, caps sliced *(microwaved, then wok-fried)* | 250 g | 86 | |
 | 🟢 | 🥦 Broccoli *(wok-fried with yellow mustard seed)* | 500 g | 195 | |
-| 🟢 | 🍠 Sweet potato *(baked whole, **peeled at the table**)* ❓ | 800 g as bought | 882 | |
+| 🟢 | 🍠 Sweet potato *(**peeled**, oiled, baked)* ❓ | 800 g as bought | 882 | |
 | 🟠 | 🌼 Yellow mustard seed *(popped with the broccoli)* ✅ | 5 g | 25 | |
 | 🟣 | 🫗 Soy sauce *(on the mushrooms)* | 20 g | 11 | |
-| 🟣 | 🫒 Olive oil *(the two wok runs)* | 10 g | 88 | |
+| 🟣 | 🫒 Olive oil *(8 g sprayed on the 🍠, 10 g for the two wok runs)* | 18 g | 159 | |
 | ⚪ | 🍋 Lime *(squeezed per plate)* | — | — | |
 | 🟢 | 🌱 Coriander *(garnish)* | — | — | |
-| | **Table total** | **~1.7 kg** | **~1402** | |
+| | **Table total** | **~1.7 kg** | **~1473** | |
 
 *Legend: 🟢 Vegetables · 🟡 Aromatics · 🟠 Spices / Pastes · 🔵 Stock · 🟤 Protein · 🟣 Seasoning · ⚪ Acid*
 
@@ -65,7 +65,8 @@ section Microwave
     Stand uncovered :microwave-stand-uncovered, 2:03, 2m
     Steam broccoli :microwave-steam-broccoli, 2:13, 4m
 section Oven
-    Slow-bake sweet potatoes 160 C :oven-slow-bake-sweet-potatoes, 0:51, 90m
+    Bake sweet potatoes 160 C :oven-bake-sweet-potatoes-160, 0:51, 75m
+    Finish hot 220 C :oven-finish-hot-220, 2:06, 15m
     Sweet potatoes out :milestone, sync-sweet-potatoes-out, 2:21, 0m
 section Instant Pot
     Heat bath to 60 C :instant-pot-heat-bath, 0:00, 10m
@@ -88,7 +89,7 @@ section Carbon wok
 ## Method
 
 1. **🪵 Shiitake stems — Instant Pot, Sous Vide → Chicken, 60 °C.** **1 L 💧 water, lid on and locked.** ⚠ **Drop the frozen stems in once the bath has reached temperature**, straight from the freezer. Hold **30 min**, stirring at the start and once midway. **Strain, keep the liquor, and the stems are done** — they stay woody through any cook.
-2. **🍠 Sweet potatoes — oven, baked WHOLE in their skins.** Scrub, prick all over, straight onto a bare tray. **160 °C, 90 min**, until a skewer meets no resistance at the thickest point. **The skins slip off at the table.**
+2. **🍠 Sweet potatoes — oven, peeled and oiled.** **Spray with ~8 g of 🫒 oil**, dosed by weighing the bottle before and after. Straight onto a bare tray. **160 °C for 75 min, then 220 °C for the last 10–15 min** for colour.
 3. **🫘 Beans — Instant Pot.** Beans **straight from the packet, dry**, the strained 🪵 steep liquor, a **whole peeled 🧅 onion**, **2 whole 🧄 garlic cloves**, **1 🍃 bay leaf**. **6 min high pressure, natural release.** ⚠ **Stir before sealing** — solids settle on the base and scorch.
 4. **🧅 Onion — microwave first.** Rough-chop the onion (it is going in the blender), into a covered bowl with a pinch of 🧂 salt, **microwave 8–10 min**, stirring once, until properly translucent. **Blend to a purée with all its liquor.**
 5. **Base — small STAINLESS wok.** 🫒 Oil in, then **🫛 brown mustard seed until it pops**, about 30 seconds. **🧅 Onion purée in, bhuna'd to deep gold** — fry → it catches → splash water → scrape the fond up → repeat, **about 8 min**. 🧄 Garlic the last minute only.
@@ -125,7 +126,7 @@ section Carbon wok
 | 🥦 Broccoli | 500 g | 195 kcal | 16.6 g | 32.9 g | 13.0 g |
 | 🍠 Sweet potato, peeled at the table | 700 g eaten | 882 kcal | 8.4 g | 221 g | 15.4 g |
 | 🌼 Yellow mustard seed + 🫗 soy + 🫒 oil | 35 g | 124 kcal | 1.2 g | 1.9 g | 0.9 g |
-| **Table total** | **1735 g** | **1402 kcal** | **35.8 g** | **292 g** | **41.9 g** |
+| **Table total** | **1743 g** | **1473 kcal** | **35.8 g** | **292 g** | **41.9 g** |
 
 *⚠⚠ **The peeled and unpeeled satsumaimo rows in `../../tools/ingredient-map.json` are NOT a clean pair, and their micronutrients should not be differenced.** Energy and carbohydrate track as you would expect — 127 against 126 kcal, 33.1 against 31.5 g — but **vitamin C reads 25 mg unpeeled against 3.6 peeled**, an 85% collapse that peeling cannot cause, since the vitamin is through the flesh rather than in the skin, and **potassium goes UP on peeling, 380 to 510**. Two rows from different sources, not one measurement taken twice. **Macros from the difference are usable; micros are not.** Flagged 2026-12-15, in the same spirit as the `baseAmount` and FNDDS-kidney-bean defects already on file.*
 
@@ -153,7 +154,7 @@ section Carbon wok
 
 **🐛 Why the dried caps were thrown out: almost certainly MOULD MITES, and the fix is humidity rather than packaging.** ⚠⚠ **An earlier version of this note proposed cigarette beetle (*Lasioderma serricorne*) or *Dacne picta*, and both are RETRACTED on one measurement: Holger put the insects at about 0.5 mm, and both of those beetles are 2–3 mm.** At half a millimetre the realistic identification is an astigmatid storage mite — **mould mite (*Tyrophagus putrescentiae*)** or grain mite (*Acarus siro*), which run 0.3–0.7 mm, look like pale dust that moves, and have **dried mushrooms as a documented host**. ✅✅ **That inverts the remedy.** Beetles bore through packaging, so a better seal buys nothing against them; **mites are a moisture problem** — they feed on fungal growth and need the air around them above roughly 60% relative humidity. **Their presence is itself evidence the caps had taken up water.** ✅ **So the controls are: tight screw-lid containers, relative humidity held under 60%, and the fridge or freezer for dried fungi in this climate** — Singapore makes a cupboard a plausible 70%+ even with the flat climate-controlled. ⚠ **Freezing kills them but does not prevent recurrence** if the humidity stays up. ⚠⚠ **The cupboard is still worth checking, but for a different reason than the beetle theory gave**: not because something burrowed from pack to pack, but because everything in there shares the same damp air. ✅ **Throwing them out was right** — mite-contaminated food is a documented cause of allergic reaction, and washing does not undo it.
 
-**🍠 The sweet potatoes are peeled AFTER baking, not before, and that is not a detail.** Holger's call to peel them, 2026-12-15. ⚠⚠ **The skin is doing work in this method.** The whole reason for 160 °C over 90 minutes is that **beta-amylase converts starch to maltose between about 50 and 75 °C**, and the skin is what holds the moisture in while that happens. **A peeled sweet potato spends 90 minutes losing water from its entire surface and comes out dry and leathery rather than jammy** — it would give up the sweetness the slow bake was chosen for. ✅ **Baked whole and peeled at the table the skin slips off**, so the end state is identical and nothing is lost. ⚠ **If they must be peeled before cooking, change the method rather than just the step**: cut them into pieces and roast hot and short, which is a different and browner dish with less of the maltose conversion. ✅ **The fibre saving is the same either way**, since the skin is discarded in both cases.
+**🍠 Peeled, so the bake changes shape: oiled, and finished hot.** ⚠ **The peeling happened before this file caught up**, so the skin is no longer available to hold the moisture in. ✅ **Oiling is the right response, and the mechanism is worth stating correctly**: a thin oil film does slow evaporation a little, but **its larger contribution is heat transfer** — it lets the surface reach browning temperature and form a crust, and **the crust is the actual moisture barrier.** The oil buys the barrier rather than being one. ⚠⚠ **Which is why 160 °C alone will not deliver the browning.** A moist surface sits near 140–150 °C at best in a 160 °C oven, and caramelising the maltose the slow bake is making needs more than that. **So: 160 °C for 75 minutes for the beta-amylase, then 220 °C for the last 10–15 for colour.** ✅ **That two-stage shape is the project's own**, recorded against fennel: *"For deeper colour give it 220 °C for the last 5–10 min rather than running hot throughout, which chars the edges before the core softens."* ✅ **Dose is ~1 g of oil per 100 g**, the figure the roasting row uses, so **8 g on 800 g** — sprayed and weighed before and after on the 0.1 g scale, which is this kitchen's method and qualifies for uncertainty tier 0. ⚠ **Expect a bigger loss than a skin-on bake would have given**, and weigh them out if you want the first peeled figure on file; the roasting row covers skin-on roots only.
 
 **🌶️ Paprika carries the colour and no heat, which is deliberate.** No Mexican dried chiles exist in this kitchen and nothing in the pantry substitutes for the sweet, raisiny depth of ancho or guajillo. ⚠⚠ **The v1 cook came in near heatless — 26 g of gochujang carried about 2 g of chilli powder — and scored the highest full-family average in the project.** ✅ So mildness in the pot is now an argued position rather than an accident. **Heat goes on the table.** ⚠ **Bloom paprika in fat and get the tomatoes in quickly**: the red is **capsanthin**, a carotenoid that dry heat degrades to brown, so dry-toasting destroys the one thing it is there for.
 
