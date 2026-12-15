@@ -461,8 +461,14 @@ of the cook on dense items and these times assume it is taken.
 which leaches minerals and softens the surface. The water left on washed vegetables plus a
 splash is enough; the lid retains the steam that this produces.
 
-⚠ **Mushrooms are deliberately absent.** Microwaving releases their water and the result is
-grey and rubbery. They require dry heat — see the shiitake entry.
+⚠ **Mushrooms are absent FROM THIS TABLE, which is the microwave as the ONLY cooking.** On its
+own it releases their water and leaves them grey and rubbery, with no stage that browns them.
+⚠⚠ **This does NOT mean mushrooms are never microwaved, and read on its own the old wording
+said exactly that.** As **phase 1 of two** the microwave is the right tool: it does the water,
+the pan or oven then does nothing but brown, and the pre-dry is what lets the cook start at
+the browning phase. **Covered, then a 1–2 minute uncovered stand, then drain and keep the
+liquid.** See the slice entry above and the two-phase model. Corrected 2026-12-15, after the
+two passages were found to contradict each other.
 
 ⚠ **Chrysanthemum greens (茼蒿 / tong ho) do not need this step for a hotpot.** They wilt in
 20–30 s in simmering broth, so put them in raw at the end. The row is there for the wok and
