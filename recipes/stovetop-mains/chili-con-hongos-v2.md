@@ -187,4 +187,14 @@ section Carbon wok
 
 ## Cook log
 
-*Not yet cooked.*
+**Cooked 2026-12-15.** Every ingredient weighed except the crushed 🧄 garlic for the wok.
+
+**Ratings so far — Anja 8.5, Julina 9.2, Holger 8.7.** ⚠ **Lara and Jannes have not rated**, so there is no family average yet.
+
+✅✅ **Like-for-like against v1 on the three who have rated both: 9.07 → 8.80, down 0.27.** ⚠⚠ **Almost all of it is Anja, down a full point from 9.5 to 8.5**; Julina rose 0.2 and Holger was identical. ⚠ Her v1 9.5 was an **adjusted plate**, scored after salt and lime, which softens the gap slightly.
+
+⚠⚠ **What this pot lost between versions is large, and it is not the technique.** Gone: **450 g of charred and peeled red pepper**, **696 g of king oyster** (both now sides), **gochugaru down to 15 g of paprika**, **the brown mustard entirely**, and **oil down to 2 g in the whole bhuna**. What is left in the pot is beans, tomatoes, onion and the steep liquor. ✅ **The onion bhuna, the paste bhuna and the 🍶 miso survived and the 60 °C steep came back**, so the depth held — what went is the **sweetness, smoke and body** the peppers and mushrooms were supplying.
+
+⚠ **Too many changes at once to attribute the drop.** **If there is a v3, the charred peppers are the cheapest thing to put back** — about 8 minutes of hands-on, and the largest deletion by mass.
+
+**Departures from plan, all weighed:** onion **721 g** against 500 · paprika **15 g** against 25 · oil **2 g** against 15 · **no brown mustard** · salt **7 g** against 4 · **5 g potato starch** added · sweet potato **1653 g** against 800.
