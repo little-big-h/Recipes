@@ -6,8 +6,8 @@ description: Add FoodNoms nutrition to a logged Plate & Shoot meal. Reads the me
 # FoodNoms nutrition for a logged meal
 
 Plate & Shoot logs each meal as an Outlook calendar event: the **subject** is the dish,
-the **body** is a markdown breakdown (before/after/consumed grams + ingredients), and a
-weighed **photo** is attached. This skill turns that into a `.foodnoms` file FoodNoms can
+the **body** is a markdown breakdown (the weights + free-text notes, in one of the two
+layouts under "Body formats" below), and a weighed **photo** is attached. This skill turns that into a `.foodnoms` file FoodNoms can
 import, and attaches the file back onto the same event so the iOS app can offer "Open in
 FoodNoms".
 
@@ -83,13 +83,48 @@ enc() { jq -rn --arg x "$1" '$x|@uri'; }   # URL-encode an id for the path
   > **Food** calendar's own event list found all of them. Every event in that calendar is a
   > meal by construction, so ordering by `start/dateTime desc` there is exactly "most
   > recently eaten first" — no further filter needed.
-  A food-log event is additionally identified by its body containing the weight signature
-  **`- Consumed ::`** (Plate & Shoot's notes format) — kept as a second guard even within
-  the Food calendar, since a handful of old untagged entries (e.g. bare "Cheese", "Olives"
-  reminders from 2018) live there too without it.
-  **Skip any event whose `Consumed ::` gram figure is `0` (or `0.0`)** — before equals
-  after, so nothing was actually eaten; there is no nutrition to attach. Report it as
-  skipped ("0 g consumed"), not as an error.
+  A food-log event is additionally identified by its body containing a **weight
+  signature** — **`- Consumed ::`** or **`- Food weight:`** (see "Body formats" below) —
+  kept as a second guard even within the Food calendar, since a handful of old untagged
+  entries (e.g. bare "Cheese", "Olives" reminders from 2018) live there too without it.
+  **Skip any event whose consumed figure is `0` (or `0.0`)** — nothing was actually
+  eaten; there is no nutrition to attach. Report it as skipped ("0 g consumed"), not as
+  an error.
+
+#### Body formats
+
+Plate & Shoot has written two layouts. Both are food logs; each yields one **consumed
+figure**, which is the `grams` of the entry in step 4.
+
+- **Before/after (through 2026-12-15):**
+  ```
+  - Before :: 758.9 g
+  - After :: 196.0 g
+  - Consumed :: 562.9 g
+
+  <free-text ingredient lines>
+  ```
+  Consumed figure = the **`Consumed ::`** value.
+- **Data/Notes (from 2026-12-15):**
+  ```
+  ## Data
+  - Vessel weight: 64.8 g
+  - Total weight: 90.8 g
+  - Food weight: 26.0 g
+  - Locality: <place, may be empty>
+
+  ## Notes
+  <free text, may be empty>
+  ```
+  Consumed figure = the **`Food weight:`** value (total − vessel), adopted on Holger's
+  instruction 2026-12-16. This layout has no after-weight, so the whole weighed portion
+  is taken as eaten. The description of the dish is whatever sits under `## Notes`;
+  `Locality` names where it was eaten and helps identify a vendor.
+
+The subject may be a placeholder (`Unnamed Dish`, `An unnamed Dish`) and `## Notes` may be
+empty; the dish is then identified from the photo alone. **If neither the subject, the
+notes nor the photo identifies what was eaten, stop for that event and report it** —
+there is nothing to estimate from.
 
 ### 2. List the event's attachments (idempotency check)
 
@@ -109,9 +144,9 @@ graph GET "https://graph.microsoft.com/v1.0/me/events/$(enc "$EV")/attachments?\
   graph GET "https://graph.microsoft.com/v1.0/me/events/$(enc "$EV")/attachments/$(enc "$IMG_ID")" \
     | jq -r '.body.contentBytes' | base64 -d > /tmp/meal.jpg
   ```
-- Read the event `subject` (the dish name) and `body` (the markdown breakdown: before/after/
-  consumed grams and the ingredient lines). The photo's EXIF UserComment also carries
-  `before_g`/`after_g`/`consumed_g`.
+- Read the event `subject` (the dish name) and `body` (the weights and the notes, per
+  "Body formats" in step 1). On before/after events the photo's EXIF UserComment also
+  carries `before_g`/`after_g`/`consumed_g`.
 - Capture the event's **`start.dateTime`** as `START` (it is in the sweep's `$select`; for
   the id path, `graph GET ".../events/$(enc "$EV")?\$select=start"`). Step 5 encodes it into
   the file name so the "Log to FoodNoms" Shortcut can log at the meal's real time — the
@@ -201,7 +236,8 @@ attached, and the file name. On the sweep, summarize counts.
 
 - **Never overwrite / duplicate.** If a `.foodnoms` already exists, stop — the idempotency
   check in step 2 is the whole safety model.
-- **Only food-log events.** Require the `- Consumed ::` signature before touching anything;
+- **Only food-log events.** Require a weight signature (`- Consumed ::` or `- Food weight:`)
+  before touching anything;
   never attach to an unrelated event.
 - **Absolute Graph URLs only**, ids URL-encoded, `body` a real object — see the contract.
 - **Never print or log `GRAPH_PROXY_URL` or `GRAPH_PROXY_KEY`**; they are the credentials.
