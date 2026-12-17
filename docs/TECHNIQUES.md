@@ -807,7 +807,7 @@ Temperature and time are both adjustable on the Control Dial. Automatic Keep War
 
 **Method, ignoring the manual's bagged-food flow:** kombu and cold water straight into the inner pot, no bag, 15–25 g kombu per litre. Lid on and locked. Chicken, 60 minutes. The preheat gives a cold steep and the program then holds the extraction sweet spot for an hour — better than either the cold brew or the hot-extraction method, because there is no window to miss. Skip the "wait for Hot, then add the pouch" step entirely.
 
-⚠⚠ **Frozen shiitake stems go in AFTER the bath reaches temperature, never at the start.** Freezing ruptures the cells but **does not kill the enzymes**, so the GMP temperature shape above still applies: fast through **40–50 °C** where phosphomonoesterase destroys 5′-GMP, then hold **60–70 °C** where ribonuclease makes it. **This machine's slow preheat is the problem** — stems added cold would sit in the destruction band for the whole ramp-up, losing guanylate on the way to making it. The kombu does not care, because glutamate extraction is not enzymatic.
+⚠⚠ **Frozen shiitake stems go in AFTER the bath reaches temperature, never at the start.** Freezing ruptures the cells but **does not kill the enzymes**, so the GMP temperature shape above still applies: fast through **40–50 °C** where phosphomonoesterase destroys 5′-GMP, then hold **60–70 °C** where ribonuclease makes it. **This machine's slow preheat is the problem** — stems added cold would sit in the destruction band for the whole ramp-up, losing guanylate on the way to making it. The kombu does not care, because glutamate extraction is not enzymatic. ✅ **The temperature-set kettle removes the ramp altogether** — pre-warm the inner pot, then fill with water already at the setpoint, and the hold starts the moment the food goes in. See **Temperature-set kettle** below.
 
 **So the sequence is:** kombu + cold water → 60 °C for 60 min → **pull the kombu** → **frozen stems straight in, no thawing**, into water already at 60 °C → another 30 min → then Sauté to bring the stock up. Dropping them in frozen matters: thawing on a board loses the liquid carrying what the ice crystals released. Strain properly at the end, since stems are woody.
 
@@ -833,6 +833,29 @@ Detailed times in `Nussinow_Cooking_Times.md`. Quick reference:
 
 - **Pot-in-pot**: sealed inner vessel, separate liquid → cooks *slower* than direct submersion (extra thermal mass, no convective mixing), so add time rather than reusing a direct-submersion figure. ⚠ **Correction (2026-08): this is Holger's default, not an unused method** — "I always do pot in pot." It is what makes milk-based grain cooking possible at all, since milk and grain starch scorch on a directly-heated base. ⚠ **Don't fill the inner vessel past the ½ line for anything porridge-like** — the manual lists oatmeal among foods that foam and can clog the steam-release pipe. Pot-in-pot largely sidesteps this, but the fill limit still applies, and natural release rather than quick release is doubly right here.
 - **Basket-in-pot**: perforated basket sitting in the main cooking liquid → effectively **direct submersion**. Beans cook at the same rate as if loose. This is what we use for two-stage corn+bean cooks.
+
+---
+
+## Temperature-set kettle
+
+**A kettle with a numeric setpoint in 5 °C increments.** Recorded 2026-12-17, when Holger noted it is already in regular use — dissolving miso, and the first logged use alongside the Instant Pot, a 60 °C shiitake hold for a leftovers soup.
+
+✅✅ **What it changes: a below-boiling hold can START at temperature instead of ramping to it.** The Instant Pot's Sous Vide preheat is slow and has no setpoint below the program's own, so anything added cold climbs through every band on the way up. Fill the vessel with water already at the setpoint and there is no climb — the hold begins the moment the food goes in. Every enzymatic window in this file is a window the ramp used to cross.
+
+**The setpoints this file already has a use for:**
+
+| °C | What it is for |
+|:--|:--|
+| **55–60** | Dissolving miso into a slurry — the aroma volatiles are untouched at this temperature (see Miso below) |
+| **60** | Kombu dashi extraction |
+| **60–70**, use **65** | Shiitake guanylate window — ribonuclease makes 5′-GMP here; 65 sits clear of the 40–50 °C band where phosphomonoesterase destroys it |
+| **75** | Starch-to-maltose conversion in sweet potato (beta-amylase denatures above about 80 °C) |
+
+✅ **Pre-warm the receiving vessel first.** A cold inner pot pulls the fill down measurably: 1 L at 60 °C poured into inner pot B (865 g stainless, ambient 28 °C, c ≈ 0.50 J/g·K) settles at **57.0 °C** — the bottom edge of the guanylate window, reached from below. A boiling-water rinse first, poured out before the real fill, puts the steel above target instead: from 85 °C the same litre settles at **62.3 °C**. **The rinse is worth about 3 °C, and it lands above the setpoint rather than under it.** ⚠ Figures cover the inner pot alone; the base and element add mass the water does not directly contact, so treat 3 °C as the floor of the correction.
+
+⚠ **The kettle's 5 °C grid does not cover everything** — 82–87.8 °C for a milk reduction has no kettle equivalent, and that band still needs Slow Cook Low.
+
+**The logged sequence (2026-12-17, worked):** a little 100 °C water into the inner pot to warm the steel → Sous Vide set → mushrooms in → topped up with kettle water at the setpoint. ⚠ 60 °C was used rather than 65; 60 is inside the making window, so the hold worked, but it is the window's bottom edge and 65 is the better setting.
 
 ---
 
@@ -1177,6 +1200,8 @@ because cooked miso develops a deeper, less aromatic character those dishes want
 | **Miso's aroma is the point** — clear dashi soup, a dressing, anything where you would notice it smelling of miso | **Whisk in off heat, as the final seasoning step.** The original rule, and here it is right. |
 | **Miso is a glutamate source** in a blended or strongly flavoured pot | **Timing barely matters.** The 30 g of brown miso in the Cheesy Roasted Cauliflower Soup was doing savoury work in a 3.7 kg blended pot already carrying dashi and nooch; boiling it would have cost almost nothing the dish was using. |
 | **Hot dry pan** — glazing shiitake or vegetables | ⚠ **"Off heat" is not achievable and not the issue** — the pan is far above boiling and the volatiles are gone regardless. **The real rule here is do not scorch it**: miso's sugars and amino acids brown fast on a hot dry surface and then go bitter. Loosen it with a spoon of water so it coats rather than catches, and give it the last two or three minutes only. |
+✅ **Make the slurry with kettle water at 55–60 °C.** Whisking in off heat still needs the miso to disperse first, and a measured 55–60 °C dissolves it while staying well below the temperatures that carry HEMF off. This is Holger's existing practice; see **Temperature-set kettle** above.
+
 - **White miso (shiro)**: mild, sweet, ~6% salt by weight
 - **Red miso (aka)**: assertive, fermented-forward, ~13% salt by weight
 - **Substitution ratio**: 30g white ≈ 18g red (matches both salt and flavour intensity)
