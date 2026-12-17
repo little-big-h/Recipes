@@ -1,0 +1,9 @@
+{
+  "name": "Fried egg (Anja summer rolls) [17-12-26] ✴️",
+  "foodnoms": { "collectionType": 3, "totalServingSize": 175 },
+  "ingredients": [
+    { "fdcId": 171287, "grams": 201, "note": "shelled weight as weighed 2026-12-17 - pinned by fdcId, not the map ref, because the map entry omits vitamin D, B12, riboflavin and selenium" },
+    { "ref": "Soy Sauce", "grams": 5, "note": "seasoning in the pan" },
+    { "ref": "Oil (Avocado)", "grams": 2, "note": "frying oil, fully absorbed" }
+  ]
+}
