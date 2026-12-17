@@ -4212,6 +4212,22 @@
   "secondary": "label-17g-scaled",
   "source": "label"
  },
+ "local:7F2A75C7-1412-B77C-7121-0AC967957D52": {
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Atom",
+  "foodID": "local:7F2A75C7-1412-B77C-7121-0AC967957D52",
+  "name": "Chocolate Baumkuchen (Atom, チョコバウム)",
+  "per100": {
+   "calories": 415,
+   "carbs": 49.9,
+   "fat": 21.4,
+   "protein": 5.8,
+   "sodium": 120
+  },
+  "secondary": null,
+  "source": "label"
+ },
  "local:7F5C1A38-4E62-49D7-B83F-0A2E6C4B9D51": {
   "baseAmount": 100,
   "baseUnit": "gram",
