@@ -5421,6 +5421,27 @@
   "secondary": "label+est-micros",
   "source": "label"
  },
+ "local:EB5DD109-96BF-3AF9-A866-B65EB924B515": {
+  "barcode": "4892347006892",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Quaker",
+  "foodID": "local:EB5DD109-96BF-3AF9-A866-B65EB924B515",
+  "name": "Instant Nourishing Oatmeal, Wolfberry & White Fungus 杞子银耳味 (Quaker)",
+  "per100": {
+   "calories": 383,
+   "carbs": 66.5,
+   "fat": 8.1,
+   "fatSaturated": 1.9,
+   "fatTrans": 0,
+   "fiber": 7.1,
+   "protein": 11,
+   "sodium": 75,
+   "sugars": 24
+  },
+  "secondary": null,
+  "source": "label"
+ },
  "local:EE24CBCF-4FAC-4898-AE05-A67B6710617F": {
   "baseAmount": 100,
   "baseUnit": "gram",
