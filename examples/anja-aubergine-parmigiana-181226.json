@@ -1,5 +1,5 @@
 {
-  "name": "Aubergine in Tomato (Anja) [18-12-26] ✴️",
+  "name": "Aubergine Parmigiana (Anja) [18-12-26] ✴️",
   "servings": 5,
   "foodnoms": {
     "collectionType": 3
@@ -11,9 +11,9 @@
       "note": "aubergine, as weighed 2026-12-18"
     },
     {
-      "fdcId": 170051,
+      "ref": "Cirio Canned Tomatoes",
       "grams": 2000,
-      "note": "whole canned tomatoes, 5 x 400 g tins, juice included"
+      "note": "whole canned tomatoes, 5 x 400 g Cirio tins, juice included - Holger confirmed the pantry tins 2026-12-18"
     },
     {
       "fdcId": 169230,
