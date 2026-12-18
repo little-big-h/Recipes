@@ -6,5 +6,6 @@ Family ratings are tracked centrally in [`../docs/RATINGS.md`](../docs/RATINGS.m
 
 ## Dishes
 
+- [Aubergine Parmigiana — v2](aubergine-parmigiana-v2.md) — 2026-12-18
 - [Aubergine Parmigiana](aubergine-parmigiana.md) — 2026-06-20
 - [Vegetable & Potato Soup](vegetable-potato-soup.md) — 2026-06-15

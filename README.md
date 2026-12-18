@@ -4,16 +4,16 @@
 
 *The 10 most recently created dishes (recipes + Anja's cooks), newest first. Kept current on every new dish (see `CLAUDE.md`).*
 
-1. **[Chili con Hongos — v2, low effort](recipes/stovetop-mains/chili-con-hongos-v2.md)** — 2026-12-15
-2. **[Squash, Carrot, Cinnamon & Ginger Soup](recipes/soups/squash-carrot-cinnamon-ginger-soup.md)** — 2026-12-08
-3. **[Corn, Kidney Bean & Roasted Broccoli Soup](recipes/soups/corn-kidney-bean-roasted-broccoli-soup.md)** — 2026-12-08
-4. **[Chili con Hongos](recipes/stovetop-mains/chili-con-hongos.md)** — 2026-12-07
-5. **[Cauliflower Sauce (Anja)](anjas-cooking/cauliflower-sauce.md)** — 2026-12-01
-6. **[Vegetable Lasagna (Anja)](anjas-cooking/vegetable-lasagna.md)** — 2026-11-23
-7. **[Buckwheat & Mushroom Patties](recipes/stovetop-mains/buckwheat-mushroom-patties.md)** — 2026-11-22
-8. **[Chickpea & Apricot Tagine, with Millet (Anja)](anjas-cooking/chickpea-apricot-tagine.md)** — 2026-11-19
-9. **[Beetroot & Coconut Soup with Roasted Purple Sweet Potato](recipes/soups/beetroot-coconut-soup-purple-sweet-potato.md)** — 2026-11-17
-10. **[Masala-Zwiebelkuchen — v2](recipes/oven-mains/masala-zwiebelkuchen.md)** — 2026-11-14
+1. **[Aubergine Parmigiana — v2 (Anja)](anjas-cooking/aubergine-parmigiana-v2.md)** — 2026-12-18
+2. **[Chili con Hongos — v2, low effort](recipes/stovetop-mains/chili-con-hongos-v2.md)** — 2026-12-15
+3. **[Squash, Carrot, Cinnamon & Ginger Soup](recipes/soups/squash-carrot-cinnamon-ginger-soup.md)** — 2026-12-08
+4. **[Corn, Kidney Bean & Roasted Broccoli Soup](recipes/soups/corn-kidney-bean-roasted-broccoli-soup.md)** — 2026-12-08
+5. **[Chili con Hongos](recipes/stovetop-mains/chili-con-hongos.md)** — 2026-12-07
+6. **[Cauliflower Sauce (Anja)](anjas-cooking/cauliflower-sauce.md)** — 2026-12-01
+7. **[Vegetable Lasagna (Anja)](anjas-cooking/vegetable-lasagna.md)** — 2026-11-23
+8. **[Buckwheat & Mushroom Patties](recipes/stovetop-mains/buckwheat-mushroom-patties.md)** — 2026-11-22
+9. **[Chickpea & Apricot Tagine, with Millet (Anja)](anjas-cooking/chickpea-apricot-tagine.md)** — 2026-11-19
+10. **[Beetroot & Coconut Soup with Roasted Purple Sweet Potato](recipes/soups/beetroot-coconut-soup-purple-sweet-potato.md)** — 2026-11-17
 
 ---
 
