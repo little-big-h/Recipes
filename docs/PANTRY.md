@@ -340,6 +340,15 @@ Short by design — this is only what there's actual evidence for.
 
 ---
 
+### Tinned tomatoes
+
+- ✅ **Peeled plum tomatoes (pelati) — Cirio** (400 g tin, **drained weight 250 g**, barcode `8000320010026`, produced in Italy by Conserve Italia Soc. Coop. Agricola, San Lazzaro di Savena (BO); imported by Sangla Foods SDN BHD, Shah Alam and Diamond Exports Pte Ltd, 5 Buroh Lane, Singapore. Label photographed 2026-12-18). Ingredients: **peeled plum tomatoes, tomato juice, acidity regulator: citric acid.** **Vegan.** Per 100 g: **27 kcal (112 kJ), 1.1 g protein, 0.2 g fat (0.1 saturated), 4.2 g carbohydrate (3.8 g sugars), 1.1 g fibre, salt 0.02 g (= 8 mg sodium).** **Whole 400 g tin: 108 kcal.**
+  - ⚠⚠ **The map’s pre-existing `Cirio Canned Tomatoes` entry is NOT this product, and the gap is large.** It carries **145 mg sodium per 100 g against this label’s 8** — eighteen times — alongside 25 kcal, 5.70 g carbohydrate and 1.48 g fibre against 27, 4.2 and 1.1. It declares `source: null`, so where its figures came from was never recorded. ✅ **It is left in place** because `../anjas-cooking/aubergine-parmigiana.md` and `../anjas-cooking/zucchini-curry.md` both reference it, and re-valuing it would silently rewrite two cooks already on record. **New work uses the label entry below.**
+  - ✅ **Map entry `local:97A0A009-…`, `source: label+usda-micros`.** The EU 1+8 panel declares no micronutrients, so **potassium, calcium, iron, magnesium, zinc, folate, vitamin C and the rest are taken UNSCALED from USDA `170138`** (tomatoes, canned, packed in tomato juice, no salt added — the closest generic, and its 10 mg sodium matches this tin’s 8). Recorded in `secondary` as `usda-170138-micros-unscaled-thiamin-excluded`.
+  - ⚠⚠ **Thiamin is deliberately excluded from the borrowed block, because the USDA record is wrong about it.** `170138` and its salted twin `170051` both declare **0.575 mg per 100 g**, where canned stewed tomato (`170052`) gives **0.046**, record `170457` gives **0.037** and raw tomato is **0.037**. That is a decimal error of roughly 12×. Borrowing it would have put **11.5 mg of thiamin into a 2 kg pot** — found while costing Anja’s parmigiana on 2026-12-18. ⚠ The consequence is that any dish using this entry has a **thiamin floor**, missing the tomato’s real contribution of about 0.05 mg per 100 g.
+  - ⚠ **The panel’s energy does not close under either factor set.** 1.1×4 + 4.2×4 + 0.2×9 = **23.0 kcal** against 27 declared, or **25.2** counting fibre at 2 kcal/g; the kJ line gives **106.3** against 112. About **7% high on energy.** Within the latitude a declared *typical value* is allowed, and worth noting because most labels in this file close exactly.
+  - ⚠ **Drained weight is 250 g of 400 g**, so whole-tin contents are 62.5% tomato and 37.5% juice. The panel is per 100 g **as packed**, so costing a whole-tin weight against it is correct; costing a *drained* weight against it is not.
+
 ## ❓ Not confirmed — flag before relying on
 
 These were UK standing stock and/or are trivially available in Singapore, but **nobody has confirmed they're in this kitchen.** Treat every one as a question until it's been answered.
