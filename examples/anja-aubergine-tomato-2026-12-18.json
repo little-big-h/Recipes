@@ -1,0 +1,15 @@
+{
+  "name": "Aubergine in Tomato (Anja) [18-12-26] ✴️",
+  "servings": 5,
+  "foodnoms": { "collectionType": 3 },
+  "ingredients": [
+    { "fdcId": 169228, "grams": 2127, "note": "aubergine, as weighed 2026-12-18" },
+    { "fdcId": 170051, "grams": 2000, "note": "whole canned tomatoes, 5 x 400 g tins, juice included" },
+    { "fdcId": 169230, "grams": 48, "note": "garlic" },
+    { "fdcId": 171247, "grams": 40, "note": "parmesan, grated" },
+    { "ref": "Oil (Avocado)", "grams": 22 },
+    { "fdcId": 169661, "grams": 12, "note": "maple syrup" },
+    { "fdcId": 2709351, "grams": 10, "note": "rice vinegar, taken at the USDA generic vinegar record" },
+    { "fdcId": 170938, "grams": 4, "note": "thyme, DRIED assumed - see the note on fresh" }
+  ]
+}
