@@ -3489,6 +3489,27 @@
   "secondary": "label",
   "source": "label"
  },
+ "local:614A1194-BC27-4075-3DFE-3634A1A5411C": {
+  "barcode": "4892347006908",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Quaker",
+  "foodID": "local:614A1194-BC27-4075-3DFE-3634A1A5411C",
+  "name": "Instant Nourishing Oatmeal, Red Date 红枣味 (Quaker)",
+  "per100": {
+   "calories": 396,
+   "carbs": 69.4,
+   "fat": 8.8,
+   "fatSaturated": 2,
+   "fatTrans": 0,
+   "fiber": 4.9,
+   "protein": 9.6,
+   "sodium": 62,
+   "sugars": 24
+  },
+  "secondary": null,
+  "source": "label"
+ },
  "local:6A2D9F74-3B58-41E6-8C07-5F1A4B9E3D28": {
   "barcode": "5000169383018",
   "baseAmount": 100,
