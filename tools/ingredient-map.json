@@ -1713,6 +1713,35 @@
   "secondary": null,
   "source": null
  },
+ "local:0577D5DE-10A9-B752-882B-57A377F21BC4": {
+  "barcode": "1200108000844",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Quaker",
+  "foodID": "local:0577D5DE-10A9-B752-882B-57A377F21BC4",
+  "name": "Chia Multi-Grain instant cereal 奇亞籽即食混合麥片 (Quaker)",
+  "per100": {
+   "calories": 391,
+   "carbs": 54.6,
+   "cholesterol": 0,
+   "fat": 10.6,
+   "fatMonounsaturated": 4,
+   "fatPolyunsaturated": 4.6,
+   "fatSaturated": 1.9,
+   "fatTrans": 0,
+   "fiber": 11.3,
+   "iron": 3.9,
+   "magnesium": 137,
+   "phosphorus": 334,
+   "potassium": 368,
+   "protein": 13.7,
+   "sodium": 6,
+   "sugars": 3.2,
+   "zinc": 2.3
+  },
+  "secondary": null,
+  "source": "label"
+ },
  "local:0B0EBB36-4389-4601-BFF1-AD27B2DFD124": {
   "baseAmount": 100,
   "baseUnit": "gram",
