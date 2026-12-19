@@ -1,0 +1,28 @@
+{
+  "name": "D'Life - Hometown Tofu, mostly solids (meal log)",
+  "ingredients": [
+    {
+      "name": "Hometown Tofu (D'Life) - tofu, minced mock-pork & veggies, much sauce left behind",
+      "grams": 304.1,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 96,
+        "protein": 7.3,
+        "carbs": 5.3,
+        "sugars": 1.7,
+        "fat": 5.0,
+        "fiber": 0.9,
+        "sodium": 331,
+        "potassium": 153,
+        "calcium": 89.4,
+        "iron": 1.07,
+        "magnesium": 23.9,
+        "zinc": 0.75,
+        "folate": 13.1,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
