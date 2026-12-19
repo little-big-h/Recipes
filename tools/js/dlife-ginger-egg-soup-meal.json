@@ -1,0 +1,28 @@
+{
+  "name": "D'Life - Ginger Egg Drop Soup (meal log)",
+  "ingredients": [
+    {
+      "name": "Ginger Egg Drop Soup (D'Life)",
+      "grams": 866.8,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 36,
+        "protein": 2.6,
+        "carbs": 2.0,
+        "sugars": 0.8,
+        "fat": 1.9,
+        "fiber": 0.5,
+        "sodium": 224,
+        "potassium": 120,
+        "calcium": 35,
+        "iron": 0.45,
+        "magnesium": 14,
+        "zinc": 0.25,
+        "folate": 13,
+        "vitaminD": 0.1,
+        "vitaminB12": 0.065
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
