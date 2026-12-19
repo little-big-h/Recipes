@@ -1,0 +1,28 @@
+{
+  "name": "D'Life - Kung Po Hericium, mostly solids (meal log)",
+  "ingredients": [
+    {
+      "name": "Kung Po Hericium (D'Life) - mushroom & veggies, most sauce left behind",
+      "grams": 305.4,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 159,
+        "protein": 3.8,
+        "carbs": 16.0,
+        "sugars": 7.0,
+        "fat": 8.9,
+        "fiber": 1.9,
+        "sodium": 395,
+        "potassium": 246,
+        "calcium": 45,
+        "iron": 0.93,
+        "magnesium": 15.45,
+        "zinc": 0.40,
+        "folate": 18.1,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
