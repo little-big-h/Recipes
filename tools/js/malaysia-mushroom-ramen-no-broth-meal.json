@@ -1,0 +1,28 @@
+{
+  "name": "Mushroom Ramen - noodles & toppings, no broth (meal log)",
+  "ingredients": [
+    {
+      "name": "Mushroom Ramen - noodles, corn, wakame, braised & tempura mushroom (no broth)",
+      "grams": 337.4,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 140,
+        "protein": 4.2,
+        "carbs": 23.4,
+        "sugars": 2.5,
+        "fat": 3.3,
+        "fiber": 1.8,
+        "sodium": 318,
+        "potassium": 140,
+        "calcium": 15.05,
+        "iron": 0.88,
+        "magnesium": 20.75,
+        "zinc": 0.44,
+        "folate": 19.4,
+        "vitaminD": 0.135,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
