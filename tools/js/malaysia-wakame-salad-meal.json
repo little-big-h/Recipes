@@ -1,0 +1,28 @@
+{
+  "name": "Fresh Seaweed Salad - Chua Wakame (meal log)",
+  "ingredients": [
+    {
+      "name": "Fresh Seaweed Salad (Chua Wakame) - sesame-dressed wakame with lettuce garnish",
+      "grams": 114.2,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 77,
+        "protein": 1.9,
+        "carbs": 8.0,
+        "sugars": 3.6,
+        "fat": 4.4,
+        "fiber": 2.7,
+        "sodium": 507,
+        "potassium": 107.2,
+        "calcium": 126.6,
+        "iron": 1.89,
+        "magnesium": 83.3,
+        "zinc": 0.28,
+        "folate": 21.8,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
