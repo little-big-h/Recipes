@@ -1713,6 +1713,35 @@
   "secondary": null,
   "source": null
  },
+ "local:02BE92B1-0A0C-DBBF-33D4-7D447B3DFB75": {
+  "barcode": "5391532123424",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Fulfil",
+  "foodID": "local:02BE92B1-0A0C-DBBF-33D4-7D447B3DFB75",
+  "name": "Vitamin & Protein Bar, Dark Chocolate Salted Caramel (Fulfil)",
+  "per100": {
+   "calories": 373,
+   "carbs": 28,
+   "fat": 16,
+   "fatSaturated": 9.1,
+   "fiber": 5.7,
+   "folate": 110,
+   "niacin": 8.8,
+   "pantothenicAcid": 3.3,
+   "protein": 37,
+   "riboflavin": 0.77,
+   "sodium": 344,
+   "sugars": 1.5,
+   "thiamin": 0.61,
+   "vitaminB12": 1.4,
+   "vitaminB6": 0.77,
+   "vitaminC": 44,
+   "vitaminE": 6.6
+  },
+  "secondary": null,
+  "source": "label"
+ },
  "local:0577D5DE-10A9-B752-882B-57A377F21BC4": {
   "barcode": "1200108000844",
   "baseAmount": 100,
