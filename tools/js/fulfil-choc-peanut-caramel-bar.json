@@ -1,0 +1,20 @@
+{
+  "name": "Fulfil Chocolate Peanut & Caramel Vitamin & Protein Bar",
+  "ingredients": [
+    {
+      "name": "Fulfil Chocolate Peanut & Caramel Vitamin & Protein Bar",
+      "grams": 100,
+      "nutrients": {
+        "calories": 368,
+        "protein": 35.2,
+        "carbs": 29,
+        "sugars": 3.8,
+        "fat": 15.9,
+        "fatSaturated": 7.7,
+        "fiber": 6.9,
+        "sodium": 328
+      }
+    }
+  ],
+  "foodnoms": { "emit": "fooddef" }
+}
