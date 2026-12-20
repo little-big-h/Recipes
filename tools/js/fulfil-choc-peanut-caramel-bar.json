@@ -12,7 +12,9 @@
         "fat": 15.9,
         "fatSaturated": 7.7,
         "fiber": 6.9,
-        "sodium": 328
+        "sodium": 328,
+        "folate": 110,
+        "vitaminB12": 1.45
       }
     }
   ],
