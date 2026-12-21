@@ -1995,6 +1995,35 @@
   "secondary": "label-30g-scaled+dv-derived-b-vitamins",
   "source": "label"
  },
+ "local:1E8E74EC-B677-F358-ABDF-944DBDEADCE4": {
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Massimo",
+  "foodID": "local:1E8E74EC-B677-F358-ABDF-944DBDEADCE4",
+  "name": "100% Whole Wheat Loaf (Massimo, The Italian Baker)",
+  "per100": {
+   "calcium": 107,
+   "calories": 259,
+   "carbs": 43.2,
+   "cholesterol": 0,
+   "fat": 4.6,
+   "fatMonounsaturated": 1.3,
+   "fatPolyunsaturated": 1,
+   "fatSaturated": 2.3,
+   "fatTrans": 0,
+   "fiber": 7.9,
+   "folate": 139,
+   "iron": 6.4,
+   "niacin": 5.9,
+   "protein": 11.2,
+   "riboflavin": 0.5,
+   "sodium": 376,
+   "sugars": 2.6,
+   "thiamin": 0.8
+  },
+  "secondary": null,
+  "source": "label"
+ },
  "local:1F4A7C89-5B36-4E27-9A08-6D3E2B5F8C41": {
   "barcode": "5711953195242",
   "baseAmount": 100,
