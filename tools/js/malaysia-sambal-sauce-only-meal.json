@@ -1,0 +1,28 @@
+{
+  "name": "Sambal sauce from boiled eggs (meal log)",
+  "ingredients": [
+    {
+      "name": "Sambal sauce - chili, shallot, garlic, tamarind/palm sugar base",
+      "grams": 101.4,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 172,
+        "protein": 1.6,
+        "carbs": 15.3,
+        "sugars": 10.4,
+        "fat": 11.5,
+        "fiber": 1.6,
+        "sodium": 774,
+        "potassium": 180,
+        "calcium": 14,
+        "iron": 0.6,
+        "magnesium": 12,
+        "zinc": 0.16,
+        "folate": 8,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
