@@ -1,0 +1,28 @@
+{
+  "name": "Malaysian Coleslaw (meal log)",
+  "ingredients": [
+    {
+      "name": "Malaysian Coleslaw - cabbage, carrot, creamy mayo dressing",
+      "grams": 211.6,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 148,
+        "protein": 1.2,
+        "carbs": 9.2,
+        "sugars": 5.7,
+        "fat": 12.3,
+        "fiber": 1.7,
+        "sodium": 206,
+        "potassium": 136,
+        "calcium": 30.6,
+        "iron": 0.36,
+        "magnesium": 8.9,
+        "zinc": 0.16,
+        "folate": 27.3,
+        "vitaminD": 0,
+        "vitaminB12": 0.04
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
