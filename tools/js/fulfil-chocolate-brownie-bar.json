@@ -1,0 +1,22 @@
+{
+  "name": "Fulfil Chocolate Brownie Flavour Vitamin & Protein Bar",
+  "ingredients": [
+    {
+      "name": "Fulfil Chocolate Brownie Flavour Vitamin & Protein Bar",
+      "grams": 100,
+      "nutrients": {
+        "calories": 339,
+        "protein": 34,
+        "carbs": 35,
+        "sugars": 2.0,
+        "fat": 11,
+        "fatSaturated": 5.9,
+        "fiber": 4.6,
+        "sodium": 92,
+        "folate": 110,
+        "vitaminB12": 1.4
+      }
+    }
+  ],
+  "foodnoms": { "emit": "fooddef" }
+}
