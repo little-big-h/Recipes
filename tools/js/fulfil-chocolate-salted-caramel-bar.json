@@ -1,0 +1,22 @@
+{
+  "name": "Fulfil Chocolate Salted Caramel Flavour Vitamin & Protein Bar",
+  "ingredients": [
+    {
+      "name": "Fulfil Chocolate Salted Caramel Flavour Vitamin & Protein Bar",
+      "grams": 100,
+      "nutrients": {
+        "calories": 372,
+        "protein": 37,
+        "carbs": 29,
+        "sugars": 2.6,
+        "fat": 15,
+        "fatSaturated": 8.8,
+        "fiber": 4.7,
+        "sodium": 256,
+        "folate": 170,
+        "vitaminB12": 1.9
+      }
+    }
+  ],
+  "foodnoms": { "emit": "fooddef" }
+}
