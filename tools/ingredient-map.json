@@ -4809,6 +4809,25 @@
   "secondary": "label",
   "source": "label"
  },
+ "local:969F4B23-A928-5F49-523B-6291ACE13FE3": {
+  "barcode": "5901126016711",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Lactima",
+  "foodID": "local:969F4B23-A928-5F49-523B-6291ACE13FE3",
+  "name": "Processed Cheese Slices, Cheddar (Lactima)",
+  "per100": {
+   "calcium": 350,
+   "calories": 290,
+   "carbs": 4.7,
+   "fat": 23,
+   "protein": 16,
+   "sodium": 1100,
+   "sugars": 3.2
+  },
+  "secondary": null,
+  "source": "label"
+ },
  "local:97A0A009-4392-E835-B69E-083D1B4953EC": {
   "baseAmount": 100,
   "baseUnit": "gram",
