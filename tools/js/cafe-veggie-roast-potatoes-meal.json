@@ -1,0 +1,28 @@
+{
+  "name": "Cafe Veggie - Roast Potatoes (meal log)",
+  "ingredients": [
+    {
+      "name": "Roast potato wedges, skin-on",
+      "grams": 90.0,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 163,
+        "protein": 2.2,
+        "carbs": 20.7,
+        "sugars": 1.0,
+        "fat": 7.6,
+        "fiber": 2.0,
+        "sodium": 243,
+        "potassium": 386,
+        "calcium": 7.36,
+        "iron": 0.28,
+        "magnesium": 18.4,
+        "zinc": 0.28,
+        "folate": 9.2,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
