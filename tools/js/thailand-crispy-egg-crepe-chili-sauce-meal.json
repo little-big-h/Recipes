@@ -1,0 +1,28 @@
+{
+  "name": "Crispy Egg Crepe with Chili Sauce (meal log)",
+  "ingredients": [
+    {
+      "name": "Crispy thin egg crepe with sweet chili sauce drizzle",
+      "grams": 90.6,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 234,
+        "protein": 6.2,
+        "carbs": 29,
+        "sugars": 4.3,
+        "fat": 10.0,
+        "fiber": 0.9,
+        "sodium": 388,
+        "potassium": 86,
+        "calcium": 37,
+        "iron": 0.93,
+        "magnesium": 9.5,
+        "zinc": 0.46,
+        "folate": 27.2,
+        "vitaminD": 0.3,
+        "vitaminB12": 0.2
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
