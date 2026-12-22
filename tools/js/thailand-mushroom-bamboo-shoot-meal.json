@@ -1,0 +1,28 @@
+{
+  "name": "Spicy Mushroom & Pickled Bamboo Shoot Stir-fry (meal log)",
+  "ingredients": [
+    {
+      "name": "Spicy Mushroom & Pickled Bamboo Shoot Stir-fry with chili, kaffir lime leaf",
+      "grams": 150,
+      "uncertainty": 30,
+      "nutrients": {
+        "calories": 94,
+        "protein": 2.3,
+        "carbs": 5.4,
+        "sugars": 1.4,
+        "fat": 7.0,
+        "fiber": 2.3,
+        "sodium": 492,
+        "potassium": 262.5,
+        "calcium": 11.25,
+        "iron": 0.5,
+        "magnesium": 5.4,
+        "zinc": 0.5,
+        "folate": 9.5,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
