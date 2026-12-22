@@ -1,0 +1,28 @@
+{
+  "name": "Cafe Veggie - Pumpkin Mushroom Veggie Burger (meal log)",
+  "ingredients": [
+    {
+      "name": "Veggie Burger (Cafe Veggie, Phitsanulok) - pumpkin/mushroom/bean patty, cheese, tomato sauce, green beans, pickle, bun",
+      "grams": 252.6,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 228,
+        "protein": 6.9,
+        "carbs": 24.2,
+        "sugars": 3.7,
+        "fat": 10.5,
+        "fiber": 2.5,
+        "sodium": 460,
+        "potassium": 197,
+        "calcium": 103.5,
+        "iron": 1.08,
+        "magnesium": 18.8,
+        "zinc": 0.78,
+        "folate": 32.1,
+        "vitaminD": 0.01,
+        "vitaminB12": 0.03
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
