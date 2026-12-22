@@ -24,25 +24,25 @@
       }
     },
     {
-      "name": "Salad with mayo - lettuce, tomato, carrot, ham strips",
+      "name": "Salad with mayo - lettuce/cabbage, tomato, carrot (no ham)",
       "grams": 170,
       "uncertainty": 10,
       "nutrients": {
-        "calories": 249,
-        "protein": 3.0,
-        "carbs": 3.0,
-        "sugars": 1.8,
-        "fat": 25.2,
-        "fiber": 0.8,
-        "sodium": 293,
-        "potassium": 162,
-        "calcium": 15.3,
-        "iron": 0.31,
-        "magnesium": 8.16,
-        "zinc": 0.39,
-        "folate": 13.6,
+        "calories": 234,
+        "protein": 1.0,
+        "carbs": 3.2,
+        "sugars": 1.9,
+        "fat": 24.4,
+        "fiber": 1.0,
+        "sodium": 153,
+        "potassium": 146,
+        "calcium": 16.2,
+        "iron": 0.30,
+        "magnesium": 7.22,
+        "zinc": 0.23,
+        "folate": 16.7,
         "vitaminD": 0,
-        "vitaminB12": 0.07
+        "vitaminB12": 0.03
       }
     },
     {
