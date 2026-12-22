@@ -1,0 +1,28 @@
+{
+  "name": "TVP, Tofu Puff & Mushroom Noodle Soup (meal log)",
+  "ingredients": [
+    {
+      "name": "Noodle soup - rice vermicelli, mushrooms, white fungus, TVP balls, tofu puffs",
+      "grams": 487.8,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 102,
+        "protein": 6.2,
+        "carbs": 8.6,
+        "sugars": 1.0,
+        "fat": 4.8,
+        "fiber": 1.4,
+        "sodium": 268,
+        "potassium": 164,
+        "calcium": 41.4,
+        "iron": 0.93,
+        "magnesium": 18.2,
+        "zinc": 0.59,
+        "folate": 13.8,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
