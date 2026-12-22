@@ -1,0 +1,28 @@
+{
+  "name": "Cafe Veggie - Croutons (meal log)",
+  "ingredients": [
+    {
+      "name": "Toasted bread croutons, lightly oiled/buttered",
+      "grams": 8.2,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 305,
+        "protein": 8.6,
+        "carbs": 47,
+        "sugars": 2.5,
+        "fat": 8.6,
+        "fiber": 2.4,
+        "sodium": 469,
+        "potassium": 120,
+        "calcium": 40,
+        "iron": 2.0,
+        "magnesium": 25,
+        "zinc": 0.6,
+        "folate": 90,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
