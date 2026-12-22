@@ -1,0 +1,72 @@
+{
+  "name": "Thailand Meal - Fried Eggs, Salad with Mayo, French Fries (meal log)",
+  "ingredients": [
+    {
+      "name": "Three Fried Eggs (lightly fried, not particularly oily)",
+      "grams": 150,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 170,
+        "protein": 13,
+        "carbs": 0.8,
+        "sugars": 0,
+        "fat": 12,
+        "fiber": 0,
+        "sodium": 180,
+        "potassium": 126,
+        "calcium": 50,
+        "iron": 1.2,
+        "magnesium": 10,
+        "zinc": 1.0,
+        "folate": 44,
+        "vitaminD": 1.1,
+        "vitaminB12": 0.5
+      }
+    },
+    {
+      "name": "Salad with mayo - lettuce, tomato, carrot, ham strips",
+      "grams": 170,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 249,
+        "protein": 3.0,
+        "carbs": 3.0,
+        "sugars": 1.8,
+        "fat": 25.2,
+        "fiber": 0.8,
+        "sodium": 293,
+        "potassium": 162,
+        "calcium": 15.3,
+        "iron": 0.31,
+        "magnesium": 8.16,
+        "zinc": 0.39,
+        "folate": 13.6,
+        "vitaminD": 0,
+        "vitaminB12": 0.07
+      }
+    },
+    {
+      "name": "French Fries",
+      "grams": 21,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 312,
+        "protein": 3.4,
+        "carbs": 41,
+        "sugars": 0.3,
+        "fat": 15,
+        "fiber": 3.8,
+        "sodium": 210,
+        "potassium": 580,
+        "calcium": 12,
+        "iron": 0.7,
+        "magnesium": 22,
+        "zinc": 0.3,
+        "folate": 18,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
