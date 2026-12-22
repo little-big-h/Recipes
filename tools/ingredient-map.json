@@ -4809,6 +4809,24 @@
   "secondary": "label",
   "source": "label"
  },
+ "local:930D06EF-E33E-22FD-5A0D-DA6C9EAE3200": {
+  "barcode": "8850291115844",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Tong Garden",
+  "foodID": "local:930D06EF-E33E-22FD-5A0D-DA6C9EAE3200",
+  "name": "Dried Sweet Potato, 100% (Tong Garden)",
+  "per100": {
+   "calories": 233,
+   "carbs": 63.3,
+   "cholesterol": 0,
+   "fat": 0,
+   "fatSaturated": 0,
+   "sugars": 33.3
+  },
+  "secondary": null,
+  "source": "label"
+ },
  "local:969F4B23-A928-5F49-523B-6291ACE13FE3": {
   "barcode": "5901126016711",
   "baseAmount": 100,
