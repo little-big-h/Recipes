@@ -4822,6 +4822,7 @@
    "cholesterol": 0,
    "fat": 0,
    "fatSaturated": 0,
+   "sodium": 1600,
    "sugars": 33.3
   },
   "secondary": null,
