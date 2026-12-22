@@ -1,0 +1,28 @@
+{
+  "name": "Pumpkin slice with sauce, tasted from Lara's burger (meal log)",
+  "ingredients": [
+    {
+      "name": "Grilled pumpkin slice with mustard/sauce coating (taste from Lara's burger)",
+      "grams": 13.6,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 45,
+        "protein": 1.5,
+        "carbs": 6.7,
+        "sugars": 2.4,
+        "fat": 1.3,
+        "fiber": 0.4,
+        "sodium": 151,
+        "potassium": 198.5,
+        "calcium": 17.25,
+        "iron": 0.5,
+        "magnesium": 9.25,
+        "zinc": 0.19,
+        "folate": 7.95,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
