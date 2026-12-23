@@ -1,0 +1,28 @@
+{
+  "name": "Black Bean Paste Steamed Buns (meal log)",
+  "ingredients": [
+    {
+      "name": "Steamed wheat buns (2) with sweet black bean paste filling",
+      "grams": 147.0,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 265,
+        "protein": 6.0,
+        "carbs": 53,
+        "sugars": 20,
+        "fat": 4.5,
+        "fiber": 3.5,
+        "sodium": 140,
+        "potassium": 180,
+        "calcium": 25,
+        "iron": 1.2,
+        "magnesium": 20,
+        "zinc": 0.6,
+        "folate": 25,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
