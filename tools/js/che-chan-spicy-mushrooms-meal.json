@@ -1,0 +1,28 @@
+{
+  "name": "Che Chan Vegetarian Food - Spicy Mushrooms (meal log)",
+  "ingredients": [
+    {
+      "name": "Spicy mushrooms, dry-fried/caramelized with chili",
+      "grams": 103.5,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 188,
+        "protein": 3.6,
+        "carbs": 9.3,
+        "sugars": 2.0,
+        "fat": 14.7,
+        "fiber": 2.8,
+        "sodium": 471,
+        "potassium": 225,
+        "calcium": 9.5,
+        "iron": 0.85,
+        "magnesium": 12,
+        "zinc": 0.45,
+        "folate": 18.1,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
