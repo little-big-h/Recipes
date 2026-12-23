@@ -1,0 +1,28 @@
+{
+  "name": "Vegetable Steamed Bun (meal log)",
+  "ingredients": [
+    {
+      "name": "Steamed wheat bun with savory carrot, corn, mushroom vegetable filling",
+      "grams": 94.9,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 148,
+        "protein": 4.2,
+        "carbs": 29.3,
+        "sugars": 2.4,
+        "fat": 2.0,
+        "fiber": 1.7,
+        "sodium": 245,
+        "potassium": 134,
+        "calcium": 17.2,
+        "iron": 0.82,
+        "magnesium": 12.3,
+        "zinc": 0.41,
+        "folate": 22.2,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
