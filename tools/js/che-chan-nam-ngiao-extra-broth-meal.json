@@ -1,0 +1,28 @@
+{
+  "name": "Che Chan - Nam Ngiao Extra Broth (meal log)",
+  "ingredients": [
+    {
+      "name": "Nam Ngiao broth refill - tomato, TVP, wood ear fungus, tomato-chili broth (no noodles)",
+      "grams": 367.8,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 94,
+        "protein": 5.4,
+        "carbs": 8.3,
+        "sugars": 0.9,
+        "fat": 4.4,
+        "fiber": 1.4,
+        "sodium": 265,
+        "potassium": 224.1,
+        "calcium": 29.7,
+        "iron": 0.97,
+        "magnesium": 20.6,
+        "zinc": 0.53,
+        "folate": 17.7,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}

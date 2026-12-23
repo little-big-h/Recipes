@@ -1,0 +1,28 @@
+{
+  "name": "Che Chan - Khanom Jeen Nam Ngiao (meal log)",
+  "ingredients": [
+    {
+      "name": "Khanom Jeen Nam Ngiao - rice vermicelli, tomato, TVP, wood ear fungus, fried shallots, cilantro, tomato-chili broth",
+      "grams": 350.5,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 98,
+        "protein": 4.3,
+        "carbs": 12.7,
+        "sugars": 1.0,
+        "fat": 3.4,
+        "fiber": 1.1,
+        "sodium": 208,
+        "potassium": 173.1,
+        "calcium": 24.75,
+        "iron": 0.85,
+        "magnesium": 18,
+        "zinc": 0.44,
+        "folate": 14.5,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
