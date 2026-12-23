@@ -1,0 +1,28 @@
+{
+  "name": "Thai Sweet Chili Dipping Sauce (meal log)",
+  "ingredients": [
+    {
+      "name": "Sweet chili dipping sauce with chili flake, garlic",
+      "grams": 27.1,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 220,
+        "protein": 0.5,
+        "carbs": 53,
+        "sugars": 48,
+        "fat": 0.2,
+        "fiber": 0.5,
+        "sodium": 750,
+        "potassium": 60,
+        "calcium": 5,
+        "iron": 0.3,
+        "magnesium": 5,
+        "zinc": 0.1,
+        "folate": 2,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
