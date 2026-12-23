@@ -1,0 +1,28 @@
+{
+  "name": "Durian Mochi (meal log)",
+  "ingredients": [
+    {
+      "name": "Glutinous rice mochi with sweet durian paste filling",
+      "grams": 16.3,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 240,
+        "protein": 3.0,
+        "carbs": 48,
+        "sugars": 28,
+        "fat": 3.5,
+        "fiber": 2.0,
+        "sodium": 15,
+        "potassium": 150,
+        "calcium": 8,
+        "iron": 0.5,
+        "magnesium": 20,
+        "zinc": 0.3,
+        "folate": 15,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
