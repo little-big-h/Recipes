@@ -1,0 +1,28 @@
+{
+  "name": "Fresh Mango Slices, street vendor (meal log)",
+  "ingredients": [
+    {
+      "name": "Ripe mango, raw, sliced",
+      "grams": 254.9,
+      "uncertainty": 0,
+      "nutrients": {
+        "calories": 60,
+        "protein": 0.82,
+        "carbs": 15,
+        "sugars": 13.7,
+        "fat": 0.38,
+        "fiber": 1.6,
+        "sodium": 1,
+        "potassium": 168,
+        "calcium": 11,
+        "iron": 0.16,
+        "magnesium": 10,
+        "zinc": 0.09,
+        "folate": 43,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
