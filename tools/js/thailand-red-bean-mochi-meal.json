@@ -1,0 +1,28 @@
+{
+  "name": "Red Bean Mochi (meal log)",
+  "ingredients": [
+    {
+      "name": "Glutinous rice mochi with sweet red bean paste filling",
+      "grams": 29.4,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 225,
+        "protein": 3.5,
+        "carbs": 50,
+        "sugars": 24,
+        "fat": 0.5,
+        "fiber": 2.0,
+        "sodium": 20,
+        "potassium": 80,
+        "calcium": 10,
+        "iron": 0.8,
+        "magnesium": 15,
+        "zinc": 0.3,
+        "folate": 10,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
