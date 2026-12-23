@@ -1,0 +1,28 @@
+{
+  "name": "Begin Vegan - Steamed Soft Tofu with Assorted Toppings (meal log)",
+  "ingredients": [
+    {
+      "name": "Steamed silken tofu rounds topped with TVP mince, carrot, squash, corn, peas, black bean, shiitake in light sauce",
+      "grams": 380.9,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 74.6,
+        "protein": 6.19,
+        "carbs": 5.29,
+        "sugars": 1.49,
+        "fat": 3.08,
+        "fiber": 1.49,
+        "sodium": 147.7,
+        "potassium": 209.4,
+        "calcium": 48.1,
+        "iron": 1.40,
+        "magnesium": 28.0,
+        "zinc": 0.62,
+        "folate": 32.8,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
