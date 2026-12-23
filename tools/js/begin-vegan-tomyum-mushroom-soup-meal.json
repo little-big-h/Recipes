@@ -1,0 +1,28 @@
+{
+  "name": "Begin Vegan - Clear Tom Yum Soup with Mushrooms (meal log)",
+  "ingredients": [
+    {
+      "name": "Clear tom yum broth with oyster/straw mushroom, tomato, Thai basil, scallion",
+      "grams": 445.1,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 19.4,
+        "protein": 1.33,
+        "carbs": 3.50,
+        "sugars": 1.18,
+        "fat": 0.33,
+        "fiber": 0.93,
+        "sodium": 191.8,
+        "potassium": 192.6,
+        "calcium": 5.8,
+        "iron": 0.52,
+        "magnesium": 8.9,
+        "zinc": 0.30,
+        "folate": 13.5,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
