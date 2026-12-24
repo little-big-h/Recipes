@@ -1,0 +1,28 @@
+{
+  "name": "May Kaidee - Steamed Vegetables, Mushrooms and Tofu (meal log)",
+  "ingredients": [
+    {
+      "name": "Steamed tofu, pumpkin, carrot, green bean, bok choy, mushroom, sesame, light sesame-savory sauce (most sauce left on plate, not eaten)",
+      "grams": 285,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 50.8,
+        "protein": 3.89,
+        "carbs": 4.81,
+        "sugars": 1.42,
+        "fat": 2.23,
+        "fiber": 1.74,
+        "sodium": 43.3,
+        "potassium": 198.7,
+        "calcium": 66.6,
+        "iron": 1.02,
+        "magnesium": 22.3,
+        "zinc": 0.511,
+        "folate": 30.1,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
