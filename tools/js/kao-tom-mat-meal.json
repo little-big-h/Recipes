@@ -1,0 +1,28 @@
+{
+  "name": "Kao Tom Mat - sticky rice with banana, banana leaf (meal log)",
+  "ingredients": [
+    {
+      "name": "Steamed glutinous rice with coconut milk and banana filling, banana leaf wrapped",
+      "grams": 45.1,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 190,
+        "protein": 2.5,
+        "carbs": 35,
+        "sugars": 12,
+        "fat": 4.5,
+        "fiber": 1.5,
+        "sodium": 150,
+        "potassium": 180,
+        "calcium": 15,
+        "iron": 0.8,
+        "magnesium": 20,
+        "zinc": 0.3,
+        "folate": 10,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
