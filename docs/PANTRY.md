@@ -89,7 +89,9 @@ Short by design — this is only what there's actual evidence for.
     | Calcium | **183 mg** | **110 mg** |
 
     **Protein differs by 1.9×, sugars by 2.2×, and calcium moves the OTHER way** — straining removes whey, and the whey carries the lactose and much of the calcium out with it. ⚠ **So guessing wrong does not just scale the entry, it gets three rows wrong in two different directions.**
-  - ✅ **One look at the tub settles it, which is why nothing is modelled yet.** Spoon-standing and thick is strained; pourable and jiggly is set. **That observation is worth more than any amount of reasoning from here.**
+  - ⚠️⚠️ **“Not pourable” does NOT settle it — reported 2026-12-24, and rejected as a discriminator.** **A set yoghurt is not pourable either**: fermented undisturbed in its tub it is a firm gel holding a clean spoon mark, and it only goes runny once the gel is broken. **Thickness in an undisturbed tub is therefore consistent with both branches.**
+  - ✅ **The tests that DO discriminate**: **stir a spoonful** — set collapses to pourable, strained stays spoonable, because strained has lost the water rather than merely holding it in a gel — or **look for pooled whey on the surface**, which a set yoghurt weeps and a strained one has already had drained off.
+  - ⚠ **One weak signal, not enough to file on**: the label bothered with *Low Fat* and *Sugar Free* but not *Greek* or *strained*. **Producers advertise straining**, since it is the costly step and it sells, so its absence leans set.
   - ⚠️ **With no ingredient list, a set yoghurt also raises the gelatin question.** Some set yoghurts are firmed with **gelatin**, which is animal. A strained one does not need it, and a home producer may well use none — but **the pack cannot tell us**, so the vegetarian status is unconfirmed in the same way the Lactima cheese’s rennet is.
   - ⚠️ **No net weight on the label**, so the tub would need weighing before any whole-tub figure is possible.
 ### Sweet / spreads
