@@ -1,0 +1,28 @@
+{
+  "name": "Vegan Heaven - Scrambled Tofu (meal log)",
+  "ingredients": [
+    {
+      "name": "Turmeric-seasoned scrambled tofu, sauteed in oil",
+      "grams": 131.9,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 140,
+        "protein": 10,
+        "carbs": 4,
+        "sugars": 1,
+        "fat": 9,
+        "fiber": 1.5,
+        "sodium": 350,
+        "potassium": 150,
+        "calcium": 150,
+        "iron": 1.8,
+        "magnesium": 35,
+        "zinc": 0.8,
+        "folate": 20,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
