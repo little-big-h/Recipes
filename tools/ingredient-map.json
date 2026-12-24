@@ -4365,6 +4365,29 @@
   "secondary": "label-17g-scaled",
   "source": "label"
  },
+ "local:7EDE1A74-35D8-AE18-88B5-5CFA2C677617": {
+  "barcode": "8850358373101",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "McGarrett",
+  "foodID": "local:7EDE1A74-35D8-AE18-88B5-5CFA2C677617",
+  "name": "Whole Grain Rolled Oats, Australian, 100% (McGarrett)",
+  "per100": {
+   "calories": 400,
+   "carbs": 68,
+   "cholesterol": 0,
+   "fat": 10,
+   "fatSaturated": 3,
+   "fiber": 8,
+   "iron": 1.5,
+   "potassium": 300,
+   "protein": 12,
+   "sodium": 0,
+   "thiamin": 0.3
+  },
+  "secondary": null,
+  "source": "label"
+ },
  "local:7F2A75C7-1412-B77C-7121-0AC967957D52": {
   "baseAmount": 100,
   "baseUnit": "gram",
