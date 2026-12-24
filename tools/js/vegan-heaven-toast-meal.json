@@ -1,0 +1,28 @@
+{
+  "name": "Toast (meal log)",
+  "ingredients": [
+    {
+      "name": "Toasted whole wheat bread, 2 slices",
+      "grams": 70.6,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 250,
+        "protein": 9,
+        "carbs": 45,
+        "sugars": 4,
+        "fat": 3.5,
+        "fiber": 7,
+        "sodium": 450,
+        "potassium": 150,
+        "calcium": 50,
+        "iron": 2.5,
+        "magnesium": 45,
+        "zinc": 1.0,
+        "folate": 40,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
