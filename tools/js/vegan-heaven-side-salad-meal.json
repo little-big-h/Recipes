@@ -1,0 +1,28 @@
+{
+  "name": "Side Salad (meal log)",
+  "ingredients": [
+    {
+      "name": "Raw lettuce, beansprout, shredded carrot and beet, onion, tomato, no dressing",
+      "grams": 153.5,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 20,
+        "protein": 1.2,
+        "carbs": 4,
+        "sugars": 2,
+        "fat": 0.2,
+        "fiber": 1.8,
+        "sodium": 10,
+        "potassium": 220,
+        "calcium": 25,
+        "iron": 0.5,
+        "magnesium": 12,
+        "zinc": 0.2,
+        "folate": 40,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
