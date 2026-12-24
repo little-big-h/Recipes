@@ -1,0 +1,28 @@
+{
+  "name": "Cat House - Scrambled Eggs with Bell Peppers and Onion (meal log)",
+  "ingredients": [
+    {
+      "name": "Scrambled eggs with bell pepper, tomato, onion, mushroom",
+      "grams": 113.3,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 109.4,
+        "protein": 7.5,
+        "carbs": 2.73,
+        "sugars": 1.05,
+        "fat": 7.22,
+        "fiber": 0.526,
+        "sodium": 196.6,
+        "potassium": 166.7,
+        "calcium": 41.7,
+        "iron": 1.28,
+        "magnesium": 12.0,
+        "zinc": 0.916,
+        "folate": 39.3,
+        "vitaminD": 1.30,
+        "vitaminB12": 0.715
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
