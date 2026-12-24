@@ -1,0 +1,28 @@
+{
+  "name": "Cat House - Thai-style Shakshuka with Mushrooms (meal log)",
+  "ingredients": [
+    {
+      "name": "Fried eggs over tomato-onion stew with mushroom, oil",
+      "grams": 330.9,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 101.8,
+        "protein": 6.02,
+        "carbs": 4.69,
+        "sugars": 1.88,
+        "fat": 6.68,
+        "fiber": 1.22,
+        "sodium": 193.2,
+        "potassium": 259.0,
+        "calcium": 27.1,
+        "iron": 1.25,
+        "magnesium": 13.6,
+        "zinc": 0.73,
+        "folate": 30.3,
+        "vitaminD": 0.665,
+        "vitaminB12": 0.366
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
