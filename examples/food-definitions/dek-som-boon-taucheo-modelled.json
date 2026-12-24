@@ -1,0 +1,8 @@
+{
+  "name": "Soybean Paste Formula 1, taucheo (Dek Som Boon) - MODELLED, per 100 g [24-12-26] ✴️",
+  "servings": 1,
+  "foodnoms": { "collectionType": 3, "totalServingSize": 100 },
+  "ingredients": [
+    { "ref": "Soybean Paste Formula 1 / taucheo (Dek Som Boon) - MODELLED, no panel exists", "grams": 100, "uncertainty": 10, "note": "MODELLED, NOT A LABEL. The 350 g bottle carries no nutrition panel, which Thai law does not require for this category. Built bottom-up from the declared percentages - soybean 62 pct, wheat flour 15 pct, salt water 7 pct, sugar 6 pct, MSG 2.9 pct, preservative INS 211 - against USDA 174271 cooked soybeans, 169761 unenriched white flour, 169655 granulated sugar and 173468 table salt, with MSG carried as sodium only at 13.6 pct Na by mass. THE SOYBEAN BASIS WAS THE ONE UNDETERMINED INPUT AND MASS BALANCE SETTLED IT - on a dry-bean reading the product would be 19.3 pct water, a crumbly solid rather than the pourable paste in the bottle, while the cooked reading gives 52.7 pct water, right for a thick taucheo. CHECK - USDA miso 172442, structurally the same food, reads 198 kcal, 12.79 g protein, 43 pct water against this model at 184 kcal, 12.8 g protein, 52.7 pct water. KNOWN WEAKNESSES - fermentation is ignored, so energy and carbohydrate are upper bounds and sugars are understated because koji liberates more from the starch than the declared 6 pct of added sugar. The brine is assumed saturated at 26.4 pct NaCl, which is the softest input - a 10 pct brine would put sodium near 670 mg instead of 1112. Wheat flour at 15 pct is a soft read off the label, with 1.5 pct also legible. Treat every figure as an estimate and replace the lot if a panel ever surfaces" }
+  ]
+}
