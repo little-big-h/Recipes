@@ -1,0 +1,28 @@
+{
+  "name": "May Kaidee - Pumpkin Soup, no coconut milk (meal log)",
+  "ingredients": [
+    {
+      "name": "Blended pumpkin and mixed vegetable soup, no cream/coconut",
+      "grams": 362.5,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 38,
+        "protein": 1.2,
+        "carbs": 7.0,
+        "sugars": 3.0,
+        "fat": 0.6,
+        "fiber": 1.6,
+        "sodium": 250,
+        "potassium": 220,
+        "calcium": 20,
+        "iron": 0.4,
+        "magnesium": 12,
+        "zinc": 0.15,
+        "folate": 15,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
