@@ -5416,6 +5416,26 @@
   "secondary": null,
   "source": "label"
  },
+ "local:BC2DE933-BF90-0445-152B-5AA81BF93BA4": {
+  "barcode": "8850291105531",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "NOI",
+  "foodID": "local:BC2DE933-BF90-0445-152B-5AA81BF93BA4",
+  "name": "Crispy Seaweed with Almond Slices, Original (NOI)",
+  "per100": {
+   "calories": 500,
+   "carbs": 40,
+   "cholesterol": 0,
+   "fat": 30,
+   "potassium": 400,
+   "protein": 17.5,
+   "sodium": 500,
+   "sugars": 20
+  },
+  "secondary": "label, except protein which is derived by difference from the declared energy and bounded above by the label own less-than-1-g-per-serving ceiling",
+  "source": "label+derived"
+ },
  "local:C64E654B-E028-4547-B160-C1559BE0D34E": {
   "baseAmount": 20,
   "baseUnit": "gram",
