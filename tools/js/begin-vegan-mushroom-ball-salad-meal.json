@@ -1,0 +1,28 @@
+{
+  "name": "Begin Vegan - Mushroom Ball Thai Salad (meal log)",
+  "ingredients": [
+    {
+      "name": "Mushroom balls, enoki, cabbage, carrot, tomato, onion, cilantro, yam-style dressing (about a third of dressing left on plate, not eaten)",
+      "grams": 387.5,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 52.85,
+        "protein": 2.03,
+        "carbs": 9.29,
+        "sugars": 2.42,
+        "fat": 0.519,
+        "fiber": 1.43,
+        "sodium": 103.9,
+        "potassium": 210.1,
+        "calcium": 20.7,
+        "iron": 0.761,
+        "magnesium": 13.3,
+        "zinc": 0.314,
+        "folate": 22.6,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
