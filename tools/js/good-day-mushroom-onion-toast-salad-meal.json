@@ -1,0 +1,50 @@
+{
+  "name": "Good Day Farm to Table - Mushroom & Onion Toast with Salad (meal log)",
+  "ingredients": [
+    {
+      "name": "Grilled sourdough toast with sauteed mushroom, onion, basil, olive oil",
+      "grams": 162,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 196.2,
+        "protein": 5.59,
+        "carbs": 25.0,
+        "sugars": 2.43,
+        "fat": 7.54,
+        "fiber": 2.43,
+        "sodium": 364.8,
+        "potassium": 210.8,
+        "calcium": 25.8,
+        "iron": 1.65,
+        "magnesium": 21.5,
+        "zinc": 0.63,
+        "folate": 37.3,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "name": "Side salad with lettuce, radish, cherry tomato, light dressing",
+      "grams": 58.1,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 35,
+        "protein": 1,
+        "carbs": 3,
+        "sugars": 2,
+        "fat": 2.5,
+        "fiber": 1.2,
+        "sodium": 5,
+        "potassium": 200,
+        "calcium": 25,
+        "iron": 0.4,
+        "magnesium": 10,
+        "zinc": 0.15,
+        "folate": 30,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
