@@ -5321,6 +5321,35 @@
   "secondary": null,
   "source": null
  },
+ "local:B0E44EBB-FA01-29F7-251C-3BDA98B4927A": {
+  "barcode": "8888200708658",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "100PLUS",
+  "foodID": "local:B0E44EBB-FA01-29F7-251C-3BDA98B4927A",
+  "name": "100PLUS Active isotonic POWDER, per 100 g of powder (F&N)",
+  "per100": {
+   "calcium": 13.33,
+   "calories": 386.67,
+   "carbs": 97.33,
+   "cholesterol": 0,
+   "fat": 0,
+   "fatSaturated": 0,
+   "fatTrans": 0,
+   "fiber": 0,
+   "magnesium": 360,
+   "niacin": 37.33,
+   "phosphorus": 86.97,
+   "potassium": 180,
+   "protein": 0,
+   "sodium": 520,
+   "sugars": 91.33,
+   "vitaminB12": 38,
+   "vitaminB6": 4
+  },
+  "secondary": "label - phosphate 40 mg per sachet converted to phosphorus at 0.3261, the same convention as the ready-to-drink entry",
+  "source": "label"
+ },
  "local:B4D7E2A9-6C31-4F58-9A20-7E5D1C8B3F46": {
   "barcode": null,
   "baseAmount": 100,
