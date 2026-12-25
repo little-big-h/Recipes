@@ -1,0 +1,28 @@
+{
+  "name": "Pad Thai Tofu, no peanuts (meal log)",
+  "ingredients": [
+    {
+      "name": "Stir-fried rice noodles with tofu, egg, beansprout, scallion, tamarind-sugar sauce, no peanuts",
+      "grams": 289.5,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 126.1,
+        "protein": 4.96,
+        "carbs": 16.57,
+        "sugars": 3.1,
+        "fat": 4.21,
+        "fiber": 0.69,
+        "sodium": 258.4,
+        "potassium": 114.1,
+        "calcium": 36.9,
+        "iron": 0.938,
+        "magnesium": 16.0,
+        "zinc": 0.523,
+        "folate": 27.6,
+        "vitaminD": 0.242,
+        "vitaminB12": 0.133
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
