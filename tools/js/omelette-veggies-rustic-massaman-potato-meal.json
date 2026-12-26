@@ -1,0 +1,28 @@
+{
+  "name": "Omelette, Veggies and Rustic Massaman Potatoes (meal log)",
+  "ingredients": [
+    {
+      "name": "Fried egg omelette wedges (~20g), lightly curried potato chunks (rustic Massaman, mostly just potato), cabbage/cauliflower/onion slaw with ketchup",
+      "grams": 407.6,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 69.3,
+        "protein": 1.96,
+        "carbs": 11.6,
+        "sugars": 2.02,
+        "fat": 1.48,
+        "fiber": 1.80,
+        "sodium": 171.3,
+        "potassium": 299.9,
+        "calcium": 26.5,
+        "iron": 0.687,
+        "magnesium": 16.6,
+        "zinc": 0.296,
+        "folate": 30.3,
+        "vitaminD": 0.098,
+        "vitaminB12": 0.054
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Omelette and Veggies with Ketchup (meal log)",
+  "ingredients": [
+    {
+      "name": "Fried egg omelette wedges (~40g) with cabbage, bell pepper, lettuce slaw and ketchup/hot sauce drizzle",
+      "grams": 248.1,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 49.3,
+        "protein": 2.77,
+        "carbs": 5.20,
+        "sugars": 2.52,
+        "fat": 1.86,
+        "fiber": 1.51,
+        "sodium": 78.4,
+        "potassium": 206.8,
+        "calcium": 38.4,
+        "iron": 0.701,
+        "magnesium": 12.0,
+        "zinc": 0.377,
+        "folate": 41.1,
+        "vitaminD": 0.322,
+        "vitaminB12": 0.177
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
