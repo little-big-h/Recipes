@@ -1,0 +1,28 @@
+{
+  "name": "Stir-fried Oyster Mushroom with Tofu (meal log)",
+  "ingredients": [
+    {
+      "name": "Stir-fried oyster/shimeji mushroom and fried tofu, light sauce (most sauce and all chilies left uneaten)",
+      "grams": 246.9,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 92.1,
+        "protein": 7.43,
+        "carbs": 4.72,
+        "sugars": 0.583,
+        "fat": 4.87,
+        "fiber": 1.76,
+        "sodium": 127.8,
+        "potassium": 276.5,
+        "calcium": 59.3,
+        "iron": 1.41,
+        "magnesium": 22.98,
+        "zinc": 0.780,
+        "folate": 23.7,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
