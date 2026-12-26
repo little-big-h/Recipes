@@ -1,24 +1,24 @@
 {
-  "name": "Omelette and Veggies with Ketchup (meal log)",
+  "name": "Omelette and Veggies with Sriracha (meal log)",
   "ingredients": [
     {
-      "name": "Fried egg omelette wedges (~40g) with cabbage, bell pepper, lettuce slaw and ketchup/hot sauce drizzle",
+      "name": "Fried egg omelette wedges (~40g) with cabbage, bell pepper, lettuce slaw and sriracha drizzle",
       "grams": 248.1,
       "uncertainty": 10,
       "nutrients": {
-        "calories": 49.3,
-        "protein": 2.77,
-        "carbs": 5.20,
-        "sugars": 2.52,
-        "fat": 1.86,
-        "fiber": 1.51,
-        "sodium": 78.4,
-        "potassium": 206.8,
-        "calcium": 38.4,
+        "calories": 45.4,
+        "protein": 2.79,
+        "carbs": 4.40,
+        "sugars": 2.40,
+        "fat": 1.82,
+        "fiber": 1.40,
+        "sodium": 158.1,
+        "potassium": 198.2,
+        "calcium": 37.5,
         "iron": 0.701,
-        "magnesium": 12.0,
-        "zinc": 0.377,
-        "folate": 41.1,
+        "magnesium": 11.9,
+        "zinc": 0.371,
+        "folate": 39.0,
         "vitaminD": 0.322,
         "vitaminB12": 0.177
       }
