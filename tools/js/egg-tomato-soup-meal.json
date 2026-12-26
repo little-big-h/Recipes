@@ -1,0 +1,28 @@
+{
+  "name": "Egg and Tomato Soup (meal log)",
+  "ingredients": [
+    {
+      "name": "Egg drop soup with tomato and scallion in clear broth",
+      "grams": 565.2,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 34.8,
+        "protein": 2.57,
+        "carbs": 1.71,
+        "sugars": 0.975,
+        "fat": 1.68,
+        "fiber": 0.127,
+        "sodium": 222.8,
+        "potassium": 89.4,
+        "calcium": 19.2,
+        "iron": 0.505,
+        "magnesium": 7.14,
+        "zinc": 0.290,
+        "folate": 12.4,
+        "vitaminD": 0.354,
+        "vitaminB12": 0.195
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
