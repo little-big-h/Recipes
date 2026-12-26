@@ -1,0 +1,28 @@
+{
+  "name": "Tong Garden Roasted Chestnuts, Without Shell",
+  "ingredients": [
+    {
+      "name": "Tong Garden Roasted Chestnuts, Without Shell",
+      "grams": 100,
+      "nutrients": {
+        "calories": 183,
+        "protein": 3.3,
+        "carbs": 41.7,
+        "sugars": 5,
+        "fat": 1.7,
+        "fatSaturated": 0,
+        "fiber": 4.3,
+        "sodium": 0,
+        "potassium": 383,
+        "calcium": 29,
+        "iron": 1.0,
+        "magnesium": 32,
+        "zinc": 0.57,
+        "folate": 69,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "emit": "fooddef" }
+}
