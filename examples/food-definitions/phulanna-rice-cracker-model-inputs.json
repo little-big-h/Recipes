@@ -1,0 +1,12 @@
+{
+  "name": "MODEL - Phulanna crispy rice cracker sesame, per 100 g",
+  "foodnoms": { "collectionType": 3, "totalServingSize": 100 },
+  "ingredients": [
+    { "fdcId": 168883, "grams": 43, "note": "sticky rice 43 pct, DRY basis" },
+    { "fdcId": 170151, "grams": 23, "note": "sesame white black and perilla 23 pct, roasted and toasted" },
+    { "fdcId": 173430, "grams": 13, "note": "butter 13 pct, unsalted" },
+    { "fdcId": 170562, "grams": 9,  "note": "sunflower seed kernels 9 pct" },
+    { "fdcId": 170556, "grams": 9,  "note": "pumpkin seed kernels 9 pct" },
+    { "fdcId": 169655, "grams": 3,  "note": "sugar 3 pct" }
+  ]
+}
