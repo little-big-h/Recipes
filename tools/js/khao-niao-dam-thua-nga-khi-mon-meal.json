@@ -1,0 +1,28 @@
+{
+  "name": "Khao Niao Dam Thua lae Nga Khi Mon - Black Sticky Rice with Beans and Perilla Seeds (meal log)",
+  "ingredients": [
+    {
+      "name": "Black glutinous rice with beans and ground perilla seed, roasted in bamboo",
+      "grams": 66.8,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 207.9,
+        "protein": 5.40,
+        "carbs": 31.7,
+        "sugars": 5.40,
+        "fat": 5.80,
+        "fiber": 3.25,
+        "sodium": 45.2,
+        "potassium": 185.0,
+        "calcium": 78.0,
+        "iron": 1.60,
+        "magnesium": 52.5,
+        "zinc": 1.22,
+        "folate": 19.5,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
