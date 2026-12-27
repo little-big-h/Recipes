@@ -1,0 +1,28 @@
+{
+  "name": "Steamed Rice Flour Dumpling with Savory Bean Paste (meal log)",
+  "ingredients": [
+    {
+      "name": "Steamed glutinous rice flour dough with unsweetened savory bean paste filling, banana leaf wrapped",
+      "grams": 52.4,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 170.1,
+        "protein": 4.33,
+        "carbs": 34.0,
+        "sugars": 1.0,
+        "fat": 1.20,
+        "fiber": 1.66,
+        "sodium": 69.8,
+        "potassium": 166.2,
+        "calcium": 20.0,
+        "iron": 1.00,
+        "magnesium": 26.6,
+        "zinc": 0.466,
+        "folate": 49.8,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
