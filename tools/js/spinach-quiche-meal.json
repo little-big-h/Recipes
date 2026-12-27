@@ -2,8 +2,8 @@
   "name": "Spinach Quiche, half eaten (meal log)",
   "ingredients": [
     {
-      "name": "Puff pastry quiche with egg/cheese custard and wilted spinach (only half of the 72.4g quiche eaten)",
-      "grams": 36.2,
+      "name": "Puff pastry quiche with egg/cheese custard and wilted spinach (72.4g weighed is the half actually eaten, whole quiche was larger)",
+      "grams": 72.4,
       "uncertainty": 10,
       "nutrients": {
         "calories": 220,
