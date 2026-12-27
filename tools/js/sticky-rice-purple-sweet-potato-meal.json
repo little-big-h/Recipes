@@ -1,0 +1,28 @@
+{
+  "name": "Sticky Rice with Purple Sweet Potato, Banana Leaf Roasted (meal log)",
+  "ingredients": [
+    {
+      "name": "Glutinous rice with purple sweet potato filling, roasted in banana leaf",
+      "grams": 57.6,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 149.3,
+        "protein": 2.02,
+        "carbs": 33.4,
+        "sugars": 3.92,
+        "fat": 1.66,
+        "fiber": 1.44,
+        "sodium": 52.1,
+        "potassium": 204.6,
+        "calcium": 22.2,
+        "iron": 0.548,
+        "magnesium": 19.8,
+        "zinc": 0.300,
+        "folate": 10.5,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
