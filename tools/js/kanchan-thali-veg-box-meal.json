@@ -1,0 +1,28 @@
+{
+  "name": "Kanchan - Thali Veg Box: Roti, Daal, Rice, Sabji (meal log)",
+  "ingredients": [
+    {
+      "name": "Whole wheat roti, yellow daal, basmati rice, vegetable sabji with peas, pickle, cucumber-onion salad",
+      "grams": 486.3,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 141.7,
+        "protein": 4.53,
+        "carbs": 22.2,
+        "sugars": 1.03,
+        "fat": 3.61,
+        "fiber": 3.27,
+        "sodium": 239.1,
+        "potassium": 210.8,
+        "calcium": 28.8,
+        "iron": 1.49,
+        "magnesium": 28.6,
+        "zinc": 0.727,
+        "folate": 28.1,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
