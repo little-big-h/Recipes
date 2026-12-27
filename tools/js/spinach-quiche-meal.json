@@ -1,0 +1,28 @@
+{
+  "name": "Spinach Quiche, half eaten (meal log)",
+  "ingredients": [
+    {
+      "name": "Puff pastry quiche with egg/cheese custard and wilted spinach (only half of the 72.4g quiche eaten)",
+      "grams": 36.2,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 220,
+        "protein": 7.0,
+        "carbs": 13.0,
+        "sugars": 1.2,
+        "fat": 15.0,
+        "fiber": 1.3,
+        "sodium": 290,
+        "potassium": 160,
+        "calcium": 90,
+        "iron": 1.8,
+        "magnesium": 18,
+        "zinc": 0.75,
+        "folate": 45,
+        "vitaminD": 0.7,
+        "vitaminB12": 0.37
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
