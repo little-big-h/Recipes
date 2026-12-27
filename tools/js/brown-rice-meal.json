@@ -1,0 +1,28 @@
+{
+  "name": "Brown Rice (meal log)",
+  "ingredients": [
+    {
+      "name": "Cooked brown rice with sesame seed garnish",
+      "grams": 206.1,
+      "uncertainty": 0,
+      "nutrients": {
+        "calories": 123,
+        "protein": 2.7,
+        "carbs": 25.6,
+        "sugars": 0.4,
+        "fat": 1.0,
+        "fiber": 1.8,
+        "sodium": 5,
+        "potassium": 86,
+        "calcium": 10,
+        "iron": 0.5,
+        "magnesium": 43,
+        "zinc": 0.6,
+        "folate": 4,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
