@@ -2066,6 +2066,28 @@
   "secondary": null,
   "source": "label"
  },
+ "local:1EFB9595-877C-B6C0-D32E-097C6C92B07D": {
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Yolida",
+  "foodID": "local:1EFB9595-877C-B6C0-D32E-097C6C92B07D",
+  "name": "Yoghurt, natural, low fat, SET (Yolida)",
+  "per100": {
+   "calcium": 133.33,
+   "calories": 66.67,
+   "carbs": 6.67,
+   "cholesterol": 10,
+   "fat": 2,
+   "fatSaturated": 1.33,
+   "potassium": 226.67,
+   "protein": 4.67,
+   "riboflavin": 0.283,
+   "sodium": 53.33,
+   "sugars": 5.33
+  },
+  "secondary": "label - calcium and riboflavin derived from the declared Thai RDI percentages, 25 pct of 800 mg and 25 pct of 1.7 mg per 150 g serving",
+  "source": "label"
+ },
  "local:1F4A7C89-5B36-4E27-9A08-6D3E2B5F8C41": {
   "barcode": "5711953195242",
   "baseAmount": 100,
