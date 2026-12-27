@@ -1,0 +1,28 @@
+{
+  "name": "Clear Soup with Fried Tofu Puffs and Vegetables (meal log)",
+  "ingredients": [
+    {
+      "name": "Clear broth with fried tofu/gluten puffs, napa cabbage, carrot, black fungus, bok choy",
+      "grams": 555.3,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 58.3,
+        "protein": 3.82,
+        "carbs": 4.05,
+        "sugars": 0.36,
+        "fat": 2.70,
+        "fiber": 0.829,
+        "sodium": 183.0,
+        "potassium": 152.9,
+        "calcium": 40.0,
+        "iron": 0.829,
+        "magnesium": 12.7,
+        "zinc": 0.328,
+        "folate": 21.3,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
