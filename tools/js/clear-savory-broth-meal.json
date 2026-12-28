@@ -1,0 +1,28 @@
+{
+  "name": "Clear Savory Broth (meal log)",
+  "ingredients": [
+    {
+      "name": "Dark savory clear broth, soy/five-spice style, no solids",
+      "grams": 89.0,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 40,
+        "protein": 1,
+        "carbs": 6,
+        "sugars": 3,
+        "fat": 1,
+        "fiber": 0,
+        "sodium": 600,
+        "potassium": 100,
+        "calcium": 10,
+        "iron": 0.3,
+        "magnesium": 8,
+        "zinc": 0.1,
+        "folate": 3,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
