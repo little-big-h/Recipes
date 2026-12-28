@@ -1,0 +1,28 @@
+{
+  "name": "Downtown Garden - Burmese Tea Leaf Salad, half eaten (meal log)",
+  "ingredients": [
+    {
+      "name": "Fermented tea leaf salad with cabbage, tomato, cucumber, crispy fried garlic, peanuts, cashew (half the salad mixture eaten, lettuce side left entirely)",
+      "grams": 69.8,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 180,
+        "protein": 7,
+        "carbs": 12,
+        "sugars": 3,
+        "fat": 13,
+        "fiber": 4,
+        "sodium": 300,
+        "potassium": 350,
+        "calcium": 60,
+        "iron": 1.8,
+        "magnesium": 60,
+        "zinc": 1.2,
+        "folate": 40,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
