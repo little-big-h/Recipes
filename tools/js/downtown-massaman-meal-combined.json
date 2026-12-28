@@ -1,0 +1,72 @@
+{
+  "name": "Downtown Garden - Gazpacho, Massaman Power Bowl and Sauce (meal log)",
+  "ingredients": [
+    {
+      "name": "Cold beetroot-raspberry gazpacho with celery, herbs, olive oil, bean sprout and basil garnish",
+      "grams": 203.9,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 55,
+        "protein": 1.2,
+        "carbs": 8,
+        "sugars": 5.5,
+        "fat": 2.5,
+        "fiber": 2,
+        "sodium": 150,
+        "potassium": 300,
+        "calcium": 20,
+        "iron": 0.6,
+        "magnesium": 20,
+        "zinc": 0.3,
+        "folate": 80,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "name": "Massaman Power Bowl: grilled sesame tofu, massaman sweet potato, black beans, kidney beans, chickpeas, green peas, brown rice and quinoa, tomato, scallion",
+      "grams": 657.2,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 124.7,
+        "protein": 6.51,
+        "carbs": 18.5,
+        "sugars": 1.19,
+        "fat": 2.59,
+        "fiber": 3.85,
+        "sodium": 167.3,
+        "potassium": 263.4,
+        "calcium": 47.5,
+        "iron": 1.50,
+        "magnesium": 37.8,
+        "zinc": 0.867,
+        "folate": 60.0,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "name": "Massaman curry sauce with onion, potato, cashew, coconut milk, most of the floating oil left uneaten",
+      "grams": 80.3,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 156.3,
+        "protein": 2.21,
+        "carbs": 9.06,
+        "sugars": 2.25,
+        "fat": 12.5,
+        "fiber": 0.689,
+        "sodium": 277.0,
+        "potassium": 249.3,
+        "calcium": 21.8,
+        "iron": 0.975,
+        "magnesium": 29.0,
+        "zinc": 0.488,
+        "folate": 10.7,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}

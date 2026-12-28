@@ -1,0 +1,28 @@
+{
+  "name": "Downtown Garden - Massaman Curry Sauce (meal log)",
+  "ingredients": [
+    {
+      "name": "Massaman curry sauce with onion, potato, cashew, coconut milk (most of the floating oil left uneaten)",
+      "grams": 80.3,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 156.3,
+        "protein": 2.21,
+        "carbs": 9.06,
+        "sugars": 2.25,
+        "fat": 12.5,
+        "fiber": 0.689,
+        "sodium": 277.0,
+        "potassium": 249.3,
+        "calcium": 21.8,
+        "iron": 0.975,
+        "magnesium": 29.0,
+        "zinc": 0.488,
+        "folate": 10.7,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
