@@ -1,0 +1,28 @@
+{
+  "name": "Downtown Garden - Beetroot Gazpacho (meal log)",
+  "ingredients": [
+    {
+      "name": "Cold beetroot-raspberry gazpacho with celery, herbs, olive oil, bean sprout and basil garnish",
+      "grams": 203.9,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 55,
+        "protein": 1.2,
+        "carbs": 8,
+        "sugars": 5.5,
+        "fat": 2.5,
+        "fiber": 2,
+        "sodium": 150,
+        "potassium": 300,
+        "calcium": 20,
+        "iron": 0.6,
+        "magnesium": 20,
+        "zinc": 0.3,
+        "folate": 80,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
