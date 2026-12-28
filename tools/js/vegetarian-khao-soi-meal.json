@@ -1,0 +1,28 @@
+{
+  "name": "Vegetarian Khao Soi (meal log)",
+  "ingredients": [
+    {
+      "name": "Coconut curry broth with mock meat, boiled wheat noodles, crispy fried noodles, pickled mustard greens",
+      "grams": 695.7,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 129.4,
+        "protein": 5.40,
+        "carbs": 15.2,
+        "sugars": 1.58,
+        "fat": 5.83,
+        "fiber": 1.18,
+        "sodium": 364.1,
+        "potassium": 204.2,
+        "calcium": 24.6,
+        "iron": 1.24,
+        "magnesium": 22.4,
+        "zinc": 0.647,
+        "folate": 20.0,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
