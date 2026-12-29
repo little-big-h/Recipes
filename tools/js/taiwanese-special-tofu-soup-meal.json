@@ -1,0 +1,28 @@
+{
+  "name": "Taiwanese Special Tofu Soup (meal log)",
+  "ingredients": [
+    {
+      "name": "Tofu, carrot, mushroom/mock-meat balls, baby corn, scallion in thick savory soy gravy",
+      "grams": 588.5,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 57.8,
+        "protein": 3.34,
+        "carbs": 6.54,
+        "sugars": 0.17,
+        "fat": 2.09,
+        "fiber": 0.510,
+        "sodium": 271.0,
+        "potassium": 120.7,
+        "calcium": 43.7,
+        "iron": 0.747,
+        "magnesium": 14.2,
+        "zinc": 0.356,
+        "folate": 13.8,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
