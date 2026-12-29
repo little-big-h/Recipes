@@ -1,0 +1,28 @@
+{
+  "name": "Sarnies Bangkok - Lightly Buttered Sourdough Bread (meal log)",
+  "ingredients": [
+    {
+      "name": "Sourdough bread, lightly buttered",
+      "grams": 55.7,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 302.1,
+        "protein": 8.35,
+        "carbs": 46.4,
+        "sugars": 0.93,
+        "fat": 7.58,
+        "fiber": 2.32,
+        "sodium": 503.6,
+        "potassium": 94.5,
+        "calcium": 48.1,
+        "iron": 1.11,
+        "magnesium": 23.2,
+        "zinc": 0.743,
+        "folate": 27.8,
+        "vitaminD": 0.054,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}

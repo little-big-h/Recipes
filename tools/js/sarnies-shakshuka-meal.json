@@ -1,0 +1,28 @@
+{
+  "name": "Sarnies Bangkok - Shakshuka with Spiced Chickpeas and Squash (meal log)",
+  "ingredients": [
+    {
+      "name": "Baked eggs in creamy yogurt/tahini base with spiced roasted chickpeas, roasted squash, herbs, sesame (scale maxed at 1300g, weight estimated from the photo)",
+      "grams": 710,
+      "uncertainty": 30,
+      "nutrients": {
+        "calories": 154.9,
+        "protein": 7.54,
+        "carbs": 8.35,
+        "sugars": 0.648,
+        "fat": 9.70,
+        "fiber": 1.54,
+        "sodium": 235.1,
+        "potassium": 201.0,
+        "calcium": 101.6,
+        "iron": 1.30,
+        "magnesium": 26.2,
+        "zinc": 0.947,
+        "folate": 55.1,
+        "vitaminD": 0.563,
+        "vitaminB12": 0.310
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
