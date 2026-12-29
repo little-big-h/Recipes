@@ -1,0 +1,28 @@
+{
+  "name": "Thai Crepe with Banana and Pandan Custard (meal log)",
+  "ingredients": [
+    {
+      "name": "Thin flour crepe, pandan custard, whole banana, griddle butter, folded",
+      "grams": 74.5,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 210.8,
+        "protein": 3.19,
+        "carbs": 30.54,
+        "sugars": 10.74,
+        "fat": 8.92,
+        "fiber": 0.873,
+        "sodium": 88.9,
+        "potassium": 175.3,
+        "calcium": 32.7,
+        "iron": 0.504,
+        "magnesium": 15.2,
+        "zinc": 0.211,
+        "folate": 13.2,
+        "vitaminD": 0.1,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
