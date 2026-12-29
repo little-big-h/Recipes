@@ -5676,6 +5676,26 @@
   "secondary": "estimate",
   "source": null
  },
+ "local:D3612F54-DB2D-4264-C223-79F46678AF62": {
+  "baseAmount": 100,
+  "baseUnit": "milliliter",
+  "brand": "Vitamilk",
+  "foodID": "local:D3612F54-DB2D-4264-C223-79F46678AF62",
+  "name": "Vitamilk High-Protein Original, soy drink (per 100 ml)",
+  "per100": {
+   "calories": 46.6667,
+   "carbs": 2.33333,
+   "cholesterol": 0,
+   "fat": 1.66667,
+   "fatSaturated": 0.666667,
+   "potassium": 116.667,
+   "protein": 6,
+   "sodium": 46.6667,
+   "sugars": 1.66667
+  },
+  "secondary": "label - 300 ml carton panel divided by three",
+  "source": "label"
+ },
  "local:DC95FB78-1ED4-44FC-AFF6-71C2C8CC0EBA": {
   "baseAmount": 100,
   "baseUnit": "milliliter",
