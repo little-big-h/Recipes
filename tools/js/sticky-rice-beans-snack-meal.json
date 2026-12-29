@@ -1,0 +1,28 @@
+{
+  "name": "Black Sticky Rice with Beans, banana leaf wrapped (meal log)",
+  "ingredients": [
+    {
+      "name": "Black sticky rice with mung bean, sweet glaze",
+      "grams": 29.1,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 159.8,
+        "protein": 4.09,
+        "carbs": 34.2,
+        "sugars": 10.3,
+        "fat": 1.03,
+        "fiber": 2.61,
+        "sodium": 5.2,
+        "potassium": 139.2,
+        "calcium": 18.1,
+        "iron": 1.12,
+        "magnesium": 25.0,
+        "zinc": 0.775,
+        "folate": 25.3,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
