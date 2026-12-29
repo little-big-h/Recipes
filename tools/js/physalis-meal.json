@@ -1,0 +1,28 @@
+{
+  "name": "Physalis - Cape Gooseberry (meal log)",
+  "ingredients": [
+    {
+      "name": "Fresh physalis (cape gooseberry), husked",
+      "grams": 41.9,
+      "uncertainty": 0,
+      "nutrients": {
+        "calories": 53,
+        "protein": 1.9,
+        "carbs": 11.2,
+        "sugars": 8,
+        "fat": 0.7,
+        "fiber": 4.9,
+        "sodium": 1,
+        "potassium": 220,
+        "calcium": 9,
+        "iron": 1.0,
+        "magnesium": 15,
+        "zinc": 0.2,
+        "folate": 10,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
