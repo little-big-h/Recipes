@@ -1,0 +1,50 @@
+{
+  "name": "Nop Nan: Spicy Wild Forest Fish Soup, Pad Kaprao Protein (meal log)",
+  "ingredients": [
+    {
+      "name": "Spicy wild forest soup with mock fish, galangal, lemongrass, kaffir lime, cabbage, tomato",
+      "grams": 529.4,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 29.3,
+        "protein": 2.55,
+        "carbs": 3.13,
+        "sugars": 0.19,
+        "fat": 0.453,
+        "fiber": 0.283,
+        "sodium": 204.0,
+        "potassium": 115.8,
+        "calcium": 16.1,
+        "iron": 0.527,
+        "magnesium": 10.6,
+        "zinc": 0.255,
+        "folate": 13.3,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "name": "Pad kaprao with soy/TVP protein mince, long bean, onion, basil, chili, garlic",
+      "grams": 312.3,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 144.3,
+        "protein": 8.99,
+        "carbs": 10.4,
+        "sugars": 2.58,
+        "fat": 7.35,
+        "fiber": 1.97,
+        "sodium": 270.0,
+        "potassium": 212.8,
+        "calcium": 41.7,
+        "iron": 1.56,
+        "magnesium": 30.5,
+        "zinc": 0.961,
+        "folate": 39.6,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
