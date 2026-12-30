@@ -1,0 +1,28 @@
+{
+  "name": "Egg Drop Soup with Napa Cabbage (meal log)",
+  "ingredients": [
+    {
+      "name": "Clear broth with egg, napa cabbage, scallion, fried garlic",
+      "grams": 714.2,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 22.5,
+        "protein": 1.42,
+        "carbs": 1.54,
+        "sugars": 0.056,
+        "fat": 1.07,
+        "fiber": 0.182,
+        "sodium": 196.7,
+        "potassium": 53.1,
+        "calcium": 19.5,
+        "iron": 0.327,
+        "magnesium": 5.35,
+        "zinc": 0.150,
+        "folate": 17.1,
+        "vitaminD": 0.112,
+        "vitaminB12": 0.0728
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
