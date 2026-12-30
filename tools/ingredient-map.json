@@ -1837,6 +1837,27 @@
   "secondary": "estimate",
   "source": null
  },
+ "local:0E4AE77F-7997-2B7D-5DC5-CD03D2C1CFE2": {
+  "barcode": "8859473101064",
+  "baseAmount": 100,
+  "baseUnit": "milliliter",
+  "brand": "Tofusan",
+  "foodID": "local:0E4AE77F-7997-2B7D-5DC5-CD03D2C1CFE2",
+  "name": "Tofusan High Protein Malt, soymilk drink (per 100 ml)",
+  "per100": {
+   "calories": 60,
+   "carbs": 1.71429,
+   "cholesterol": 0,
+   "fat": 2,
+   "fatSaturated": 0.571429,
+   "potassium": 182.857,
+   "protein": 8.85714,
+   "sodium": 40,
+   "sugars": 0.285714
+  },
+  "secondary": "label - 350 ml bottle panel divided by 3.5",
+  "source": "label"
+ },
  "local:15D34B6C-810A-4BBD-A684-61D1EF24B4E3": {
   "baseAmount": 100,
   "baseUnit": "gram",
