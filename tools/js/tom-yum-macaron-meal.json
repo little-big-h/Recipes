@@ -1,0 +1,28 @@
+{
+  "name": "Tom Yum Flavored Macaron (meal log)",
+  "ingredients": [
+    {
+      "name": "French macaron, tom yum flavored shell, buttercream filling",
+      "grams": 34.7,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 420,
+        "protein": 5,
+        "carbs": 50,
+        "sugars": 45,
+        "fat": 20,
+        "fiber": 1.5,
+        "sodium": 100,
+        "potassium": 80,
+        "calcium": 40,
+        "iron": 0.8,
+        "magnesium": 30,
+        "zinc": 0.5,
+        "folate": 10,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
