@@ -1,0 +1,50 @@
+{
+  "name": "Shiitake and Truffle Mushroom Pie Tasting (meal log)",
+  "ingredients": [
+    {
+      "name": "Shiitake Mushroom Pie, flaky laminated pastry",
+      "grams": 33.5,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 380,
+        "protein": 6,
+        "carbs": 35,
+        "sugars": 3,
+        "fat": 24,
+        "fiber": 2,
+        "sodium": 450,
+        "potassium": 150,
+        "calcium": 40,
+        "iron": 1.2,
+        "magnesium": 20,
+        "zinc": 0.6,
+        "folate": 15,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "name": "Truffle Mushroom Pie, flaky laminated pastry",
+      "grams": 34.5,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 400,
+        "protein": 5,
+        "carbs": 33,
+        "sugars": 2,
+        "fat": 27,
+        "fiber": 1.5,
+        "sodium": 420,
+        "potassium": 140,
+        "calcium": 35,
+        "iron": 1.0,
+        "magnesium": 18,
+        "zinc": 0.5,
+        "folate": 12,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
