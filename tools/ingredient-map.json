@@ -5539,6 +5539,28 @@
   "secondary": "label, except protein which is derived by difference from the declared energy and bounded above by the label own less-than-1-g-per-serving ceiling",
   "source": "label+derived"
  },
+ "local:C25857DB-62DC-CC04-6838-BCE19FA8F1A2": {
+  "barcode": "8858668841488",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Pung Siam",
+  "foodID": "local:C25857DB-62DC-CC04-6838-BCE19FA8F1A2",
+  "name": "Chiffon Cake, two-tone caramel macchiato cream (Pung Siam)",
+  "per100": {
+   "calories": 363.64,
+   "carbs": 39.39,
+   "cholesterol": 106.1,
+   "fat": 21.21,
+   "fatSaturated": 10.61,
+   "fatTrans": 0,
+   "potassium": 136.4,
+   "protein": 6.061,
+   "sodium": 363.6,
+   "sugars": 27.27
+  },
+  "secondary": "label - 33 g serving panel scaled by 100/33, cross-checked exactly against the per-box GDA strip on all four of its rows",
+  "source": "label"
+ },
  "local:C64E654B-E028-4547-B160-C1559BE0D34E": {
   "baseAmount": 20,
   "baseUnit": "gram",
