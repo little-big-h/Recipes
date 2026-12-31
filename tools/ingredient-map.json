@@ -4532,6 +4532,7 @@
   "source": "label"
  },
  "local:81FB670A-6709-377A-F421-013B0E217FB6": {
+  "barcode": "8857107230449",
   "baseAmount": 100,
   "baseUnit": "gram",
   "brand": "Tao Kae Noi",
@@ -4539,7 +4540,7 @@
   "name": "Crispy Seaweed, Japanese Style Hot and Spicy, fried (Tao Kae Noi)",
   "per100": {
    "calories": 700,
-   "carbs": 30,
+   "carbs": 20,
    "cholesterol": 0,
    "fat": 60,
    "fatSaturated": 25,
@@ -4548,7 +4549,7 @@
    "sodium": 600,
    "sugars": 0
   },
-  "secondary": "label - the 10 g pack is one serving, so the panel x10 is per 100 g. Atwater closes on the declared energy exactly",
+  "secondary": "label - the 10 g pack is one serving, so the panel x10 is per 100 g. Atwater gives 660 against the declared 700, within whole-gram rounding at a 10 g serving",
   "source": "label"
  },
  "local:8A3E6C19-4D72-4B05-9F38-2C7A1E5D6B40": {
