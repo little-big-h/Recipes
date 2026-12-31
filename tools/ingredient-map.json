@@ -5844,6 +5844,31 @@
   "secondary": null,
   "source": null
  },
+ "local:F4D46E72-76B5-0C8E-80F1-6F33DF4BD87E": {
+  "barcode": "8857126045147",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Veggie's Dairy",
+  "foodID": "local:F4D46E72-76B5-0C8E-80F1-6F33DF4BD87E",
+  "name": "Homemade Yoghurt, whole milk, no sucrose added (Veggie's Dairy)",
+  "per100": {
+   "calcium": 142.9,
+   "calories": 66.43,
+   "carbs": 5,
+   "cholesterol": 14.29,
+   "fat": 4.286,
+   "fatSaturated": 2.857,
+   "iron": 0.4286,
+   "protein": 3.571,
+   "riboflavin": 0.1214,
+   "sodium": 42.86,
+   "sugars": 2.857,
+   "thiamin": 0.0643,
+   "vitaminA": 40
+  },
+  "secondary": "label - 140 g serving panel divided by 1.4 - calcium, iron, vitamin A, thiamin and riboflavin derived from the declared Thai RDI percentages",
+  "source": "label"
+ },
  "local:F7ED9B26-3A33-8B77-50B7-A5AA54FCD752": {
   "baseAmount": 100,
   "baseUnit": "gram",
