@@ -5375,6 +5375,24 @@
   "secondary": null,
   "source": "label"
  },
+ "local:A3FAF0D1-05EE-6A99-4B28-8B032603A4EA": {
+  "barcode": "8851101999319",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Woraporn",
+  "foodID": "local:A3FAF0D1-05EE-6A99-4B28-8B032603A4EA",
+  "name": "Thai Pickled Mango (Woraporn)",
+  "per100": {
+   "calories": 140,
+   "carbs": 36,
+   "fat": 0,
+   "protein": 0,
+   "sodium": 480,
+   "sugars": 20
+  },
+  "secondary": "label - 25 g piece panel multiplied by four",
+  "source": "label"
+ },
  "local:A3FD9459-082A-44C6-A5A7-ABA3B8597FD2": {
   "baseAmount": 1,
   "baseUnit": "serving",
