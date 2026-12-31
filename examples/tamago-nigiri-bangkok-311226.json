@@ -1,0 +1,13 @@
+{
+  "name": "Tamago nigiri [31-12-26] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 60.4 },
+  "ingredients": [
+    {
+      "name": "Tamago nigiri - tamagoyaki on sushi rice with a nori band",
+      "grams": 60.4,
+      "uncertainty": 10,
+      "nutrients": { "calories": 144.21, "protein": 6.99, "carbs": 17.71, "sugars": 4.17, "fat": 5.07, "fatSaturated": 1.58, "fiber": 0.55, "sodium": 152 },
+      "note": "ONE PIECE, 60.4 g. THE VESSEL READ 0.0 g, so this was tared rather than weighed by difference - the portion then rests on the tare having been taken correctly, where a difference reading carries its own check. Uncertainty stays 10 either way, since the portion is weighed and only the composition is estimated. Two-pass estimate, bottom-up 148.4 kcal per 100 g against top-down 140, midpoint 144.2, Atwater closing at 144.5. Assumed shares - 25 g seasoned sushi rice, 35 g tamagoyaki, 0.4 g nori, summing to the weighed 60.4. The tamagoyaki is costed at the same 145 kcal and 10 g protein per 100 g used for the tamago in the 08:53 poke bowl, so the two captures stay consistent. A LARGE PIECE - a nigiri rice pad is usually 18 to 22 g and the tamago here overhangs it on both sides, which is why the tamago carries the larger share. If it is a dashimaki, with more dashi and less sugar and oil, the energy would sit nearer the top-down 140"
+    }
+  ]
+}
