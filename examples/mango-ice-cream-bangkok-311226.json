@@ -1,0 +1,13 @@
+{
+  "name": "Mango ice cream, two tasting cups, Bangkok [31-12-26] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 13 },
+  "ingredients": [
+    {
+      "name": "Mango ice cream, tasting cup",
+      "grams": 13,
+      "uncertainty": 10,
+      "nutrients": { "calories": 205, "protein": 3.0, "carbs": 28, "sugars": 25, "fat": 9.5, "fatSaturated": 5.5, "fiber": 0.5, "sodium": 50 },
+      "note": "Two cups at 6.5 g each. ASSUMPTION - two of those is read as two cups rather than the two scoops visible in the one photographed. The difference is 13 kcal either way, so it is stated rather than asked about. THE LOGGED WEIGHTS ARE NEGATIVE, vessel -18.8 g and total -12.3 g, which does not invalidate the portion - weigh-by-difference does not care where the zero sits, and -12.3 minus -18.8 is the declared 6.5 g. What the method does require is that the offset holds still between the two readings, so the scale is worth re-zeroing before the next capture. 6.5 g for the cup is credible - two discs about 2.5 cm across and 1.2 cm thick are near 11.8 cm3, which at the 0.5 to 0.6 g per cm3 of a product carrying normal overrun gives 5.9 to 7.1 g. Composition estimated as a dairy mango ice cream at roughly 10 pct fat and 25 pct sugars, two-pass midpoint, Atwater closing at 210 against 205. If it was in fact a sorbet the energy would be nearer 130 kcal per 100 g with almost no fat, a difference of about 10 kcal across both cups. Eaten about 25 minutes after the poke bowl lunch and roughly 400 m away, so logged as its own occasion rather than folded into that meal"
+    }
+  ]
+}
