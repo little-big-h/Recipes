@@ -1,0 +1,20 @@
+{
+  "name": "Tea leaf salad, Nop Nan Vegan [31-12-26] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 268.1 },
+  "ingredients": [
+    {
+      "name": "Tea leaf salad - the leaves, lettuce and shredded cabbage",
+      "grams": 186.8,
+      "uncertainty": 10,
+      "nutrients": { "calories": 17.72, "protein": 1.06, "carbs": 3.93, "sugars": 2.35, "fat": 0.17, "fatSaturated": 0.03, "fiber": 1.58, "sodium": 12 },
+      "note": "The undressed half, weighed separately at 12:43. Two-pass estimate, bottom-up 17.4 kcal per 100 g against top-down 18, midpoint 17.7. Assumed 120 g iceberg lettuce, 50 g shredded white cabbage, 15 g tomato, 2 g bean sprouts. Atwater reads 21.5 against 17.7 because fibre sits inside the carbohydrate figure and contributes little energy, which is normal for a leaf vegetable"
+    },
+    {
+      "name": "Tea leaf salad - the fermented tea leaves and dressing",
+      "grams": 81.3,
+      "uncertainty": 10,
+      "nutrients": { "calories": 307.88, "protein": 5.29, "carbs": 8.36, "sugars": 1.43, "fat": 29.26, "fatSaturated": 4.49, "fiber": 3.35, "sodium": 603 },
+      "note": "The laphet half, weighed separately at 12:55. Two-pass estimate, bottom-up 325.8 kcal per 100 g against top-down 290, midpoint 307.9, Atwater 318 against 307.9. Assumed composition per 100 g of the component - 45 g fermented tea leaves, 25 g oil, 12 g peanuts, fried beans and sesame, 12 g tomato, 6 g garlic, chilli and seasoning. THIS HALF IS 30 PCT OF THE WEIGHT AND 88 PCT OF THE ENERGY, so the whole dish turns on this number rather than on the leaves. WEIGHING THE TWO HALVES SEPARATELY WAS THE RIGHT CALL - a single whole-dish figure would have hidden that split. CAUTION ON WHAT WAS ACTUALLY EATEN - the finished bowl shows a pool of separated oily dressing left behind plus a film on the sides, reading at roughly 12 g. Separated oil is the energy-dense fraction, so that residue is worth about 55 kcal if half oil, 76 if mostly oil and 91 if nearly all oil. That is 20 to 38 pct of this entry. The 81.3 g is carried as logged because it is what was served, and the project rule that uneaten food is not counted would reduce it - adjust this entry downward if the residue is to be excluded"
+    }
+  ]
+}
