@@ -1,0 +1,13 @@
+{
+  "name": "Vegetarian dumpling soup, Nop Nan Vegan [31-12-26] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 689 },
+  "ingredients": [
+    {
+      "name": "Vegetarian dumpling soup - wonton-style dumplings, clear broth, choy sum",
+      "grams": 689,
+      "uncertainty": 10,
+      "nutrients": { "calories": 51.81, "protein": 1.85, "carbs": 6.67, "sugars": 0.72, "fat": 1.71, "fatSaturated": 0.27, "fiber": 0.46, "sodium": 333 },
+      "note": "Nop Nan Vegan. THE VESSEL READ 0, so this is a tared reading like the tamago nigiri, with no internal check of its own. The figure stands on plausibility instead - the bowl is near 20 cm across and filled to about two thirds, which is 600 to 700 g of contents at roughly 1.0 g per ml. Had 689 g included the bowl, at 400 to 600 g empty, the food would be 100 to 250 g, which cannot fill the bowl as photographed. Two-pass estimate, bottom-up 48.6 kcal per 100 g against top-down 55, midpoint 51.8, Atwater 49.4 against 51.8. Assumed shares - 500 g clear broth, 140 g dumplings at eight to ten pieces, 45 g choy sum, 4 g spring onion. BEING A VEGAN KITCHEN TIGHTENS THIS - the wrappers are wheat and water rather than egg, the broth is vegetable rather than pork or chicken, and the filling is plant protein or mushroom, so the usual uncertainty about a wonton soup\u0027s animal content does not apply. The broth dominates the mass at about 73 pct, which is why the energy density is low while the bowl still totals 357 kcal. Fat is the least certain row - the surface carries a visible oil sheen and the broth was costed at 0.8 g per 100 g on that basis, which is the single largest swing available in this estimate"
+    }
+  ]
+}
