@@ -1713,6 +1713,26 @@
   "secondary": null,
   "source": null
  },
+ "local:01E0F755-839C-74CE-26C1-DB8C8728BCB4": {
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Masita",
+  "foodID": "local:01E0F755-839C-74CE-26C1-DB8C8728BCB4",
+  "name": "Crispy Seaweed, Spicy, fried (Masita)",
+  "per100": {
+   "calories": 700,
+   "carbs": 20,
+   "cholesterol": 0,
+   "fat": 70,
+   "fatSaturated": 30,
+   "potassium": 500,
+   "protein": 10,
+   "sodium": 400,
+   "sugars": 0
+  },
+  "secondary": "label - 10 g serving panel x10. The ingredient percentages are a PRE-FRY basis and the panel is the fried sheet, so the two are on different bases rather than in conflict",
+  "source": "label"
+ },
  "local:02BE92B1-0A0C-DBBF-33D4-7D447B3DFB75": {
   "barcode": "5391532123424",
   "baseAmount": 100,
@@ -4511,6 +4531,26 @@
   "secondary": null,
   "source": "label"
  },
+ "local:81FB670A-6709-377A-F421-013B0E217FB6": {
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Tao Kae Noi",
+  "foodID": "local:81FB670A-6709-377A-F421-013B0E217FB6",
+  "name": "Crispy Seaweed, Japanese Style Hot and Spicy, fried (Tao Kae Noi)",
+  "per100": {
+   "calories": 700,
+   "carbs": 30,
+   "cholesterol": 0,
+   "fat": 60,
+   "fatSaturated": 25,
+   "potassium": 800,
+   "protein": 10,
+   "sodium": 600,
+   "sugars": 0
+  },
+  "secondary": "label - the 10 g pack is one serving, so the panel x10 is per 100 g. Atwater closes on the declared energy exactly",
+  "source": "label"
+ },
  "local:8A3E6C19-4D72-4B05-9F38-2C7A1E5D6B40": {
   "barcode": "4711931026309",
   "baseAmount": 100,
@@ -5636,6 +5676,26 @@
   },
   "secondary": "reconstruction",
   "source": "estimate"
+ },
+ "local:CFCE7B21-46B3-6307-6DAA-A3326AFB59F6": {
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Tao Kae Noi",
+  "foodID": "local:CFCE7B21-46B3-6307-6DAA-A3326AFB59F6",
+  "name": "Seasoned Laver, Spicy, roasted (Tao Kae Noi)",
+  "per100": {
+   "calories": 500,
+   "carbs": 33.33,
+   "cholesterol": 0,
+   "fat": 33.33,
+   "fatSaturated": 0,
+   "potassium": 1250,
+   "protein": 16.67,
+   "sodium": 1417,
+   "sugars": 0
+  },
+  "secondary": "label - 6 g serving panel scaled by 100/6, Atwater closing on the declared energy exactly",
+  "source": "label"
  },
  "local:D0C53E81-7B46-4A20-9F53-1C8E6D2B4A79": {
   "baseAmount": 100,
