@@ -2,25 +2,25 @@
   "name": "Clear Soup with Vegetables, Tofu, Mushrooms, Egg (meal log)",
   "ingredients": [
     {
-      "name": "Clear broth with napa cabbage, tofu, enoki mushroom, bean sprouts, carrot, egg",
+      "name": "Clear broth with napa cabbage, silken tofu, enoki mushroom, bean sprouts, carrot, egg",
       "grams": 573.1,
       "uncertainty": 10,
       "nutrients": {
-        "calories": 20.1,
-        "protein": 1.62,
-        "carbs": 1.89,
+        "calories": 28.2,
+        "protein": 2.23,
+        "carbs": 1.82,
         "sugars": 0.17,
-        "fat": 0.602,
-        "fiber": 0.400,
-        "sodium": 174.5,
-        "potassium": 73.5,
-        "calcium": 26.0,
-        "iron": 0.422,
-        "magnesium": 8.00,
-        "zinc": 0.200,
-        "folate": 17.7,
-        "vitaminD": 0.0524,
-        "vitaminB12": 0.0340
+        "fat": 1.17,
+        "fiber": 0.33,
+        "sodium": 165.9,
+        "potassium": 79.3,
+        "calcium": 29.1,
+        "iron": 0.445,
+        "magnesium": 8.51,
+        "zinc": 0.250,
+        "folate": 17.6,
+        "vitaminD": 0.157,
+        "vitaminB12": 0.102
       }
     }
   ],
