@@ -1,0 +1,28 @@
+{
+  "name": "Pickled Vegetable Dumplings (meal log)",
+  "ingredients": [
+    {
+      "name": "Boiled dumplings with pickled vegetable filling, wheat wrapper",
+      "grams": 138.6,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 180,
+        "protein": 5,
+        "carbs": 28,
+        "sugars": 2,
+        "fat": 5,
+        "fiber": 2,
+        "sodium": 500,
+        "potassium": 150,
+        "calcium": 20,
+        "iron": 1.2,
+        "magnesium": 15,
+        "zinc": 0.6,
+        "folate": 30,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
