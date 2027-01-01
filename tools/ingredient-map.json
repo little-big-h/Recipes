@@ -3747,6 +3747,27 @@
   "secondary": null,
   "source": "label"
  },
+ "local:65CDFC02-AE8C-4822-8425-31E3A8B5F1FF": {
+  "barcode": "8859473100982",
+  "baseAmount": 100,
+  "baseUnit": "milliliter",
+  "brand": "Tofusan",
+  "foodID": "local:65CDFC02-AE8C-4822-8425-31E3A8B5F1FF",
+  "name": "High Protein Chocolate and Cacao, soymilk drink (Tofusan) (per 100 ml)",
+  "per100": {
+   "calories": 62.857,
+   "carbs": 2,
+   "cholesterol": 0,
+   "fat": 2,
+   "fatSaturated": 0.571,
+   "potassium": 208.6,
+   "protein": 8.857,
+   "sodium": 40,
+   "sugars": 0.286
+  },
+  "secondary": "label - 350 ml bottle panel divided by 3.5. Atwater 61.4 against the declared 62.9, and the declared amino acid rows sum exactly on both the nine essential and the three branched-chain",
+  "source": "label"
+ },
  "local:6A2D9F74-3B58-41E6-8C07-5F1A4B9E3D28": {
   "barcode": "5000169383018",
   "baseAmount": 100,
