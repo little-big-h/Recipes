@@ -1,0 +1,28 @@
+{
+  "name": "Cucumber Maki (meal log)",
+  "ingredients": [
+    {
+      "name": "Cucumber maki: sushi rice, nori, cucumber",
+      "grams": 85.7,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 150,
+        "protein": 2.8,
+        "carbs": 32,
+        "sugars": 3,
+        "fat": 0.5,
+        "fiber": 1.5,
+        "sodium": 300,
+        "potassium": 80,
+        "calcium": 10,
+        "iron": 0.8,
+        "magnesium": 15,
+        "zinc": 0.4,
+        "folate": 15,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
