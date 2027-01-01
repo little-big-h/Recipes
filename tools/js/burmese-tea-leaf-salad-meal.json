@@ -1,0 +1,28 @@
+{
+  "name": "Burmese Tea Leaf Salad (meal log)",
+  "ingredients": [
+    {
+      "name": "Fermented tea leaf salad with cabbage, tomato, fried garlic, peanuts, fried chickpeas, sesame, oil dressing",
+      "grams": 103.6,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 280,
+        "protein": 9,
+        "carbs": 20,
+        "sugars": 4,
+        "fat": 19,
+        "fiber": 5,
+        "sodium": 450,
+        "potassium": 350,
+        "calcium": 60,
+        "iron": 2.0,
+        "magnesium": 50,
+        "zinc": 1.2,
+        "folate": 30,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
