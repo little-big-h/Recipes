@@ -1,0 +1,13 @@
+{
+  "name": "Kimchi (vegetarian) [01-01-27] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 43.1 },
+  "ingredients": [
+    {
+      "name": "Kimchi, vegetarian - napa cabbage with carrot strips",
+      "grams": 43.1,
+      "uncertainty": 10,
+      "nutrients": { "calories": 29, "protein": 1.4, "carbs": 5.3, "sugars": 2.5, "fat": 0.65, "fatSaturated": 0.1, "fiber": 2.05, "sodium": 540, "calcium": 34, "magnesium": 16, "iron": 2.3, "potassium": 199, "zinc": 0.27, "folate": 45, "vitaminD": 0, "vitaminB12": 0 },
+      "note": "43.1 g AS WEIGHED - vessel 5.1 g, total 48.2 g, so the tub was tared out. Locality missing, no notes. The photo shows a small clear takeaway tub of napa cabbage kimchi in red chilli paste with carrot strips, a few dark green leaf pieces and sesame seeds. Vendor unknown, so no label and no vendor reference row applies. Two-pass estimate per 100 g. Top-down, a restaurant vegetarian kimchi with carrot, lightly sweetened - 30 kcal, 1.5 g protein, 5.5 g carbohydrate, 2.5 g sugars, 0.6 g fat, 2.0 g fibre, 600 mg sodium. Bottom-up by weight share - USDA cabbage kimchi 80 pct at 15 kcal, raw carrot 15 pct at 41 kcal, chilli-sugar-sesame seasoning paste 5 pct at an assumed 200 kcal - 28 kcal, 1.3 g protein, 5.1 g carbohydrate, 2.55 g sugars, 0.7 g fat, 2.1 g fibre, 483 mg sodium. Midpoint 29 kcal, and Atwater on the midpoint macros gives 33 with fibre counted as carbohydrate. Micronutrients come from the bottom-up shares only, and the iron figure follows the USDA kimchi value of 2.5 mg per 100 g. The two passes draw on the same prior for what kimchi contains, so their agreement is internal consistency and the error bar is wider than the closeness suggests. Uncertainty 10 - portion weighed, composition estimated. ASSUMPTION - the whole 43.1 g was eaten, brine included, since this layout has no after-weight. The dumplings in the box beside the tub are outside this entry"
+    }
+  ]
+}
