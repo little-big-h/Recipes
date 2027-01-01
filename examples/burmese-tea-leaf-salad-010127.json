@@ -1,0 +1,13 @@
+{
+  "name": "Burmese tea leaf salad [01-01-27] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 103.6 },
+  "ingredients": [
+    {
+      "name": "Burmese tea leaf salad - mixed, with fried split peas and peanuts",
+      "grams": 103.6,
+      "uncertainty": 10,
+      "nutrients": { "calories": 202, "protein": 6.45, "carbs": 15.15, "sugars": 2.2, "fat": 12.95, "fatSaturated": 1.9, "fiber": 4.3, "sodium": 450 },
+      "note": "103.6 g food weight, vessel 107.7 g, total 211.3 g. Served already mixed, so one entry. Two-pass estimate, bottom-up 214 kcal per 100 g against top-down 190, midpoint 202. Bottom-up shares per 100 g from the photo - 28 g shredded cabbage, 14 g tomato, 12 g fermented tea leaves, 20 g fried split peas, 6 g fried peanuts, 1.5 g sesame, 2 g fried garlic, 5 g free oil, 5 g pickled ginger and green chilli, 6.5 g lime juice. Atwater on the midpoint reads 203 against 202. The free oil is set at 5 pct, following Holger's 2026-12-31 correction that this kind of dressing is a fairly dry paste, and the after-photo shows only a thin film on the leaf. The fried split peas are the dominant term - 20 g of them carry 96 of the 214 bottom-up kcal - and their share is read from a photograph. TWO ASSUMPTIONS. First, that the banana leaf, spoon and lime rind were inside the 107.7 g vessel reading, so the 103.6 g is the eaten food plus the squeezed lime juice. Second, that the whole portion was eaten - the after-photo shows a clean leaf"
+    }
+  ]
+}
