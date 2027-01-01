@@ -1,0 +1,28 @@
+{
+  "name": "Souffle Pancake Sponge Cake (meal log)",
+  "ingredients": [
+    {
+      "name": "Japanese souffle pancake/sponge cake, no dip sauces",
+      "grams": 21.6,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 280,
+        "protein": 7,
+        "carbs": 35,
+        "sugars": 20,
+        "fat": 12,
+        "fiber": 0.5,
+        "sodium": 150,
+        "potassium": 100,
+        "calcium": 60,
+        "iron": 1.0,
+        "magnesium": 10,
+        "zinc": 0.5,
+        "folate": 30,
+        "vitaminD": 0.5,
+        "vitaminB12": 0.2
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
