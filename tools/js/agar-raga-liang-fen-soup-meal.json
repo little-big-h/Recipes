@@ -1,0 +1,94 @@
+{
+  "name": "Agar Raga: Liang Fen with Sauce and Garnish, Agar No-Shark-Fin Soup (meal log)",
+  "ingredients": [
+    {
+      "name": "Liang Fen agar noodles, cold",
+      "grams": 151.9,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 5,
+        "protein": 0.2,
+        "carbs": 1.5,
+        "sugars": 0,
+        "fat": 0,
+        "fiber": 1.2,
+        "sodium": 5,
+        "potassium": 5,
+        "calcium": 5,
+        "iron": 0.1,
+        "magnesium": 2,
+        "zinc": 0,
+        "folate": 0,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "name": "Liang Fen garnish: edamame, cucumber, seasoned seaweed",
+      "grams": 31.4,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 126.8,
+        "protein": 6.08,
+        "carbs": 8.09,
+        "sugars": 2.37,
+        "fat": 7.84,
+        "fiber": 3.08,
+        "sodium": 171.5,
+        "potassium": 526.3,
+        "calcium": 43.03,
+        "iron": 1.497,
+        "magnesium": 60.32,
+        "zinc": 0.643,
+        "folate": 142.6,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "name": "Liang Fen dipping sauce: soy, sesame, scallion, chili, vinegar",
+      "grams": 43.0,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 150,
+        "protein": 5,
+        "carbs": 10,
+        "sugars": 3,
+        "fat": 9,
+        "fiber": 2,
+        "sodium": 3500,
+        "potassium": 200,
+        "calcium": 80,
+        "iron": 1.5,
+        "magnesium": 40,
+        "zinc": 2,
+        "folate": 5,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "name": "Agar no-shark-fin soup: agar strands, mushroom, savory broth",
+      "grams": 236.1,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 19.09,
+        "protein": 1.225,
+        "carbs": 2.798,
+        "sugars": 0.127,
+        "fat": 0.259,
+        "fiber": 0.600,
+        "sodium": 455.8,
+        "potassium": 133.2,
+        "calcium": 8.155,
+        "iron": 0.380,
+        "magnesium": 7.340,
+        "zinc": 0.106,
+        "folate": 6.718,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
