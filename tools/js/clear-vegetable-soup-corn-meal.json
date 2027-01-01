@@ -1,0 +1,28 @@
+{
+  "name": "Clear Vegetable Soup with Corn, Carrot, Daikon, Lettuce (meal log)",
+  "ingredients": [
+    {
+      "name": "Clear broth with corn on the cob, carrot, daikon, lettuce, cilantro",
+      "grams": 405.1,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 29.34,
+        "protein": 1.122,
+        "carbs": 6.350,
+        "sugars": 1.0,
+        "fat": 0.333,
+        "fiber": 0.992,
+        "sodium": 84.80,
+        "potassium": 125.5,
+        "calcium": 12.60,
+        "iron": 0.1876,
+        "magnesium": 8.22,
+        "zinc": 0.126,
+        "folate": 13.99,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
