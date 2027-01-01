@@ -1,0 +1,13 @@
+{
+  "name": "Cucumber Makis [01-01-27] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 85.7 },
+  "ingredients": [
+    {
+      "name": "Cucumber Makis - three cucumber maki pieces",
+      "grams": 85.7,
+      "uncertainty": 10,
+      "nutrients": { "calories": 129, "protein": 3.0, "carbs": 27.9, "sugars": 2.6, "fat": 0.4, "fatSaturated": 0.1, "fiber": 1.2, "sodium": 310, "calcium": 10, "magnesium": 12, "iron": 0.5, "potassium": 70, "zinc": 0.5, "folate": 15, "vitaminD": 0, "vitaminB12": 0 },
+      "note": "85.7 g AS WEIGHED - vessel 5.1 g, total 90.8 g. Locality missing, no notes. The photo shows three nori-wrapped maki pieces with white sushi rice and a small pale green cucumber centre, stacked on a small plastic sauce cup standing on the scale. The 5.1 g vessel figure equals the empty cup used for the kimchi logged 17 minutes earlier, and the cup in this photo holds an orange-red liquid with flecks, so the 85.7 g includes that liquid. Vendor unknown, so no label and no vendor reference row applies. Two-pass estimate per 100 g. Top-down, cucumber maki - 135 kcal, 2.8 g protein, 29 g carbohydrate, 2.5 g sugars, 0.3 g fat, 0.8 g fibre, 300 mg sodium. Bottom-up by weight share - seasoned sushi rice 75 pct at 150 kcal, cucumber 12 pct at 15 kcal, dried nori 3 pct at 190 kcal, cup liquid 10 pct at an assumed 20 kcal and 800 mg sodium - 122 kcal, 3.1 g protein, 26.8 g carbohydrate, 2.7 g sugars, 0.4 g fat, 1.5 g fibre, 320 mg sodium. Midpoint 129 kcal, Atwater on the midpoint macros 127. Micronutrients come from the bottom-up shares only. ASSUMPTION - the liquid in the cup is about 10 pct of the weighed total and is kimchi brine or a chilli dipping sauce, and it was consumed. If it is brine left from the kimchi entry and was discarded, the maki weigh about 77 g and the energy is near unchanged because the liquid carries almost none. ASSUMPTION - all three pieces were eaten, since this layout has no after-weight. Uncertainty 10 - portion weighed, composition estimated"
+    }
+  ]
+}
