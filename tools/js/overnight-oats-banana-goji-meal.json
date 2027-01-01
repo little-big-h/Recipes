@@ -3,7 +3,7 @@
   "ingredients": [
     {
       "name": "Low-fat milk overnight oats with chia seeds",
-      "grams": 172.4,
+      "grams": 182.4,
       "uncertainty": 10,
       "nutrients": {
         "calories": 133.3,
@@ -69,7 +69,7 @@
     },
     {
       "name": "Whey protein powder, mixed in",
-      "grams": 30,
+      "grams": 20,
       "uncertainty": 10,
       "nutrients": {
         "calories": 375,
