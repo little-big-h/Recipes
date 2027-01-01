@@ -1,0 +1,28 @@
+{
+  "name": "Boiled Bok Choy (meal log)",
+  "ingredients": [
+    {
+      "name": "Bok choy, boiled, drained",
+      "grams": 63.3,
+      "uncertainty": 0,
+      "nutrients": {
+        "calories": 12,
+        "protein": 1.6,
+        "carbs": 1.8,
+        "sugars": 0.8,
+        "fat": 0.2,
+        "fiber": 1.0,
+        "sodium": 29,
+        "potassium": 252,
+        "calcium": 93,
+        "iron": 0.8,
+        "magnesium": 14,
+        "zinc": 0.19,
+        "folate": 52,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
