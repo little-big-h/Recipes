@@ -1,0 +1,13 @@
+{
+  "name": "Boiled Bok Choi [01-01-27] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 63.3 },
+  "ingredients": [
+    {
+      "fdcId": 170391,
+      "name": "Boiled bok choi - halved baby heads, plain",
+      "grams": 63.3,
+      "uncertainty": 10,
+      "note": "63.3 g BY DIFFERENCE, vessel 77.3 g, total 140.6 g. Composition is the USDA record for pak-choi, cooked, boiled, drained, without salt (SR Legacy 170391), used whole rather than a two-pass estimate, because the photo shows a single component - two halved baby heads, blanched, with a water film and no visible oil, sauce or garnish. Uncertainty 10 - the portion is weighed, and the composition is a cooked stall dish matched to a generic record. TWO ASSUMPTIONS. First, that the green leaf lining the plate was part of the 77.3 g vessel reading - if it was weighed with the food, the eaten weight is lower by the weight of the leaf. Second, that the blanching water carried no oil - a stall that oils its blanching water would add roughly 1 to 2 g fat, 9 to 18 kcal, to this portion"
+    }
+  ]
+}
