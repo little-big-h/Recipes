@@ -1,0 +1,13 @@
+{
+  "name": "Agar Noodle Toppings [01-01-27] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 31.4 },
+  "ingredients": [
+    {
+      "name": "Agar noodle toppings - cucumber, edamame, seasoned seaweed flakes",
+      "grams": 31.4,
+      "uncertainty": 10,
+      "nutrients": { "calories": 95, "protein": 6.6, "carbs": 8.2, "sugars": 2.5, "fat": 4.6, "fatSaturated": 0.6, "fiber": 3.5, "sodium": 150, "calcium": 55, "magnesium": 49, "iron": 2.0, "potassium": 420, "zinc": 0.9, "folate": 160, "vitaminD": 0, "vitaminB12": 0 },
+      "note": "31.4 g AS LOGGED - the event, titled The rest, gives Total weight 31.4 g and Vessel weight missing, so the 31.4 g is taken as the food weight the app recorded. If the dish was not tared, the true figure is lower. Logged 26 seconds after the Seasoning event and about 90 seconds after the Agar noodles event (locality Agar Raga), so this is the remaining component of that dish. The photo shows a small dish holding cucumber batons, about 18 shelled edamame and a clump of seasoned seaweed flakes with sesame seeds. Two-pass estimate per 100 g. Top-down, a small dish of cucumber, edamame and seasoned seaweed - 80 kcal, 6 g protein, 7 g carbohydrate, 3.5 g fat, 3 g fibre, 150 mg sodium. Bottom-up by weight share - cucumber 50 pct, edamame 38 pct, seasoned seaweed flakes 12 pct at 480 kcal and 30 g fat per 100 g - 111 kcal, 7.2 g protein, 9.4 g carbohydrate, 5.6 g fat, 4.0 g fibre, 150 mg sodium. Midpoint 95 kcal, and Atwater on the midpoint macros gives 101 before the fibre discount. Micronutrients come from the bottom-up shares only, and vitamin B12 is entered as 0 because the figure for seaweed is disputed. Uncertainty 10 - portion weighed, composition estimated. ASSUMPTION - the whole 31.4 g was eaten, since this layout has no after-weight. The seaweed share is the largest single unknown - each 1 pct of seasoned flakes moves the figure by about 5 kcal per 100 g"
+    }
+  ]
+}
