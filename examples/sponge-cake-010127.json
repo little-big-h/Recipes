@@ -1,0 +1,13 @@
+{
+  "name": "A sponge cake? [01-01-27] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 21.6 },
+  "ingredients": [
+    {
+      "name": "Japanese souffle cheesecake",
+      "grams": 21.6,
+      "uncertainty": 10,
+      "nutrients": { "calories": 308, "protein": 7.1, "carbs": 24.5, "sugars": 16.8, "fat": 20.2, "fatSaturated": 11.5, "fiber": 0.3, "sodium": 180, "calcium": 70, "magnesium": 10, "iron": 0.7, "potassium": 120, "zinc": 0.7, "folate": 22, "vitaminD": 0.7, "vitaminB12": 0.4 },
+      "note": "21.6 g AS WEIGHED - vessel 79.8 g, total 101.4 g. Locality missing, no notes. Subject is 'A sponge cake?'. The two photos show one small round cake in a paper takeaway box, with an evenly browned smooth top, a pale yellow moist fine crumb that tears in soft layers, and two sauce cups beside it (strawberry jam, and a clear cup with cream residue). The browned skin and the moist curd-like crumb identify it as a Japanese souffle (cotton) cheesecake, and it is estimated as that. Vendor unknown, so no label and no reference row in MEAL_LOG_PRODUCTS applies. Two-pass estimate per 100 g. Top-down, souffle cheesecake - 300 kcal, 6.5 g protein, 25 g carbohydrate, 17 g sugars, 19 g fat, 11 g saturated fat, 0.3 g fibre, 200 mg sodium. Bottom-up by batter weight share - cream cheese 30 pct, egg 30 pct, sugar 13 pct, milk 12 pct, flour and cornstarch 8 pct, butter 7 pct, then divided by 0.9 for a 10 pct water loss in baking - 316 kcal, 7.6 g protein, 23.9 g carbohydrate, 16.6 g sugars, 21.3 g fat, 11.9 g saturated fat, 0.2 g fibre, 159 mg sodium. Midpoint 308 kcal, Atwater on the midpoint macros 308. Micronutrients come from the bottom-up shares only. The two passes share one prior about this kind of product, so their agreement is internal consistency and the error range is wider than for a plate with visible components. ASSUMPTION - the 21.6 g is cake only; the jam and cream cups are excluded because nothing shows they were on the scale or how much was used. ASSUMPTION - the whole 21.6 g was eaten, since this layout has no after-weight. If it is a plain chiffon sponge instead of a cheesecake, the energy is near unchanged (MEAL_LOG_PRODUCTS Chiffon Pandan 315 kcal) with more carbohydrate and less fat. Uncertainty 10 - portion weighed, composition estimated"
+    }
+  ]
+}
