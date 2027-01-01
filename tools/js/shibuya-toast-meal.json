@@ -1,0 +1,28 @@
+{
+  "name": "Shibuya Toast (meal log)",
+  "ingredients": [
+    {
+      "name": "Shibuya toast: thick shokupan with butter, condensed milk, powdered sugar",
+      "grams": 75.4,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 350,
+        "protein": 7,
+        "carbs": 45,
+        "sugars": 18,
+        "fat": 15,
+        "fiber": 1.5,
+        "sodium": 300,
+        "potassium": 100,
+        "calcium": 80,
+        "iron": 1.2,
+        "magnesium": 15,
+        "zinc": 0.5,
+        "folate": 20,
+        "vitaminD": 0.3,
+        "vitaminB12": 0.1
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
