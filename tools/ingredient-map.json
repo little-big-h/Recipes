@@ -5437,6 +5437,27 @@
   "secondary": null,
   "source": "label"
  },
+ "local:A3C56B8D-DC5E-FA46-F992-EDD4A218E9D1": {
+  "barcode": "8859398101064",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Bitee",
+  "foodID": "local:A3C56B8D-DC5E-FA46-F992-EDD4A218E9D1",
+  "name": "Grilled Seaweed Roll, Original, no oil applied (Bitee)",
+  "per100": {
+   "calories": 400,
+   "carbs": 80,
+   "cholesterol": 0,
+   "fat": 0,
+   "fatSaturated": 0,
+   "potassium": 1200,
+   "protein": 0,
+   "sodium": 1600,
+   "sugars": 40
+  },
+  "secondary": "label - the 2.5 g bag is one serving, scaled x40. USE AT BAG SIZE ONLY - whole-gram rounding on a 2.5 g serving is plus or minus 20 g per 100 g, so the per-100 g figures are rounding artefacts, though they reproduce the label exactly when scaled back to 2.5 g",
+  "source": "label"
+ },
  "local:A3FAF0D1-05EE-6A99-4B28-8B032603A4EA": {
   "barcode": "8851101999319",
   "baseAmount": 100,
