@@ -1,0 +1,13 @@
+{
+  "name": "Agar Noodle Seasoning [01-01-27] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 43.0 },
+  "ingredients": [
+    {
+      "name": "Seasoning sauce for agar noodles - soy, vinegar, chilli oil, sesame, spring onion",
+      "grams": 43.0,
+      "uncertainty": 10,
+      "nutrients": { "calories": 130, "protein": 3.6, "carbs": 8.4, "sugars": 4.4, "fat": 9.1, "fatSaturated": 1.3, "fiber": 1.2, "sodium": 1850, "calcium": 50, "magnesium": 38, "iron": 1.4, "potassium": 210, "zinc": 0.7, "folate": 20, "vitaminD": 0, "vitaminB12": 0 },
+      "note": "43.0 g AS LOGGED - the event gives Total weight 43.0 g and Vessel weight missing, so the 43.0 g is taken as the food weight the app recorded. If the dish was not tared, the true figure is lower. Logged 59 seconds after the Agar noodles event (locality Agar Raga) and the noodle bowl is in the frame, so this is the dressing for that dish. The photo shows a small dish of thin brown liquid with an orange-red oil film, white sesame seeds, chopped spring onion, sliced red and green chilli and minced garlic. Two-pass estimate per 100 g. Top-down, a soy-vinegar dipping sauce with chilli oil and sesame - 110 kcal, 3 g protein, 8 g carbohydrate, 7 g fat, 1 g fibre, 1800 mg sodium. Bottom-up by weight share - soy sauce 35 pct, vinegar and water 30 pct, chilli oil 8 pct, sesame seeds 6 pct, sugar 4 pct, spring onion, chilli and garlic 17 pct - 149 kcal, 4.2 g protein, 8.9 g carbohydrate, 11.3 g fat, 1.4 g fibre, 1925 mg sodium. Midpoint 130 kcal, and Atwater on the midpoint macros gives 130. Micronutrients come from the bottom-up shares only. Uncertainty 10 - portion weighed, composition estimated. ASSUMPTION - the whole 43.0 g was eaten, since this layout has no after-weight. The oil share is the largest single unknown - each 1 pct of oil moves the figure by 9 kcal per 100 g"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Agar Mock Shark Fin Soup [01-01-27] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 236.1 },
+  "ingredients": [
+    {
+      "name": "Agar-based mock shark fin soup - thickened brown broth, agar strands, shiitake",
+      "grams": 236.1,
+      "uncertainty": 10,
+      "nutrients": { "calories": 20.5, "protein": 1.0, "carbs": 4.0, "sugars": 1.0, "fat": 0.25, "fatSaturated": 0.05, "fiber": 0.5, "sodium": 325, "calcium": 5, "magnesium": 6, "iron": 0.2, "potassium": 60, "zinc": 0.2, "folate": 5, "vitaminD": 0, "vitaminB12": 0 },
+      "note": "236.1 g AS WEIGHED - vessel 616.6 g, total 852.7 g, so the bowl was tared out. Locality Agar Raga. The photo shows a stoneware bowl of glossy dark brown thickened broth with a bundle of translucent agar strands, five or six slices of shiitake and one coriander leaf. Two-pass estimate per 100 g. Top-down, a vegetarian shark-fin-style soup, starch-thickened and soy-seasoned - 25 kcal, 1.2 g protein, 4.5 g carbohydrate, 0.4 g fat, 0.6 g fibre, 350 mg sodium. Bottom-up by weight share - thickened soy and mushroom broth 75 pct at 12 kcal, cooked shiitake 12 pct (USDA cooked shiitake, 56 kcal), agar strands 13 pct at 2.5 kcal as in the Agar noodles entry - 16 kcal, 0.8 g protein, 3.5 g carbohydrate, 0.1 g fat, 0.45 g fibre, 300 mg sodium. Midpoint 20.5 kcal, and Atwater on the midpoint macros gives 22. Micronutrients come from the bottom-up shares only. Uncertainty 10 - portion weighed, composition estimated. ASSUMPTION - the whole 236.1 g was eaten, since this layout has no after-weight. The starch content of the broth is the largest single unknown - each 1 pct of starch moves the figure by about 4 kcal per 100 g"
+    }
+  ]
+}

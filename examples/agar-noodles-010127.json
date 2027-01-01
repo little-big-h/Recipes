@@ -1,0 +1,13 @@
+{
+  "name": "Agar Noodles [01-01-27] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 151.9 },
+  "ingredients": [
+    {
+      "name": "Agar noodles - plain agar jelly blocks, undressed",
+      "grams": 151.9,
+      "uncertainty": 10,
+      "nutrients": { "calories": 2.5, "protein": 0.13, "carbs": 0.7, "sugars": 0, "fat": 0, "fatSaturated": 0, "fiber": 0.6, "sodium": 2, "calcium": 5, "magnesium": 6, "iron": 0.15, "potassium": 6.5, "zinc": 0.03 },
+      "note": "151.9 g AS WEIGHED, vessel reading 0.0 g, so the dish was tared. Locality Agar Raga. The photo shows three plain tan translucent agar blocks on a white dish beside a noodle press, with the dressing and the edamame and cucumber in separate bowls - THIS ENTRY IS THE JELLY ALONE, and the dressing and toppings are outside the 151.9 g. Two-pass estimate per 100 g. Top-down is the Japanese food composition figure for tokoroten - 2 kcal, 0.2 g protein, 0.6 g carbohydrate, all of it fibre, 3 mg sodium, 4 mg calcium, 4 mg magnesium, 0.1 mg iron, 2 mg potassium. Bottom-up is 1 g dried agar (USDA SR Legacy 167620) set in 99 g water - 3.1 kcal, 0.06 g protein, 0.81 g carbohydrate, 1 mg sodium, 6 mg calcium, 8 mg magnesium, 0.21 mg iron, 11 mg potassium. Midpoint 2.5 kcal. Fibre is held at 0.6 g because the agar polysaccharide is soluble fibre and the USDA dried-agar record counts under a tenth of it. Uncertainty 10 - portion weighed, composition estimated. ASSUMPTION - the jelly is unsweetened and unseasoned. The tan colour is read as unrefined agar or a light dashi tint. A sweetened jelly at 5 pct sugar would carry about 30 kcal in this portion instead of 4"
+    }
+  ]
+}

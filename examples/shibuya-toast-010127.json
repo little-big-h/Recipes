@@ -1,0 +1,13 @@
+{
+  "name": "Shibuya Toast [01-01-27] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 75.4 },
+  "ingredients": [
+    {
+      "name": "Shibuya Toast - honey butter thick toast",
+      "grams": 75.4,
+      "uncertainty": 10,
+      "nutrients": { "calories": 363, "protein": 6.2, "carbs": 47.9, "sugars": 19.3, "fat": 16.5, "fatSaturated": 9.2, "fiber": 1.5, "sodium": 373, "calcium": 70, "magnesium": 15, "iron": 1.2, "potassium": 92, "zinc": 0.5, "folate": 27, "vitaminD": 0.2, "vitaminB12": 0.1 },
+      "note": "75.4 g AS WEIGHED - vessel 145.5 g, total 220.9 g. Locality missing, no notes. The photo shows one thick block of white milk bread in a kraft takeaway box, scored into cubes on top, toasted golden, with a glossy butter-and-syrup surface that has soaked into the centre and a dusting of icing sugar. Vendor unknown, so no label and no reference row in MEAL_LOG_PRODUCTS applies. Two-pass estimate per 100 g. Top-down, honey butter thick toast - 380 kcal, 6.5 g protein, 48 g carbohydrate, 20 g sugars, 18 g fat, 10 g saturated fat, 1.5 g fibre, 380 mg sodium. Bottom-up by weight share - milk bread 68 pct at 270 kcal, butter 15 pct at 717 kcal, honey 14 pct at 304 kcal, icing sugar 3 pct at 389 kcal - 346 kcal, 6.0 g protein, 47.8 g carbohydrate, 18.5 g sugars, 14.9 g fat, 8.4 g saturated fat, 1.6 g fibre, 366 mg sodium. Midpoint 363 kcal, Atwater on the midpoint macros 365. Micronutrients come from the bottom-up shares only. The two passes share one prior about this kind of product, so their agreement is internal consistency and the error range is wider than for a plate with visible components. ASSUMPTION - the whole block was eaten, since this layout has no after-weight. ASSUMPTION - the syrup is honey and the fat is butter; margarine would leave the energy near unchanged and lower the saturated fat. Uncertainty 10 - portion weighed, composition estimated"
+    }
+  ]
+}
