@@ -1,9 +1,9 @@
 {
-  "name": "Low-Fat Milk Overnight Oats with Chia, Banana, Goji Berry (meal log)",
+  "name": "Low-Fat Milk Overnight Oats with Chia, Banana, Goji Berry, Whey Boost (meal log)",
   "ingredients": [
     {
       "name": "Low-fat milk overnight oats with chia seeds",
-      "grams": 202.4,
+      "grams": 172.4,
       "uncertainty": 10,
       "nutrients": {
         "calories": 133.3,
@@ -65,6 +65,28 @@
         "folate": 6,
         "vitaminD": 0,
         "vitaminB12": 0
+      }
+    },
+    {
+      "name": "Whey protein powder, mixed in",
+      "grams": 30,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 375,
+        "protein": 75,
+        "carbs": 10,
+        "sugars": 5,
+        "fat": 6,
+        "fiber": 1,
+        "sodium": 300,
+        "potassium": 400,
+        "calcium": 500,
+        "iron": 1,
+        "magnesium": 50,
+        "zinc": 3,
+        "folate": 10,
+        "vitaminD": 0,
+        "vitaminB12": 1
       }
     }
   ],
