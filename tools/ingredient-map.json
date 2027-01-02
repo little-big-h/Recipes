@@ -2980,6 +2980,29 @@
   "secondary": "label-5ml-serve-reconciled",
   "source": "label"
  },
+ "local:488FF16B-4AC0-8559-CB98-3F0D53A6FA0D": {
+  "barcode": "8850329349548",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Meiji",
+  "foodID": "local:488FF16B-4AC0-8559-CB98-3F0D53A6FA0D",
+  "name": "Double Zero Original Flavoured Fat Free Yoghurt (Meiji)",
+  "per100": {
+   "calcium": 88.9,
+   "calories": 51.852,
+   "carbs": 8.889,
+   "cholesterol": 3.556,
+   "fat": 0,
+   "fatSaturated": 0,
+   "potassium": 192.6,
+   "protein": 3.704,
+   "riboflavin": 0.252,
+   "sodium": 44.4,
+   "sugars": 3.704
+  },
+  "secondary": "label - 135 g cup panel scaled. Calcium and riboflavin derived from the declared 15 and 20 pct of Thai RDI. Cholesterol from the 4.8 mg per cup printed on the front rather than the panel rounding of under 5 mg. Atwater 50.4 against the declared 51.9",
+  "source": "label"
+ },
  "local:4A6E2B95-7C31-4D08-9F54-1B3D8E7A0C62": {
   "barcode": null,
   "baseAmount": 100,
