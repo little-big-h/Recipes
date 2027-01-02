@@ -1,0 +1,25 @@
+{
+  "name": "Vegetarian tom yum, cooking class [02-01-27] ✴️",
+  "foodnoms": {
+    "collectionType": 2,
+    "totalServingSize": 450
+  },
+  "ingredients": [
+    {
+      "name": "Vegetarian tom yum with tofu and mushrooms - cooked at a Thai cooking class",
+      "grams": 450,
+      "uncertainty": 30,
+      "nutrients": {
+        "calories": 47.38,
+        "protein": 2.17,
+        "carbs": 4.04,
+        "sugars": 2.71,
+        "fat": 2.71,
+        "fiber": 0.68,
+        "sodium": 216,
+        "fatSaturated": 0.92
+      },
+      "note": "UNCERTAINTY 30 BECAUSE THE PORTION WAS NOT WEIGHED - this is the one weak term and it is the dominant one. The 450 g is read from the photograph - the bowl measures about 14 cm at the rim against the saucer beneath it and about 6 cm deep, which as a truncated cone holds 539 ml to the rim and about 458 at the fill level shown. Tom yum is close to water density. A WEIGHT WOULD MOVE THIS TO TIER 10 AND CHANGE THE TOTAL IN DIRECT PROPORTION. Two-pass estimate, bottom-up 44.75 kcal per 100 g against a top-down 50 for a clear restaurant tom yum with tofu, midpoint 47.38. Atwater reads 49.2 against 47.38. Saturated fat is 0.92 g per 100 g and THE ONE TABLESPOON OF COCONUT MILK IS THE LARGEST SINGLE SOURCE OF IT at 2.7 g of the bowl total, which is why the row is carried explicitly rather than left at zero. BOTTOM-UP SHARES OF THE 450 g - 260 g broth, 45 g firm tofu, 45 g mixed mushrooms being king oyster, shimeji and shiitake, 25 g tomato, 15 g onion, 15 g nam prik pao, 15 g coconut milk, 10 g seasoning sauce, 10 g carrot, 8 g napa cabbage, 5 g palm sugar, 2 g spring onion and coriander. THE COCONUT MILK IS ONE TABLESPOON AND NOT THE THREE THE CLASS RECIPE CALLS FOR, on Holger's own account, and that is worth 57 kcal - 29 rather than 86. Had the full three gone in, bottom-up would read 57.3 rather than 44.8 per 100 g and the bowl would be about 259 kcal rather than 213. THE PHOTOGRAPH CORROBORATES IT - the broth is translucent, which is the nam sai style. Three tablespoons turns tom yum opaque and pale, the nam khon style, and this is visibly not that. AROMATICS ARE EXCLUDED FROM THE NUTRITION because they are pushed aside rather than eaten - the lemongrass batons, the torn makrut lime leaves and the galangal slices all went into the pot and none of them is food. TWO METHOD OBSERVATIONS FROM THE WOK PHOTOGRAPH, recorded because they contradict how a Western cook would treat a soup. The pot is at a hard rolling boil rather than a simmer. And the nam prik pao went in AFTER the vegetables were already boiling, not at the start - the first photograph shows a pale broth with the vegetables already in, and the finished bowl is orange-brown, so the paste is a late addition. An 800 g bottle of seasoning sauce stands on the counter and is not legible at this resolution, so its contribution is costed as a generic Thai seasoning sauce"
+    }
+  ]
+}
