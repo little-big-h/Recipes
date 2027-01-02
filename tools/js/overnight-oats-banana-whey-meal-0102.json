@@ -3,7 +3,7 @@
   "ingredients": [
     {
       "name": "Low-fat milk overnight oats with chia seeds",
-      "grams": 172.5,
+      "grams": 197.5,
       "uncertainty": 10,
       "nutrients": {
         "calories": 133.3,
@@ -25,7 +25,7 @@
     },
     {
       "name": "Banana, sliced",
-      "grams": 70,
+      "grams": 45,
       "uncertainty": 10,
       "nutrients": {
         "calories": 89,
