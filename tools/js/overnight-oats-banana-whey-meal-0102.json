@@ -1,0 +1,72 @@
+{
+  "name": "Low-Fat Milk Overnight Oats with Chia, Banana, Whey Boost (meal log)",
+  "ingredients": [
+    {
+      "name": "Low-fat milk overnight oats with chia seeds",
+      "grams": 172.5,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 133.3,
+        "protein": 6.1,
+        "carbs": 19.11,
+        "sugars": 3.75,
+        "fat": 3.68,
+        "fiber": 3.82,
+        "sodium": 34.2,
+        "potassium": 218.65,
+        "calcium": 132.35,
+        "iron": 1.26,
+        "magnesium": 52.6,
+        "zinc": 1.324,
+        "folate": 17.4,
+        "vitaminD": 0.9,
+        "vitaminB12": 0.3375
+      }
+    },
+    {
+      "name": "Banana, sliced",
+      "grams": 70,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 89,
+        "protein": 1.1,
+        "carbs": 22.8,
+        "sugars": 12.2,
+        "fat": 0.3,
+        "fiber": 2.6,
+        "sodium": 1,
+        "potassium": 358,
+        "calcium": 5,
+        "iron": 0.26,
+        "magnesium": 27,
+        "zinc": 0.15,
+        "folate": 20,
+        "vitaminD": 0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "name": "Whey protein powder, mixed in",
+      "grams": 20,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 375,
+        "protein": 75,
+        "carbs": 10,
+        "sugars": 5,
+        "fat": 6,
+        "fiber": 1,
+        "sodium": 300,
+        "potassium": 400,
+        "calcium": 500,
+        "iron": 1,
+        "magnesium": 50,
+        "zinc": 3,
+        "folate": 10,
+        "vitaminD": 0,
+        "vitaminB12": 1
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
