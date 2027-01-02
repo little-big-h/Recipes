@@ -1,0 +1,28 @@
+{
+  "name": "Began Vegan Shiitake Soup (meal log)",
+  "ingredients": [
+    {
+      "name": "Creamy blended shiitake mushroom soup, vegan cream base",
+      "grams": 185.1,
+      "uncertainty": 10,
+      "nutrients": {
+        "calories": 90,
+        "protein": 2.5,
+        "carbs": 8,
+        "sugars": 2,
+        "fat": 5.5,
+        "fiber": 1.5,
+        "sodium": 400,
+        "potassium": 250,
+        "calcium": 15,
+        "iron": 0.8,
+        "magnesium": 15,
+        "zinc": 0.5,
+        "folate": 15,
+        "vitaminD": 0.2,
+        "vitaminB12": 0
+      }
+    }
+  ],
+  "foodnoms": { "collectionType": 2 }
+}
