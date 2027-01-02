@@ -4277,7 +4277,7 @@
    "sugars": 6.25,
    "thiamin": 0.125
   },
-  "secondary": "label - the 48 g two-slice serving panel scaled, so one slice is 24 g and 70 kcal. Thiamin, calcium and iron derived from the declared 4 pct of Thai RDI each. Fibre is omitted rather than carried as the declared 0 g, which on a 48 g serving is a ceiling of under 0.5 g where white bread normally holds about 2.4 g per 100 g. Riboflavin at less than 2 pct and vitamin A at 0 pct are omitted as ceilings too. Atwater 280.2 against the declared 291.7, a gap consistent with the undeclared fibre",
+  "secondary": "label - the 48 g two-slice serving panel scaled, so one slice is 24 g and 70 kcal. Thiamin, calcium and iron derived from the declared 4 pct of Thai RDI each. Fibre is omitted rather than carried as the declared 0 g, which on a 48 g serving is a ceiling of under 0.5 g where white bread normally holds about 2.4 g per 100 g. Riboflavin at less than 2 pct and vitamin A at 0 pct are omitted as ceilings too. Atwater 280.2 against the declared 291.7, a gap consistent with the undeclared fibre. CORRECTION of 2027-01-02 - the additive read as INS 920 is INS 928, a flour treatment agent. The sibling Bakery Arigato pack out of the same bakery prints its additive list in English and shows INS 928, and the L-cysteine reading is withdrawn",
   "source": "label"
  },
  "local:7A94FF9B-E956-4FDA-B07E-5F139C778EBB": {
@@ -5463,6 +5463,30 @@
    "sugars": 29
   },
   "secondary": "label",
+  "source": "label"
+ },
+ "local:A27078E1-8D0F-A28D-B949-5B86AA668319": {
+  "barcode": "8853474066223",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "Bakery Arigato",
+  "foodID": "local:A27078E1-8D0F-A28D-B949-5B86AA668319",
+  "name": "Sliced Sandwich Bread, white (Bakery Arigato)",
+  "per100": {
+   "calcium": 66.7,
+   "calories": 291.667,
+   "carbs": 47.917,
+   "cholesterol": 0,
+   "fat": 6.25,
+   "fatSaturated": 2.083,
+   "iron": 0.625,
+   "protein": 10.417,
+   "riboflavin": 0.0708,
+   "sodium": 395.8,
+   "sugars": 2.083,
+   "thiamin": 0.125
+  },
+  "secondary": "label - the 48 g two-slice serving panel scaled, so one slice is 24 g and 70 kcal. Thiamin and calcium from the declared 4 pct of Thai RDI, riboflavin and iron from 2 pct. Fibre omitted rather than carried as the declared 0 g, a ceiling of under 0.5 g on a 48 g serving. Vitamin A at 0 pct omitted likewise. Atwater 289.6 against the declared 291.7. MADE IN THE SAME BAKERY AS THE WE ARE FRESH SANDWICH BREAD on this page - same company, same address, same Thai FDA establishment number 11-2-03055",
   "source": "label"
  },
  "local:A2A80202-62A6-4F50-9DF6-5265FFFEFE69": {
