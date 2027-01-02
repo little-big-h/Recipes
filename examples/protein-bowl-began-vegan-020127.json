@@ -1,0 +1,13 @@
+{
+  "name": "Protein Bowl [02-01-27] ✴️",
+  "foodnoms": { "collectionType": 2, "totalServingSize": 380.9 },
+  "ingredients": [
+    {
+      "name": "Protein Bowl (Began Vegan) - riceberry, glazed chickpeas, broccoli, avocado, green peas, sesame",
+      "grams": 380.9,
+      "uncertainty": 10,
+      "nutrients": { "calories": 144, "protein": 4.55, "carbs": 21.7, "sugars": 2.4, "fat": 4.55, "fatSaturated": 0.7, "fiber": 4.2, "sodium": 180 },
+      "note": "380.9 g food weight, vessel 473.8 g, total 854.7 g. Locality Began Vegan. Notes list chickpea, rice berry, broccoli, green pea, avocado, chia seed, sesame. One bowl, so one entry. Two-pass estimate, bottom-up 138 kcal per 100 g against top-down 150, midpoint 144. Bottom-up shares per 100 g from the photo - 40 g cooked riceberry, 23 g glazed chickpeas, 15 g boiled broccoli, 15 g avocado, 5.5 g green peas, 0.5 g sesame, 0.5 g chia, 0.5 g free oil. Atwater on the midpoint reads 146 against 144. The avocado share is the largest source of fat - 15 g of it carries 2.2 of the 4.3 g bottom-up fat - and is read from a photograph of two wedges. TWO ASSUMPTIONS. First, that the whole weighed portion was eaten - the Data layout has no after-weight. Second, that the pale dressing in the spoon on the side plate was outside the 380.9 g - the weighed photo shows the bowl undressed. The toast on the side plate is a separate item and is outside this entry"
+    }
+  ]
+}
