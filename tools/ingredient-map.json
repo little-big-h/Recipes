@@ -4257,6 +4257,29 @@
   "secondary": "label",
   "source": "label"
  },
+ "local:7A704105-7FBA-DC16-4671-24383F205561": {
+  "barcode": "8851886023162",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "We Are Fresh",
+  "foodID": "local:7A704105-7FBA-DC16-4671-24383F205561",
+  "name": "Sandwich Sliced Bread, white (We Are Fresh)",
+  "per100": {
+   "calcium": 66.7,
+   "calories": 291.667,
+   "carbs": 47.917,
+   "cholesterol": 0,
+   "fat": 5.208,
+   "fatSaturated": 2.083,
+   "iron": 1.25,
+   "protein": 10.417,
+   "sodium": 375,
+   "sugars": 6.25,
+   "thiamin": 0.125
+  },
+  "secondary": "label - the 48 g two-slice serving panel scaled, so one slice is 24 g and 70 kcal. Thiamin, calcium and iron derived from the declared 4 pct of Thai RDI each. Fibre is omitted rather than carried as the declared 0 g, which on a 48 g serving is a ceiling of under 0.5 g where white bread normally holds about 2.4 g per 100 g. Riboflavin at less than 2 pct and vitamin A at 0 pct are omitted as ceilings too. Atwater 280.2 against the declared 291.7, a gap consistent with the undeclared fibre",
+  "source": "label"
+ },
  "local:7A94FF9B-E956-4FDA-B07E-5F139C778EBB": {
   "baseAmount": 100,
   "baseUnit": "gram",
