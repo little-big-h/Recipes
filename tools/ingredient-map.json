@@ -5511,6 +5511,28 @@
   "secondary": null,
   "source": null
  },
+ "local:A7893190-09AA-DBDF-BA1C-211106F5362E": {
+  "barcode": "8853652029729",
+  "baseAmount": 100,
+  "baseUnit": "gram",
+  "brand": "King Chef",
+  "foodID": "local:A7893190-09AA-DBDF-BA1C-211106F5362E",
+  "name": "Seasoned Seaweed Salad, Japanese style (King Chef)",
+  "per100": {
+   "calcium": 109,
+   "calories": 81,
+   "carbs": 12.467,
+   "fat": 3.33,
+   "fatSaturated": 0.363,
+   "fiber": 3.933,
+   "iron": 1.84,
+   "protein": 1.117,
+   "sodium": 815.5,
+   "sugars": 5.94
+  },
+  "secondary": "ESTIMATE, NOT LABEL - the 60 g pack carries NO nutrition panel at all. Basis is the mean of three sound USDA branded Seasoned Seaweed Salad panels, fdcId 1780827, 2171200 and 1929585, giving 67, 70 and 106 kcal per 100 g. A fourth, 1935825, was discarded as arithmetically impossible, declaring sugars above carbohydrate and fibre at 50 g per 100 g. Only fields those real panels declare are held here, so micronutrients beyond calcium and iron are omitted rather than borrowed. Atwater 84.3 against the mean 81.0",
+  "source": "estimate"
+ },
  "local:A79EC48D-C9A5-43A9-9F24-C57821BECF60": {
   "baseAmount": 100,
   "baseUnit": "gram",
